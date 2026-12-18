@@ -23,10 +23,11 @@ Roughly 690 logged steps (`E0–E690`) and about 40 refuted ideas later, I am pa
 
 | If you want... | Open this file |
 |---|---|
-| **The big picture in easy English** | [WRITEUP/Medium_Theory_Honest_Writeup.md](WRITEUP/Medium_Theory_Honest_Writeup.md) |
+| **The publication-ready 24-page monograph PDF (Zenodo / ResearchGate)** | [WRITEUP/preprint/v3/Space_as_a_Medium_Complete_Monograph.pdf](WRITEUP/preprint/v3/Space_as_a_Medium_Complete_Monograph.pdf) |
 | **The complete end-to-end technical paper (`E0–E690`)** | [FINAL_RESEARCH_REPORT.md](FINAL_RESEARCH_REPORT.md) |
 | **Every experiment listed with links & verdicts** | [EXPERIMENT_INDEX.md](EXPERIMENT_INDEX.md) |
-| **The shorter preprint draft (through `E550` + PDF)** | [WRITEUP/preprint/v2/Medium_Theory_Preprint_v2.md](WRITEUP/preprint/v2/Medium_Theory_Preprint_v2.md) |
+| **The big picture in easy English** | [WRITEUP/Medium_Theory_Honest_Writeup.md](WRITEUP/Medium_Theory_Honest_Writeup.md) |
+| **Zenodo & ResearchGate upload guide & copy-paste metadata** | [WRITEUP/preprint/v3/README_ZENODO_RESEARCHGATE.md](WRITEUP/preprint/v3/README_ZENODO_RESEARCHGATE.md) |
 | **The running consolidation & daily log (`E52–E690`)** | [research/THEORY_CURRENT.md](research/THEORY_CURRENT.md) |
 | **How to check numbers, run code, or open a PR** | [CONTRIBUTING.md](CONTRIBUTING.md) |
 

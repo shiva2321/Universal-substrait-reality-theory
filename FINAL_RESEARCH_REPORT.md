@@ -1,179 +1,231 @@
-# Space as a Medium? Complete Two-Month Investigation, Formulations, Refutations, and Open Frontiers (`E0–E690`)
+# Space as a Physical Medium? Complete Two-Month Investigation, Step-by-Step Formulations, Audits, Refutations, and GPU/Astrophysical Tests (`E0–E690`)
 
 **Author:** Shivam Prajapati — Independent Researcher (BSc in Computer Science, University of Prince Edward Island, Canada)  
-**AI Research Collaboration:** Iterative formulation, coding, and auditing carried out with Claude (Anthropic) and Gemini (Google) under the author's direction, review, and questioning  
-**Milestone:** Complete end-to-end record through `E690` (18 December 2026)  
-**Status:** Public working archive & technical report (not peer-reviewed; negative and null outcomes reported alongside surviving models)
+**Collaborating AI Tools:** Iterative derivation, coding, and adversarial auditing performed with Claude (Anthropic) and Gemini (Google) under the author's direction, critical review, and questioning  
+**Archival PDF for Zenodo & ResearchGate:** [`WRITEUP/preprint/v3/Space_as_a_Medium_Complete_Monograph.pdf`](WRITEUP/preprint/v3/Space_as_a_Medium_Complete_Monograph.pdf) ([LaTeX source](WRITEUP/preprint/v3/Space_as_a_Medium_Complete_Monograph.tex), [upload guide](WRITEUP/preprint/v3/README_ZENODO_RESEARCHGATE.md))  
+**Milestone:** Archived at `E690` (18 December 2026)  
+**Status:** Public working archive & complete technical report (not peer-reviewed; negative and null results documented on equal footing with surviving mechanisms)
 
 ---
 
 ## Abstract
 
-This report documents two months of systematic theoretical and computational tests (`E0–E690`) exploring whether space acts as a physical medium whose motion, pressure, or discrete structure generates gravity, elementary particles, quantum behavior, and cosmic expansion. Beginning from an early Unified Substrate Reality Theory (`USRT v1`) audited in `E0` and `E50`, the programme replaced speculative number fits with falsifiable calculations in general relativity, horizon thermodynamics, cosmic-ray propagation, 3+1D causal-set field theory, algebraic particle physics, and quantum foundations.
+This monograph documents a two-month independent research project (`E0–E690`) asking whether empty space behaves as a physical medium whose flow, pressure, tension, or discrete causal microstructure generates gravity, elementary particles, quantum mechanics, and cosmic expansion. Beginning from an early speculative framework (`USRT v1`), independent audits (`E0`, `E50`, `E340`) stripped away fitted number coincidences and circular steps, splitting the viable conceptual landscape into two sharply defined microstructures: **Candidate A** (a spatial substrate with a preferred rest frame) and **Candidate B** (a Lorentz-invariant causal set).
 
-Around forty specific mechanisms failed confrontation with consistency theorems or data — including simple fluid gravity, superfluid-dent gravity, cubic-lattice substrates, galaxy rotation curves from medium flow, confined-energy lepton models ("Compton wall"), knot-mass models, dynamically growing everpresent dark energy, Koide RG attractors, and UHECR total photon silence. Two micro-structural pictures survived: **Candidate A** (a spatial substrate with a rest frame) and **Candidate B** (a Lorentz-invariant causal set). Across the late stress tests (`E600–E690`), Candidate A remains unexcluded by Pierre Auger mixed-composition data and IceCube neutrino limits only at steep Lorentz-tuning costs (`~10^-23`), while Candidate B passes 3+1D GPU tests for massive scalars (`s^2 ~ m^{3.86..4.02}`), `lambda phi^3` self-interactions, 2nd-order Dirac fermions, continuum-convergent Weyl chirality (`<sigma_z> -> -0.968`, `s^2 ~ N^-0.47`), Maxwell `A^mu` propagation, local `SU(2)`+Higgs links (`3.74e-16`), curved Schwarzschild/de Sitter `m^4` stability, and covariant Sorkin–Johnston microcausality (`0.00e+00`) without a preferred frame. Three deep Standard Model and quantum-gravity inputs remain unresolved here as in physics at large: why there are three fermion generations, why Koide's $u^2 = 2$ relation holds, and what fixes `1/alpha ~ 52`, `Lambda`, and `3+1` dimensions.
+Across roughly 690 logged steps and 40 ruled-out mechanisms, crystal-lattice vacua, ordinary conserved-fluid gravity, superfluid-dent gravity, flow-based galaxy rotation curves, confined-energy leptons (the "Compton wall"), dynamical everpresent $\Lambda$, Sakharov induced gauge couplings, void-wall timescape clocks, Koide renormalization-group attractors, and ultra-high-energy cosmic-ray (UHECR) total photon silence all fail when confronted with mathematics or data. Candidate A stays unexcluded by Pierre Auger mixed-composition spectra and IceCube 12.6-year neutrino bounds only by accepting $10^{-23}\text{--}10^{-25}$ Lorentz fine-tuning costs. By contrast, our 3+1D GPU causal-set simulations (`E610–E680`) resolve prior flat-space scalar objections to Candidate B: massive retarded scalars obey $s^2 \propto m^{3.86\text{--}4.02}$, $\lambda\phi^3$ self-interactions grow smoothly as $t^{1.0\text{--}1.75}$, 2nd-order Dirac fermions preserve spin ($\le 1.4\times 10^{-3}$), continuum-convergent Weyl chirality holds without a fifth dimension ($\langle\sigma_z\rangle \to -0.968$, $s^2 \propto N^{-0.47}$ up to $N=12{,}288$), Maxwell $A^\mu$ waves propagate, local $\mathrm{SU}(2)$+Higgs gauge invariance holds to $3.74\times 10^{-16}$, curved Schwarzschild and de Sitter backgrounds preserve $m^4$ cancellation, and covariant Sorkin–Johnston quantum field theory achieves exact `0.00` spacelike microcausality and Fock Bell $S = 2\sqrt{2}$ with no preferred time slicing. Five foundational boundaries remain unresolved here as in fundamental physics at large: dynamical $3+1$ dimension selection over layered posets, wide-aperture $2\times$ causal-set light bending, three Standard Model fermion generations (where pure octonionic `Spin(8)` triality fails to assign uniform $\mathrm{U}(1)_Y$), Koide's $u^2=2$ mass ratio, and the empirical values of $1/\alpha \sim 52$ and $\Lambda$.
 
 ---
 
-## 1. Origin of the Project and How It Was Carried Out
+## 1. Origin, Human–AI Workflow, and Early Audits (`E0–E51, E336–E341`)
 
-### 1.1 Background and Motivation
-The project began outside academia with a straightforward physical question: *if nothing in nature is truly magic, could "empty space" be an actual medium, and could gravity, mass, light, and quantum behavior be emergent effects inside it?*
+> **Plain-English Summary:** Everyone learns in school that "empty space" is an invisible, silent stage where planets, light, and atoms move. This project started from a simple human question: *what if space is not nothing — what if it is a physical stuff, and gravity, light, mass, and time are things happening inside that stuff?* Most intuitive "liquid space" analogies broke when tested with math and astrophysical data. Instead of hiding those failures, this archive documents the complete trail so anyone can verify what failed, what matches General Relativity, and how random 3+1D cause-and-effect events ("causal sets") behave on GPUs.
 
-Without formal graduate training in general relativity or quantum field theory, I used AI assistants (Claude and Gemini) as mathematical and programming collaborators across October–December 2026. The working loop was never "ask for a theory and accept it":
-1. Formulate a physical intuition or speculative mechanism (from fluid wells and whirlpools to knots, domain walls, and philosophical analogies).
-2. Translate the idea into explicit equations and runnable Python/PyTorch scripts.
-3. Run controls against textbook physics and real data (Planck, DESI DR2, Pantheon+, Pierre Auger, IceCube, SPARC, PDG, MEG II, MICROSCOPE, Eot-Wash).
-4. Kill ideas publicly whenever they conflicted with conservation laws, bounds, or symmetry, and keep the failed trail on record.
+### 1.1 Author Role and Adversarial Four-Step Workflow
+I am an independent researcher with a BSc in Computer Science from the University of Prince Edward Island (Canada), not a career theoretical physicist. My role was originating physical intuitions, challenging drafts, learning the formalism (ADM relativity, causal sets, bag models, UHECR transport, Clifford algebras), spotting suspicious coincidences, and steering the roadmap. Between October and December 2026, Claude (Anthropic) and Gemini (Google) acted as mathematical and coding collaborators under an explicit four-step loop:
+1. **Formalize & Pre-Register:** Turn an idea into equations and an explicit falsifier (`PREREG.md` in `E600–E690`).
+2. **Controls First:** Run textbook General Relativity, Standard Model, and null controls before any substrate model.
+3. **Compare Against Real Measurements:** Check against CODATA 2022, PDG 2024, Planck 2018, DESI DR2, Pantheon+, Pierre Auger, IceCube 12.6-year, SPARC/RAR, MEG II, MICROSCOPE, and Eöt-Wash data.
+4. **Report Honest Negatives:** Keep failed explorations on the record at equal prominence.
 
 ```mermaid
 flowchart TD
-    S["Initial Intuition: Space as a Fluid Medium (USRT v1)"] --> A["E0 & E50 Independent Audits: Separate GR Rewrite from Bad Fits"]
-    A --> F["Fluid & Simple Lattice Models (E52-E60, E150, E370): Ruled Out"]
-    A --> H["Horizon Thermodynamics & ADM Gravity (E59, E60, E90, E410): Exact Equivalence / Duality"]
+    S["Initial Intuition: Space as a Fluid Medium (USRT v1)"] --> A["E0 & E50 Audits: Strip Bad Lattice & Mass Fits"]
+    A --> F["Fluid, Crystal & Flow Gravity (E52-E60, E150, E370): Ruled Out"]
+    A --> H["ADM GR & Random Horizon Thermo (E59, E60, E90, E410): Valid Dictionary / Duality"]
     H --> Split{"Microstructure Split (E80-E82)"}
-    Split -->|"Rest-frame grain"| CandA["Candidate A: Spatial Substrate"]
+    Split -->|"Rest-frame spatial grain"| CandA["Candidate A: Spatial Substrate"]
     Split -->|"Lorentz-invariant poset"| CandB["Candidate B: Causal Set"]
-    CandA --> UHE["E141, E360, E581, E600, E630-E631: Auger & IceCube Tests"]
-    CandB --> QFT3D["E180-E184, E610-E680: 3+1D GPU Scalar, Dirac, Weyl, EM, SU(2)+Higgs, SJ QM, Curved"]
-    F --> Wall["Compton Wall & Matter Tests (E190-E295, E660, E690)"]
+    CandA --> UHE["E141, E360, E581, E600, E630-E631: Multi-BG UHECR & Neutrinos"]
+    CandB --> QFT3D["E180-E184, E610-E680: 3+1D GPU QFT, Weyl, SU(2), Curved, SJ QM"]
+    F --> Wall["Mass, Compton Wall, GW 5D & Koide (E190-E295, E660, E690)"]
 ```
 
----
+### 1.2 Independent Audits (`E0, E50, E336, E340`)
+The early October 2026 treatise ([`RESEARCH_PREPRINT_USRT.md`](RESEARCH_PREPRINT_USRT.md)) claimed to derive $c$, gravity, quantum mechanics, and masses from a Planck-scale crystal lattice ("Planckions"). The [`E0`](audit/USRT_AUDIT_REPORT.md) audit invalidated all five flagship claims:
+1. **Crystal anisotropy `[exact]`:** FCC/HCP solids have Zener ratio 2, giving 33% (FCC) and 17% (HCP) light-speed anisotropy vs. experimental limits near `10^-17`.
+2. **Longitudinal photon mode `[exact]`:** The purported $4.23\times 10^{19}\,\mathrm{GeV}$ "gap" was the top of the dispersion zone; the longitudinal branch is gapless ($4.29\,\mathrm{eV}$ at $500\,\mathrm{nm}$).
+3. **Circular speed of light `[exact]`:** No velocity emerges from $(\hbar, G)$ alone without inserting a spacing/clock ratio; the factor `7.2` (actually `28.8` after fixing a `2x` algebra error) had been fitted to match $c$.
+4. **Particle-mass numerology `[computed]`:** Closed-form fits missed PDG measurements by $42\sigma$ ($m_e$), $452\sigma$ ($\delta=2/9$ Koide), and $5{,}523\sigma$ ($m_p/m_e = 6\pi^5 + \frac{3\pi}{2}\alpha$), while random targets matched similar forms $62\%$ of the time out of 3.2M formulas.
+5. **Wrong gravitational range `[computed]`:** Gross–Pitaevskii cavitation gives screened Yukawa $e^{-\sqrt{2}r/\xi}/r$, not $1/r$.
 
-## 2. Gravity, Horizons, and Why Ordinary Fluids Fail (`E52–E68, E90, E150, E210–E211, E370, E410`)
+![E0 Audit Overview](audit/figures/fig_audit_overview.png)
 
-### 2.1 General Relativity in "Medium Words" (`E60, E150`)
-In the 3+1 Arnowitt–Deser–Misner (ADM) decomposition of General Relativity (`E60`), the spacetime line element is:
-$$ds^2 = -N^2 c^2\,dt^2 + h_{ij}\,(dx^i + N^i\,dt)(dx^j + N^j\,dt).$$
+At [`E336`](research/THEORY_CURRENT.md), scanning $15.5\times 10^6$ closed-form expressions showed ~1,500 short formulas land within $10^{-3}$ of *any* target by chance. We adopted an information-theoretic numerology guard ($I = -\log_2 P_{\text{chance}}$, inspecting only $>10$ bits and claiming only $>25$ bits). At [`E340`](research/E340_referee_audit_of_the_whole_theory.md), an internal referee audit ranked weak points (`C1–C4`, `M1–M7`, `D1–D3`) and re-ran all 80 legacy scripts (`46` identical, `9` MC-equivalent, `21` long jobs deferred and later upgraded in `E600–E690`).
 
-Reading these geometric fields in medium language gives an **exact** dictionary for every solution of GR (`E60`):
-- **Shift vector $N^i$** $\leftrightarrow$ *flow* of space (e.g., for Painlevé–Gullstrand Schwarzschild, radial inflow $v(r) = c\sqrt{r_s/r}$ with $N=1, h_{ij}=\delta_{ij}$, so outgoing light moves at $dr/dt = c - v(r)$ and freezes at $r = r_s = 2GM/c^2$).
-- **Lapse $N$** $\leftrightarrow$ local *clock rate* / refractive wave speed.
-- **Spatial metric $h_{ij}$** $\leftrightarrow$ strain-like *texture* carrying gravitational waves.
-
-Because this dictionary *is* General Relativity rewritten, matching Solar System or pulsar tests is consistency, not evidence for a physical medium. The genuinely informative constraints extracted by testing medium modifications against GR (`E55, E56, E60, E150, E410`) are:
-1. **Conserved fluids fail (`E55, E56`):** Within steady, barotropic, irrotational, spherical flow, an ordinary conserved fluid cannot generate both a static gravitational potential and transverse gravitational waves (`E55, E56`), and a superfluid density dip gives short-range Yukawa attraction $\propto e^{-\sqrt{2} r/\xi}/r$ (`E0`). In GR's ADM equations, $N$ and $N^i$ are **instantaneous constraint fields**, not propagating fluid modes; only the metric texture $h_{ij}$ propagates dynamically.
-2. **One coupling fixed (`lambda = 1`) and flow bound (`E60, E150`):** Gravity-as-flow requires $\lambda = 1$ (gravitational waves travel at $c$), elastic space is excluded (shear modulus bounds, `E150`), and observational tests bound any extra genuinely fluid-like flow to $< 10^{-7}$ of gravity (`E60`), while A's flow-sector cosmological shift $c_2 > 0$ is bounded at $c_2 \lesssim 0.004$ from structure growth (`E324`).
-3. **Cosmic stirring & rotation curves fail (`E210–E211, E370`):** Astrophysical events hold only ~12% of CMB energy and cannot generate the CMB or bulk flows (`E210`); naive medium resonance loses orbital energy (`E211`); simple medium flow rules fail galaxy rotation curves against SPARC/RAR/DF2/Bullet Cluster data (`E370`), leaving $a_0 \approx cH_0 / (2\pi) = 1.06 \times 10^{-10}\ \mathrm{m\,s^{-2}}$ an empirical input (`E400, E530`).
-4. **Horizon thermodynamics & duality (`E52, E57, E59, E90, E410`):** Jacobson's Clausius relation $\delta Q = T\,dS$ fails isotropy on cubic lattices by 27% (`E52`, and crystal light speed varies 17–33% in `E0`), **passes** on Poisson or hyperuniform random substrates at `< 0.5%` directional variation once cell-geometry couplings avoid $k^4$ Rayleigh scattering (`E59`), and matches Unruh temperatures (`E90`). Fluid and gravity match strictly as a wave-sector *duality* at horizons (`E410–E412`), requiring strong coupling rather than a classical dilute fluid.
+![E336 Numerology Guard](WRITEUP/preprint/v2/figs/f7_numerology.png)
 
 ---
 
-## 3. Mass, Particles, Strings, and the Compton Wall (`E190–E295, E420–E438, E550–E560, E660`)
+## 2. Gravity, Fluid Failures, Horizons, Dark Matter, and Timescape (`E52–E68, E90, E150, E210–E211, E370–E412, E460–E462, E530`)
 
-### 3.1 Hadrons Work as Vacuum-Pressure Bags; Leptons Fail the Compton Wall
-Trapping massless wave energy inside a region of higher vacuum energy density $B$ (`E190–E193`, cross-checked with an independent soliton solver in `E183`) minimizes $E(V) = E_{\text{wave}}(V) + B V$ to give:
-$$M = E_{\text{wave}} + B V = 4 B V, \qquad m_{\text{inertial}} = m_{\text{gravitational}}.$$
-- **Works for protons & neutrons (`E190, E193`):** Carries ~99.9% of everyday atomic mass and matches established QCD bag physics (`B^{1/4} \sim 145\text{--}200\text{ MeV}`). Crucially, `E192` proved the confining pressure must obey **vacuum-like $\rho + P = 0$**, not a fluid at rest (which breaks weight = inertia by $\ge 50\%$ and violates the equivalence principle by ~12 orders).
-- **QCD strings (`E240–E248`):** Twisted flux tubes carry waves at $c$ to `0.2%` (`E241`) and fit real meson Regge trajectories at string tension $\sigma \approx 0.184\ \mathrm{GeV}^2$ (`E243`), whereas pure wave-only lines break into vortices at rate `0.26` (`E246`), string-theory extra dimensions/gravitons fail (`E244`), and Planck-tension cosmic strings are excluded by $6\times 10^7$ (`E247`).
-- **One theorem kills five lepton models (`E271`):** Any system that gets its mass by confining energy within radius $R$ obeys $M \gtrsim \hbar c / R$. At collider electron radius bounds ($R \lesssim 10^{-19}\text{ m}$), confined energy weighs at least $2.7 \times 10^6$ times the electron mass (muon `1.3e4x`, tau `790x`). This single Compton wall (`E271`) kills pressure bags (`E191`), classical knots/Hopfions (`E220`, action $\le 7\times 10^{-7}\hbar$), closed strings (`E245`), point-defect grain clouds (`E267`, needing `10^-46` softer stiffness), and classical holes (`E430`).
+### 2.1 Step-by-Step ADM Dictionary and the Painlevé–Gullstrand River Model (`E60, E150`)
+Starting from the Schwarzschild metric ($r_s = 2GM/c^2$) in Schwarzschild time $t_s$:
+$$ds^2 = -\left(1 - \frac{r_s}{r}\right)c^2 dt_s^2 + \left(1 - \frac{r_s}{r}\right)^{-1} dr^2 + r^2 d\Omega^2.$$
+Substitute Painlevé–Gullstrand raindrop clock time $c\,dT = c\,dt_s + \frac{\sqrt{r_s/r}}{1 - r_s/r}\,dr$; the singular $(1-r_s/r)^{-1}dr^2$ cancels identically to leave flat spatial slices ($h_{ij}=\delta_{ij}$), unit clock lapse ($N=1$), and inward radial river velocity $v(r) = c\sqrt{r_s/r}$:
+$$ds^2 = -c^2 dT^2 + \left(dr + c\sqrt{\frac{r_s}{r}}\,dT\right)^2 + r^2 d\Omega^2 \quad \Longleftrightarrow \quad \left(\frac{dr}{dT}\right)_{\text{light}} = -v(r) \pm c.$$
+This matches the exact Arnowitt–Deser–Misner (ADM) $3+1$ metric:
+$$ds^2 = -N^2 c^2\,dT^2 + h_{ij}\,(dx^i + N^i\,dT)(dx^j + N^j\,dT),$$
+giving a universal **dictionary**: shift $N^i \leftrightarrow$ *flow*, lapse $N \leftrightarrow$ *clock rate*, and spatial metric $h_{ij} \leftrightarrow$ *texture* carrying transverse gravitational waves (`E60`). Because this dictionary *is* GR rewritten, Solar System precession and light bending are built in — not evidence for a medium.
 
-### 3.2 Protected Zero Modes & Goldberger–Wise Stabilization (`E290–E295, E520, E560, E660`)
-The only mechanism tested that clears the Compton wall is a **chiral zero mode trapped on a domain wall** (`E290`, Jackiw–Rebbi / Kaplan), where kinetic, spin, and wall energies cancel (`1/3 + 1/3 - 2/3 = 0`) and two separated walls give exponential overlap:
-$$m \sim M_0\,e^{-M_0 d}.$$
-In `E560` (random 3D $\times$ 26 layers), this simultaneously produced a light particle and right-handed weak suppression $\epsilon_R = K (m/M)^2$, though prefactor $K$ was non-universal (`~exp(2 kappa w)`), random jitter left a chiral leak floor `~0.4 jitter^2`, and scalar/fermion speeds differed (`0.33–0.69`).
+![Painleve-Gullstrand River Model](WRITEUP/preprint/v2/figs/f1_river.png)
 
-In **`E660`**, testing dynamical stabilization of the hidden thickness $d$ (`E295` open lead) showed:
-- Pure 5D 1-loop Casimir balancing bulk tension $\Lambda_5 d$ still needs $\Lambda_5 / M_P^5 = 5.51 \times 10^{-10}$ (radion $m_{\text{rad}} = 4.60 \times 10^{15}\text{ GeV} \gg 4\text{ meV}$, clearing `E293`).
-- **Goldberger–Wise warped 5D (`AdS_5`)** with purely $O(1)$ inputs — brane ratio $v_0/v_1 = 3.0$ and bulk scalar mass $m_\Phi / k = 0.338$ ($\epsilon = 0.0286$) — dynamically fixes $kd = 38.44$, generating the weak scale $v_{\text{EW}}/M_P = 2\times 10^{-17}$ ($m_{\text{rad}} \approx 46.0\text{ GeV}$, clearing `E293` and `E560` tau-leak bounds `2.1e-3 < 0.17`). On that exact same warped wall, a bulk fermion parameter $c_L = 0.831$ gives $y_e = 2.94\times 10^{-6}$, hence **$m_e = 10^{-23} M_P$ solely from order-1 bulk parameters (`0.34, 0.83, 3.0`)**.
+Testing deviations from ADM GR revealed four sharp kills:
+1. **Conserved-fluid no-go (`E55, E56`):** Within steady, barotropic ($dh = dP/\rho$), irrotational ($\mathbf{v}=\nabla\phi$), spherical flow, Bernoulli $\nabla(\frac{1}{2}v^2 + h(\rho)) = 0$ and continuity $\nabla\cdot(\rho\mathbf{v})=0$ bind lapse and flow to a single function, making it algebraically impossible to get both Newton's $1/r^2$ potential and transverse gravitational waves. In ADM GR, $N$ and $N^i$ are instantaneous constraints fixed by $(h_{ij}, \dot{h}_{ij}, T_{\mu\nu})$.
+2. **Elastic space & flow bounds (`E60, E150, E324`):** Linearizing around ADM forces $\lambda=1$ ($c_{\text{GW}}=c$); shear bounds rule out elastic substrates (`E150`); observational tests restrict any extra fluid-like flow to $< 10^{-7}$ (`E60`); and $S_8$ structure growth bounds Candidate A's cosmological rest-frame flow parameter to $c_2 \lesssim 0.004$ (`E324`).
+3. **Black-hole bounces (`E62–E68`):** Core bounces suffer inner Cauchy-horizon mass inflation on timescale $\sim 3\times 10^{-57}\,\mathrm{s}$ ($M_\odot$).
+4. **Cosmic stirring & resonance gravity (`E210, E211`):** Astrophysical events hold only ~12% of CMB energy (`E210`), and pulsating-body "resonance gravity" gets sign and range wrong while radiating away the Sun's mass in ~15 years (`E211`).
 
-### 3.3 Why Koide ($u^2 = 2$) Remains Unsolved (`E260–E266, E280–E288, E660`)
-Writing charged-lepton square-root masses as $\sqrt{m_k} = a(1 + u\cos(\delta + 2\pi k/3))$, Koide's $Q = \frac{1}{3} + \frac{u^2}{6} = \frac{2}{3}$ holds to $1.5\times 10^{-5}$ ($u^2 = 2$) at pole masses (`E260, E261`). Our searches established:
-- Even fold rings fail charged leptons (`E173`, though an open neutrino ring survives at $\sum m_\nu \ge 0.077\text{ eV}$, disfavored by DESI DR2 + CMB $\Lambda$CDM limit `< 0.064 eV`, `E272, E473`).
-- Ten algebraic faces of $u^2 = 2$ are one identity (`E280`); ensemble pictures hit `u^2=2` often as averages but at `2.3e-6` per sample (`E281–E283`).
-- Recomputing Sumino's 1-loop family-boson cancellation (`E284`) fixed a bug in an older repo script (`1.5 alpha` $\to$ `4 alpha` with window `+-0.44%`), requiring QED-like running (`E285`) and an unexplained protected vacuum surface (`E286–E287`).
-- **`E660` Refutation:** Across 400 random hierarchical UV starts (`M_Pl -> M_Z`), RG running does **not** shrink $Q$'s spread (`0.1921 -> 0.1921` SM, `-> 0.1920` high-$y_\tau$) and shifts exact UV Koide off `2/3` (`0.666664 -> 0.641981`). Cubic $Z_3$-circulant Yukawa flows run to `Q = 0.34..0.40` (degenerate) or `1.0` (single heavy), never attracting to `2/3`.
+### 2.2 Horizon Thermodynamics and Fluid–Gravity Duality (`E52, E57, E59, E90, E410`)
+- Under Jacobson's $\delta Q = T\,dS$ (`E52, E59, E90`), cubic lattices fail horizon area isotropy by **27%**, whereas Poisson/hyperuniform Voronoi substrates whose springs obey $k_{ij} \propto A_{ij}/d_{ij}$ and masses follow cell volume cancel $k^4$ Rayleigh scattering, achieve **`< 0.5%`** area anisotropy, recover Unruh temperatures to `0.985–0.992`, and clear Crab PeV photon dispersion limits up to $a \lesssim 43\,\ell_P$ (`E59`, withdrawing `E57`'s premature kill).
+- Membrane and fluid–gravity dualities (`E410–E412`) hold exactly at horizons as wave-sector identities with KSS viscosity-to-entropy ratio $\eta/s = 1/(4\pi)$, requiring strong coupling ($\kappa T\tau/\hbar \approx 0.40$) rather than a dilute classical medium.
 
----
+![Horizon Area Isotropy](WRITEUP/preprint/v2/figs/f2_isotropy.png)
 
-## 4. Candidate A Under Real Cosmic-Ray & Neutrino Data (`E140–E141, E360, E581, E600, E630–E631`)
+### 2.3 Dark Matter, Rotation Curves, $a_0$, and Timescape Tests (`E370, E390–E400, E460–E462, E530`)
+1. **Medium flow & SPARC (`E370`):** Simple medium flows miss SPARC's Radial Acceleration Relation (RAR), DF2, and Bullet Cluster lensing offsets.
+2. **Superfluid DM (`E390–E392`) & $a_0$ (`E400, E530`):** Superfluid phonons fit 2,696 SPARC RAR points at `0.133 dex` scatter (matching MOND `0.133 dex`), **but** require an extra hidden sector ($m = 2.1\text{--}7.5\,\mathrm{eV}$, cold coherent `< 33 m/s`, self-interaction $0.3\text{--}3\,\mathrm{cm^2/g}$ in tension with clusters) rather than emerging from Candidate A or B. Horizon rules (`E400, E530`) give $cH_0$, $2\pi cH_0$, or $cH_0/6$ — never $a_0 = cH_0/(2\pi)$ without typing in a free factor — and CMB baryon-only peak-3/peak-2 ratio sits at `0.51` vs. observed `0.98` (CAMB).
+3. **Timescape void clocks & drifting constants (`E460–E462`):** Published Smale–Wiltshire timescape (`fv0=0.67`) worsens Pantheon+ by $\Delta\chi^2 = +6.4$ relative to $\Lambda$CDM (`1209.7`), needs a 25% wall-void clock gap vs. real $\sim 6\times 10^{-5}$ potentials, and requires a $100\,\mathrm{Mpc}/h$ void $\delta = -0.54$ ($8\sigma$ in CAMB). Entropy-coupled grain growth fails Pantheon++DESI ($\Delta\chi^2 = +54$ to $+940$), and equivalence-principle tests bound $|\kappa_\alpha| < 2.7\times 10^{-12}$ (MICROSCOPE).
 
-Candidate A models space as a spatial grain with scale $a \approx 3.15\,\ell_P$, yielding subluminal quartic photon dispersion $E_\gamma^2 = p^2 + (\eta_\gamma / E_P^2) p^4$ with $\eta_\gamma = -0.67$ (`E141`). Initially (`E141, E360`), turning off $\gamma\gamma \to e^+e^-$ pair production predicted excess UHE photons above Auger limits if protons were abundant.
-
-`E581` discovered that if hadrons inherit share $\kappa \in [0.03, 0.3]$ of the photon's grain term ($\delta_p = \kappa \delta_\gamma$), CMB photo-pion thresholds jump above $10^{20}\text{ eV}$, collapsing `E581`'s CMB-only photon brightness $B$ to `~1e-10`. However, our full multi-background checks reversed and sharpened this completely:
-1. **`E600` (Pure protons, `CMB + Dominguez/FRV EBL + Protheroe–Biermann URB + Bethe–Heitler + 168x168 coupled EM cascade`, $z=2\to 0$):**
-   - **Refutes `E581`'s photon silence:** EBL photo-pion keeps photon brightness `B_full(>10 EeV) = 13.0–20.1` (`m=0`) and `73.7–107` (`m=3` SFR), never `< 1.0`.
-   - Even so, integrated pure-proton photon fractions stay below Auger's `1.6%` (`>10 EeV`) bound today (`phi_A = 6.4e-4..7.1e-4` for `m=0`, `2.9e-3..3.5e-3` for `m=3`), while the proton GZK cutoff disappears (`S_GZK(60 EeV) = 3.0–7.4`).
-2. **`E630–E631` (8-group mixed nuclear chain `Fe -> Ca -> Si -> Ne -> N -> Be -> He -> p` + IceCube 12.6-yr neutrinos):**
-   - Exact 60-digit `mpmath` calculation (`Control 1`) proved additive nucleons ($\delta_A = \delta_N / A^2$) cancel the quartic LIV term in Giant Dipole Resonance photodisintegration (`rel_shift <= +4.2e-17` at $10^{21}\text{ eV}$ for `^4He`, `+2.2e-19` for `^56Fe`).
-   - *(Transparency note: `E630` initially failed GR Control 4 because `gamma_HE = +1.0` gave `S(60)=0.038`; `E631` pre-registered `gamma_HE = -1.0` to match Auger `PRD 102, 062005`.)*
-   - Under Auger's rigidity-limited mixed composition (`S1`, $R_{\text{cut}} = 10^{18.2}\text{ V}$), Candidate A (`kappa = 0..0.3`) matches GR (`S(60) = 0.881 -> 0.885` for `m=3` vs Auger `0.611`), `<ln A>` rises normally (`1.27 -> 2.82 -> 3.32`), `phi(>10 EeV) ~ 4e-14..2.5e-13` (far below `1.6%`), and `1 EeV` all-flavor neutrinos sit at `3.1e-14..1.0e-13 GeV cm^-2 s^-1 sr^-1` (far below IceCube's `1.0e-8` 90% CL).
-   - High-rigidity proton mixes (`S2`, `>= 20% H` to `10^20.5 eV`) break against Auger's top-end cutoff (`S(100 EeV) = 0.70–1.17` vs Auger `0.209`) and `Xmax` (`f_p(>40 EeV) = 21.3%–47.8%`), while `kappa >= 0.03` actually *suppresses* `1 EeV` neutrinos `17–55x` below GR (`6.94e-9 -> 1.27e-10..4.15e-10` in pure-proton SFR).
-
-**Verdict on Candidate A:** Unexcluded by current UHECR and neutrino data on heavy-mixed composition, at the cost of `10^-23` Lorentz speed tuning (`E80`), `10^-16..10^-22` one-loop radiative fine-tuning (`E160`), `< 2.4e-25` spin-frame coupling (`E316`), and `c_2 <~ 0.004` (`E324`).
+![Medium & Dark Matter Exclusions](WRITEUP/preprint/v2/figs/f5_exclusion.png)
 
 ---
 
-## 5. Candidate B on 3+1D Causal Sets (`E81–E82, E180–E184, E250–E306, E470–E476, E610–E680`)
+## 3. Microstructure Split, Newton's $G$, Time, Vacuum EOS, and 4D Selection (`E80–E82, E160–E184, E230–E255, E300–E306, E450–E500`)
 
-Candidate B models spacetime as a random Poisson causal set at Planck density, eliminating rest-frame Lorentz tunings by symmetry (`E80`). Before `E610`, it was severely limited to 1+1D toys, a massless sourced 3+1D scalar (`E181`), and a worried conjecture (`E340 M2`) that massive fields might scale as `m^2` instead of `m^4`.
+- **Candidate A (Spatial grain substrate with rest frame):** Scale $a \sim 3\,\ell_P$; matching $E = mc^2$ across fields costs $10^{-23}$ speed tuning (`E80`), $10^{-16}\text{--}10^{-22}$ radiative fine-tuning (`E160`), and spin-frame coupling $\epsilon < 2.4\times 10^{-25}$ (`E316`).
+- **Candidate B (Spacetime Poisson causal set):** Statistical Lorentz invariance eliminates any preferred frame ($p = 0.61$, `E80`). Early local smeared operators (`E82`) caused exponential wave heating; switching to Johnston's retarded Green propagators (`E180–E184`) cured flat 1+1D ($s^2/t \approx 0.26\,m^3$) and 3+1D massless scalars, motivating Section 7.
+- **Newton's $G$ from grain counting (`E450–E453`):** All counting rules simply trade $G$ for grain spacing $a = 0.6\text{--}6\,\ell_P$; 2-loop QCD weakness ($1/\alpha_G = 53.02 \pm 1.1$) shows only chance-level numerical fits ($17\pi = 53.4$).
+- **Relational time (`E230–E235`), FPUT arrow (`E471`), & BH Page curve (`E472, E476`):** Relational clocks match ephemerides (`2–8e-9`), Wheeler–DeWitt (`4e-16`), and Tolman thermal time ($\beta=0.016\pm 0.012$). An ordered one-mode FPUT start ($10^{-18}$ of max entropy) yields frictionless chaos relaxation $\tau \propto \epsilon^{-1.3}$ (`E471`). GW memory falls $10^{75}\times$ short of $S_{\text{BH}}$ (`E472`), while 1 of 5 causal horizon boundary-link metrics reaches $\alpha = 0.57$ in 4D (`E476`).
+- **Vacuum EOS $P=-\rho$ & everpresent $\Lambda$ failure (`E200, E250–E306, E500`):** Under grain creation ($E=\epsilon N, V=\ell N$), $P = -dE/dV = -\rho$ identically (`E500`), whereas fixed-$N$ Morse stretching gives $-0.007\rho$. However, Candidate B's dynamic everpresent $\Lambda \sim 1/\sqrt{V}$ (`E300`: $1/\sqrt{V}=3.95\times 10^{-122}$ on the real past light cone) keeps fixed era fractions (`0.93–0.99`, `E302`) and fails Pantheon+ + DESI DR2 by $\Delta\chi^2 \approx 800\text{--}1000$ across $6\times 10^7$ histories (`E252`).
+- **4D dimensional selection no-go (`E470, E475, E491`):** Percolation and local causal growth collapse to chains or layers, and parallel-tempering Benincasa–Dowker action $S_4 + \mu N_0$ up to $N=256$ favors height-2 layered posets ($E/N = 14.1$ vs. 4D Minkowski $30.4$, `E475`), leaving $3+1$ dimensions a typed-in input.
 
-### 5.1 What Passed Across 3+1D GPU Causal-Set Tests (`E610, E620, E640, E650, E670, E680`)
-Using retarded Green propagators ($K_0 \propto \sqrt{\rho} L_0$, massive $K_m = K_0(I + m^2 K_0)^{-1}$) on CUDA (RTX 3060, 8–20 Poisson seeds per setting):
+---
+
+## 4. Mass, Spin-1/2 Defects, the Compton Wall, Domain Walls, Koide, and Neutrinos (`E190–E295, E420–E438, E510–E520, E560, E660`)
+
+### 4.1 Hadrons Fit Vacuum Bags; Leptons Hit the Compton Wall (`E190–E271`)
+Minimizing relativistic confined wave energy $E(V) = C_{\text{wave}}V^{-1/3} + B V$ under vacuum tension ($\rho+P=0$) yields $M c^2 = E_{\text{wave}} + BV = 4BV$ with exact gravitational-to-inertial mass equality in Tolman's $\int(\rho+3P)\,dV$ (`E190–E193`), matching the 1974 MIT bag model for hadrons ($B^{1/4} \sim 125\text{--}145\,\mathrm{MeV}$) while twisted flux tubes match QCD meson Regge trajectories ($\sigma \approx 0.184\,\mathrm{GeV}^2$, `E243`).
+
+For elementary leptons, Heisenberg uncertainty $p \gtrsim \kappa\hbar/R$ enforces the **Compton Wall Theorem (`E271`)**:
+$$M c^2 \ge \frac{\kappa \hbar c}{R} \quad (\kappa \sim 0.5\text{--}4).$$
+Collider size limits $R_e \lesssim 10^{-19}\,\mathrm{m}$ force any localized energy mass above $2.7\times 10^6\,m_e$, ruling out pressure bags (`E191`), classical knots/Hopfions (`E220`), closed string loops (`E245`), grain clouds (`E267`), and classical holes (`E430`).
+
+### 4.2 Spin-1/2 Defects, Kitaev Chains, Domain Walls, & Goldberger–Wise Hierarchy (`E420–E438, E510–E520, E560, E660`)
+- **Defects & quasi-holes:** `SO(3)` $4\pi$ loops (`300/300`), hedgehogs ($J=L+\tau/2$), and 2D $\mathbb{Z}_2$ Delaunay toric-code braids ($e \times m$ in `2000/2000`, `E427`) recover spin-1/2 statistics, and a shared 3D Delaunay mesh equates photon/fermion light cones (`0.983` at $N=1000$, `E422, E490`). Yet Kitaev/Mathieu/cubic-sound fits (`E431–E438, E510`) fail to predict lepton mass ratios (`17:9` misses by $3.5\sigma$, quarks fail $P=0.39$).
+- **Protected domain walls (`E290, E520, E560`) & Warped 5D Stabilization (`E660`):** Jackiw–Rebbi domain-wall zero modes bypass `E271` ($m = M_0 e^{-M_0 d}$), giving right-handed weak suppression $\epsilon_R = K(m/M)^2$ on random 3D $\times$ 26 layers ($M > 30\,\mathrm{GeV}\text{--}3\,\mathrm{TeV}$, though $K$ is non-universal and speed mismatches `0.33–0.69`, `E560`). In **`E660`**, **Goldberger–Wise warped 5D stabilization** with purely order-1 inputs — $v_0/v_1 = 3.0$, $m_\Phi/k = 0.338$ ($\epsilon=0.0286$) — fixes $kd = \epsilon^{-1}\ln(v_0/v_1) = 38.44$, deriving $v_{\text{EW}}/M_P = 2\times 10^{-17}$ ($m_{\text{rad}} = 46.0\,\mathrm{GeV}$, tau leak $2.1\times 10^{-3} \ll 0.17$), and bulk localization $c_L = 0.831$ gives **$y_e = 2.94\times 10^{-6} \implies m_e = 10^{-23} M_P$**.
+
+![E660 Koide & Goldberger-Wise Results](E660/r665_koide_and_casimir_wall.png)
+
+### 4.3 Koide ($u^2 = 2$) & the Neutrino Fold Ring (`E260–E288, E473, E660`)
+Charged-lepton Koide ratio $Q = \frac{1}{3} + \frac{u^2}{6} = \frac{2}{3}$ holds to $1.5\times 10^{-5}$ at pole masses (`E260`), ten algebraic faces reduce to one (`E280`), Sumino's 1-loop family-boson cancellation requires $\alpha_F = 4\alpha$ (fixing $1.5\alpha$ in a legacy script, `E284`) plus an unexplained protected vacuum surface (`E286–E287`), and **`E660`** proved across 400 random hierarchical UV starts that **$Q = 2/3$ is NOT an RG attractor** ($\mathrm{std}(Q): 0.1921 \to 0.1920$; UV $Q=0.666664 \to 0.641981$; cubic $\mathbb{Z}_3$ flows go to `0.34–0.40` or `1.0`). An even neutrino fold ring (`E173, E272, E473`) survives only in Normal Ordering $p=2$ ($\sum m_\nu = 0.0772\,\mathrm{eV}$, $m_\beta = 14.4\,\mathrm{meV}$), in mild tension with DESI DR2 + CMB $<0.052\text{--}0.092\,\mathrm{eV}$; neutrino Koide $Q=2/3$ is impossible (`E590`).
+
+| Koide Distribution vs. Quarks & Random Triples (`E260, E283`) | Neutrino Even Fold-Ring Prediction vs. JUNO/DESI/KATRIN (`E473`) |
+|---|---|
+| ![Koide Comparison](WRITEUP/preprint/v2/figs/f3_koide.png) | ![Neutrino Fold Ring](WRITEUP/preprint/v2/figs/f6_neutrinos.png) |
+
+---
+
+## 5. Chemistry, Six Anomalies, Video & Vedic Audits, and the Summary Board (`E310–E326, E350–E354, E540–E590`)
+
+- **Chemistry & atomic bounds (`E310–E319`):** Noble-gas cliffs (`Z=2,10,18,36,54`) require exact `g=2` exclusion (VIP-2 `< 4e-29`); `m_e` cannot track dynamical dark energy (`|1+w| < 8.5e-7`, `E314`); Heckel spin-frame torsion limits impose $\epsilon < 2.4\times 10^{-25}$ on Candidate A (`E316`).
+- **Six famous puzzles (`E320–E326`):** The medium is silent on proton radius (`1.8 sigma`), muon $g-2$ (`0.6 sigma` WP25), primordial $^7\mathrm{Li}$ (`+4 sigma`), $S_8$ (`-2.9%` lensing), and neutron lifetime (`879.5 s`), can raise $H_0$ by at most `+1.7..2.1 km/s/Mpc` (`27–34%` of gap at `2 sigma` $\Delta N_{\text{eff}}=0.30$), and Candidate A's flow parameter ($c_2 \lesssim 0.004$) actually worsens both $H_0$ and $S_8$ (`E324`).
+- **625-video pass (`E350–E354`) & Hindu texts as *rupak* (`E540, E570`):** Filtered out pop-science claims while saving IXPE magnetar, BEC superradiance, and optical-clock test leads. Auditing 86 Hindu philosophical passages found poetic analogies for non-spatial substrates and relational time, while refuting literal numbers (*kalpa* $4.4\sigma$, cosmic quarters $9\sigma$, *Bhagavata* $39$ orders off Planck, atom-universe $3\times 10^{83}$ over holographic limits).
+- **`E550` Board, `E580` Predictions, & `E590` Brainstorm:** Killed the `ln(M_Pl/m_e)=51.5` vs `1/alpha_G=53.0` near-miss (`32%` chance); found zero un-tuned forced predictions (`E580`); and refuted Vedic grow-relax 4D growth, Maxwell $z=6$ collapse, $a_0(z) = cH(z)/(2\pi)$ against high-$z$ BTFR, and an $85\,\mu\mathrm{m}$ fifth force (already ruled out by Eöt-Wash `< 38.6 um`, `E590`).
+
+![E550 Synthesis Board](E550/board_fig1.png)
+
+---
+
+## 6. Candidate A Under Multi-Background UHECR & IceCube Data (`E581, E600, E630–E631`)
+
+Under subluminal quartic dispersion $E_i(p) = \sqrt{m_i^2 + p^2 + (\kappa_i \eta_\gamma / E_P^2) p^4}$ ($\eta_\gamma = -0.67$, $\kappa_\gamma = 1$, $\kappa_p = \kappa_\pi = \kappa \in [0, 0.3]$, additive nucleons $\delta_A = \delta_N/A^2$):
+- **`E600` (Pure protons, `CMB + Dominguez/FRV EBL + Protheroe–Biermann URB + Bethe–Heitler + 168x168 cascade`, $z=2\to 0$):** Refutes `E581`'s `1e-10` photon silence — EBL photo-pion preserves photon brightness `B_full(>10 EeV) = 13.0–20.1` (`m=0`) and `73.7–107` (`m=3`), while integrated pure-proton photon fractions stay below Auger's `1.6%` bound (`6.4e-4..3.5e-3`) and erase the GZK cutoff (`S_GZK(60)=3.0–7.4`).
+- **`E630–E631` (8-group nuclear disintegration chain + IceCube 12.6-yr neutrinos):** Exact 60-digit `mpmath` checks (`Control 1`) proved additive nucleons cancel the LIV term in Giant Dipole Resonance photodisintegration (`rel_shift <= 4.2e-17`). *(Transparency note: `E630` initially failed GR Control 4 with `gamma_HE=+1.0`; `E631` pre-registered Auger's hard combined-fit slope `gamma_HE=-1.0`.)* On Auger rigidity-limited mixed composition (`S1`), Candidate A tracks GR (`S(60)=0.881..0.885` vs Auger `0.611`), staying **unexcluded** at heavy Lorentz fine-tuning (`10^-23..10^-25`). High-rigidity proton mixes (`S2`, `>= 20% H`) overshoot Auger `S(100) = 0.70–1.17` vs `0.209` while suppressing `1 EeV` neutrinos `17–55x` below GR (`E631/r636_output.txt`).
+
+| E600 Pure-Proton Multi-Background Transport | E631 Auger Mixed-Composition & IceCube Neutrinos |
+|---|---|
+| ![E600 UHECR Transport](E600/r605_uhecr_transport.png) | ![E631 Auger & Neutrinos](E631/r636_auger_matched_neutrinos.png) |
+
+---
+
+## 7. Candidate B on 3+1D Causal Sets: GPU QFT, Chirality, Gravity, and Covariant QM (`E610–E680`)
+
+Using Johnston's retarded Green propagator $K_0 = \frac{1}{\rho} G_0 = \frac{1}{2\pi\sqrt{\rho}} L_0$ and massive inverse $K_m = K_0(I + m^2 K_0)^{-1}$ on PyTorch CUDA (RTX 3060, 8–20 Poisson seeds per configuration):
 
 | Experiment | Regime & Fields Tested | Measured Outcome |
 |---|---|---|
-| [`E610`](E610/E610_causal_set_3plus1d.md) | 3+1D Massive scalar + $\lambda\phi^3$ + swerve | **Resolves `E340 M2`:** `s^2 ~ m^{4.02}` (no `m^2` blow-up); `lambda phi^3` grows smoothly as `t^{1.0..1.75}` (no `E82` exponential heating); `N_s > 0` adds `O(s_max)` UV-damping lag; no positive swerve at `T=6`. |
+| [`E610`](E610/E610_causal_set_3plus1d.md) | 3+1D Massive scalar + $\lambda\phi^3$ + swerve | **Resolves `E340 M2`:** `s^2 ~ m^{4.02}` (no `m^2` blow-up); `lambda phi^3` grows smoothly as `t^{0.99..1.75}` (no `E82` exponential heating); `N_s > 0` adds `O(s_max)` UV lag; no positive swerve at `T=6`. |
 | [`E620`](E620/E620_spin1_spin_half.md) | 3+1D Spin-1/2 Dirac & Spin-1 EM | **2nd-order Dirac `K_N` passes** (`m=0` `1.82e-14`, `<Sigma_z>` preserved to `<=1.4e-3`, `v_f=v_ref`, `m^{4.02}`); **1st-order `delta'(s^2)` fails** (`s^2=1.26` at `m=0.10`, `m^{2.01}`). Spin-1 `A^mu` works (`s^2=0.236, v=0.973c`), while `(E,B)` amplifies jitter (`s^2=0.54`). |
-| [`E640`](E640/E640_sj_quantum_mechanics.md) | Sorkin–Johnston covariant multi-particle QM (1+1D & 3+1D) | **Overturns `E203` frame objection for QFT:** exact `max|Delta_sp|=0.00e+00` microcausality (vs `5.00e-02` acausal control), exact CCR (`ccr_err ~ 3e-15`), `[qA,qB]=0.00e+00` Tomonaga–Schwinger foliation independence, Fock Bell `2.828427` with no preferred frame. *(Caveat: single-mode vac `E_N=0`, `N=1000` 3+1D SSEE stays volume-like `alpha=1.02`.)* |
-| [`E650`](E650/E650_weyl_and_octonions.md) & [`E680`](E680/E680_highN_and_higgs_su2.md) | 3+1D Weyl chirality, `N=2048..12288` scaling, Higgs & `SU(2)` | Bare 1st-order Weyl fails (`<sigma_z>=+0.313, s^2=4.96`), while 2nd-order smoothed Weyl converges cleanly (`<sigma_z>=-0.833 -> -0.957` at shrinking `L_p`, `-0.968` fixed; `s^2 ~ N^-0.47`). `EM_A` (`N^-0.24`) and `EM_EB` (`N^-0.27`) drop monotonically. Pure `SU(2)` gauge invariance holds to `3.74e-16` with Higgs `m=y v` preserving `m^{3.93}`. |
-| [`E670`](E670/E670_curved_spacetime_causal_set.md) | Curved Schwarzschild & de Sitter (`N=5120`) | **Curvature keeps `m^4` intact (`p = 3.86` Flat / `3.88` Schw / `3.91` dS)**; Shapiro coordinate speed scales (`0.648 -> 0.871 -> 1.119`); **partial negative:** narrow-box (`Lx=4.8`) bending hits `3.7 sigma` (`-0.096+-0.026`), only ~20% of GR's `2x` (`-0.482`) due to spherical $L_0$ diffraction. |
+| [`E640`](E640/E640_sj_quantum_mechanics.md) | Sorkin–Johnston covariant QFT (1+1D & 3+1D) | **Overturns `E203` frame objection:** `max|Delta_sp|=0.00e+00` microcausality (vs `5.00e-02` acausal control), exact CCR (`ccr_err ~ 3e-15`), `[qA,qB]=0.00e+00` foliation independence, Fock Bell `2.828427` with zero preferred frame. *(Caveat: single-mode vac `E_N=0`, `N=1000` 3+1D SSEE volume-like `alpha=1.02`.)* |
+| [`E650`](E650/E650_weyl_and_octonions.md) & [`E680`](E680/E680_highN_and_higgs_su2.md) | 3+1D Weyl chirality, `N=2048..12288` scaling, Higgs & `SU(2)` | Bare 1st-order Weyl fails (`<sigma_z>=+0.313, s^2=4.96`), while smoothed 2nd-order Weyl converges cleanly (`<sigma_z>=-0.833 -> -0.957` at shrinking `L_p`, `-0.968` fixed; `s^2 ~ N^-0.47`). `EM_A` (`N^-0.24`) and `EM_EB` (`N^-0.27`) drop monotonically. `SU(2)` invariance holds to `3.74e-16` with Higgs `m=yv` preserving `m^{3.93}`. |
+| [`E670`](E670/E670_curved_spacetime_causal_set.md) | Curved Schwarzschild & de Sitter (`N=5120`) | **Curvature keeps `m^4` (`p = 3.86` Flat / `3.88` Schw / `3.91` dS)**; Shapiro coordinate speed scales (`0.648 -> 0.871 -> 1.119`); **partial negative:** narrow-box (`Lx=4.8`) bending hits `3.7 sigma` (`-0.096+-0.026`), ~20% of GR's `2x` (`-0.482`) due to spherical $L_0$ diffraction. |
 
-### 5.2 What Failed or Remains Open for Candidate B
-1. **Everpresent $\Lambda$ fails early + late cosmology (`E182, E250–E255, E300–E306`):** With real $\Lambda$CDM history ($V = 6.4\times 10^{242}\,\ell_P^4$), $1/\sqrt{V} = 3.95\times 10^{-122}$ ($\Lambda_{\text{obs}}\sqrt{V} = 0.72$, `E300`), which reflects the cosmic-age coincidence ($\sim H_0^2$) shared by any horizon formula. Any scale-free volume rule gives constant era fractions (`0.93–0.99` early universe, `E302`), and `6e7` histories miss SN + DESI DR2 by $\Delta\chi^2 \sim 800\text{--}1000$ (`E252`). Only constant $\Lambda_0$ plus small noise ($\alpha \lesssim 0.01$) passes (`E253`).
-2. **4D selection & Kleitman–Rothschild (`E470–E476`):** Random posets overwhelmingly form 3-layer Kleitman–Rothschild sets; Benincasa–Dowker parallel tempering up to `N=256` favored two-layer states over 4D Minkowski sprinklings (`E475`), leaving `3+1` dimensions an input.
-3. **Orientation (`E520`) & Single-Outcome Collapse (`E640`):** Causal order is parity-symmetric (`i bar_sigma^mu` orientation is supplied), and Sorkin–Johnston QFT provides covariant measures rather than single-outcome trajectory collapse.
+| `E610` 3+1D Massive Scalar & `lambda phi^3` | `E620` 3+1D Spin-1 EM & Spin-1/2 Dirac |
+|---|---|
+| ![E610 Massive Scalar](E610/r616_clean_scaling.png) | ![E620 Spin-1 & Dirac](E620/r625_spin1_spin_half.png) |
 
----
+| `E640` Covariant Sorkin–Johnston QFT & Bell | `E680` Continuum Weyl/EM Scaling & `SU(2)`+Higgs |
+|---|---|
+| ![E640 Sorkin-Johnston QFT](E640/r645_sj_bell_microcausality.png) | ![E680 High-N & Higgs SU(2)](E680/r685_highN_and_higgs_su2.png) |
 
-## 6. Symmetry, Forces, and Division-Algebra Tests (`E201–E202, E330–E337, E650, E690`)
-
-- **Gauge couplings & flux channel (`E330–E337`):** Two-loop SM running gives Planck-scale couplings `(1/alpha_1, 1/alpha_2, 1/alpha_3) = (33.05, 49.15, 52.90)` in GUT `5/3` normalization, or `(55.08, 49.15, 52.90)` in raw hypercharge $Y$ (`E650` — all three within ~10% of `~52`, though `4.6 bits` is not a derivation). Sakharov induced couplings fail (`E332`). Integer-flux Monte Carlo gives Coulomb attraction and like-charge repulsion (`K * <n^2> = 0.667`, `E333`), leaving $\alpha$ set by two free constants.
-- **Octonions $\mathbb{C}\otimes\mathbb{O}$ & `Spin(8)` Triality (`E650, E690`):** Explicit 8x8 octonion matrices satisfy `Cl(7)` to `0.00e+00`, and the Witt ladder in rank-64 $\mathbb{C}\ell(6)$ produces one generation's exact charge spectrum **`[0, 1/3, 1/3, 1/3, 2/3, 2/3, 2/3, 1]`** and rank-8 `SU(3)_c` (`0.00e+00` error, `E650`). Testing 3-generation `Spin(8)` triality (`E690`) proved `triality=28, g_2=14, SU(3)_c=8` acts identically on `(Psi_+, Psi_-, V)`, **but the 2-dim centralizer of `SU(3)_c` inside $\mathfrak{so}(8)$ assigns `(+-1/2, +-1/6)` to `Psi_{+,-}` versus `(0, +-1/3)` to `V`** — proving 3 identical Standard Model generations cannot share `U(1)_Y` inside $\mathfrak{so}(8)$ alone.
+![E670 Curved Spacetime Causal Sets](E670/r675_curved_spacetime_causal_set.png)
 
 ---
 
-## 7. Complete Ledger of Ruled-Out Models & Verified Survivals
+## 8. Forces, Division Algebras ($\mathbb{C}\otimes\mathbb{O}$), and `Spin(8)` Triality (`E330–E337, E650, E690`)
+
+- **Gauge couplings & flux channels (`E330–E337, E650`):** Two-loop SM running to $M_P$ gives `(33.05, 49.15, 52.90)` in GUT $5/3$ normalization, or `(55.08, 49.15, 52.90)` in raw hypercharge $Y$ (`E650`, within ~10% of `52`), while Sakharov induced couplings fail (`E332`). Integer-flux Monte Carlo gives Coulomb attraction and like-charge repulsion (`K * <n^2> = 0.667`, `E333`), leaving $\alpha$ fixed by two constants.
+- **One generation from $\mathbb{C}\otimes\mathbb{O}$ (`E650 Part B`):** Explicit $8\times 8$ octonion left-multiplication matrices satisfy `Cl(7)` to `0.00e+00`, span rank-64 $\mathbb{C}\ell(6)$, and produce a Witt ladder whose 8-dimensional minimal left ideal reproduces **exact electric charges `[0, 1/3, 1/3, 1/3, 2/3, 2/3, 2/3, 1]`** and rank-8 `SU(3)_c` (`0.00e+00` error).
+- **Three-generation `Spin(8)` triality obstruction (`E690`):** Solving $C(uv) = A(u)v + uB(v)$ across $\mathfrak{so}(8)^3$ yields `dim 28`, $\mathfrak{g}_2$ (`dim 14`), and `SU(3)_c` (`dim 8`, `2.27e-16` accuracy) acting identically on $(\Psi_+, \Psi_-, V)$, **but the 2D centralizer of `SU(3)_c` inside $\mathfrak{so}(8)$ assigns `(+-1/2, +-1/6)` to $(\Psi_+, \Psi_-)$ vs `(0, +-1/3)` to $V$**. Pure octonionic $\mathfrak{so}(8)$ triality cannot give three identical SM generations without external $\mathbb{C}\otimes\mathbb{H}$ electroweak embedding.
+
+![E650 Weyl & Octonion Charges](E650/r655_weyl_and_octonions.png)
+
+---
+
+## 9. Plain-English Questions & Honest Answers
+
+1. **Is space literally a fluid like water or a superfluid?** No. Ordinary fluid equations break both Newton's $1/r^2$ force law and gravitational waves (`E55, E56`), and medium flow rules miss galaxy rotation curves (`E370`). Translating GR into medium words ("flow + clock + texture") works only because that *is* the ADM coordinate split (`E60`).
+2. **If we put the medium idea aside, what actually describes reality according to physics today?** Two distinct theories describe everything measured so far: **General Relativity** (4D curved spacetime geometry $g_{\mu\nu}$) for gravity and cosmos, and **Quantum Field Theory / the Standard Model** ($\mathrm{SU}(3)_c \times \mathrm{SU}(2)_L \times \mathrm{U}(1)_Y$) for particles and forces, patched with empirical dark matter and $\Lambda$. Physics does not yet have a confirmed theory unifying the two; active candidates include causal set theory, loop quantum gravity, string theory, and asymptotic safety.
+3. **Between Candidate A and Candidate B, which looks stronger?** **Candidate B (3+1D causal sets)** pulled far ahead in `E600–E680`: it avoids $10^{-23}\text{--}10^{-25}$ Lorentz fine-tuning and passes 3+1D GPU tests across scalars, Dirac, Weyl, EM, `SU(2)`+Higgs, curved $m^4$, and covariant Bell tests.
+4. **Did we solve Koide ($u^2=2$) or electron mass ($10^{-23} M_P$)?** Warped 5D Goldberger–Wise stabilization derives $v/M_P = 2\times 10^{-17}$ and $m_e = 10^{-23} M_P$ from order-1 bulk inputs (`E660`), whereas Koide $u^2=2$ stays unexplained and is **not** an RG attractor.
+5. **Do Hindu philosophical texts or YouTube science videos give new testable medium predictions?** No numerical ones (`E350–E354, E540, E570`). Metaphors align philosophically with unity and relational time, while literal number matches fail by $4\text{--}83$ orders of magnitude.
+6. **Why stop at `E690`?** Everything testable with my background and workstation has been checked cleanly. Moving into non-perturbative 4D causal-set phase transitions (`E475`), covariant single-outcome quantum collapse, or 3-generation $\mathbb{C}\otimes\mathbb{H}\otimes\mathbb{O}$ physics is a natural handoff point (`E700+`) for specialists or future contributors.
+
+---
+
+## 10. Summary Ledger & Open Frontiers (`E700+`)
 
 ```mermaid
 flowchart LR
     K["Ruled Out (~40 Mechanisms)"] --> K1["Crystal & Undragged Substrates (E0, E52, E58)"]
     K --> K2["Conserved Fluid / Dent Gravity / SPARC Flow (E0, E55-E56, E370)"]
     K --> K3["Bags, Knots, String Loops, Holes as Leptons (E191, E220, E245, E271, E430)"]
-    K --> K4["Dynamic Everpresent Lambda & ZAS Model 2 (E250-E255, E302-E306)"]
-    K --> K5["Koide RG Attractor & Sakharov Induced Couplings (E332, E660)"]
-    K --> K6["E581 Total Photon Silence & Naive Mass Fits (E0, E600)"]
+    K --> K4["Dynamic Everpresent Lambda & Void Timescape (E250-E306, E460)"]
+    K --> K5["Koide RG Attractor & Sakharov Couplings (E332, E660)"]
+    K --> K6["E581 Photon Silence & Spin(8)-only 3-Gen U(1)_Y (E600, E690)"]
 ```
 
-- **Kept / Reconciled:** ADM medium dictionary (= GR, `E60`); random/hyperuniform Jacobson isotropy (`E59, E90`); MIT bag mass for hadrons (`E190–E193`) & QCD meson flux tubes (`E243`); Goldberger–Wise warped `O(1)` wall for $v/M_P$ & $m_e/M_P$ (`E660`); octonion `Cl(6)` for 1-gen `SU(3)` & charges (`E650`); Candidate A survival under mixed UHECR (`E631`); Candidate B's 3+1D covariant scalar/Dirac/Weyl/EM/`SU(2)`+Higgs/curved `m^4`/SJ QFT framework (`E610–E680`).
-- **Remaining Open Frontier (`E700+`):** (1) Wide-box GR `2x` light bending on 3+1D causal sets; (2) dynamical 4D selection over Kleitman–Rothschild orders; (3) `C x H` external embedding of 3 generations without mirrors (`E690`); (4) origin of Koide $u^2=2$, raw `1/alpha ~ 52`, $\Lambda$, and single-outcome collapse.
+- **Remaining Open Frontiers (`E700+`):** (1) Wide-aperture GR `2x` light bending on 3+1D causal sets (`E670`); (2) Dynamical 4D selection over Kleitman–Rothschild / 2-layer posets (`E475`); (3) Larger-$N$ 3+1D SSEE area law (`E640`) and covariant measurement collapse; (4) External $\mathbb{C}\otimes\mathbb{H}$ 3-generation embedding without mirrors (`E690`); (5) Origin of Koide $u^2=2$, raw $1/\alpha \sim 52$, $\Lambda$, and dark matter.
 
 ---
 
-## 8. References
+## 11. References
 
 1. T. Jacobson, *Thermodynamics of spacetime: the Einstein equation of state*, Phys. Rev. Lett. **75**, 1260 (1995), `arXiv:gr-qc/9504004`.
 2. C. Barceló, S. Liberati, M. Visser, *Analogue gravity*, Living Rev. Relativ. **14**, 3 (2011), `arXiv:gr-qc/0505065`.
 3. G. E. Volovik, *The Universe in a Helium Droplet*, Oxford Univ. Press (2003).
 4. R. Arnowitt, S. Deser, C. W. Misner, *The dynamics of general relativity*, Gen. Relativ. Gravit. **40**, 1997 (2008), `arXiv:gr-qc/0405109`.
 5. A. J. S. Hamilton, J. P. Lisle, *The river model of black holes*, Am. J. Phys. **76**, 519 (2008), `arXiv:gr-qc/0411060`.
-6. L. Bombelli, J. Lee, D. Meyer, R. D. Sorkin, *Space-time as a causal set*, Phys. Rev. Lett. **59**, 521 (1987).
+6. L. Bombelli, J. Lee, D. Meyer, R. D. Sorkin, *Space-time as a causal set*, Phys. Rev. Lett. **59**, 521 (1987); D. Kleitman, B. Rothschild, Trans. Am. Math. Soc. **205**, 205 (1975).
 7. S. Johnston, *Feynman propagator for a free scalar field on a causal set*, Phys. Rev. Lett. **103**, 180401 (2009), `arXiv:0909.0944`.
 8. R. D. Sorkin, *Expressing entropy globally in terms of (4D) field-correlations*, J. Phys. Conf. Ser. **484**, 012004 (2014), `arXiv:1205.2953`.
 9. D. Benincasa, F. Dowker, *The scalar curvature of a causal set*, Phys. Rev. Lett. **104**, 181301 (2010), `arXiv:1001.2725`.
 10. M. Ahmed, S. Dodelson, P. B. Greene, R. Sorkin, *Everpresent Lambda*, Phys. Rev. D **69**, 103523 (2004), `arXiv:astro-ph/0209274`.
-11. D. Kleitman, B. Rothschild, *Asymptotic enumeration of partial orders on a finite set*, Trans. Am. Math. Soc. **205**, 205 (1975).
-12. J. L. Puget, F. W. Stecker, J. H. Bredekamp, *Photonuclear interactions of ultrahigh energy cosmic rays and their astrophysical consequences*, Astrophys. J. **205**, 638 (1976).
-13. F. W. Stecker, M. H. Salamon, *Photodisintegration of ultrahigh energy cosmic rays: a new determination*, Astrophys. J. **512**, 521 (1999), `arXiv:astro-ph/9808110`.
-14. Pierre Auger Collaboration, *Measurement of the cosmic-ray energy spectrum above 2.5e18 eV*, Phys. Rev. D **102**, 062005 (2020), `arXiv:2008.06486`; PRL **125**, 121106 (2020), `arXiv:2008.06488`.
-15. Pierre Auger Collaboration, *Testing effects of Lorentz invariance violation in the propagation of astroparticles*, JCAP **01**, 023 (2022), `arXiv:2112.06773`.
-16. Pierre Auger Collaboration, *Search for photons above $10^{19}$ eV*, `arXiv:2209.05926`; *Combined fit*, JCAP **05**, 024 (2023), `arXiv:2211.02857`.
-17. IceCube Collaboration, *A search for extremely-high-energy neutrinos and first constraints on the UHECR proton fraction*, `arXiv:2502.01963` (2025).
-18. DESI Collaboration, *DESI DR2 results II: BAO & cosmological constraints*, `arXiv:2503.14738` (2025).
-19. MEG II Collaboration, *New limit on $\mu^+ \to e^+ \gamma$*, `arXiv:2504.15711` (2025).
-20. L. Randall, R. Sundrum, *A large mass hierarchy from a small extra dimension*, Phys. Rev. Lett. **83**, 3370 (1999); W. D. Goldberger, M. B. Wise, Phys. Rev. Lett. **83**, 4922 (1999).
-21. Y. Koide, Phys. Rev. D **28**, 252 (1983); Y. Sumino, Phys. Lett. B **671**, 477 (2009), `arXiv:0812.2103`.
-22. C. Furey, *Generations: three prints, in colour*, JHEP **10**, 046 (2014), `arXiv:1405.4601`; N. Furey, M. J. Hughes, *Three generations and a trio of trialities*, Phys. Lett. B (2025).
-23. A. H. Chamseddine, A. Connes, *The spectral action principle*, Commun. Math. Phys. **186**, 731 (1997), `arXiv:hep-th/9606001`.
-24. A. Chodos et al., *New extended model of hadrons*, Phys. Rev. D **9**, 3471 (1974).
+11. P. R. Smale, D. L. Wiltshire, *Supernova tests of the timescape cosmology*, MNRAS **413**, 367 (2011), `arXiv:1009.5855`.
+12. Pierre Auger Collaboration, Phys. Rev. D **102**, 062005 (2020), `arXiv:2008.06486`; PRL **125**, 121106 (2020), `arXiv:2008.06488`; JCAP **01**, 023 (2022), `arXiv:2112.06773`; `arXiv:2209.05926`; JCAP **05**, 024 (2023), `arXiv:2211.02857`.
+13. IceCube Collaboration, *A search for extremely-high-energy neutrinos and first constraints on the UHECR proton fraction*, `arXiv:2502.01963` (2025).
+14. DESI Collaboration, *DESI DR2 results II: BAO & cosmological constraints*, `arXiv:2503.14738` (2025); JUNO Collaboration, `arXiv:2609.37895` (2026); MEG II Collaboration, `arXiv:2504.15711` (2025).
+15. L. Randall, R. Sundrum, Phys. Rev. Lett. **83**, 3370 (1999); W. D. Goldberger, M. B. Wise, Phys. Rev. Lett. **83**, 4922 (1999).
+16. Y. Koide, Phys. Rev. D **28**, 252 (1983); Y. Sumino, Phys. Lett. B **671**, 477 (2009), `arXiv:0812.2103`.
+17. C. Furey, JHEP **10**, 046 (2014), `arXiv:1405.4601`; N. Furey, M. J. Hughes, Phys. Lett. B (2025).
+18. A. Chodos et al., Phys. Rev. D **9**, 3471 (1974); J. L. Puget, F. W. Stecker, J. H. Bredekamp, ApJ **205**, 638 (1976); F. W. Stecker, M. H. Salamon, ApJ **512**, 521 (1999).

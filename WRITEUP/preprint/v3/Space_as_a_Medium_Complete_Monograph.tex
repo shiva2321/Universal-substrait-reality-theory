@@ -1,0 +1,596 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{tcolorbox}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  hypertexnames=false,
+  pdftitle={Space as a Physical Medium? Complete Two-Month Investigation (E0-E690)},
+  pdfauthor={Shivam Prajapati}
+}
+\emergencystretch=1.5em
+
+\newtcolorbox{plainbox}[1]{
+  colback=gray!6,
+  colframe=black!45,
+  title=\textbf{#1},
+  fonttitle=\small\sffamily,
+  boxrule=0.6pt,
+  arc=2pt
+}
+
+\newtcolorbox{derivebox}[1]{
+  colback=blue!3,
+  colframe=blue!45!black,
+  title=\textbf{#1},
+  fonttitle=\small\sffamily,
+  boxrule=0.6pt,
+  arc=2pt
+}
+
+\title{\textbf{Space as a Physical Medium?}\\
+\large Complete End-to-End Investigation, Step-by-Step Formulations, Audits, Refutations, and GPU/Astrophysical Tests Across Emergent Gravity, Causal Sets, Cosmic Rays, and Particle Physics (\texttt{E0--E690})}
+
+\author{
+  \textbf{Shivam Prajapati}\\
+  Independent Researcher (BSc in Computer Science, University of Prince Edward Island, Canada)\\
+  \small\url{https://github.com/shiva2321/Universal-substrait-reality-theory}
+}
+
+\date{18 December 2026 (Archive Milestone \texttt{E690})}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This monograph documents a complete two-month independent research project (\texttt{E0--E690}) investigating whether empty space behaves as a physical medium whose flow, pressure, tension, or discrete causal microstructure generates gravity, elementary particles, quantum mechanics, and cosmic expansion. Starting from an early speculative framework (\emph{USRT v1}), independent audits (\texttt{E0}, \texttt{E50}, \texttt{E340}) stripped away fitted number coincidences and circular steps, splitting the viable conceptual landscape into two sharply defined microstructures: \textbf{Candidate A} (a spatial substrate with a preferred rest frame) and \textbf{Candidate B} (a Lorentz-invariant causal set).
+
+Across roughly 690 logged steps and 40 ruled-out proposals, crystal-lattice vacua, ordinary conserved-fluid gravity, superfluid-dent gravity, flow-based galaxy rotation curves, confined-energy leptons (the ``Compton wall''), dynamical everpresent $\Lambda$, Sakharov induced gauge couplings, void-wall timescape clocks, Koide renormalization-group attractors, and ultra-high-energy cosmic-ray (UHECR) total photon silence all fail when confronted with mathematics or data. Candidate A stays unexcluded by Pierre Auger mixed-composition spectra and IceCube 12.6-year neutrino bounds only by accepting $10^{-23}$--$10^{-25}$ Lorentz fine-tuning costs. By contrast, our 3+1D GPU causal-set simulations (\texttt{E610--E680}) resolve prior flat-space scalar objections to Candidate B: massive retarded scalars obey $s^2 \propto m^{3.86\text{--}4.02}$, $\lambda\phi^3$ self-interactions grow smoothly as $t^{1.0\text{--}1.75}$, 2nd-order Dirac fermions preserve spin ($\le 1.4\times 10^{-3}$), continuum-convergent Weyl chirality holds without a fifth dimension ($\langle\sigma_z\rangle \to -0.968$, $s^2 \propto N^{-0.47}$ up to $N=12{,}288$), Maxwell $A^\mu$ waves propagate, local $\mathrm{SU}(2)$+Higgs gauge invariance holds to $3.74\times 10^{-16}$, curved Schwarzschild and de Sitter backgrounds preserve $m^4$ cancellation, and covariant Sorkin--Johnston quantum field theory achieves exact $0.00$ spacelike microcausality and Fock Bell $S = 2\sqrt{2}$ with no preferred time slicing. Five foundational boundaries remain unresolved here as in fundamental physics at large: dynamical $3+1$ dimension selection over layered posets, wide-aperture $2\times$ causal-set light bending, three Standard Model fermion generations (where pure octonionic $\mathrm{Spin}(8)$ triality fails to assign uniform $\mathrm{U}(1)_Y$), Koide's $u^2=2$ mass ratio, and the empirical values of $1/\alpha \sim 52$ and $\Lambda$.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+%======================================================================
+\section{Origin, Methodology, Human--AI Workflow, and Early Audits (\texttt{E0--E51, E336--E341})}
+%======================================================================
+
+\begin{plainbox}{For Non-Specialists: What Is This Paper Actually About?}
+Everyone learns in school that ``empty space'' is an invisible silent stage where planets, light, and atoms move. This project started from a stubborn human question: \emph{what if space is not nothing---what if space is a real physical stuff, and gravity, light, mass, and time are things happening inside that stuff?}
+
+Rather than stop at pleasant analogies, I spent two months testing every piece of that intuition against math, astrophysics datasets, and GPU simulations, keeping every single failed idea in the public record alongside what survived. Most of the intuitive ``liquid space'' pictures broke when tested seriously. What survived is a sharp map of what fails, what standard General Relativity actually looks like in medium language, and how random cause-and-effect events in 3+1 dimensions (``causal sets'') hold up under stress tests.
+\end{plainbox}
+
+\subsection{Author Role and Collaborative AI Research Workflow}
+I am an independent researcher with a BSc in Computer Science from the University of Prince Edward Island (Canada), not a career theoretical physicist. My contribution to this project was originating the core intuitions, reading the derivations carefully, questioning suspicious numbers, catching when early analogies contradicted data, learning the underlying physics concepts (ADM relativity, causal sets, bag models, UHECR transport, Clifford algebras), and steering the research roadmap toward concrete tests.
+
+To translate physical questions into tensor algebra, Boltzmann PDE solvers, PyTorch CUDA kernels, and literature comparisons between October and December 2026, I worked iteratively with Claude (Anthropic) and Gemini (Google). Every serious claim followed an adversarial four-step loop:
+\begin{enumerate}
+  \item \textbf{Formalize and Pre-Register:} Convert each intuition into explicit equations and an explicit falsifier (\texttt{PREREG.md} in blocks \texttt{E600--E690}).
+  \item \textbf{Test Controls First:} Run null controls and textbook General Relativity / Standard Model baselines before testing any substrate modification.
+  \item \textbf{Measure Against Real Data:} Check predictions against CODATA 2022, PDG 2024, Planck 2018, DESI DR2, Pantheon+, Pierre Auger Observatory, IceCube 12.6-year, SPARC/RAR, MEG II, MICROSCOPE, and E\"ot-Wash data.
+  \item \textbf{Audit Without Softening:} Log refutations with the same weight as survivals and retract prior overstatements whenever checks catch errors.
+\end{enumerate}
+
+Every quantitative claim in this monograph is labeled using four strict tags: \textbf{[exact]} (verified algebraically or to 60 digits in \texttt{mpmath}), \textbf{[computed]} (measured by preserved scripts), \textbf{[established]} (published standard physics or experimental bounds), and \textbf{[typed in]} (parameters or symmetries inserted by hand).
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=0.8cm and 0.9cm,
+  box/.style={rectangle, draw=black!65, rounded corners=3pt, text width=4.6cm, align=center, font=\footnotesize\sffamily, fill=gray!5, inner sep=5pt},
+  kill/.style={rectangle, draw=red!65!black, rounded corners=3pt, text width=4.6cm, align=center, font=\footnotesize\sffamily, fill=red!4, inner sep=5pt},
+  good/.style={rectangle, draw=blue!65!black, rounded corners=3pt, text width=4.6cm, align=center, font=\footnotesize\sffamily, fill=blue!4, inner sep=5pt},
+  arrow/.style={-{Latex[length=2.3mm]}, thick, draw=black!65}
+]
+\node[box] (usrt) {\textbf{USRT v1} (Oct 2026)\\Planckion Lattice \& Fits};
+\node[kill, right=of usrt] (e0) {\textbf{E0 \& E50 Audits}\\Crystal 17--33\% fails; GP Yukawa; Circular $c$; 42--5523$\sigma$ fits};
+\node[box, below=of usrt] (grav) {\textbf{ADM \& Horizons} (\texttt{E52--E90})\\Fluid gravity fails (\texttt{E55});\\Random Jacobson passes (\texttt{E59})};
+\node[good, below=of e0] (split) {\textbf{Microstructure Split} (\texttt{E80})\\Cand A (Rest Frame) vs.\ Cand B (Causal Set)};
+\node[box, below=of grav] (matter) {\textbf{Matter \& Wall} (\texttt{E190--E295, E660})\\MIT Bag fits Hadrons; Compton Wall kills Lepton knots; GW 5D Wall fits $m_e$};
+\node[good, below=of split] (tests) {\textbf{E600--E690 Definitive Tests}\\Cand A vs.\ Auger/IceCube; Cand B 3+1D GPU + SJ QFT + $\mathrm{Spin}(8)$};
+
+\draw[arrow] (usrt) -- (e0);
+\draw[arrow] (usrt) -- (grav);
+\draw[arrow] (e0) -- (split);
+\draw[arrow] (grav) -- (split);
+\draw[arrow] (grav) -- (matter);
+\draw[arrow] (split) -- (tests);
+\draw[arrow] (matter) -- (tests);
+\end{tikzpicture}
+\caption{Overview of the two-month progression from initial intuition (\emph{USRT v1}) through audits (\texttt{E0, E50, E340}) and microstructure branching to late computational tests (\texttt{E600--E690}).}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Independent Audits (\texttt{E0, E50, E336, E340}): Stripping Out Early Errors}
+The earliest manuscript in this archive (\emph{Unified Substrate Reality Theory}, preserved with errata notices in \texttt{RESEARCH\_PREPRINT\_USRT.md}) tried to deduce $c$, gravity, Bell entanglement, and particle masses from a close-packed crystal of ``Planckions''. The independent \texttt{E0} audit (\texttt{audit/USRT\_AUDIT\_REPORT.md}; Figure~\ref{fig:audit}) broke five flagship claims cleanly:
+\begin{enumerate}
+  \item \textbf{Crystal anisotropy [exact]:} Close-packed FCC and HCP solids carry Zener anisotropy ratio $2$, making transverse wave speed vary by $33\%$ (FCC) and $17\%$ (HCP) with angle, against experimental isotropy near $10^{-17}$.
+  \item \textbf{Longitudinal photon mode [exact]:} An asserted $4.23\times 10^{19}\,\mathrm{GeV}$ ``gap'' removing longitudinal light was merely the upper Brillouin-zone band edge; the acoustic longitudinal mode stays gapless ($4.29\,\mathrm{eV}$ at $\lambda=500\,\mathrm{nm}$).
+  \item \textbf{Circular speed of light [exact]:} Dimensional analysis forbids deriving a velocity from $(\hbar, G)$ alone without inserting a spacing-to-clock ratio; the factor $7.2$ (actually $28.8$ once a $2\times$ shear-modulus error was corrected) had simply been fitted to $c$.
+  \item \textbf{Particle mass numerology [computed]:} Closed-form expressions missed PDG values by $42\sigma$ ($m_e$), $452\sigma$ (exact $\delta=2/9$ Koide), and $5{,}523\sigma$ ($m_p/m_e = 6\pi^5 + \frac{3\pi}{2}\alpha$).
+  \item \textbf{Wrong gravitational potential [computed]:} Numerical Gross--Pitaevskii integration around a superfluid depletion yields a screened Yukawa potential $V(r) \propto e^{-\sqrt{2}r/\xi}/r$, not Newton's $1/r$.
+\end{enumerate}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../../../audit/figures/fig_audit_overview.png}
+  \caption{Summary of the \texttt{E0} audit (\texttt{audit/make\_figures.py}) comparing early USRT v1 lattice, cavitation, particle-mass, and Bell-inequality claims against physical equations and measurements.}
+  \label{fig:audit}
+\end{figure}
+
+At \texttt{E336}, scanning $15.5\times 10^6$ algebraic expressions proved that roughly $1{,}500$ short formulas match \emph{any} random target to within $10^{-3}$ by chance ($62\%$ across 3.2M formulas in \texttt{E0}; Figure~\ref{fig:f7}). We adopted an information-theoretic guard: surprise is measured in bits as $I = -\log_2 P_{\text{chance}}$, requiring $I > 10\,\text{bits}$ even to investigate and $I > 25\,\text{bits}$ to claim a genuine coincidence. At \texttt{E340}, a full internal referee audit graded every weak point (\texttt{C1--C4}, \texttt{M1--M7}, \texttt{D1--D3}) and re-ran all 80 legacy scripts (\texttt{E341}: 46 bit-identical, 9 matching within Monte Carlo noise, 21 heavy simulations deferred and later rebuilt in \texttt{E600--E690}).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.88\textwidth]{../v2/figs/f7_numerology.png}
+  \caption{The \texttt{E336} numerology guard (\texttt{WRITEUP/preprint/v2/make\_figs.py}): probability of hitting random physical constants within relative tolerance out of $15.5$ million simple closed-form expressions.}
+  \label{fig:f7}
+\end{figure}
+
+%======================================================================
+\section{Gravity, Fluid Failures, Horizons, Dark Matter, and Timescape (\texttt{E52--E68, E90, E150, E210--E211, E370--E412, E460--E462, E530})}
+%======================================================================
+
+\begin{plainbox}{Plain Summary of Gravity \& Dark-Sector Results}
+You \emph{can} translate Einstein's gravity into medium words: space acts like a three-part setup with a local flow, a local clock rate, and a stretchy texture. Wait---that translation works not because space is an ordinary liquid like water, but because General Relativity's own equations split neatly into those exact three variables. When we tried building gravity out of an actual conserved fluid, the math broke both Newton's $1/r^2$ attraction and gravitational waves. Only horizon thermodynamics (black-hole and Rindler heat laws) behaves genuinely medium-like, provided the underlying substrate is random rather than crystalline. For galaxies and cosmology, simple flow rules fail rotation curves, leaving dark matter and $a_0$ unexplained inputs.
+\end{plainbox}
+
+\subsection{Step-by-Step ADM Dictionary and the Painlev\'e--Gullstrand River Model (\texttt{E60, E150})}
+
+\begin{derivebox}{Step-by-Step Derivation: From Schwarzschild Curvature to Spatial River Flow}
+Begin with the static Schwarzschild exterior line element ($r_s = 2GM/c^2$) in standard Schwarzschild time $t_s$:
+\begin{equation}
+  ds^2 = -\left(1 - \frac{r_s}{r}\right)c^2 dt_s^2 + \left(1 - \frac{r_s}{r}\right)^{-1} dr^2 + r^2 d\Omega^2.
+\end{equation}
+Define Painlev\'e--Gullstrand raindrop time $T(t_s, r)$ aligned with radially infalling clocks starting from rest at infinity:
+\begin{equation}
+  c\,dT = c\,dt_s + \frac{\sqrt{r_s/r}}{1 - r_s/r}\,dr.
+\end{equation}
+Substituting $c\,dt_s = c\,dT - \frac{\sqrt{r_s/r}}{1 - r_s/r}\,dr$ and expanding $(c\,dt_s)^2$, the $(1 - r_s/r)^{-1} dr^2$ radial term cancels identically:
+\begin{align}
+  ds^2 &= -\left(1 - \frac{r_s}{r}\right)\left[c^2 dT^2 - 2\frac{\sqrt{r_s/r}}{1 - r_s/r}\,c\,dT\,dr + \frac{r_s/r}{(1 - r_s/r)^2}dr^2\right] + \frac{dr^2}{1 - r_s/r} + r^2 d\Omega^2 \nonumber\\
+       &= -c^2 dT^2 + \left(dr + c\sqrt{\frac{r_s}{r}}\,dT\right)^2 + r^2 d\Omega^2.
+\end{align}
+Comparing directly with the general Arnowitt--Deser--Misner (ADM) $3+1$ metric~\cite{R6}:
+\begin{equation}
+  ds^2 = -N^2 c^2\,dT^2 + h_{ij}\left(dx^i + N^i\,dT\right)\left(dx^j + N^j\,dT\right),
+\end{equation}
+we read off flat spatial slices ($h_{ij} = \delta_{ij}$), uniform clock rate ($N = 1$), and inward radial flow $N^r = v(r) = c\sqrt{r_s/r}$~\cite{R7}. Outgoing and ingoing null rays ($ds^2 = 0$) obey $\left(\frac{dr}{dT}\right)_{\text{light}} = -v(r) \pm c$, freezing the outgoing ray cleanly at $r = r_s$ (Figure~\ref{fig:river}).
+\end{derivebox}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{../v2/figs/f1_river.png}
+  \caption{The exact Painlev\'e--Gullstrand river model of a Schwarzschild black hole (\texttt{WRITEUP/preprint/v2/make\_figs.py}). Left: inward spatial flow $v(r)/c$. Right: coordinate speeds of ingoing and outgoing light rays.}
+  \label{fig:river}
+\end{figure}
+
+What this ADM translation teaches (\texttt{E55, E56, E60, E150, E324}) is sharply negative for simple mechanical media:
+\begin{enumerate}
+  \item \textbf{Barotropic fluid no-go theorem [exact within ansatz, \texttt{E55, E56}]:} Consider a steady, barotropic ($P = P(\rho)$, enthalpy $dh = dP/\rho$), irrotational ($\mathbf{v} = \nabla\phi$), spherically symmetric fluid flow with conformally flat acoustic metric. Euler's equation $\nabla(\frac{1}{2}v^2 + h(\rho)) = 0$ plus mass conservation $\nabla\cdot(\rho \mathbf{v}) = 0$ binds the acoustic lapse and flow to a single function $h(\rho)$. Matching Newtonian gravity $\Phi(r) = -GM/r$ at weak field forces either $\Phi = 0$ (no gravity) or constant fluid density (no longitudinal pressure-wave scalar gravity and no transverse spin-2 waves). In ADM General Relativity, $N$ and $N^i$ satisfy instantaneous \emph{elliptic constraint equations} fixed by $(h_{ij}, \dot{h}_{ij}, T_{\mu\nu})$; only $h_{ij}$ carries dynamical wave degrees of freedom (\texttt{E60}).
+  \item \textbf{Elastic solids and $\lambda=1$ uniqueness [\texttt{exact/computed}, \texttt{E60, E150}]:} Linearizing around ADM forces $\lambda = 1$ ($c_{\text{GW}} = c$, matching Hojman--Kucha\v{r}--Teitelboim non-linear uniqueness), shear dispersion bounds rule out solid-elastic space (\texttt{E150}), observational Solar System / pulsar bounds keep any extra fluid-like flow below $10^{-7}$ of gravity (\texttt{E60}), and structure-growth $S_8$ bounds restrict Candidate A's cosmological rest-frame flow parameter to $c_2 \lesssim 0.004$ (\texttt{E324}).
+  \item \textbf{Black-hole core bounces (\texttt{E62--E68}):} Attempting to replace black-hole singularities with maximum-density substrate bounces hits Poisson--Israel inner Cauchy-horizon mass inflation on a timescale $\tau \sim 3\times 10^{-57}\,\mathrm{s}$ ($M = M_\odot$), preventing fast white-hole bounces.
+  \item \textbf{Cosmic stirring \& resonance gravity fail (\texttt{E210, E211}):} All stellar/astrophysical explosions hold only $\sim 12\%$ of CMB energy density and fail Tolman/blackbody $T(z) = T_0(1+z)$ relations (\texttt{E210}). Pulsating-body ``resonance gravity'' gives the wrong sign, wrong $r$-scaling, and radiates the Sun's entire mass-energy away in $\sim 15$ years (\texttt{E211}).
+\end{enumerate}
+
+\subsection{Horizon Thermodynamics and Fluid--Gravity Duality (\texttt{E52, E57, E59, E90, E410})}
+Following Jacobson (1995)~\cite{R1}, local Rindler heat flux $\delta Q = \int_{\mathcal{H}} T_{ab}\chi^a d\Sigma^b$ paired with horizon temperature $T = \hbar \kappa/(2\pi c k_B)$ and area entropy $S = \eta A$ yields Einstein's equation $G_{ab} + \Lambda g_{ab} = \frac{2\pi}{\hbar\eta} T_{ab}$ if and only if area counting and Unruh noise remain isotropic:
+\begin{itemize}
+  \item A cubic crystal breaks horizon area isotropy by $27\%$ (\texttt{E52}).
+  \item A Poisson or hyperuniform random 3D Voronoi substrate whose spring stiffness follows $k_{ij} \propto A_{ij}/d_{ij}$ and nodal mass scales as Voronoi cell volume cancels $k^4$ Rayleigh scattering, holds directional area variance to $< 0.5\%$, and passes Crab-nebula PeV photon dispersion limits up to grain size $a \lesssim 43\,\ell_P$ (\texttt{E59}, formally overturning \texttt{E57}'s premature kill; Figure~\ref{fig:iso}).
+  \item Long-wavelength Unruh thermometer averages recover $0.985$ and $0.992$ of continuum expectations even on lattices while site fluctuations remain isotropic ($p = 0.37$, \texttt{E90}), matching Verlinde's entropic gradient.
+  \item Testing the fluid--gravity duality (\texttt{E410--E412}) confirmed Damour's membrane Navier--Stokes equivalence with Kovtun--Son--Starinets viscosity-to-entropy ratio $\eta/s = 1/(4\pi)$~\cite{R3}. However, matching this requires strong coupling ($\kappa T \tau / \hbar \approx 0.40$) rather than a dilute phonon medium, and viscosity shifts at analogue horizons are $\sim 10^{-34}$.
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{../v2/figs/f2_isotropy.png}
+  \caption{Horizon area isotropy on cubic vs.\ evenly spread random 3D substrates (\texttt{E52, E59}; \texttt{WRITEUP/preprint/v2/make\_figs.py}). Crystals fail by $27\%$; geometry-matched random cells stay within $\pm 0.5\%$.}
+  \label{fig:iso}
+\end{figure}
+
+\subsection{Dark Matter, Rotation Curves, \texorpdfstring{$a_0$}{a0}, and Timescape Tests (\texttt{E370, E390--E400, E460--E462, E530})}
+Across SPARC galaxy rotation curves (2,696 data points), galaxy clusters, ultra-diffuse galaxy NGC~1052--DF2, and Pantheon+ supernovae:
+\begin{enumerate}
+  \item \textbf{Simple medium flows fail (\texttt{E370}):} Flowing substrates cannot match both SPARC's Radial Acceleration Relation (RAR) and dark-matter-deficient DF2 or Bullet Cluster lensing offsets.
+  \item \textbf{Superfluid DM (\texttt{E390--E392}) and $a_0$ rules (\texttt{E400, E530}):} Berezhiani--Khoury superfluid phonons reproduce the SPARC RAR at $0.133\,\mathrm{dex}$ scatter (matching simple MOND $0.133\,\mathrm{dex}$, bare $g_b + \sqrt{a_0 g_b}$ giving $0.138\,\mathrm{dex}$ with $\pm 0.06\,\mathrm{dex}$ drift; Figure~\ref{fig:f5}). However, condensation requires a separate hidden sector ($m = 2.1\text{--}7.5\,\mathrm{eV}$, non-thermal cold coherent production $< 33\,\mathrm{m/s}$, self-interaction $0.3\text{--}3\,\mathrm{cm^2/g}$ in tension with cluster bounds $\sim 0.5\text{--}1\,\mathrm{cm^2/g}$) and does \emph{not} follow from Candidate A or B. Moreover, horizon-temperature rules (\texttt{E400, E530}) yield $cH_0$, $2\pi cH_0$, or $cH_0/6$, never Milgrom's $a_0 \approx cH_0/(2\pi)$ without typing in a free factor ($0.133\,\mathrm{dex}$ at $cH_0/3.4$), and baryon-only CMB peak-3/peak-2 ratios sit at $0.51$ vs.\ observed $0.98$ (CAMB), confirming a dark-matter-like component stays required.
+  \item \textbf{Timescape void clocks (\texttt{E460}):} Using the published Smale--Wiltshire formulation ($f_{v0} = 0.67$), Pantheon+ fit worsens by $\Delta\chi^2 = +6.4$ relative to $\Lambda$CDM ($1209.7$) at equal parameters; mimicking dark energy requires a $25\%$ void-vs-wall clock gap ($\gamma_0 = 1.34$, boost $\beta = 0.66$) vs.\ real $\Lambda$CDM potential wells ($\sim 6\times 10^{-5}$), and a local-void Hubble-tension cure needs $\delta = -0.54$ ($8\sigma$ in CAMB at $100\,\mathrm{Mpc}/h$).
+  \item \textbf{Entropy-coupled grain growth \& drifting constants (\texttt{E461, E462}):} Pure matter-entropy dark energy fails Pantheon++DESI ($\Delta\chi^2 = +54$ cumulative, $+940$ rate-like), leaving rate-like shares $<2\%$ and constant growth required. Meanwhile, variation of $\alpha \propto \rho^p$ is constrained to $|p| < 10^{-8}$ (atomic clocks), $2.5\times 10^{-7}$ (Oklo), and $|k_\alpha| < 2.7\times 10^{-12}$ (MICROSCOPE equivalence principle).
+\end{enumerate}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\textwidth]{../v2/figs/f5_exclusion.png}
+  \caption{Exclusion overview across medium flow, dark-matter condensate windows, and Lorentz grain bounds (\texttt{WRITEUP/preprint/v2/make\_figs.py}).}
+  \label{fig:f5}
+\end{figure}
+
+%======================================================================
+\section{Candidate A vs.\ Candidate B, Newton's \texorpdfstring{$G$}{G}, Time, Vacuum EOS, and 4D Emergence (\texttt{E80--E82, E160--E184, E230--E255, E300--E306, E450--E500})}
+%======================================================================
+
+\subsection{Candidate A vs.\ Candidate B (\texttt{E80--E82, E160--E184})}
+Two microstructures consistent with local Lorentz symmetry survived \texttt{E80--E82}:
+\begin{itemize}
+  \item \textbf{Candidate A (Spatial substrate with a rest frame):} Space is a physical grain structure of scale $a \sim 3\,\ell_P$. Preserving a single $E = mc^2$ across sectors (\texttt{E61}) requires tuning limiting speeds equal to $\sim 10^{-23}$ (\texttt{E80}); one-loop radiative self-energies leak $10^{-4}\text{--}10^{-2}$ frame differences unless bare couplings are fine-tuned to $10^{-16}\text{--}10^{-22}$ (\texttt{E160}); and atomic spin-frame bounds constrain electron spin--frame coupling to $\epsilon < 2.4\times 10^{-25}$ (\texttt{E316}).
+  \item \textbf{Candidate B (Lorentz-invariant spacetime causal set):} Points sprinkled by a Poisson process in 3+1D spacetime have no rest frame by statistical Lorentz symmetry ($p = 0.61$, \texttt{E80})~\cite{R11}. Early naive smeared wave operators (\texttt{E82}) heated fields unless nonlocal across $\sim 3\times 10^{20}\,\ell_P$, while dimensional swerve estimates overshot by $\sim 118$ orders (\texttt{E81}). Switching to Johnston's retarded propagator (\texttt{E180--E184}) eliminated \texttt{E82}'s exponential heating in 1+1D ($s^2/t \approx 0.26\,m^3$) and massless 3+1D scalars, launching the full 3+1D GPU programme in Section~7.
+\end{itemize}
+
+\subsection{Newton's \texorpdfstring{$G$}{G}, Relational Time, FPUT Arrow, Page Curve, Everpresent \texorpdfstring{$\Lambda$}{Lambda}, and 4D Selection}
+\begin{enumerate}
+  \item \textbf{Newton's $G$ from grain counting (\texttt{E450--E453}):} All grain-counting routes simply translate $G$ into a cell size $a = 0.6\text{--}6\,\ell_P$ (Sakharov $N_{\text{eff}} = 25 \implies 0.8\,\ell_P$ with negative gauge sign; area bit counting $\implies 1.67\,\ell_P$). Explaining why proton gravity is weak ($m_p/M_P = e^{-53.02}$ from 2-loop QCD running $1/\alpha_G = 53.02 \pm 1.1$) yields no non-random closed form ($17\pi = 53.4$: $2$ hits vs.\ $2.9$ expected by chance). Weinberg's $(H_0 t_P)^{1/3} M_P \approx 60\,\mathrm{MeV}$ stays a single epoch coincidence ($\sim 1$ bit).
+  \item \textbf{Relational time \& arrow of time (\texttt{E230--E235, E471}):} Clock-to-clock relational observables recover Solar System ephemerides to $2\text{--}8\times 10^{-9}$, Wheeler--DeWitt evolution to $4\times 10^{-16}$, and Tolman thermal time to $\beta = 0.016 \pm 0.012$ (\texttt{E235}). In \texttt{E471}, initializing a reversible Fermi--Pasta--Ulam--Tsingou chain in a single coherent low-entropy mode ($S/S_{\max} \sim 10^{-18}$) produces frictionless entropy growth with relaxation time $\tau \propto \epsilon^{-1.3}$ and irreversible Lyapunov loss after $\sim 1{,}000$ time units.
+  \item \textbf{Black-hole Page curve \& GW memory (\texttt{E204, E472, E476}):} Gravitational-wave memory falls $10^{75}\times$ short of black-hole entropy, and horizon-link tests (\texttt{E476}) found area-law scaling ($\alpha = 0.57$ in 4D vs.\ exact $0.50$) for only 1 of 5 boundary-link definitions. Meanwhile, \texttt{E204} showed causal-set/medium damping preserves GW memory unless gravitons carry mass (PTA offers $2\times 10^4\times$ graviton reach over LIGO; LVK stack SNR $= 0.9$).
+  \item \textbf{Vacuum equation of state $P=-\rho$ \& everpresent $\Lambda$ failure (\texttt{E200, E250--E306, E500}):} Differentiating total energy $E = \epsilon N$ with respect to volume $V = \ell N$ under grain creation gives $P = -dE/dV = -\rho$ identically (\texttt{E500}); by contrast, stretching a fixed-$N$ Morse lattice gives $P = -0.007\rho$ ($\rho + P \approx \rho$). Unfortunately, Candidate B's dynamic everpresent $\Lambda \sim 1/\sqrt{V}$ fails cosmology: using the real $\Lambda$CDM past light cone ($V = 6.4\times 10^{242}\,\ell_P^4$, \texttt{E300}), $1/\sqrt{V} = 3.95\times 10^{-122}$ reproduces the present-day $\sim H_0^2$ scale ($\Lambda_{\text{obs}}\sqrt{V} = 0.72$), yet any scale-free volume law leaves dark energy as $0.93\text{--}0.99$ of total energy in radiation/matter eras (\texttt{E302}), and $6\times 10^7$ ZAS Model 2 runs miss Pantheon+ + DESI DR2 by $\Delta\chi^2 \approx 800\text{--}1000$ (\texttt{E252}). Only constant $\Lambda_0$ ($\pm \alpha \lesssim 0.01$ noise) survives (\texttt{E253}). Self-tuning $P=0$ $q$-theory vacua (\texttt{E200}) decay like dust ($q=+0.50$, $\sim 10\sigma$ excluded).
+  \item \textbf{4D selection failure (\texttt{E470, E475, E491}):} Pure causal growth rules (percolation across 252 laws, frontier-parent, recency, local branching) collapse to 1D chains or Kleitman--Rothschild layers~\cite{R11}. Parallel-tempering Benincasa--Dowker action $S_4 + \mu N_0$~\cite{R9} up to $N=256$ equilibrated to height-2 layered posets ($E/N = 14.1$ vs.\ flat 4D sprinkling $30.4$ at $\mu=4$, \texttt{E475}). Thus $3+1$ dimensions stays a \textbf{[typed in]} boundary condition.
+\end{enumerate}
+
+%======================================================================
+\section{Hadrons, Spin-1/2 Defects, the Compton Wall, Domain Walls, Koide, and Neutrinos (\texttt{E190--E295, E420--E438, E510--E520, E560, E660})}
+%======================================================================
+
+\subsection{Hadrons vs.\ Leptons and the Compton Wall Theorem (\texttt{E190--E271})}
+
+\begin{derivebox}{Step-by-Step Derivation: Why Vacuum Bags Fit Protons and the Compton Wall Kills Lepton Knots}
+\textbf{Part A (Vacuum Bag Equality of Weight and Inertia, \texttt{E190--E193}):} Confine relativistic internal wave energy $E_{\text{wave}}(V) = C_{\text{wave}} V^{-1/3}$ inside volume $V$ with positive vacuum cost $B$ ($\rho_{\text{vac}} = B, P_{\text{vac}} = -B$). Minimizing total energy $E(V) = C_{\text{wave}} V^{-1/3} + B V$:
+\begin{equation}
+  \frac{dE}{dV} = -\frac{1}{3} E_{\text{wave}} V^{-1} + B = 0 \implies E_{\text{wave}} = 3BV \implies M c^2 = E_{\text{wave}} + BV = 4 B V.
+\end{equation}
+In Tolman's gravitational integral $\int (\rho + 3P)\,dV$, internal ultrarelativistic modes obey $P_{\text{wave}} = \frac{1}{3}\rho_{\text{wave}}$ ($\rho_{\text{wave}} + 3P_{\text{wave}} = 2\rho_{\text{wave}}$) while the vacuum bag contributes $\rho_{\text{vac}} + 3P_{\text{vac}} = -2B$. Integrating gives $M_{\text{grav}}c^2 = 2 E_{\text{wave}} - 2BV = 6BV - 2BV = 4BV = M_{\text{inert}}c^2$ identically! Replacing $\rho+P=0$ with an ordinary fluid pressure breaks weight $=$ inertia by $\ge 50\%$ (\texttt{E192}). For protons and neutrons ($\sim 99.9\%$ of atomic mass), this reproduces the 1974 MIT bag model~\cite{R24} ($B^{1/4} \sim 125\text{--}145\,\mathrm{MeV}$ with typed-in $Z_0 = 1.84$), while twisted vortex flux tubes fit QCD meson Regge slopes at $\sigma \approx 0.184\,\mathrm{GeV}^2$ (\texttt{E243}).
+
+\textbf{Part B (The Compton Wall Theorem, \texttt{E271}):} For any system acquiring mass from zero-point or kinetic confinement inside radius $R$, the Heisenberg uncertainty relation forces $p \gtrsim \kappa \hbar / R$ ($\kappa \sim 0.5\text{--}4$), hence:
+\begin{equation}
+  M c^2 \ge \frac{\kappa \hbar c}{R}.
+\end{equation}
+Collider $e^+e^-$ compositeness bounds fix $R_e \lesssim 10^{-19}\,\mathrm{m}$, which forces $M_{\text{confined}} \ge 2.7\times 10^6\,m_e$ (similarly $1.3\times 10^4\,m_\mu$, $790\,m_\tau$). This single inequality rules out pressure bags (\texttt{E191}), classical knots/Hopfions (\texttt{E220}, action $\le 7\times 10^{-7}\hbar$), closed string loops (\texttt{E245}, $8.7\times 10^6\times$ too large), grain clouds (\texttt{E267}, needing $10^{-46}$ softer stiffness), and classical holes (\texttt{E430}).
+\end{derivebox}
+
+\subsection{Spin-1/2 Defects, Quasi-Holes, Kitaev/Mathieu Chains, and Domain Walls (\texttt{E290--E295, E420--E438, E520, E560, E660})}
+\begin{itemize}
+  \item \textbf{Spin-1/2 \& Fermi statistics from defects (\texttt{E420--E422}):} Lifting $\mathrm{SO}(3)$ frame orientations checks $2\pi \to -1$ and $4\pi \to +1$ holonomy in $300/300$ random loops; bosonic doublets around a hedgehog monopole carry half-integer $J = L + \tau/2$ (though at TeV scale, \texttt{E426}); a 2D $\mathbb{Z}_2$ toric code on random Delaunay graphs produces fermionic $e \times m$ braids in $2000/2000$ realizations (\texttt{E427}); and a shared 3D Delaunay complex equates photon (Whitney curl-curl) and Dirac--K\"ahler speeds to $0.983$ at $N=1000$ (\texttt{E422, E490}). None evades \texttt{E271} for leptons.
+  \item \textbf{Quasi-holes, Arnold tongues, Kitaev, Mathieu, \& sound (\texttt{E430--E438, E510}):} A quasi-hole inside a filled Fermi sea escapes \texttt{E271} (internal lattice core, broad wave-packet $\sim v/\Delta$), but requires chiral sublattice symmetry broken cleanly by random geometric triangles ($1923$ triangles in $400$ points, \texttt{E434}). Arnold sine-circle tongues curve the wrong way (\texttt{E431}); cubic crystal sound requires $19.5$ bits tuning for lepton ratios and yields three light cones (\texttt{E432}); and matching $(m_e, m_\mu, m_\tau)$ via Kitaev chain length $E_0 \propto e^{-L/\xi}$ ($\xi=0.72$, $e^{-51.5} \implies 37$ sites, \texttt{E435}) hits an exponent ratio $1.8890$ ($17:9$ is $3.5\sigma$ off \texttt{E510}, failing completely for quarks at $P=0.39$ in \texttt{E438}).
+  \item \textbf{Domain walls and 3D $\times$ 26 layer simulations (\texttt{E290, E520, E560}):} On a Jackiw--Rebbi kink, kinetic, spin, and wall energies cancel ($1/3 + 1/3 - 2/3 = 0$), yielding $m = M_0 e^{-M_0 d}$. In random 3D $\times$ 26 layers (\texttt{E560}), one wall gave both light mass ($E \propto e^{-0.8D}$) and right-handed weak leak $\epsilon_R = K(m/M)^2$, bounding wall scale $M > 30\,\mathrm{GeV}\text{--}3\,\mathrm{TeV}$ against PDG tau/muon Michel decays, though $K \propto e^{2\kappa w}$ lacked universality, 3D jitter added an $0.4\,\mathrm{jitter}^2$ leak floor, and causal sets cannot generate chirality intrinsically without orientation input (\texttt{E520}).
+\end{itemize}
+
+\begin{derivebox}{Step-by-Step Derivation: Warped 5D Goldberger--Wise Hierarchy for Higgs and $m_e$ (\texttt{E660})}
+On a warped $\mathrm{AdS}_5$ interval $y \in [0, d]$ ($ds^2 = e^{-2ky}\eta_{\mu\nu}dx^\mu dx^\nu + dy^2$) with bulk scalar mass $m_\Phi^2 = 4\epsilon k^2$ and brane VEVs $v_0, v_1$~\cite{R20}, minimizing the bulk + brane potential locks the warp exponent $kd$ dynamically without fine-tuning:
+\begin{equation}
+  kd = \frac{1}{\epsilon}\ln\!\left(\frac{v_0}{v_1}\right).
+\end{equation}
+Using order-1 inputs $v_0/v_1 = 3.0$ and $m_\Phi/k = 0.338$ ($\epsilon = 0.0286$), we obtain $kd = 38.44$, locking the Higgs electroweak hierarchy $v_{\text{EW}}/M_P = e^{-kd} = 2\times 10^{-17}$ ($m_{\text{rad}} = 46.0\,\mathrm{GeV}$, range $4.3\times 10^{-18}\,\mathrm{m}$, clearing \texttt{E293} $4\,\mathrm{meV}$ MICROSCOPE bounds and giving tau leak $2.1\times 10^{-3} \ll 0.17$). On that exact warped interval, an order-1 bulk fermion localization $c_L = 0.831$ yields electron Yukawa coupling:
+\begin{equation}
+  y_e = e^{-(c_L - 0.5)kd} = 2.94\times 10^{-6} \implies m_e = y_e v_{\text{EW}} \approx 10^{-23}\,M_P.
+\end{equation}
+Unlike pure 5D 1-loop Casimir balancing (which still required bulk tension $\Lambda_5/M_P^5 = 5.51\times 10^{-10}$, \texttt{E660 B1}), three order-1 numbers $(0.338, 0.831, 3.0)$ generate both $v_{\text{EW}}/M_P$ and $m_e/M_P$ cleanly (Figure~\ref{fig:e660}), while the specific values of $c_L$ and three families stay open.
+\end{derivebox}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../../../E660/r665_koide_and_casimir_wall.png}
+  \caption{\texttt{E660} results (\texttt{E660/r665\_koide\_and\_casimir\_wall.py}). Left: 400 random hierarchical UV Yukawa starts show Koide $Q=2/3$ is \emph{not} a renormalization-group attractor. Right: Goldberger--Wise warped 5D wall dynamically locks $kd=38.44$, generating $y_e = 2.94\times 10^{-6}$ ($m_e = 10^{-23} M_P$) at $O(1)$ bulk parameter $c_L = 0.831$.}
+  \label{fig:e660}
+\end{figure}
+
+\subsection{Koide (\texorpdfstring{$u^2=2$}{u2=2}) and the Neutrino Fold Ring (\texttt{E260--E288, E473, E660})}
+Writing charged-lepton mass square roots as $\sqrt{m_k} = a[1 + u\cos(\delta + 2\pi k/3)]$, Koide's ratio $Q = \sum m_k / (\sum \sqrt{m_k})^2 = \frac{1}{3} + \frac{u^2}{6} = \frac{2}{3}$ holds to $1.5\times 10^{-5}$ ($u^2 = 2$) at pole masses (Figure~\ref{fig:koide}), shifting $+226\sigma$ under QED running (\texttt{E261}). Ten algebraic faces of $u^2=2$ reduce to a single condition (\texttt{E280}); random pictures hit $u^2=2$ at $2.3\times 10^{-6}$ per sample (\texttt{E281--E283}); Sumino's 1-loop cancellation requires $\alpha_F = 4\alpha$ (fixing $1.5\alpha$ in a legacy script, \texttt{E284}) plus QED-like running (\texttt{E285}) and a fine-tuned vacuum surface (\texttt{E286--E287}). In \texttt{E660}, 400 random hierarchical UV starts proved $Q = 2/3$ is \textbf{not} an RG attractor ($\mathrm{std}(Q): 0.1921 \to 0.1920$; UV $Q=0.666664$ drifts to $0.641981$; cubic $\mathbb{Z}_3$ flows converge to $0.34\text{--}0.40$ or $1.0$).
+
+For neutrinos, an even fold ring (\texttt{E173, E272, E473}) remains viable only in Normal Ordering at $p=2$, predicting $m_1 = 11.5\,\mathrm{meV}$, $\sum m_\nu = 0.0772\,\mathrm{eV}$, and $m_\beta = 14.4\,\mathrm{meV}$ (Figure~\ref{fig:neutrinos})---consistent with JUNO ($2.3\sigma$ NO preference) and KATRIN ($<0.45\,\mathrm{eV}$), but in mild tension with DESI DR2 + CMB $\Lambda$CDM bounds ($\sum m_\nu < 0.052\text{--}0.092\,\mathrm{eV}$). Neutrino Koide $Q=2/3$ is impossible ($Q \le 0.58$ NO, $\le 0.50$ IO, \texttt{E590}).
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{../v2/figs/f3_koide.png}
+    \caption{Koide $Q=2/3$ comparison across random log-uniform triples, quarks, neutrinos, and charged leptons (\texttt{E260, E283}): only $(e,\mu,\tau)$ sit sharply at $2/3$.}
+    \label{fig:koide}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{../v2/figs/f6_neutrinos.png}
+    \caption{Even fold-ring neutrino mass prediction ($\sum m_\nu = 0.0772\,\mathrm{eV}$) vs.\ JUNO, KATRIN, and DESI+CMB bounds (\texttt{E473}).}
+    \label{fig:neutrinos}
+  \end{minipage}
+\end{figure}
+
+%======================================================================
+\section{Chemistry, Six Known Physics Anomalies, Special Audits, and the Summary Board (\texttt{E310--E326, E350--E354, E540--E590})}
+%======================================================================
+
+\subsection{Chemistry Constraints (\texttt{E310--E319}) and Six Famous Puzzles (\texttt{E320--E326})}
+Auditing atomic structure and chemical binding (\texttt{E310--E319}) established that chemistry reduces to QED + Schr\"odinger/Dirac quantum mechanics, providing consistency limits rather than new mass mechanisms:
+\begin{itemize}
+  \item \textbf{Pauli exclusion and noble-gas cliffs (\texttt{E315}):} Atomic shell closures at $Z = 2, 10, 18, 36, 54$ strictly require $g=2$ degenerate fermion states with exact algebraic exclusion; bag overlap in Cu would be $9\times 10^{-3}$ vs.\ VIP-2 bound $< 4\times 10^{-29}$.
+  \item \textbf{Dynamical dark energy \& spin-frame bounds (\texttt{E314, E316}):} Electron mass cannot track dynamical dark energy ($p=1/4$ requires $|1+w| < 8.5\times 10^{-7}$); Candidate A incurs a third rest-frame tuning constraint $\epsilon < 2.4\times 10^{-25}$ from Heckel torsion-pendulum spin bounds while B pays zero; and chemistry tolerates a factor-44 window in $m_e$ ($0.057\text{--}2.53\times$).
+  \item \textbf{Six standard puzzles (\texttt{E320--E326}):} As summarized in Table~\ref{tab:puzzles}, the medium is silent on proton radius, muon $g-2$, $^7\mathrm{Li}$ primordial abundance, $S_8$, and neutron lifetime anomalies, aids $H_0$ at most by $27\text{--}34\%$ only at $2\sigma$ $\Delta N_{\text{eff}} = 0.30$ tension, and Candidate A's stable flow parameter $c_2 > 0$ actually \emph{worsens} both $H_0$ and $S_8$ ($c_2 \lesssim 0.004$).
+\end{itemize}
+
+\begin{table}[H]
+  \centering
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lll}
+    \toprule
+    \textbf{Puzzle (\texttt{E320--E326})} & \textbf{Measured Status (Dec 2026)} & \textbf{Medium Contribution / New Bound} \\
+    \midrule
+    Proton radius (\texttt{E320}) & H $0.8433(13)$ vs.\ $\mu$ $0.84087(39)$ ($1.8\sigma$) & Silent (texture exchange $10^{27}\times$ too weak) \\
+    Muon $g-2$ (\texttt{E321}) & $38 \pm 64$ ($0.6\sigma$ WP25 lattice HVP) & Silent ($\le 10^{-12}$ vs.\ $63$ error) \\
+    Hubble tension (\texttt{E322}) & $67.19\pm 0.38$ vs.\ $73.49\pm 0.93$ ($6.3\sigma$) & At most $+1.7\text{--}2.1\,\mathrm{km/s/Mpc}$ ($\Delta N_{\text{eff}}=0.30$); A hurts \\
+    Primordial $^7\mathrm{Li}$ (\texttt{E323}) & $+4\sigma$ ($2.9\times$ BBN excess) & Silent (every lever breaks $\mathrm{D/H}$ by $25\text{--}70\sigma$) \\
+    $S_8$ clustering (\texttt{E324}) & $-2.9\pm 1.7\%$ lensing vs.\ CMB & Bounds Cand.\ A rest-frame flow to $c_2 \lesssim 0.004$ \\
+    Neutron lifetime (\texttt{E325}) & $g_A \implies 879.5\pm 1.3\,\mathrm{s}$ (beam outlier) & Bag $g_A = 1.088$ ($15\%$ low; $22\times$ too crude) \\
+    \bottomrule
+  \end{tabular}}
+  \caption{Audit of six open anomalies against the medium framework (\texttt{E320--E326}).}
+  \label{tab:puzzles}
+\end{table}
+
+\subsection{625-Video Literature Check (\texttt{E350--E354}), Vedic Philosophical Texts (\texttt{E540, E570}), and Late Puzzle Brainstorms (\texttt{E550, E580, E590})}
+Three side inquiries kept the project grounded against popular-science hype and philosophical confusion:
+\begin{itemize}
+  \item \textbf{Video analysis pass (\texttt{E350--E354}):} Keyword-scoring 625 saved YouTube transcripts (top 45 deep-read, remaining 580 filtered) eliminated popular-science claims (superfluid cavitation vacua, ``Oh-My-God'' molasses, electrogravity, negative-mass warps) while recovering valid experimental leads (magnetar IXPE birefringence, UHECR $X_{\max}$, BEC superradiance, optical clocks, closed-universe global frame caveat).
+  \item \textbf{Hindu philosophical texts as structural \emph{rupak} (\texttt{E540, E570}):} Systematic auditing of 86 textual passages (\emph{Rigveda, Brhadaranyaka, Katha, Atharva Skambha, Samkhya Karika, Vaisheshika, Surya Siddhanta, Bhagavata, Yoga Vasistha, Spanda Karika}) confirmed conceptual metaphors matching unity/relational-time imagery, while \textbf{refuting literal numerical physics matches}: \emph{kalpa} ($4.32\,\mathrm{Gyr}$ vs.\ Earth $4.54\,\mathrm{Gyr}$, $4.4\sigma$), $1/4:3/4$ cosmic split ($9\sigma$), \emph{Bhagavata} atom crossing ($3.3\times 10^{-5}\,\mathrm{s}$, $39$ orders off Planck), and ``universe in an atom'' ($3\times 10^{83}$ over holographic proton bounds). Ancient \emph{Surya Siddhanta} ratios reflect astronomical calendar accuracy ($+207\,\mathrm{s}$ sidereal year).
+  \item \textbf{Summary Board \& 4-Puzzle Brainstorm (\texttt{E550, E580, E590}):} Building a holistic dependency board (Figure~\ref{fig:board}) killed the accidental numerical near-miss $\ln(M_P/m_e) = 51.5$ vs.\ $1/\alpha_G = 53.0$ ($32\%$ chance), confirmed none of 10 prediction leads passes ``forced + zero free knobs'' (\texttt{E580}), and refuted all four brainstorm guesses in \texttt{E590}: Vedic grow-then-relax graph rules fail 4D selection, Maxwell $z=6$ springs stay flat in 4D PCA, $a_0(z) = cH(z)/(2\pi)$ conflicts with rising high-$z$ Tully--Fisher curves, and E\"ot-Wash torsion balances already rule out order-1 Yukawa fifth forces at dark-energy length $85\,\mu\mathrm{m}$ ($<38.6\,\mu\mathrm{m}$ excluded, Newton confirmed $52\,\mu\mathrm{m}\text{--}3\,\mathrm{mm}$).
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{../../../E550/board_fig1.png}
+  \caption{The \texttt{E550} bird's-eye synthesis board mapping open problems across energy scales, wall leak bounds, and Candidate A vs.\ B constraints.}
+  \label{fig:board}
+\end{figure}
+
+%======================================================================
+\section{Cosmological UHECR \& Neutrino Tests of Candidate A (\texttt{E581, E600, E630--E631})}
+%======================================================================
+
+\begin{plainbox}{Plain Summary of Cosmic-Ray Tests of Candidate A}
+If space has a Planck-scale grain that slows ultra-high-energy light ($\eta_\gamma = -0.67$), photons above $10^{15}\,\mathrm{eV}$ stop pair-producing off background light and fly unimpeded across cosmic distances. Early toy checks (\texttt{E141}) predicted too many photons, whereas \texttt{E581} thought protons sharing the grain term killed all photons completely ($10^{-10}$). Running full multi-background + mixed-nuclei + neutrino transport (\texttt{E600, E630--E631}) overturned both extremes: infrared starlight restores photon production for pure protons, while real cosmic rays are heavy nuclei whose Giant Dipole Resonance photodisintegration cancels the grain shift cleanly---leaving Candidate A hidden on mixed Auger data unless a high-energy proton fraction ($\ge 20\%$) is established.
+\end{plainbox}
+
+\subsection{Exact Kinematics and Multi-Background Cascade Equations (\texttt{E600, E630--E631})}
+Under Candidate A's subluminal quartic dispersion with species share $\kappa_i$ ($\kappa_\gamma = 1$, $\kappa_p = \kappa_\pi = \kappa \in [0, 0.3]$, additive nucleons $\delta_A = \delta_N/A^2$):
+\begin{equation}
+  E_i(p) = \sqrt{m_i^2 + p^2 + \frac{\kappa_i \eta_\gamma}{E_P^2}\,p^4}, \qquad \eta_\gamma = -0.67.
+\end{equation}
+Exact 60-digit \texttt{mpmath} optimization fixes every kinematic threshold:
+\begin{itemize}
+  \item \textbf{Breit--Wheeler ($\gamma\gamma_{\text{bg}} \to e^+e^-$):} Switches off above $\sim 10^{15.3}\,\mathrm{eV}$, making the Universe transparent to UHE photons ($\lambda \sim 4{,}000\,\mathrm{Mpc}$ vs.\ GR's $2.1\,\mathrm{Mpc}$ at $10\,\mathrm{EeV}$).
+  \item \textbf{Photo-pion ($p\gamma \to N\pi$):} Shifts above CMB energies for $\kappa \ge 0.03$, eliminating the proton GZK cutoff ($S_{\text{GZK}}(60\,\mathrm{EeV}) = 3.0\text{--}7.4$ in \texttt{E600}), while infrared EBL photo-pion preserves nonzero photon brightness $B_{\text{full}}(>10\,\mathrm{EeV}) = 13.0\text{--}20.1$ (baseline) and $73.7\text{--}107$ (SFR $m=3$), directly refuting \texttt{E581}'s $B \sim 10^{-10}$ silence (Figure~\ref{fig:e600}).
+  \item \textbf{Nuclear photodisintegration cancellation (\texttt{E630 Control 1}):} For $A + \gamma \to (A-1) + N$, the quartic energy shifts obey $\delta_A p^4 - \delta_{A-1}[(1-1/A)p]^4 - \delta_N(p/A)^4 = 0$ up to binding correction $\le +4.2\times 10^{-17}$ ($^4\mathrm{He}$) and $+2.2\times 10^{-19}$ ($^{56}\mathrm{Fe}$) at $10^{21}\,\mathrm{eV}$. Thus nuclear disintegration is unaltered!
+\end{itemize}
+
+Integrating an 84-bin spectrum ($10^{14}\text{--}10^{21}\,\mathrm{eV}$) from $z = 2 \to 0$ across CMB + Dom\'inguez/Franceschini EBL + Protheroe--Biermann URB with Bethe--Heitler pairs, coupled $168\times 168$ EM cascades, all-flavor neutrinos, and an 8-group chain ($\mathrm{Fe}\to\mathrm{Ca}\to\allowbreak\mathrm{Si}\to\mathrm{Ne}\to\allowbreak\mathrm{N}\to\mathrm{Be}\to\mathrm{He}\to p$) produces Table~\ref{tab:e631} and Figure~\ref{fig:e631}. (\emph{Note: \texttt{E630} initially failed GR Control 4 because $\gamma_{\text{HE}}=+1.0$ gave $S_{60}=0.038$; \texttt{E631} pre-registered the hard combined-fit slope $\gamma_{\text{HE}}=-1.0$~\cite{R14,R16}.})
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../../../E600/r605_uhecr_transport.png}
+  \caption{\texttt{E600} pure-proton multi-background transport (\texttt{E600/r605\_uhecr\_transport.py}): EBL photo-pion refutes \texttt{E581}'s $B \sim 10^{-10}$ silence while fractions stay under Auger $1.6\%$ and the GZK cutoff vanishes.}
+  \label{fig:e600}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../../../E631/r636_auger_matched_neutrinos.png}
+  \caption{\texttt{E631} mixed-composition spectrum, $\langle\ln A\rangle$, and IceCube-normalized neutrinos (\texttt{E631/r636\_auger\_matched\_test.py}). Candidate A matches GR on mixed core \texttt{S1}, whereas $+31\%$ high-rigidity protons (\texttt{S2}) overshoot above $60\,\mathrm{EeV}$.}
+  \label{fig:e631}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lrrrrrrrr}
+    \toprule
+    Case & Evol & $\kappa$ & $S(60)$ & $S(80)$ & $S(100)$ & $\langle\ln A\rangle(19.5)$ & $\phi_\gamma(>10\,\mathrm{EeV})$ & $E^2\Phi_\nu(1\,\mathrm{EeV})$ \\
+    \midrule
+    Auger / IceCube data & --- & --- & 0.611 & 0.334 & 0.209 & rising ($<0.1\,p$) & $<1.6\times 10^{-2}$ & $<1.0\times 10^{-8}$ \\
+    GR \texttt{S1} mixed & $m=0$ & 0.00 & 1.272 & 0.975 & 0.668 & 3.30 & $2.88\times 10^{-23}$ & $5.25\times 10^{-14}$ \\
+    GR \texttt{S1} mixed & $m=3$ & 0.00 & 0.881 & 0.668 & 0.452 & 3.32 & $2.25\times 10^{-23}$ & $1.04\times 10^{-13}$ \\
+    Cand.\ A \texttt{S1} mixed & $m=3$ & 0.10 & 0.882 & 0.668 & 0.452 & 3.32 & $8.62\times 10^{-14}$ & $5.23\times 10^{-14}$ \\
+    Cand.\ A \texttt{S2} ($20\%\,\mathrm{H}$) & $m=3$ & 0.10 & 0.978 & 0.836 & 0.696 & 3.02 & $3.61\times 10^{-4}$ & $2.37\times 10^{-11}$ \\
+    Cand.\ A \texttt{S2} ($31\%\,\mathrm{H}$) & $m=3$ & 0.30 & 1.396 & 1.315 & 1.167 & 2.55 & $8.07\times 10^{-4}$ & $2.96\times 10^{-11}$ \\
+    \bottomrule
+  \end{tabular}}
+  \caption{Results of \texttt{E631} mixed-composition cosmic-ray and IceCube neutrino tests (\texttt{E631/r636\_output.txt}; neutrino flux in $\mathrm{GeV\,cm^{-2}\,s^{-1}\,sr^{-1}}$).}
+  \label{tab:e631}
+\end{table}
+
+Thus Candidate A survives unexcluded on Auger rigidity-limited mixed composition (\texttt{S1}), while $\ge 20\%\,\mathrm{H}$ mixes (\texttt{S2}) break against Auger's top-end tail and $X_{\max}$ proton limits rather than IceCube~\cite{R17} ($\kappa \ge 0.03$ suppresses $1\,\mathrm{EeV}$ neutrinos $17\text{--}55\times$ below GR).
+
+%======================================================================
+\section{Candidate B in 3+1D: GPU QFT, Chirality, Curved Gravity, and Covariant QM (\texttt{E610--E680})}
+%======================================================================
+
+\begin{plainbox}{Plain Summary of 3+1D Causal-Set GPU Tests}
+Until December 2026, our causal-set candidate (random events in spacetime ordered only by cause and effect) had only been tested in 1+1D toys and massless 3+1D scalars, leaving massive particles, fermions, electromagnetism, gravity, and multi-particle quantum theory open. Running CUDA simulations across flat, curved, and expanding 3+1D causal sets cleared nearly every field obstacle: massive waves follow benign $m^4$ scaling rather than blowing up at $m^2$, Dirac and single-handed Weyl fermions travel cleanly at $c$ without extra dimensions, $\mathrm{SU}(2)$+Higgs gauge links hold exact invariance, and Sorkin--Johnston quantum theory needs no preferred time frame. Two genuine gaps stay open: 4D dimensional selection and narrow-box diffraction reducing light bending to $20\%$ of Einstein's $2\times$ value.
+\end{plainbox}
+
+\subsection{3+1D Retarded Massive Scalar, \texorpdfstring{$\lambda\phi^3$}{lambda phi3}, Dirac, and EM Propagators (\texttt{E610, E620})}
+On a Poisson sprinkling of density $\rho$ in 3+1D Minkowski space, Johnston's bare retarded scalar Green function uses nearest-neighbor causal links $L_0(x,y)$~\cite{R7}:
+\begin{equation}
+  G_0(x,y) = \frac{\sqrt{\rho}}{2\pi}\,L_0(x,y), \qquad K_m = K_0\,(I + m^2 K_0)^{-1}, \qquad K_0 \equiv \frac{1}{\rho}\,G_0.
+\end{equation}
+Running 20 independent sprinklings per configuration on an RTX 3060 GPU ($N \approx 21{,}700\text{--}31{,}470$, Figures~\ref{fig:e610}--\ref{fig:e620}) proved:
+\begin{enumerate}
+  \item \textbf{\texttt{E340 M2} $m^2$ blow-up refuted (\texttt{E610}):} 3D localized wave-packet error variance scales as $s^2 \propto m^{4.016}$ ($N_s=0$), $4.022$ ($N_s=3$), and $4.015$ ($N_s=15$), with homogeneous Poisson variance at $m^{3.937\text{--}3.966}$. Extrapolated 60 decades to $13.8\,\mathrm{Gyr}$, electron errors remain near $2.8\times 10^{-2}$ ($N_s=0$) rather than $10^{15}$.
+  \item \textbf{Nonlinear $\lambda\phi^3$ stability (\texttt{E610}):} Normalized MSE grows smoothly as $t^{0.99\text{--}1.75}$ ($\lambda = 0.01\text{--}0.08$), with no \texttt{E82} exponential runaway and no positive swerve above deterministic $O(s_{\max})$ UV damping at $T=6$.
+  \item \textbf{Spin-1/2 Dirac (\texttt{E620}):} The 2nd-order Dirac operator $\psi = \psi_0 - m^2 K_N \psi$ preserves $\langle\Sigma_z\rangle$ to $\le 1.4\times 10^{-3}$, matches $m=0$ to $1.82\times 10^{-14}$ and continuum arrival speed to $<0.3\%$, and scales as $m^{4.022}$. By contrast, a bare 1st-order $\delta'(s^2)$ dipole propagator fails ($s^2 = 1.263$ at $m=0.10$, scaling as $m^{2.01}$).
+  \item \textbf{Spin-1 EM (\texttt{E620}):} Point-dipole sources confirm \texttt{E181}'s Planck noise wall ($N_{\text{eff}} < 1$, $s^2(A^\mu)=4.10$), while mesoscopic sources ($\sigma = 1.8$) give $s^2(A^\mu) = 0.236 \pm 0.012$ and $v_{\text{photon}}/c = 0.973 \pm 0.004$; field strengths $(E,B)$ require macroscopic probe averaging ($s^2=0.536$ at $L_{\text{probe}}=1\,\ell_P$).
+\end{enumerate}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.94\textwidth]{../../../E610/r616_clean_scaling.png}
+  \caption{\texttt{E610} (\texttt{r616}): Clean separation of deterministic bias vs.\ stochastic $m^{3.94}$ scaling, smooth power-law $\lambda\phi^3$ growth, and 3D packet propagation over 20 GPU seeds.}
+  \label{fig:e610}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.94\textwidth]{../../../E620/r625_spin1_spin_half.png}
+  \caption{\texttt{E620} (\texttt{r625}): Spin-1 EM $(A^\mu, E, B)$ variance and arrival speed alongside 2nd-order ($m^{4.02}$) vs.\ 1st-order ($m^{2.01}$) 3+1D causal-set Dirac propagators over 20 GPU seeds.}
+  \label{fig:e620}
+\end{figure}
+
+\subsection{3+1D Weyl Chirality, High-\texorpdfstring{$N$}{N} Convergence, \texorpdfstring{$\mathrm{SU}(2)$}{SU(2)}+Higgs Links, and Curved Gravity (\texttt{E650, E670, E680})}
+Testing intrinsic 3+1D left-handed Weyl operators $i(\partial_t + \boldsymbol{\sigma}\cdot\nabla) K_0$ on GPU without any 5th dimension (\texttt{E650, E680}; Figures~\ref{fig:e650}--\ref{fig:e680}):
+\begin{itemize}
+  \item Bare 1st-order link derivatives invert helicity ($\langle\sigma_z\rangle = +0.3130$, $s^2 = 4.957$).
+  \item Smoothed 2nd-order Weyl derivatives converge monotonically across $N = 2048 \to 4096 \to 8192 \to 12288$ (8 seeds/point): at shrinking smoothing scale $L_p \propto N^{-1/4}$ ($0.773 \to 0.494$), $\langle\sigma_z\rangle$ sharpens ($-0.8325 \to -0.9047 \to -0.9383 \to -0.9569$; fixed $L_p=0.65$ reaches $-0.9676$) while jitter decays as $s^2 \propto N^{-0.47}$ ($0.869 \to 0.360$). Spin-1 $A^\mu$ ($N^{-0.24}$) and $E_x$ ($N^{-0.27}$) also decay monotonically. Parity orientation ($i\bar{\sigma}^\mu$) remains a typed-in poset input.
+  \item Gauged $\mathrm{SU}(2)_L$ unitary causal link phases $U_{ij}$ with Higgs mass $m = yv$ on $N=3072$ causal sets (20 seeds, \texttt{E680}) satisfy exact pure-gauge invariance ($3.74\times 10^{-16}$ error), coherent non-abelian holonomy precession ($0.2175\,\mathrm{rad}$), and Higgs $m^{3.93}$ scaling.
+  \item On $\sqrt{-g}$-sprinkled weak-field Schwarzschild ($ds^2 = -(1+2\Phi)dt^2 + (1-2\Phi)d\mathbf{x}^2$, $|\Phi|\le 0.10$) and 3+1D de Sitter ($a_f = 1.67$, 20 seeds, $N=5120$, \texttt{E670}, Figure~\ref{fig:e670}), $m^4$ suppression survives curvature ($p = 3.86$ Flat / $3.88$ Schw / $3.91$ dS), Shapiro speed tracks metric potential ($0.6482 \to 0.8709 \to 1.1192$, slope $+2.36$ vs.\ GR $+2.04$), and narrow-box ($L_x=4.8$) transverse light deflection reaches $3.7\sigma$ ($\Delta x = -0.0960 \pm 0.0261$)---$\sim 20\%$ of GR's $2\times$ ($-0.4820$) due to isotropic $L_0$ diffraction hitting box walls before planar refraction forms.
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../../../E650/r655_weyl_and_octonions.png}
+  \caption{\texttt{E650} (\texttt{r655}): Intrinsic 3+1D Weyl chirality on $N=4096$ GPU causal sets without a fifth dimension alongside $\mathbb{C}\otimes\mathbb{O}$ $\mathrm{Cl}(6)$ exact charge reproduction.}
+  \label{fig:e650}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../../../E680/r685_highN_and_higgs_su2.png}
+  \caption{\texttt{E680} (\texttt{r685}): Continuum density scaling ($N=2048\to 12288$) of 3+1D Weyl helicity toward $-1$, $N^{-0.47}$ variance decay, and exact $\mathrm{SU}(2)$+Higgs causal-link covariance.}
+  \label{fig:e680}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../../../E670/r675_curved_spacetime_causal_set.png}
+  \caption{\texttt{E670} curved-spacetime causal-set stress tests (20 GPU seeds, $N=5120$): Shapiro slowdown, narrow-box transverse deflection vs.\ GR ($2\times$), and curved $m^4$ stability.}
+  \label{fig:e670}
+\end{figure}
+
+\subsection{Covariant Multi-Particle Sorkin--Johnston QFT (\texttt{E640} vs.\ \texttt{E203})}
+Experiment \texttt{E203} showed that Bohmian guiding flow relaxes to $|\psi|^2$, hiding non-equilibrium signalling, yet Bohmian equal-time slicing favored Candidate A's rest frame. Experiment \texttt{E640} resolved this for covariant QFT on 20 Poisson diamonds in 1+1D ($N=512$) and 3+1D ($N=800$, Figure~\ref{fig:e640}). Constructing the Pauli--Jordan commutator $\Delta = G_R - G_R^T$ and positive-eigenmode Sorkin--Johnston Wightman operator $W_{\text{SJ}} = \sum_{\lambda_k > 0}\lambda_k v_k v_k^\dagger$:
+\begin{itemize}
+  \item For bare ($m=0$), massive ($m=2.0$ with $1/\rho$ volume weights), smeared ($N_s=10$), and Dirac $K_N$ propagators in both 1+1D and 3+1D, spacelike microcausality holds identically ($\max_{x\sim y}|\Delta| = 0.00\times 10^0$ vs.\ $5.00\times 10^{-2}$ acausal Gaussian control), CCR $W_{\text{SJ}} - W_{\text{SJ}}^T = i\Delta$ holds to $(2.08\text{--}5.17)\times 10^{-15}$, localized modes in spacelike sub-diamonds commute identically ($[q_A, q_B] = 0.00$, Tomonaga--Schwinger foliation independence), and 2-particle Fock states yield Bell CHSH $S = 2\sqrt{2} = 2.828427$ with \textbf{zero preferred frame}.
+  \item \emph{Honest gaps:} Single-mode vacuum logarithmic negativity is $0.000$; 3+1D spacetime entanglement entropy (SSEE~\cite{R8}) at $N=1000$ scales near volume ($\alpha = 1.28$ raw, $1.02$ with $5\%$ PJ truncation vs.\ $0.50$ area); and SJ gives covariant quantum measures rather than single-outcome trajectory collapse.
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../../../E640/r645_sj_bell_microcausality.png}
+  \caption{\texttt{E640}: Sorkin--Johnston covariant causal-set QFT across 20 1+1D and 20 3+1D realizations: exact spacelike microcausality vs.\ acausal control, Fock Bell CHSH $2\sqrt{2}$, and finite-$N$ SSEE scaling.}
+  \label{fig:e640}
+\end{figure}
+
+%======================================================================
+\section{Forces, Division Algebras (\texorpdfstring{$\mathbb{C}\otimes\mathbb{O}$}{C x O}), and \texorpdfstring{$\mathrm{Spin}(8)$}{Spin(8)} Triality (\texttt{E330--E337, E650, E690})}
+%======================================================================
+
+Running two-loop Standard Model couplings up to $M_P$ (\texttt{E330}) gives $(1/\alpha_1, 1/\alpha_2, 1/\alpha_3) = (33.05, 49.15, 52.90)$ in $\mathrm{SU}(5)$ GUT normalization, or $(55.08, 49.15, 52.90)$ in un-rescaled hypercharge $Y$ (\texttt{E650})---putting all three raw couplings within $\sim 10\%$ of $\sim 52$ ($4.6$ bits, consistent with gauge equality at grain scale rather than a unique derivation), while Sakharov induced couplings fail (\texttt{E332}). Simulated integer-flux graphs (\texttt{E333}) give Coulomb attraction and repulsion ($K\langle n^2\rangle = 0.667$), leaving $\alpha$ fixed by two typed-in constants.
+
+\begin{derivebox}{Step-by-Step Algebraic Verification: $\mathbb{C}\otimes\mathbb{O}$ Minimal Left Ideal vs.\ $\mathrm{Spin}(8)$ Triality Obstruction}
+\textbf{One generation (\texttt{E650 Part B}):} Explicit $8\times 8$ real octonion left-multiplication matrices $\{L_1,\dots,L_7\}$ satisfy $\{L_a, L_b\} = -2\delta_{ab} I_8$ ($\mathrm{Cl}(7)$ residual $0.00$), span rank-64 $\mathbb{C}\ell(6)$, and admit raising/lowering Witt ladders $\alpha_1 = \frac{1}{2}(-L_1 + i L_3)$, $\alpha_2 = \frac{1}{2}(-L_2 + i L_6)$, $\alpha_3 = \frac{1}{2}(-L_4 + i L_5)$ satisfying canonical anticommutation relations to $0.00$. Acting on the vacuum nilpotent projector $v v^*$ (null error $5.42\times 10^{-16}$) generates an 8-dimensional minimal left ideal whose electric charge operator $Q = \frac{1}{3}\sum_{j=1}^3 \alpha_j^\dagger \alpha_j$ yields \textbf{exact Standard Model charges $[0, \tfrac{1}{3}, \tfrac{1}{3}, \tfrac{1}{3}, \tfrac{2}{3}, \tfrac{2}{3}, \tfrac{2}{3}, 1]$} alongside rank-8 $\mathrm{SU}(3)_c$ commuting with $Q$ to $0.00$~\cite{R22}.
+
+\textbf{Three-generation $\mathrm{Spin}(8)$ triality test (\texttt{E690}):} Solving the infinitesimal triality equation $C(uv) = A(u)v + uB(v)$ across $(A,B,C) \in \mathfrak{so}(8)^3$ gives $\dim(\text{triality}) = 28$, $\mathfrak{g}_2 = \{A=B=C\}$ of dimension $14$, and $\mathfrak{su}(3)_c = \mathrm{Stab}_{\mathfrak{g}_2}(e_7)$ of dimension $8$ ($\|D(e_7)\|=2.27\times 10^{-16}$), acting identically on $(\Psi_+, \Psi_-, V) = (A,B,C)$. However, solving the 2-dimensional centralizer of $\mathfrak{su}(3)_c$ inside $\mathfrak{so}(8)$ yields eigenvalues $(\pm 0.496, \pm 0.170)$ / $(\pm 0.504, \pm 0.163)$ on $(\Psi_+, \Psi_-)$ versus $(\pm 0.007, \pm 0.3333)$ on $V$. Because $\mathfrak{so}(8)$ pairs $(\Psi_+, \Psi_-)$ as $(\pm 1/2, \pm 1/6)$ while sending $V$ to $(0, \pm 1/3)$, \textbf{three identical Standard Model generations cannot originate inside pure octonionic $\mathfrak{so}(8)$ triality} and must incorporate $\mathbb{C}\otimes\mathbb{H}$ electroweak symmetry plus an external generation-selection rule.
+\end{derivebox}
+
+%======================================================================
+\section{Plain-English Questions \& Honest Answers}
+%======================================================================
+
+\begin{enumerate}
+  \item \textbf{So is space actually a fluid like water or a superfluid?} \\
+  \emph{No.} Ordinary fluid equations fail both Newton's $1/r^2$ law and gravitational waves (\texttt{E55, E56}), and medium flow rules miss galaxy rotation curves (\texttt{E370}). General Relativity can always be translated into ``medium words'' (flow + clock rate + texture), because those are literally ADM geometric variables (\texttt{E60}).
+  \item \textbf{If we put the medium idea aside, what actually describes reality according to physics today?} \\
+  Two separate frameworks describe everything measured so far: \textbf{General Relativity} (a dynamical 4D curved spacetime geometry $g_{\mu\nu}$) for gravity and cosmos, and \textbf{Quantum Field Theory / the Standard Model} ($\mathrm{SU}(3)_c \times \mathrm{SU}(2)_L \times \mathrm{U}(1)_Y$ quantum fields) for particles and forces---patched with empirical dark matter and $\Lambda$. Physics does not yet have an experimentally confirmed union of the two (candidate programs include causal set theory, loop quantum gravity, string theory, and asymptotic safety). Our project tested concretely how far an emergent medium/causal-set programme can reproduce both before hitting open walls.
+  \item \textbf{Did we solve the electron's lightness or Koide's $u^2=2$ ratio?} \\
+  \emph{Halfway for the scale, not for Koide.} Confined-energy electron models fail by $2.7\times 10^6\times$ (\texttt{E271}). Warped 5D Goldberger--Wise stabilization (\texttt{E660}) dynamically derives both the weak scale and $m_e = 10^{-23}\,M_P$ from order-1 bulk parameters ($0.34, 0.83, 3.0$), whereas Koide's $u^2=2$ is neither an RG attractor (\texttt{E660}) nor explained without fine-tuning (\texttt{E280--E288}).
+  \item \textbf{Between Candidate A and Candidate B, which looks stronger after 690 steps?} \\
+  \textbf{Candidate B (3+1D causal sets) is decisively stronger structurally.} It avoids $10^{-23}\text{--}10^{-25}$ Lorentz fine-tuning and cleared 3+1D GPU tests for scalars, $\lambda\phi^3$, Dirac, Weyl, EM, $\mathrm{SU}(2)$+Higgs, curved $m^4$, and covariant Sorkin--Johnston Bell violations. Candidate A stays unexcluded on Auger mixed cosmic rays (\texttt{E631}) at heavy tuning cost.
+  \item \textbf{Why did random causal-set waves fail in early tests (\texttt{E82}) and pass in \texttt{E610--E680}?} \\
+  \texttt{E82} smeared naive local derivative stencils, causing exponential noise heating. Switching to Johnston's retarded causal-link Green inverse ($K_m = K_0(I+m^2 K_0)^{-1}$) and 2nd-order Dirac/Weyl link operators eliminated heating and proved $m^4$ cancellation on RTX 3060 GPU ensembles.
+  \item \textbf{Do Hindu philosophical texts or YouTube theories predict any quantitative substrate physics?} \\
+  \emph{No.} Systematic audits (\texttt{E350--E354, E540, E570}) showed philosophical metaphors share conceptual imagery of unity and relational change, while literal numerical matches fail by $4\text{--}83$ orders of magnitude or reflect accurate ancient solar-lunar calendars.
+  \item \textbf{Why stop at \texttt{E690} instead of pushing to \texttt{E1000}?} \\
+  Every major question reachable with my computational physics skills and GPU workstation has been tested cleanly. Breaking through 4D non-perturbative emergence (\texttt{E475}), causal-set quantum collapse, or 3-generation $\mathbb{C}\otimes\mathbb{H}\otimes\mathbb{O}$ physics requires career-level mathematical physics research. Leaving a verified, reproducible archive here allows specialists or future contributors to step directly into \texttt{E700+}.
+\end{enumerate}
+
+%======================================================================
+\section{Complete Master Ledger (\texttt{E0--E690}), Open Frontiers (\texttt{E700+}), and Reproducibility}
+%======================================================================
+
+\begin{longtable}{>{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{6.5cm}}
+\toprule
+\textbf{Mechanism / Investigation} & \textbf{Final Status} & \textbf{Decisive Result / Quantitative Value} \\
+\midrule
+\endhead
+Crystal substrate \& longitudinal gap & \textbf{Ruled out (\texttt{E0, E52})} & 17--33\% $c$-anisotropy; 27\% area fail; gapless longitudinal wave \\
+Conserved/dent fluid gravity \& SPARC flow & \textbf{Ruled out (\texttt{E0, E55, E370})} & Screened Yukawa $e^{-\sqrt{2}r/\xi}/r$; no GWs; fails RAR/DF2/Bullet \\
+Resonance gravity \& tired-light CMB & \textbf{Ruled out (\texttt{E210, E211})} & Sun radiates mass in 15 yr; events hold 12\% of CMB; $T(z)$ fails \\
+Void-wall timescape clocks \& drifting $\alpha$ & \textbf{Ruled out (\texttt{E460--E462})} & Pantheon+ $\Delta\chi^2=+6.4$; local void $-0.54$ ($8\sigma$); $|k_\alpha|<2.7\times 10^{-12}$ \\
+Bags, knots, string loops, holes as $e,\mu,\tau$ & \textbf{Ruled out (\texttt{E191--E271, E430})} & Compton wall $\ge 2.7\times 10^6\,m_e$; knot action $\le 7\times 10^{-7}\hbar$ \\
+Arnold/sound/Kitaev lepton family fits & \textbf{Ruled out (\texttt{E431--E438, E510})} & Wrong curvature / 19.5-bit sound tuning / $17:9$ is $3.5\sigma$ off \\
+Dynamical everpresent $\Lambda$ \& $q$-theory $P=0$ & \textbf{Ruled out (\texttt{E200, E250--E306})} & Radiation share $0.93\text{--}0.99$; SN+DESI $\Delta\chi^2 \sim 800\text{--}1000$ \\
+Sakharov induced gauge couplings & \textbf{Ruled out (\texttt{E332})} & Unmatched cutoffs ($10^{41},10^{21},10^8\,\mathrm{GeV}$), $\sin^2\theta_W=3/8$ \\
+Koide RG attractor \& 4 brainstorm guesses & \textbf{Ruled out (\texttt{E590, E660})} & $Q$ spread $0.1921 \to 0.1920$; grow-relax/Maxwell/$a_0(z)$/$85\mu\mathrm{m}$ fail \\
+\texttt{E581} total UHE photon silence ($10^{-10}$) & \textbf{Refuted (\texttt{E600})} & EBL photo-pion keeps $B_{\text{full}} = 13\text{--}107$ across $\kappa=0.03\text{--}0.3$ \\
+3-gen $\mathrm{U}(1)_Y$ in octonion $\mathfrak{so}(8)$ triality & \textbf{Refuted (\texttt{E690})} & $\Psi_{+,-}$ get $(\pm 1/2,\pm 1/6)$ while $V$ gets $(0,\pm 1/3)$ \\
+\midrule
+ADM ``medium'' dictionary \& FPUT arrow & \textbf{Exact (\texttt{E60, E471})} & Exact GR ($\lambda=1$, extra flow $<10^{-7}$); FPUT $\tau \propto \epsilon^{-1.3}$ \\
+Random-cell horizon thermo \& KSS duality & \textbf{Computed (\texttt{E59, E90, E410})} & $<0.5\%$ isotropy, Crab $a \le 43\,\ell_P$, Unruh $0.99$, $\eta/s = 1/(4\pi)$ \\
+MIT bag for hadrons + QCD flux tubes & \textbf{Estab.+New (\texttt{E192, E243})} & $\rho+P=0$ required for weight $=$ inertia; Regge $\sigma = 0.184\,\mathrm{GeV}^2$ \\
+Spin-1/2 defects \& Toric $e\times m$ braids & \textbf{Computed (\texttt{E420--E422})} & $4\pi$ holonomy $300/300$; Delaunay $e\times m$ $2000/2000$; $c_f/c_s=0.983$ \\
+Goldberger--Wise warped 5D hierarchy & \textbf{Computed (\texttt{E660})} & $O(1)$ inputs $(0.34, 0.83, 3.0) \to v/M_P=2\times 10^{-17}$, $m_e=10^{-23}M_P$ \\
+Octonion $\mathbb{C}\otimes\mathbb{O}$ $\mathrm{Cl}(6)$ 1-gen SM & \textbf{Exact (\texttt{E650})} & Rank-8 $\mathrm{SU}(3)_c$ \& charges $[0,\frac{1}{3},\frac{1}{3},\frac{1}{3},\frac{2}{3},\frac{2}{3},\frac{2}{3},1]$ ($0.00$ err) \\
+Candidate A vs.\ Auger/IceCube mixed nuclei & \textbf{Alive (\texttt{E631})} & Zero photodisintegration LIV ($\le 4\times 10^{-17}$); $\ge 20\%\,\mathrm{H}$ excluded \\
+Candidate B 3+1D retarded QFT \& gravity & \textbf{Computed (\texttt{E610--E680})} & Flat/curved $m^{3.86\text{--}4.02}$, Dirac, Weyl $-0.968$, $\mathrm{SU}(2)$ $3.7\times 10^{-16}$, SJ Bell $2.828$ \\
+\midrule
+Wide-box GR $2\times$ light bending on causal sets & \textbf{Open (\texttt{E670} $\to$ \texttt{E700})} & Narrow-box beam hit 20\% of GR ($3.7\sigma$); wide aperture needed \\
+4D causal-set selection over KR layers & \textbf{Open (\texttt{E475})} & BD parallel tempering to $N=256$ favors height-2 layers ($14.1$ vs.\ $30.4$) \\
+3+1D SSEE area law \& single-outcome collapse & \textbf{Open (\texttt{E640})} & Volume scaling ($\alpha=1.02$) at $N=1000$; needs larger $N$ \\
+Three gens ($\mathbb{C}\otimes\mathbb{H}$), Koide $u^2=2$, $1/\alpha\sim 52$, $\Lambda$ & \textbf{Open} & Bedrock SM/QM inputs unresolved here and across physics \\
+\bottomrule
+\end{longtable}
+
+\section*{Reproducibility, Repository Map, and Open Invitation}
+All scripts, pre-registration specs (\texttt{E600--E690/PREREG.md}), text outputs, and figure generators are archived under the MIT License (\texttt{LICENSE}, \texttt{CITATION.cff}). Key entry points for readers and contributors:
+\begin{itemize}
+  \item \texttt{README.md}, \texttt{FINAL\_RESEARCH\_REPORT.md}, and \texttt{EXPERIMENT\_INDEX.md}: Repository navigation and block-by-block verdicts.
+  \item \texttt{E600/} through \texttt{E690/}: Standalone reproducible PyTorch/Python test suites, automatically setting single-threaded BLAS variables (\texttt{OMP\_NUM\_THREADS=1}, \texttt{OPENBLAS\_NUM\_THREADS=1}, \texttt{MKL\_NUM\_THREADS=1}) on Windows.
+  \item \texttt{CONTRIBUTING.md}: Open benchmarks (\texttt{E700+}), refutation criteria, and pull-request verification guidelines.
+\end{itemize}
+
+\begin{thebibliography}{99}
+\bibitem{R1} T.~Jacobson, \emph{Thermodynamics of spacetime: the Einstein equation of state}, Phys.\ Rev.\ Lett.\ \textbf{75}, 1260 (1995), \texttt{arXiv:gr-qc/9504004}.
+\bibitem{R2} W.~G.~Unruh, \emph{Experimental black-hole evaporation?}, Phys.\ Rev.\ Lett.\ \textbf{46}, 1351 (1981).
+\bibitem{R3} C.~Barcel\'o, S.~Liberati, M.~Visser, \emph{Analogue gravity}, Living Rev.\ Relativ.\ \textbf{14}, 3 (2011), \texttt{arXiv:gr-qc/0505065}.
+\bibitem{R4} G.~E.~Volovik, \emph{The Universe in a Helium Droplet}, Oxford Univ.\ Press (2003).
+\bibitem{R6} R.~Arnowitt, S.~Deser, C.~W.~Misner, \emph{The dynamics of general relativity}, Gen.\ Relativ.\ Gravit.\ \textbf{40}, 1997 (2008), \texttt{arXiv:gr-qc/0405109}.
+\bibitem{R7} A.~J.~S.~Hamilton, J.~P.~Lisle, \emph{The river model of black holes}, Am.\ J.\ Phys.\ \textbf{76}, 519 (2008); S.~Johnston, Phys.\ Rev.\ Lett.\ \textbf{103}, 180401 (2009), \texttt{arXiv:0909.0944}.
+\bibitem{R8} R.~D.~Sorkin, \emph{Expressing entropy globally in terms of (4D) field-correlations}, J.\ Phys.\ Conf.\ Ser.\ \textbf{484}, 012004 (2014), \texttt{arXiv:1205.2953}.
+\bibitem{R9} D.~Benincasa, F.~Dowker, \emph{The scalar curvature of a causal set}, Phys.\ Rev.\ Lett.\ \textbf{104}, 181301 (2010), \texttt{arXiv:1001.2725}.
+\bibitem{R10} Y.~Koide, Phys.\ Rev.\ D \textbf{28}, 252 (1983); Y.~Sumino, Phys.\ Lett.\ B \textbf{671}, 477 (2009), \texttt{arXiv:0812.2103}.
+\bibitem{R11} L.~Bombelli, J.~Lee, D.~Meyer, R.~D.~Sorkin, \emph{Space-time as a causal set}, Phys.\ Rev.\ Lett.\ \textbf{59}, 521 (1987); D.~Kleitman, B.~Rothschild, Trans.\ Am.\ Math.\ Soc.\ \textbf{205}, 205 (1975).
+\bibitem{R12} P.~R.~Smale, D.~L.~Wiltshire, \emph{Supernova tests of the timescape cosmology}, MNRAS \textbf{413}, 367 (2011), \texttt{arXiv:1009.5855}.
+\bibitem{R14} Pierre Auger Collaboration, Phys.\ Rev.\ D \textbf{102}, 062005 (2020), \texttt{arXiv:2008.06486}; Phys.\ Rev.\ Lett.\ \textbf{125}, 121106 (2020), \texttt{arXiv:2008.06488}.
+\bibitem{R16} Pierre Auger Collaboration, JCAP \textbf{01}, 023 (2022), \texttt{arXiv:2112.06773}; \texttt{arXiv:2209.05926}; JCAP \textbf{05}, 024 (2023), \texttt{arXiv:2211.02857}.
+\bibitem{R17} IceCube Collaboration, \emph{A search for extremely-high-energy neutrinos and first constraints on the UHECR proton fraction}, \texttt{arXiv:2502.01963} (2025).
+\bibitem{R18} DESI Collaboration, \emph{DESI DR2 results II: BAO \& cosmological constraints}, \texttt{arXiv:2503.14738} (2025); JUNO Collaboration, \texttt{arXiv:2609.37895} (2026).
+\bibitem{R20} L.~Randall, R.~Sundrum, Phys.\ Rev.\ Lett.\ \textbf{83}, 3370 (1999); W.~D.~Goldberger, M.~B.~Wise, Phys.\ Rev.\ Lett.\ \textbf{83}, 4922 (1999).
+\bibitem{R22} C.~Furey, JHEP \textbf{10}, 046 (2014), \texttt{arXiv:1405.4601}; N.~Furey, M.~J.~Hughes, Phys.\ Lett.\ B (2025).
+\bibitem{R24} A.~Chodos et al., Phys.\ Rev.\ D \textbf{9}, 3471 (1974); J.~L.~Puget, F.~W.~Stecker, J.~H.~Bredekamp, ApJ \textbf{205}, 638 (1976); F.~W.~Stecker, M.~H.~Salamon, ApJ \textbf{512}, 521 (1999).
+\end{thebibliography}
+
+\end{document}
