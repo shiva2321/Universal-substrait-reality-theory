@@ -15,7 +15,7 @@ Instead of just writing essays about it, I teamed up with Claude and Gemini AI a
 Roughly 690 logged steps (`E0–E690`) and about 40 refuted ideas later, I am pausing here. Further progress runs straight into the hardest unsolved problems in fundamental physics, well past what my formal background covers. Rather than let two months of scripts, dead ends, and real surprises sit on a hard drive, I put everything here openly so anyone — whether a curious student or a working physicist — can trace what held up, what broke, and why.
 
 > [!NOTE]
-> **How AI was used here:** Every calculation, simulation, and draft document was built interactively with Claude (Anthropic) and Gemini (Google) under my direction, review, and course corrections. All errors, open caveats, and failed runs are left visible alongside the code that produced them. *(Older pre-audit October drafts like [`RESEARCH_PREPRINT_USRT.md`](RESEARCH_PREPRINT_USRT.md) and [`UNIFIED_SUBSTRATE_REALITY_THEORY_TREATISE.md`](UNIFIED_SUBSTRATE_REALITY_THEORY_TREATISE.md) are kept on record with errata pointing to [`audit/USRT_AUDIT_REPORT.md`](audit/USRT_AUDIT_REPORT.md).)*
+> **How AI was used here:** Every calculation, simulation, and draft document was built interactively with Claude (Anthropic) and Gemini (Google) under my direction, review, and course corrections. All errors, open caveats, and failed runs are left visible alongside the code that produced them. *(Older pre-audit October drafts like [`RESEARCH_PREPRINT_USRT.md`](archive/usrt_legacy_docs/RESEARCH_PREPRINT_USRT.md) and [`UNIFIED_SUBSTRATE_REALITY_THEORY_TREATISE.md`](archive/usrt_legacy_docs/UNIFIED_SUBSTRATE_REALITY_THEORY_TREATISE.md) are kept on record in [`archive/`](archive/README.md) with errata pointing to [`audit/USRT_AUDIT_REPORT.md`](audit/USRT_AUDIT_REPORT.md).)*
 
 ---
 
@@ -54,25 +54,25 @@ Roughly 690 logged steps (`E0–E690`) and about 40 refuted ideas later, I am pa
 ## Visual Highlights From the Latest Runs (`E631–E680`)
 
 <p align="center">
-  <img src="E631/r636_auger_matched_neutrinos.png" width="95%" alt="E631 Mixed-Composition UHECR and Cosmogenic Neutrinos vs Auger and IceCube">
+  <img src="experiments/E631_auger_matched_neutrinos/r636_auger_matched_neutrinos.png" width="95%" alt="E631 Mixed-Composition UHECR and Cosmogenic Neutrinos vs Auger and IceCube">
   <br>
   <sub><b>E631:</b> Mixed-composition UHECR spectrum, mass composition &lt;ln A&gt;, and cosmogenic neutrinos vs Pierre Auger and IceCube 12.6-year bounds. Candidate A stays virtually indistinguishable from GR on rigidity-limited nuclei, while high-rigidity proton mixes overshoot the 60–100 EeV tail.</sub>
 </p>
 
 <p align="center">
-  <img src="E640/r645_sj_bell_microcausality.png" width="95%" alt="E640 Sorkin-Johnston Causal-Set Microcausality, Bell CHSH, and Entanglement Entropy">
+  <img src="experiments/E640_sj_quantum_mechanics/r645_sj_bell_microcausality.png" width="95%" alt="E640 Sorkin-Johnston Causal-Set Microcausality, Bell CHSH, and Entanglement Entropy">
   <br>
   <sub><b>E640:</b> Covariant Sorkin–Johnston causal-set QFT across 20 1+1D and 20 3+1D Poisson realizations: exact zero spacelike commutator (vs acausal Gaussian leak), Bell CHSH 2*sqrt(2) with no preferred frame, and finite-N SSEE scaling.</sub>
 </p>
 
 <p align="center">
-  <img src="E670/r675_curved_spacetime_causal_set.png" width="95%" alt="E670 Curved-Spacetime Candidate B Stress Test">
+  <img src="experiments/E670_curved_spacetime_causal_set/r675_curved_spacetime_causal_set.png" width="95%" alt="E670 Curved-Spacetime Candidate B Stress Test">
   <br>
   <sub><b>E670:</b> 3+1D causal-set propagators in curved weak-field Schwarzschild and de Sitter spacetime (20 seeds, N=5120): Shapiro coordinate speed scales with potential, narrow-box beam shows partial deflection, and curved m^4 mass cancellation stays intact.</sub>
 </p>
 
 <p align="center">
-  <img src="E680/r685_highN_and_higgs_su2.png" width="95%" alt="E680 High-N Weyl/EM Continuum Scaling and SU(2)+Higgs Causal Links">
+  <img src="experiments/E680_highN_and_higgs_su2/r685_highN_and_higgs_su2.png" width="95%" alt="E680 High-N Weyl/EM Continuum Scaling and SU(2)+Higgs Causal Links">
   <br>
   <sub><b>E680:</b> Density scaling up to N=12,288 on GPU shows 3+1D Weyl helicity approaching -1 and jitter falling as N^-0.47, alongside exact SU(2) gauge covariance and m^4 Higgs Yukawa behavior.</sub>
 </p>
@@ -90,23 +90,23 @@ pip install numpy scipy sympy mpmath matplotlib torch
 Examples you can run immediately:
 
 ```bash
-# 1. Re-run the E50+ early audit overview
-python audit/verify_all.py
+# 1. Re-run the early E0 numerical audit
+python audit/run_all.py
 
 # 2. Mixed-composition UHECR & IceCube neutrino check (E631, ~65s CPU)
-python E631/r636_auger_matched_test.py
+python experiments/E631_auger_matched_neutrinos/r636_auger_matched_test.py
 
 # 3. Covariant Sorkin-Johnston microcausality & Bell test (E640, ~75s CPU)
-python E640/r645_sj_bell_microcausality.py
+python experiments/E640_sj_quantum_mechanics/r645_sj_bell_microcausality.py
 
 # 4. 3+1D Weyl + Octonion Cl(6) audit (E650, ~90s GPU / slower CPU)
-python E650/r655_weyl_and_octonions.py
+python experiments/E650_weyl_and_octonions/r655_weyl_and_octonions.py
 
 # 5. Koide RG attractor & Goldberger-Wise wall check (E660, ~5s CPU)
-python E660/r665_koide_and_casimir_wall.py
+python experiments/E660_koide_rg_casimir_wall/r665_koide_and_casimir_wall.py
 
 # 6. Octonionic Spin(8) triality 3-generation algebra audit (E690, <1s CPU)
-python E690/r695_triality_3gen_audit.py
+python experiments/E690_triality_3gen_audit/r695_triality_3gen_audit.py
 ```
 
 ---
@@ -121,12 +121,13 @@ python E690/r695_triality_3gen_audit.py
 ├── CONTRIBUTING.md               # How to audit, reproduce, or pick up open problems
 ├── CITATION.cff & LICENSE        # MIT license + citation metadata
 ├── audit/                        # Original E0 October audit against data
-├── research/                     # E1–E380 scripts, results, figures, LAB_NOTEBOOK, THEORY_CURRENT
-├── dm_e390/, research_E410/,
-│   research_e460/, E400..E590/   # Targeted follow-ups, dark matter, spin-1/2, chirality, hidden wall
-├── E600..E690/                   # Pre-registered (PREREG.md) cosmic-ray, GPU 3+1D, QM & algebra tests
-├── WRITEUP/                      # Accessible summary + timestamped PDF preprints (v1, v2)
-└── memory/                       # Concise topic ledgers & status snapshots
+├── research/                     # Stage 1-2 (E1–E380): scripts, results, figures, LAB_NOTEBOOK, THEORY_CURRENT
+├── experiments/                  # Stage 3-4 (E390–E690): 28 standalone experiment folders (PREREG.md in E600+)
+├── WRITEUP/                      # Accessible write-up + preprints (v1, v2, and final v3 Zenodo PDF monograph)
+├── docs/                         # Consolidated background foundations, verification checks, and notes
+├── archive/                      # Pre-audit USRT v1 scripts/docs and audited koide_anomaly package
+├── memory/                       # Concise topic ledgers & status snapshots
+└── Video_transcripts/            # 625 analyzed physics transcripts supporting E350–E354
 ```
 
 ---

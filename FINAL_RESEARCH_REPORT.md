@@ -41,7 +41,7 @@ flowchart TD
 ```
 
 ### 1.2 Independent Audits (`E0, E50, E336, E340`)
-The early October 2026 treatise ([`RESEARCH_PREPRINT_USRT.md`](RESEARCH_PREPRINT_USRT.md)) claimed to derive $c$, gravity, quantum mechanics, and masses from a Planck-scale crystal lattice ("Planckions"). The [`E0`](audit/USRT_AUDIT_REPORT.md) audit invalidated all five flagship claims:
+The early October 2026 treatise ([`RESEARCH_PREPRINT_USRT.md`](archive/usrt_legacy_docs/RESEARCH_PREPRINT_USRT.md)) claimed to derive $c$, gravity, quantum mechanics, and masses from a Planck-scale crystal lattice ("Planckions"). The [`E0`](audit/USRT_AUDIT_REPORT.md) audit invalidated all five flagship claims:
 1. **Crystal anisotropy `[exact]`:** FCC/HCP solids have Zener ratio 2, giving 33% (FCC) and 17% (HCP) light-speed anisotropy vs. experimental limits near `10^-17`.
 2. **Longitudinal photon mode `[exact]`:** The purported $4.23\times 10^{19}\,\mathrm{GeV}$ "gap" was the top of the dispersion zone; the longitudinal branch is gapless ($4.29\,\mathrm{eV}$ at $500\,\mathrm{nm}$).
 3. **Circular speed of light `[exact]`:** No velocity emerges from $(\hbar, G)$ alone without inserting a spacing/clock ratio; the factor `7.2` (actually `28.8` after fixing a `2x` algebra error) had been fitted to match $c$.
@@ -114,7 +114,7 @@ Collider size limits $R_e \lesssim 10^{-19}\,\mathrm{m}$ force any localized ene
 - **Defects & quasi-holes:** `SO(3)` $4\pi$ loops (`300/300`), hedgehogs ($J=L+\tau/2$), and 2D $\mathbb{Z}_2$ Delaunay toric-code braids ($e \times m$ in `2000/2000`, `E427`) recover spin-1/2 statistics, and a shared 3D Delaunay mesh equates photon/fermion light cones (`0.983` at $N=1000$, `E422, E490`). Yet Kitaev/Mathieu/cubic-sound fits (`E431–E438, E510`) fail to predict lepton mass ratios (`17:9` misses by $3.5\sigma$, quarks fail $P=0.39$).
 - **Protected domain walls (`E290, E520, E560`) & Warped 5D Stabilization (`E660`):** Jackiw–Rebbi domain-wall zero modes bypass `E271` ($m = M_0 e^{-M_0 d}$), giving right-handed weak suppression $\epsilon_R = K(m/M)^2$ on random 3D $\times$ 26 layers ($M > 30\,\mathrm{GeV}\text{--}3\,\mathrm{TeV}$, though $K$ is non-universal and speed mismatches `0.33–0.69`, `E560`). In **`E660`**, **Goldberger–Wise warped 5D stabilization** with purely order-1 inputs — $v_0/v_1 = 3.0$, $m_\Phi/k = 0.338$ ($\epsilon=0.0286$) — fixes $kd = \epsilon^{-1}\ln(v_0/v_1) = 38.44$, deriving $v_{\text{EW}}/M_P = 2\times 10^{-17}$ ($m_{\text{rad}} = 46.0\,\mathrm{GeV}$, tau leak $2.1\times 10^{-3} \ll 0.17$), and bulk localization $c_L = 0.831$ gives **$y_e = 2.94\times 10^{-6} \implies m_e = 10^{-23} M_P$**.
 
-![E660 Koide & Goldberger-Wise Results](E660/r665_koide_and_casimir_wall.png)
+![E660 Koide & Goldberger-Wise Results](experiments/E660_koide_rg_casimir_wall/r665_koide_and_casimir_wall.png)
 
 ### 4.3 Koide ($u^2 = 2$) & the Neutrino Fold Ring (`E260–E288, E473, E660`)
 Charged-lepton Koide ratio $Q = \frac{1}{3} + \frac{u^2}{6} = \frac{2}{3}$ holds to $1.5\times 10^{-5}$ at pole masses (`E260`), ten algebraic faces reduce to one (`E280`), Sumino's 1-loop family-boson cancellation requires $\alpha_F = 4\alpha$ (fixing $1.5\alpha$ in a legacy script, `E284`) plus an unexplained protected vacuum surface (`E286–E287`), and **`E660`** proved across 400 random hierarchical UV starts that **$Q = 2/3$ is NOT an RG attractor** ($\mathrm{std}(Q): 0.1921 \to 0.1920$; UV $Q=0.666664 \to 0.641981$; cubic $\mathbb{Z}_3$ flows go to `0.34–0.40` or `1.0`). An even neutrino fold ring (`E173, E272, E473`) survives only in Normal Ordering $p=2$ ($\sum m_\nu = 0.0772\,\mathrm{eV}$, $m_\beta = 14.4\,\mathrm{meV}$), in mild tension with DESI DR2 + CMB $<0.052\text{--}0.092\,\mathrm{eV}$; neutrino Koide $Q=2/3$ is impossible (`E590`).
@@ -132,7 +132,7 @@ Charged-lepton Koide ratio $Q = \frac{1}{3} + \frac{u^2}{6} = \frac{2}{3}$ holds
 - **625-video pass (`E350–E354`) & Hindu texts as *rupak* (`E540, E570`):** Filtered out pop-science claims while saving IXPE magnetar, BEC superradiance, and optical-clock test leads. Auditing 86 Hindu philosophical passages found poetic analogies for non-spatial substrates and relational time, while refuting literal numbers (*kalpa* $4.4\sigma$, cosmic quarters $9\sigma$, *Bhagavata* $39$ orders off Planck, atom-universe $3\times 10^{83}$ over holographic limits).
 - **`E550` Board, `E580` Predictions, & `E590` Brainstorm:** Killed the `ln(M_Pl/m_e)=51.5` vs `1/alpha_G=53.0` near-miss (`32%` chance); found zero un-tuned forced predictions (`E580`); and refuted Vedic grow-relax 4D growth, Maxwell $z=6$ collapse, $a_0(z) = cH(z)/(2\pi)$ against high-$z$ BTFR, and an $85\,\mu\mathrm{m}$ fifth force (already ruled out by Eöt-Wash `< 38.6 um`, `E590`).
 
-![E550 Synthesis Board](E550/board_fig1.png)
+![E550 Synthesis Board](experiments/E550_synthesis_board/board_fig1.png)
 
 ---
 
@@ -144,7 +144,7 @@ Under subluminal quartic dispersion $E_i(p) = \sqrt{m_i^2 + p^2 + (\kappa_i \eta
 
 | E600 Pure-Proton Multi-Background Transport | E631 Auger Mixed-Composition & IceCube Neutrinos |
 |---|---|
-| ![E600 UHECR Transport](E600/r605_uhecr_transport.png) | ![E631 Auger & Neutrinos](E631/r636_auger_matched_neutrinos.png) |
+| ![E600 UHECR Transport](experiments/E600_uhecr_multibg/r605_uhecr_transport.png) | ![E631 Auger & Neutrinos](experiments/E631_auger_matched_neutrinos/r636_auger_matched_neutrinos.png) |
 
 ---
 
@@ -154,21 +154,21 @@ Using Johnston's retarded Green propagator $K_0 = \frac{1}{\rho} G_0 = \frac{1}{
 
 | Experiment | Regime & Fields Tested | Measured Outcome |
 |---|---|---|
-| [`E610`](E610/E610_causal_set_3plus1d.md) | 3+1D Massive scalar + $\lambda\phi^3$ + swerve | **Resolves `E340 M2`:** `s^2 ~ m^{4.02}` (no `m^2` blow-up); `lambda phi^3` grows smoothly as `t^{0.99..1.75}` (no `E82` exponential heating); `N_s > 0` adds `O(s_max)` UV lag; no positive swerve at `T=6`. |
-| [`E620`](E620/E620_spin1_spin_half.md) | 3+1D Spin-1/2 Dirac & Spin-1 EM | **2nd-order Dirac `K_N` passes** (`m=0` `1.82e-14`, `<Sigma_z>` preserved to `<=1.4e-3`, `v_f=v_ref`, `m^{4.02}`); **1st-order `delta'(s^2)` fails** (`s^2=1.26` at `m=0.10`, `m^{2.01}`). Spin-1 `A^mu` works (`s^2=0.236, v=0.973c`), while `(E,B)` amplifies jitter (`s^2=0.54`). |
-| [`E640`](E640/E640_sj_quantum_mechanics.md) | Sorkin–Johnston covariant QFT (1+1D & 3+1D) | **Overturns `E203` frame objection:** `max|Delta_sp|=0.00e+00` microcausality (vs `5.00e-02` acausal control), exact CCR (`ccr_err ~ 3e-15`), `[qA,qB]=0.00e+00` foliation independence, Fock Bell `2.828427` with zero preferred frame. *(Caveat: single-mode vac `E_N=0`, `N=1000` 3+1D SSEE volume-like `alpha=1.02`.)* |
-| [`E650`](E650/E650_weyl_and_octonions.md) & [`E680`](E680/E680_highN_and_higgs_su2.md) | 3+1D Weyl chirality, `N=2048..12288` scaling, Higgs & `SU(2)` | Bare 1st-order Weyl fails (`<sigma_z>=+0.313, s^2=4.96`), while smoothed 2nd-order Weyl converges cleanly (`<sigma_z>=-0.833 -> -0.957` at shrinking `L_p`, `-0.968` fixed; `s^2 ~ N^-0.47`). `EM_A` (`N^-0.24`) and `EM_EB` (`N^-0.27`) drop monotonically. `SU(2)` invariance holds to `3.74e-16` with Higgs `m=yv` preserving `m^{3.93}`. |
-| [`E670`](E670/E670_curved_spacetime_causal_set.md) | Curved Schwarzschild & de Sitter (`N=5120`) | **Curvature keeps `m^4` (`p = 3.86` Flat / `3.88` Schw / `3.91` dS)**; Shapiro coordinate speed scales (`0.648 -> 0.871 -> 1.119`); **partial negative:** narrow-box (`Lx=4.8`) bending hits `3.7 sigma` (`-0.096+-0.026`), ~20% of GR's `2x` (`-0.482`) due to spherical $L_0$ diffraction. |
+| [`E610`](experiments/E610_causal_set_3plus1d/E610_causal_set_3plus1d.md) | 3+1D Massive scalar + $\lambda\phi^3$ + swerve | **Resolves `E340 M2`:** `s^2 ~ m^{4.02}` (no `m^2` blow-up); `lambda phi^3` grows smoothly as `t^{0.99..1.75}` (no `E82` exponential heating); `N_s > 0` adds `O(s_max)` UV lag; no positive swerve at `T=6`. |
+| [`E620`](experiments/E620_spin1_spin_half/E620_spin1_spin_half.md) | 3+1D Spin-1/2 Dirac & Spin-1 EM | **2nd-order Dirac `K_N` passes** (`m=0` `1.82e-14`, `<Sigma_z>` preserved to `<=1.4e-3`, `v_f=v_ref`, `m^{4.02}`); **1st-order `delta'(s^2)` fails** (`s^2=1.26` at `m=0.10`, `m^{2.01}`). Spin-1 `A^mu` works (`s^2=0.236, v=0.973c`), while `(E,B)` amplifies jitter (`s^2=0.54`). |
+| [`E640`](experiments/E640_sj_quantum_mechanics/E640_sj_quantum_mechanics.md) | Sorkin–Johnston covariant QFT (1+1D & 3+1D) | **Overturns `E203` frame objection:** `max|Delta_sp|=0.00e+00` microcausality (vs `5.00e-02` acausal control), exact CCR (`ccr_err ~ 3e-15`), `[qA,qB]=0.00e+00` foliation independence, Fock Bell `2.828427` with zero preferred frame. *(Caveat: single-mode vac `E_N=0`, `N=1000` 3+1D SSEE volume-like `alpha=1.02`.)* |
+| [`E650`](experiments/E650_weyl_and_octonions/E650_weyl_and_octonions.md) & [`E680`](experiments/E680_highN_and_higgs_su2/E680_highN_and_higgs_su2.md) | 3+1D Weyl chirality, `N=2048..12288` scaling, Higgs & `SU(2)` | Bare 1st-order Weyl fails (`<sigma_z>=+0.313, s^2=4.96`), while smoothed 2nd-order Weyl converges cleanly (`<sigma_z>=-0.833 -> -0.957` at shrinking `L_p`, `-0.968` fixed; `s^2 ~ N^-0.47`). `EM_A` (`N^-0.24`) and `EM_EB` (`N^-0.27`) drop monotonically. `SU(2)` invariance holds to `3.74e-16` with Higgs `m=yv` preserving `m^{3.93}`. |
+| [`E670`](experiments/E670_curved_spacetime_causal_set/E670_curved_spacetime_causal_set.md) | Curved Schwarzschild & de Sitter (`N=5120`) | **Curvature keeps `m^4` (`p = 3.86` Flat / `3.88` Schw / `3.91` dS)**; Shapiro coordinate speed scales (`0.648 -> 0.871 -> 1.119`); **partial negative:** narrow-box (`Lx=4.8`) bending hits `3.7 sigma` (`-0.096+-0.026`), ~20% of GR's `2x` (`-0.482`) due to spherical $L_0$ diffraction. |
 
 | `E610` 3+1D Massive Scalar & `lambda phi^3` | `E620` 3+1D Spin-1 EM & Spin-1/2 Dirac |
 |---|---|
-| ![E610 Massive Scalar](E610/r616_clean_scaling.png) | ![E620 Spin-1 & Dirac](E620/r625_spin1_spin_half.png) |
+| ![E610 Massive Scalar](experiments/E610_causal_set_3plus1d/r616_clean_scaling.png) | ![E620 Spin-1 & Dirac](experiments/E620_spin1_spin_half/r625_spin1_spin_half.png) |
 
 | `E640` Covariant Sorkin–Johnston QFT & Bell | `E680` Continuum Weyl/EM Scaling & `SU(2)`+Higgs |
 |---|---|
-| ![E640 Sorkin-Johnston QFT](E640/r645_sj_bell_microcausality.png) | ![E680 High-N & Higgs SU(2)](E680/r685_highN_and_higgs_su2.png) |
+| ![E640 Sorkin-Johnston QFT](experiments/E640_sj_quantum_mechanics/r645_sj_bell_microcausality.png) | ![E680 High-N & Higgs SU(2)](experiments/E680_highN_and_higgs_su2/r685_highN_and_higgs_su2.png) |
 
-![E670 Curved Spacetime Causal Sets](E670/r675_curved_spacetime_causal_set.png)
+![E670 Curved Spacetime Causal Sets](experiments/E670_curved_spacetime_causal_set/r675_curved_spacetime_causal_set.png)
 
 ---
 
@@ -178,7 +178,7 @@ Using Johnston's retarded Green propagator $K_0 = \frac{1}{\rho} G_0 = \frac{1}{
 - **One generation from $\mathbb{C}\otimes\mathbb{O}$ (`E650 Part B`):** Explicit $8\times 8$ octonion left-multiplication matrices satisfy `Cl(7)` to `0.00e+00`, span rank-64 $\mathbb{C}\ell(6)$, and produce a Witt ladder whose 8-dimensional minimal left ideal reproduces **exact electric charges `[0, 1/3, 1/3, 1/3, 2/3, 2/3, 2/3, 1]`** and rank-8 `SU(3)_c` (`0.00e+00` error).
 - **Three-generation `Spin(8)` triality obstruction (`E690`):** Solving $C(uv) = A(u)v + uB(v)$ across $\mathfrak{so}(8)^3$ yields `dim 28`, $\mathfrak{g}_2$ (`dim 14`), and `SU(3)_c` (`dim 8`, `2.27e-16` accuracy) acting identically on $(\Psi_+, \Psi_-, V)$, **but the 2D centralizer of `SU(3)_c` inside $\mathfrak{so}(8)$ assigns `(+-1/2, +-1/6)` to $(\Psi_+, \Psi_-)$ vs `(0, +-1/3)` to $V$**. Pure octonionic $\mathfrak{so}(8)$ triality cannot give three identical SM generations without external $\mathbb{C}\otimes\mathbb{H}$ electroweak embedding.
 
-![E650 Weyl & Octonion Charges](E650/r655_weyl_and_octonions.png)
+![E650 Weyl & Octonion Charges](experiments/E650_weyl_and_octonions/r655_weyl_and_octonions.png)
 
 ---
 

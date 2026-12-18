@@ -39,4 +39,4 @@ This folder holds the archival PDF monograph and LaTeX source for the complete t
    - Update [`../../../CITATION.cff`](../../../CITATION.cff) and [`../../../README.md`](../../../README.md) with the minted Zenodo DOI once assigned.
 2. **ResearchGate:**
    - Upload `Space_as_a_Medium_Complete_Monograph.pdf` as a `Preprint` or `Technical Report`.
-   - Paste the minted Zenodo DOI and GitHub URL into the DOI / supplementary link fields so readers can jump straight to reproducible Python/GPU scripts (`E600–E690`).
+   - Paste the minted Zenodo DOI and GitHub URL into the DOI / supplementary link fields so readers can jump straight to reproducible Python/GPU scripts (`experiments/E600_...` through `experiments/E690_...`).

@@ -49,7 +49,9 @@ pip install numpy scipy sympy mpmath matplotlib torch
 
 - `E0–E51`: [research/LAB_NOTEBOOK.md](research/LAB_NOTEBOOK.md)
 - `audit/`: Independent audit (`E0` / Oct 2026) checking early USRT claims
-- `research/`: Consolidated theory doc (`THEORY_CURRENT.md`) and `E52–E375` + `E410, E460`
-- `E400–E690`: Self-contained experiment folders (`PREREG.md` in `E600+`, script, output log, charts, verdict `.md`)
-- `WRITEUP/`: Human-readable summaries (`Medium_Theory_Honest_Writeup.md`) and timestamped preprints (`preprint/v1`, `preprint/v2`)
+- `research/`: Consolidated theory doc (`THEORY_CURRENT.md`) and Stage 1–2 (`E52–E380`)
+- [`experiments/`](experiments/README.md): Self-contained Stage 3–4 experiment folders (`E390–E690`, with `PREREG.md` in `E600+`, scripts, outputs, charts, verdict `.md`)
+- `WRITEUP/`: Human-readable summaries (`Medium_Theory_Honest_Writeup.md`), archived drafts (`preprint/v1`, `preprint/v2`), and the complete archival PDF monograph (`preprint/v3/Space_as_a_Medium_Complete_Monograph.pdf`)
+- `docs/`: Background physics foundations (`foundations/`), independent script re-runs (`verification/`), and handoff notes (`notes/`)
+- `archive/`: Legacy USRT v1 scripts/treatises and the audited `koide_anomaly/` package
 - `memory/`: Quick topic status notes and project index (`MEMORY.md`, `theory-status.md`)

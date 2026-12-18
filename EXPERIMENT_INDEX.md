@@ -1,6 +1,6 @@
 # Complete Experiment Index (`E0–E690`)
 
-Every numbered calculation, audit, and simulation across the 2-month investigation lives in the repository with its script and saved output. Blocks `E0–E380`, `E410`, and `E460` live mainly under `research/` (and `research_E410/`, `research_e460/`); blocks `E390–E690` have their own dedicated folders.
+Every numbered calculation, audit, and simulation across the 2-month investigation lives in the repository with its script and saved output. Blocks `E0–E380` live under `research/`, pre-audit USRT v1 artifacts live in `archive/`, and blocks `E390–E690` are grouped cleanly under [`experiments/`](experiments/README.md).
 
 Verdict tags:
 - **`KEPT / EXACT`**: algebra or consistency check that holds without contradiction.
@@ -14,9 +14,9 @@ Verdict tags:
 
 | Block | Location | Focus | Verdict |
 |---|---|---|---|
-| Pre-audit v1 drafts | [RESEARCH_PREPRINT_USRT.md](RESEARCH_PREPRINT_USRT.md), [UNIFIED_SUBSTRATE_REALITY_THEORY_TREATISE.md](UNIFIED_SUBSTRATE_REALITY_THEORY_TREATISE.md), `archive/usrt_legacy/` | Initial USRT ("Planckions", `m_e` fits, superfluid dent) | Audited & corrected in `audit/` |
+| Pre-audit v1 drafts | [RESEARCH_PREPRINT_USRT.md](archive/usrt_legacy_docs/RESEARCH_PREPRINT_USRT.md), [UNIFIED_SUBSTRATE_REALITY_THEORY_TREATISE.md](archive/usrt_legacy_docs/UNIFIED_SUBSTRATE_REALITY_THEORY_TREATISE.md), `archive/usrt_legacy/` | Initial USRT ("Planckions", `m_e` fits, superfluid dent) | Audited & corrected in `audit/` |
 | `E0` (Oct 2026 Audit) | [audit/USRT_AUDIT_REPORT.md](audit/USRT_AUDIT_REPORT.md) | Independent check of v1 claims (`17–33%` crystal anisotropy, fitted `m_e` 42–5523 sigma) | `REFUTED / KILLED` v1 derivations |
-| `E1–E51` (`r01–r56`) | [research/LAB_NOTEBOOK.md](research/LAB_NOTEBOOK.md) | Dent antigravity (`r01`), Levin–Wen (`r02`), fluid-space stages 1–5 (`r33–r55`), `E50` audit, `E51` Koide anomaly check (`koide_anomaly/`) | `E50` separated GR rewrite from new physics |
+| `E1–E51` (`r01–r56`) | [research/LAB_NOTEBOOK.md](research/LAB_NOTEBOOK.md) | Dent antigravity (`r01`), Levin–Wen (`r02`), fluid-space stages 1–5 (`r33–r55`), `E50` audit, `E51` Koide anomaly check ([`archive/koide_anomaly/`](archive/)) | `E50` separated GR rewrite from new physics |
 
 ---
 
@@ -61,19 +61,19 @@ All files in [`research/`](research/) unless noted; consolidated narrative in [`
 
 | Block | Folder | Topic | Verdict |
 |---|---|---|---|
-| `E390–E392` | [`dm_e390/`](dm_e390/) | Superfluid dark matter & SPARC phonons | Alive only as hidden sector (`4–5` inputs); clusters short |
-| `E400` | [`E400/`](E400/) | Cosmic horizon `a0 ~ c H0 / 2 pi` | Fails `1/(2 pi)` derivation |
-| `E410–E412` | [`research_E410/`](research_E410/) | Fluid-gravity duality at horizons (`eta/s`) | Exact duality in wave sector, not fluid identity |
-| `E420–E422` | [`E420/`](E420/) | Spin-1/2 from defects (`4 pi` holonomy, hedgehog, random graph fermion) | Works cleanly; no light electron mass |
+| `E390–E392` | [`experiments/E390_dark_matter/`](experiments/E390_dark_matter/) | Superfluid dark matter & SPARC phonons | Alive only as hidden sector (`4–5` inputs); clusters short |
+| `E400` | [`experiments/E400_a0_horizon/`](experiments/E400_a0_horizon/) | Cosmic horizon `a0 ~ c H0 / 2 pi` | Fails `1/(2 pi)` derivation |
+| `E410–E412` | [`experiments/E410_fluid_gravity_horizons/`](experiments/E410_fluid_gravity_horizons/) | Fluid-gravity duality at horizons (`eta/s`) | Exact duality in wave sector, not fluid identity |
+| `E420–E422` | [`experiments/E420_spin_half_defects/`](experiments/E420_spin_half_defects/) | Spin-1/2 from defects (`4 pi` holonomy, hedgehog, random graph fermion) | Works cleanly; no light electron mass |
 | `E430–E438` | [`research/`](research/) (`E430–E438`) | Electron as hole/filled-sea/Arnold-tongue/Kitaev/Mathieu/cubic sound | Classical hole fails wall; sea gap needs exact sublattice symmetry |
 | `E450–E453` | [`memory/newton-g-e450.md`](memory/newton-g-e450.md) | Newton's `G` from grain counting (`a = 0.6–6 l_P`) | `G` remains an input |
-| `E460–E462` | [`research_e460/`](research_e460/) | Void-wall timescape clocks & drifting constants | `REFUTED` / reduces to constant |
+| `E460–E462` | [`experiments/E460_timescape_constants/`](experiments/E460_timescape_constants/) | Void-wall timescape clocks & drifting constants | `REFUTED` / reduces to constant |
 | `E470–E476` | [`research/`](research/) (`E470–E476`) | 4D growth/BD parallel tempering to `N=256`, arrow of time, BH area law, neutrino ring vs 2026 data | `4D` stays unselected (two-layer preference); `Sum m_nu >= 0.077 eV` |
-| `E480–E530` | [`E480/`](E480/), [`E490/`](E490/), [`E500/`](E500/), [`E510/`](E510/), [`E520/`](E520/), [`E530/`](E530/) | Constants, 3D mesh fermion speed (`0.983`), `rho+P=0`, 3 edge families, chiral wall leak (`tau`), `a0` rules | `E520` causal set mirror-blind without orientation |
-| `E540–E570` | [`E540/`](E540/), [`E570/`](E570/) | Audit of Hindu philosophical texts as structural analogies (*rupak*) | Poetic/conceptual parallels only; numerical matches fail |
-| `E550–E560` | [`E550/`](E550/), [`E560/`](E560/) | Four-problem summary board; hidden wall on random `3D x 26` layers (`jitter^2` leak, `c_f/c_s = 0.33–0.69`, `K` non-universal) | Killed `51.5 vs 53.0` match; `M > 30 GeV–3 TeV` wall toy |
-| `E580–E581` | [`E580/`](E580/) | Search for one forced testable prediction; CMB-only hadronic LIV photo-pion (`B ~ 1e-10`) | Superceded by `E600` (`B ~ 1e-10` refuted!) |
-| `E590` | [`E590/`](E590/) | Grow-then-relax rules, Maxwell `z=6`, `a0(z)` vs high-z BTFR, `85 um` Eot-Wash | All 4 negative (`H(z)` `a0` disfavored, `85 um` excluded) |
+| `E480–E530` | [`experiments/E480_constants_fingerprints/`](experiments/E480_constants_fingerprints/), [`E490`](experiments/E490_electron_4D/), [`E500`](experiments/E500_vacuum_eos/), [`E510`](experiments/E510_lepton_edge_families/), [`E520`](experiments/E520_left_handed_weak/), [`E530`](experiments/E530_a0_medium_rules/) | Constants, 3D mesh fermion speed (`0.983`), `rho+P=0`, 3 edge families, chiral wall leak (`tau`), `a0` rules | `E520` causal set mirror-blind without orientation |
+| `E540–E570` | [`experiments/E540_vedic_texts/`](experiments/E540_vedic_texts/), [`experiments/E570_vedic_round4/`](experiments/E570_vedic_round4/) | Audit of Hindu philosophical texts as structural analogies (*rupak*) | Poetic/conceptual parallels only; numerical matches fail |
+| `E550–E560` | [`experiments/E550_synthesis_board/`](experiments/E550_synthesis_board/), [`experiments/E560_hidden_wall/`](experiments/E560_hidden_wall/) | Four-problem summary board; hidden wall on random `3D x 26` layers (`jitter^2` leak, `c_f/c_s = 0.33–0.69`, `K` non-universal) | Killed `51.5 vs 53.0` match; `M > 30 GeV–3 TeV` wall toy |
+| `E580–E581` | [`experiments/E580_prediction_search/`](experiments/E580_prediction_search/) | Search for one forced testable prediction; CMB-only hadronic LIV photo-pion (`B ~ 1e-10`) | Superceded by `E600` (`B ~ 1e-10` refuted!) |
+| `E590` | [`experiments/E590_puzzle_brainstorm/`](experiments/E590_puzzle_brainstorm/) | Grow-then-relax rules, Maxwell `z=6`, `a0(z)` vs high-z BTFR, `85 um` Eot-Wash | All 4 negative (`H(z)` `a0` disfavored, `85 um` excluded) |
 
 ---
 
@@ -83,13 +83,13 @@ Every folder below contains a pre-registered `PREREG.md`, standalone Python/PyTo
 
 | Block | Folder | Experiment | Main Verdict |
 |---|---|---|---|
-| `E600` | [`E600/`](E600/) | Full `CMB+EBL+URB` + Bethe–Heitler + EM-cascade UHECR transport (`z=2->0`) | **Refutes `E581`'s `1e-10` photon silence:** EBL keeps `B = 13–107`; proton `phi(>10)=0.06–0.35%` stays below Auger `1.6%`; erases GZK cutoff |
-| `E610` | [`E610/`](E610/) | Candidate B 3+1D massive scalar + `lambda phi^3` + swerve on RTX 3060 GPU | **`m^4` scaling holds (`4.02`)**, ruling out `E340`'s `m^2` blow-up fear; `lambda phi^3` grows smoothly (`t^1.0..1.75`); no positive swerve |
-| `E620` | [`E620/`](E620/) | Candidate B 3+1D Spin-1 EM & Spin-1/2 Dirac on GPU (`20 seeds`) | **2nd-order Dirac `K_N` passes** (`<=1.4e-3` spin drift, `v=c`, `m^4.02`); 1st-order `delta'(s^2)` fails (`s^2=1.26`); `A^mu` works (`0.973c`) |
-| `E630–E631` | [`E630/`](E630/), [`E631/`](E631/) | Candidate A mixed-composition UHECR (`Fe->p`) + IceCube 12.6-yr neutrinos | Photodisintegration has zero LIV shift (`<=4.2e-17`); **Candidate A survives Auger mixed `S1`** (`phi~1e-13, nu~5e-14`), while `>=20% H` fails `60–100 EeV` cutoff |
-| `E640` | [`E640/`](E640/) | Covariant Sorkin–Johnston multi-particle QM in 1+1D & 3+1D causal sets (`20 seeds`) | **Overturns `E203` for covariant QFT:** exact `0.00e+00` spacelike microcausality, `[qA,qB]=0`, Bell `2.828` with **no preferred frame** |
-| `E650` | [`E650/`](E650/) | Intrinsic 3+1D Weyl chirality on GPU (`N=4096`) + $\mathbb{C}\otimes\mathbb{O}$ `Cl(6)` verification | Smoothed Weyl hits `<sigma_z>=-0.953` without 5th dim (bare link fails); `Cl(6)` derives 1-gen `SU(3)` & exact `Q=[0, 1/3 x 3, 2/3 x 3, 1]` |
-| `E660` | [`E660/`](E660/) | Koide RG attractor test (`400 starts`) + Casimir / Goldberger–Wise wall hierarchy | **Refutes Koide RG attractor**; **Goldberger–Wise 5D derives `v/M_P=2e-17` & `m_e=10^-23 M_P` from `O(1)` inputs** (`0.34, 0.83, 3.0`) |
-| `E670` | [`E670/`](E670/) | Curved-spacetime Candidate B stress test (Schwarzschild & de Sitter on GPU, `N=5120`) | **Curvature preserves `m^4` (`3.88 Schw / 3.91 dS`)** & Shapiro delay; narrow-box light bending hits `3.7 sigma` (`20%` of GR `2x` due to box diffraction) |
-| `E680` | [`E680/`](E680/) | High-`N` continuum scaling (`N=2048..12288`) + Higgs/`SU(2)` causal links on GPU | Weyl & EM converge cleanly (`s^2 ~ N^-0.47`, `<sigma_z> -> -0.968`); **`SU(2)` gauge invariance exact (`3.74e-16`)** with Higgs `m^4` (`p=3.93`) |
-| `E690` | [`E690/`](E690/) | Exact $\mathbb{R}\otimes\mathbb{C}\otimes\mathbb{H}\otimes\mathbb{O}$ `Spin(8)` triality 3-generation audit | **`SU(3)_c` acts identically on `(Psi_+, Psi_-, V)`, but `so(8)` `U(1)` splits `(+-1/2, +-1/6)` vs `(0, +-1/3)`** — proving `3` SM gens need external `C x H` |
+| `E600` | [`experiments/E600_uhecr_multibg/`](experiments/E600_uhecr_multibg/) | Full `CMB+EBL+URB` + Bethe–Heitler + EM-cascade UHECR transport (`z=2->0`) | **Refutes `E581`'s `1e-10` photon silence:** EBL keeps `B = 13–107`; proton `phi(>10)=0.06–0.35%` stays below Auger `1.6%`; erases GZK cutoff |
+| `E610` | [`experiments/E610_causal_set_3plus1d/`](experiments/E610_causal_set_3plus1d/) | Candidate B 3+1D massive scalar + `lambda phi^3` + swerve on RTX 3060 GPU | **`m^4` scaling holds (`4.02`)**, ruling out `E340`'s `m^2` blow-up fear; `lambda phi^3` grows smoothly (`t^1.0..1.75`); no positive swerve |
+| `E620` | [`experiments/E620_spin1_spin_half/`](experiments/E620_spin1_spin_half/) | Candidate B 3+1D Spin-1 EM & Spin-1/2 Dirac on GPU (`20 seeds`) | **2nd-order Dirac `K_N` passes** (`<=1.4e-3` spin drift, `v=c`, `m^4.02`); 1st-order `delta'(s^2)` fails (`s^2=1.26`); `A^mu` works (`0.973c`) |
+| `E630–E631` | [`experiments/E630_mixed_auger/`](experiments/E630_mixed_auger/), [`experiments/E631_auger_matched_neutrinos/`](experiments/E631_auger_matched_neutrinos/) | Candidate A mixed-composition UHECR (`Fe->p`) + IceCube 12.6-yr neutrinos | Photodisintegration has zero LIV shift (`<=4.2e-17`); **Candidate A survives Auger mixed `S1`** (`phi~1e-13, nu~5e-14`), while `>=20% H` fails `60–100 EeV` cutoff |
+| `E640` | [`experiments/E640_sj_quantum_mechanics/`](experiments/E640_sj_quantum_mechanics/) | Covariant Sorkin–Johnston multi-particle QM in 1+1D & 3+1D causal sets (`20 seeds`) | **Overturns `E203` for covariant QFT:** exact `0.00e+00` spacelike microcausality, `[qA,qB]=0`, Bell `2.828` with **no preferred frame** |
+| `E650` | [`experiments/E650_weyl_and_octonions/`](experiments/E650_weyl_and_octonions/) | Intrinsic 3+1D Weyl chirality on GPU (`N=4096`) + $\mathbb{C}\otimes\mathbb{O}$ `Cl(6)` verification | Smoothed Weyl hits `<sigma_z>=-0.953` without 5th dim (bare link fails); `Cl(6)` derives 1-gen `SU(3)` & exact `Q=[0, 1/3 x 3, 2/3 x 3, 1]` |
+| `E660` | [`experiments/E660_koide_rg_casimir_wall/`](experiments/E660_koide_rg_casimir_wall/) | Koide RG attractor test (`400 starts`) + Casimir / Goldberger–Wise wall hierarchy | **Refutes Koide RG attractor**; **Goldberger–Wise 5D derives `v/M_P=2e-17` & `m_e=10^-23 M_P` from `O(1)` inputs** (`0.34, 0.83, 3.0`) |
+| `E670` | [`experiments/E670_curved_spacetime_causal_set/`](experiments/E670_curved_spacetime_causal_set/) | Curved-spacetime Candidate B stress test (Schwarzschild & de Sitter on GPU, `N=5120`) | **Curvature preserves `m^4` (`3.88 Schw / 3.91 dS`)** & Shapiro delay; narrow-box light bending hits `3.7 sigma` (`20%` of GR `2x` due to box diffraction) |
+| `E680` | [`experiments/E680_highN_and_higgs_su2/`](experiments/E680_highN_and_higgs_su2/) | High-`N` continuum scaling (`N=2048..12288`) + Higgs/`SU(2)` causal links on GPU | Weyl & EM converge cleanly (`s^2 ~ N^-0.47`, `<sigma_z> -> -0.968`); **`SU(2)` gauge invariance exact (`3.74e-16`)** with Higgs `m^4` (`p=3.93`) |
+| `E690` | [`experiments/E690_triality_3gen_audit/`](experiments/E690_triality_3gen_audit/) | Exact $\mathbb{R}\otimes\mathbb{C}\otimes\mathbb{H}\otimes\mathbb{O}$ `Spin(8)` triality 3-generation audit | **`SU(3)_c` acts identically on `(Psi_+, Psi_-, V)`, but `so(8)` `U(1)` splits `(+-1/2, +-1/6)` vs `(0, +-1/3)`** — proving `3` SM gens need external `C x H` |
