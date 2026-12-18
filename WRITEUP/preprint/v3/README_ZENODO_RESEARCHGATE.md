@@ -2,7 +2,7 @@
 
 This folder holds the archival PDF monograph and LaTeX source for the complete two-month investigation (`E0–E690`):
 
-- **Primary Upload File (PDF):** [`Space_as_a_Medium_Complete_Monograph.pdf`](Space_as_a_Medium_Complete_Monograph.pdf) (24 pages, compiled cleanly from [`Space_as_a_Medium_Complete_Monograph.tex`](Space_as_a_Medium_Complete_Monograph.tex))
+- **Primary Upload File (PDF):** [`Space_as_a_Medium_Complete_Monograph.pdf`](Space_as_a_Medium_Complete_Monograph.pdf) (52 pages, compiled cleanly from [`Space_as_a_Medium_Complete_Monograph.tex`](Space_as_a_Medium_Complete_Monograph.tex))
 - **Full Companion Markdown Version:** [`../../../FINAL_RESEARCH_REPORT.md`](../../../FINAL_RESEARCH_REPORT.md)
 - **Full Experiment Index (`E0–E690`):** [`../../../EXPERIMENT_INDEX.md`](../../../EXPERIMENT_INDEX.md)
 

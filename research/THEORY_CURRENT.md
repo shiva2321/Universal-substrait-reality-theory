@@ -262,7 +262,7 @@ Observations require c₁ + c₃ ≈ 0 (to 10⁻¹⁵), c₁ + c₄ ≲ 2×10⁻
 
 **How to read this table.** Rows marked *(consistency)* are GR's own numbers rewritten in medium language. They show that the medium picture agrees with GR, but they are **not evidence for a medium over GR**. Only the rows that rule something out, or that compare two kinds of substrate, discriminate between ideas.
 
-An independent check reproduced every script from r57 to r75 exactly, and every quoted number matches its script ([verification note](../../verification/new_results_check_r57_r75.md)).
+An independent check reproduced every script from r57 to r75 exactly, and every quoted number matches its script ([verification note](../docs/verification/new_results_check_r57_r75.md)).
 
 | Test | Medium-picture result | Measured | Status | Entry |
 |---|---|---|---|---|
