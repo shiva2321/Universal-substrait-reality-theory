@@ -6,11 +6,17 @@
 
 ---
 
-## Why I Built This (In Plain Words)
+## Why I Built This (And the Main Idea That Guided Everything)
 
-I am not a professional theoretical physicist — my background is a CS degree from UPEI and a habit of poking at foundational physics questions on the side. About two months ago, I started with a stubborn intuition: **what if empty space isn't just an empty stage, but a real physical medium, and gravity, light, particles, and time are things happening inside it?**
+I am not a professional theoretical physicist — my background is a CS degree from UPEI and a habit of poking at foundational physics questions on the side. About two months ago, the whole project started from a single three-part intuition:
 
-Instead of just writing essays about it, I teamed up with Claude and Gemini AI agents as computational and math assistants. My role was pushing the ideas, questioning the outputs, learning the underlying physics step by step, spotting mistakes when something smelled too convenient, and designing the next tests. Whenever an idea sounded exciting — like fitting the electron mass or claiming dark energy fell out of grain counting — we built scripts to attack it against real astrophysics and particle-physics data.
+1. **Space is a physical medium — and fluid mechanics, thermodynamics, and General Relativity are describing the same thing in one.**
+2. **Gravity is not an extra independent pull, but a byproduct of that medium's interactions and behavior.**
+3. **Time is not its own separate river or substance — it is simply a language and measuring concept tracking the change of something compared against something else.**
+
+Everything else in this repository — particle masses, Koide ratios, dark matter, quantum nonlocality, 3+1D causal sets, cosmic-ray constraints, chirality, division algebras, and philosophical checks — branched out from pushing, testing, and stress-testing those guiding ideas step by step.
+
+Instead of stopping at analogies, I teamed up with Claude and Gemini AI agents as computational and math assistants. My role was driving the core ideas, questioning the outputs, learning the underlying physics step by step, spotting mistakes when something sounded too convenient, and steering what to test next. Whenever an idea sounded exciting — like fitting the electron mass or claiming dark energy fell out of grain counting — we wrote scripts to attack it against real astrophysics and particle-physics data.
 
 Roughly 690 logged steps (`E0–E690`) and about 40 refuted ideas later, I am pausing here. Further progress runs straight into the hardest unsolved problems in fundamental physics, well past what my formal background covers. Rather than let two months of scripts, dead ends, and real surprises sit on a hard drive, I put everything here openly so anyone — whether a curious student or a working physicist — can trace what held up, what broke, and why.
 
