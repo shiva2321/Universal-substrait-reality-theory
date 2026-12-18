@@ -1,0 +1,41 @@
+
+==============================================================================
+A. Ideal clock, static universe (recap of E23): H_total Psi = 0 but the system evolves
+==============================================================================
+|(H_clock + H_system) Psi| = 0.0e+00   (the total state does not change)
+clock runs forward (sign +1): max infidelity over 64 clock readings = 4.4e-16
+clock runs backward (sign -1): max infidelity over 64 clock readings = 9.7e-01
+
+==============================================================================
+B. Coarse clock: Gaussian reading resolution sigma -> dephasing exp(-w_ab^2 sigma^2/2)
+==============================================================================
+clock period 62.83, time-state spacing 0.982; system level gaps (hbar=1): 0.70, 1.20, 1.90
+  sigma    tau   max |rho_num - rho_theory|     coherence |rho_02|/|rho_02(0)|  predicted
+    1.0    5.0                     1.34e-05                         1.6451e-01 1.6447e-01
+    1.0   20.0                     1.34e-05                         1.6445e-01 1.6447e-01
+    1.0   45.0                     1.34e-05                         1.6450e-01 1.6447e-01
+    1.5    5.0                     4.26e-11                         1.7227e-02 1.7227e-02
+    1.5   20.0                     4.26e-11                         1.7227e-02 1.7227e-02
+    1.5   45.0                     4.26e-11                         1.7227e-02 1.7227e-02
+    2.0    5.0                     1.60e-16                         7.3180e-04 7.3180e-04
+    2.0   20.0                     5.54e-16                         7.3180e-04 7.3180e-04
+    2.0   45.0                     9.96e-16                         7.3180e-04 7.3180e-04
+    3.0    5.0                     1.32e-16                         8.8082e-08 8.8082e-08
+    3.0   20.0                     3.08e-16                         8.8082e-08 8.8082e-08
+    3.0   45.0                     8.60e-16                         8.8082e-08 8.8082e-08
+(the numerical dephasing matches the Gaussian law; the small deviations come from the discrete reading grid)
+
+==============================================================================
+C. What the data say about extra time noise sigma_t (an intrinsic clock limit)
+==============================================================================
+Sr clock transition: 429.228 THz, gap 1.78 eV (omega = 2.697e+15 rad/s)
+observed: Ramsey contrast decays by 1/e after T = 3.4 s (all known technical noise included), so any extra intrinsic dephasing exp(-w^2 sigma_t^2/2) must satisfy it > 1/e at T:
+  bound on intrinsic time noise at T = 3.4 s:  sigma_t < 5.24e-16 s   (1.5e-16 of T)
+Planck time t_P = 5.391e-44 s
+(i)  holographic / Ng-van Dam clock limit  sigma_t = t_P^(2/3) T^(1/3) = 2.15e-29 s -> 2.4e+13 times below the bound
+(ii) random walk of Planck-time steps  sigma_t = sqrt(T t_P) = 4.28e-22 s -> 1.2e+06 times below the bound
+(iii) Salecker-Wigner clock made of ONE Sr atom as the only reference: sigma_t = sqrt(hbar T/(M c^2)) = 1.66e-13 s -> 317 times ABOVE the bound
+     (so a lone atom cannot be the only clock in the universe for this experiment; this is why a reference clock must be big)
+  reference clock must weigh M > 2.09e-20 kg  (1.3e+07 atomic mass units) for the extra dephasing to be < 0.5
+  reference clock must weigh M > 1.44e-18 kg  (8.7e+08 atomic mass units) for the extra dephasing to be < 0.01
+  reference clock must weigh M > 1.45e-14 kg  (8.7e+12 atomic mass units) for the extra dephasing to be < 1e-06

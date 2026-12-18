@@ -1,0 +1,26 @@
+r227 / E222 -- exponent = knot action: x_i = kappa * Q_i^p, one constant kappa
+  x_e, x_mu, x_tau = 51.5278, 46.1962, 43.3738;  ratios 0.89653, 0.84175
+
+==============================================================================
+p = 0.75: x ~ Q^0.75
+==============================================================================
+  needed ratios: Q_mu/Q_e = 0.8645, Q_tau/Q_e = 0.7948
+  (so the muon has a LOWER knot number than the electron, the tau lower still; the electron needs Q_e >= 2)
+  Q <=  30:     4060 integer triples; best (Q_e,Q_mu,Q_tau) = (29, 25, 23), relative miss in the x ratios 2.1e-03 -> mass error up to 11.4 % (ln m error 0.1078);  random triples as good: 0.13
+  Q <= 100:   161700 integer triples; best (Q_e,Q_mu,Q_tau) = (44, 38, 35), relative miss in the x ratios 7.3e-04 -> mass error up to 3.8 % (ln m error 0.0376);  random triples as good: 0.55
+  Q <= 300:  4455100 integer triples; best (Q_e,Q_mu,Q_tau) = (273, 236, 217), relative miss in the x ratios 8.6e-05 -> mass error up to 0.4 % (ln m error 0.0044);  random triples as good: 0.27
+
+==============================================================================
+p = 1.0: x ~ Q^1.0
+==============================================================================
+  needed ratios: Q_mu/Q_e = 0.8965, Q_tau/Q_e = 0.8418
+  (so the muon has a LOWER knot number than the electron, the tau lower still; the electron needs Q_e >= 2)
+  Q <=  30:     4060 integer triples; best (Q_e,Q_mu,Q_tau) = (19, 17, 16), relative miss in the x ratios 2.0e-03 -> mass error up to 10.9 % (ln m error 0.1031);  random triples as good: 0.05
+  Q <= 100:   161700 integer triples; best (Q_e,Q_mu,Q_tau) = (88, 79, 74), relative miss in the x ratios 1.3e-03 -> mass error up to 7.1 % (ln m error 0.0688);  random triples as good: 0.69
+  Q <= 300:  4455100 integer triples; best (Q_e,Q_mu,Q_tau) = (164, 147, 138), relative miss in the x ratios 3.5e-04 -> mass error up to 1.8 % (ln m error 0.0178);  random triples as good: 0.88
+
+  Reading: the integers reach a few-percent to sub-percent mass error only for knot numbers of 30 to 300
+  (x_e = 51.5 amplifies any relative error in the exponent ratios 51-fold in ln m). The true masses are known
+  to 2e-8 (e, mu) and 5e-5 (tau), so no integer triple in this range matches them. The leptons are never
+  better matched than a typical random triple, except one cell of six (p = 1, Q <= 30: 5 % of random
+  triples do as well; with six cells tried, one such cell is expected by chance about 26 % of the time).

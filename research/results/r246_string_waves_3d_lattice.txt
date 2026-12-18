@@ -1,0 +1,59 @@
+[loaded cached simulation from results/ ; use --rerun to redo]
+
+==============================================================================
+Setup
+==============================================================================
+  Box 64x64x64, a = 0.25, L = 16.0, string separation 8.0, dt = 0.05, lambda = 2 e^2 (BPS), e = eta = 1
+  Lattice string tension / (2 pi eta^2): 0.99704  (BPS exact 1; the difference is the lattice spacing)
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.05, k=0.393: max |Gauss residual| 1.19e-10 against max source 7.82e-03
+    run n=1 A=0.05: 1600 steps in 99 s; energy drift -5.58e-11; max |Gauss| after run 2.97e-11
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.1, k=0.785: max |Gauss residual| 2.37e-10 against max source 1.56e-02
+    run n=2 A=0.1: 800 steps in 49 s; energy drift -1.16e-07; max |Gauss| after run 5.93e-11
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.12, k=1.178: max |Gauss residual| 2.85e-10 against max source 1.88e-02
+    run n=3 A=0.12: 560 steps in 34 s; energy drift +3.02e-06; max |Gauss| after run 7.12e-11
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.14, k=1.571: max |Gauss residual| 3.32e-10 against max source 2.19e-02
+    run n=4 A=0.14: 400 steps in 24 s; energy drift +2.52e-07; max |Gauss| after run 8.31e-11
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.15, k=1.963: max |Gauss residual| 3.56e-10 against max source 2.34e-02
+    run n=5 A=0.15: 320 steps in 21 s; energy drift +1.12e-06; max |Gauss| after run 8.90e-11
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.15, k=2.356: max |Gauss residual| 3.56e-10 against max source 2.34e-02
+    run n=6 A=0.15: 280 steps in 18 s; energy drift +1.52e-05; max |Gauss| after run 8.90e-11
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.2, k=0.785: max |Gauss residual| 4.75e-10 against max source 3.13e-02
+    run n=2 A=0.2: 800 steps in 50 s; energy drift -1.36e-06; max |Gauss| after run 1.19e-10
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.07, k=1.571: max |Gauss residual| 1.66e-10 against max source 1.09e-02
+    run n=4 A=0.07: 400 steps in 26 s; energy drift +6.74e-08; max |Gauss| after run 4.15e-11
+    2D pair: energy per length 12.5410 -> 12.5292 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.962e-03)
+    kick V0=0.1, k=0.000: max |Gauss residual| 2.37e-10 against max source 1.56e-02
+    run n=0 A=0.1: 400 steps in 25 s; energy drift -3.88e-09; max |Gauss| after run 5.93e-11
+
+==============================================================================
+Results: wave frequency omega against wavenumber k (c = 1)
+==============================================================================
+  The lattice differences the z-derivative: its exact wavenumber is k_lat = (2/a) sin(k a/2). It is a property of
+  the numerical grid (a = 0.25), not of the string, so both ratios are shown; the physical statement uses k_lat.
+  n    k     k_lat    bend A      omega        +-       omega/k   omega/k_lat   fit residual
+  1  0.393  0.3925  A=0.126  0.39225  0.00005  0.99884   0.99925     1.9e-03   (kick V0=0.05)
+  2  0.785  0.7841  A=0.121  0.78553  0.00020  1.00017   1.00178     2.8e-03   (kick V0=0.10)
+  3  1.178  1.1738  A=0.101  1.17455  0.00021  0.99698   1.00060     1.4e-03   (kick V0=0.12)
+  4  1.571  1.5607  A=0.089  1.56104  0.00036  0.99379   1.00020     1.3e-03   (kick V0=0.14)
+  5  1.963  1.9438  A=0.077  1.94357  0.00042  0.98985   0.99986     9.4e-04   (kick V0=0.15)
+  6  2.356  2.3223  A=0.064  2.32165  0.00036  0.98534   0.99973     5.6e-04   (kick V0=0.15)
+  2  0.785  0.7841  A=0.218  0.78849  0.00061  1.00394   1.00555     1.6e-02   (kick V0=0.20)
+  4  1.571  1.5607  A=0.044  1.56059  0.00042  0.99350   0.99992     7.6e-04   (kick V0=0.07)
+  0  0.000  kick V0=0.10: uniform translation, centroid speed 0.0986 (kick 0.1000); no restoring force (no lattice pinning)
+
+  Fit over the small-amplitude runs (A < 0.15):  (omega/k_lat)^2 = 1.00107 + -0.00030 k_lat^2
+    -> speed of long waves = 1.0005 c;  finite-thickness correction = -0.00030 (units (e eta)^-2): at k = 2.3 (1.7 times the vector mass) the speed differs from c by 0.08 %
+    omega/k_lat for every small-amplitude run lies between 0.9992 and 1.0018
+  Amplitude check at n=2: omega/k_lat = 1.00178 (A=0.121) and 1.00555 (A=0.218); the larger bend is 0.38 % off, and its fit is worse (residual 2e-02: nonlinear)
+
+  Reading: the bend on the string runs at the speed of light of the medium, to about 0.2 %, from long waves down to
+  wavelengths of 2.7/(e eta), 1.5 times the string's own rms radius (1.73/(e eta), r245). A Nambu-Goto string (tension equal to energy per length) does exactly this;
+  a Galilean vortex line does not (r247). Energy is conserved to 1e-5 and Gauss's law to 1e-10 in every run.

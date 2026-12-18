@@ -1,0 +1,70 @@
+
+==============================================================================
+A1. One particle: breathing Gaussian in a harmonic trap (Schroedinger vs Madelung fluid vs dust)
+==============================================================================
+  initial width 0.25, trap w = 1, one full period 2 pi; split-step dt = 1e-3, 2048 points
+  max |sigma_Schroedinger - sigma_fluid| over the period = 4.18e-07
+  max sigma: Schroedinger 1.99994, fluid 2.00000, analytic 1/(2 w s0) = 2.00000
+  pressure-free dust: width reaches |0| at t = pi/2 (collapse to a point); quantum pressure is what stops it
+  -> the quantum pressure is a real, exact force in the one-particle fluid. [computed]
+
+==============================================================================
+A2. The fluid equations on an interference pattern: where do they hold?
+==============================================================================
+  two packets with momenta +-3 overlapping at t = 2.667; fringe spacing pi/3 = 1.047
+  continuity residual / max |d_t rho| : bulk 1.5e-07, all points 1.5e-07
+  Euler residual / max |v_t| where rho > 20% of peak: 5.3e-03 (centred differences, dx = 0.0146)
+  near the nodes (rho < 1e-4 of peak): max |v| = 1.4, max |Q| = 372.7 (vs 0.6 and 5.8 in the bulk)
+  -> continuity holds to the time-step error; the Euler form holds where rho > 0 to the second-order differencing error
+     (it is an identity there), and the quantum pressure blows up at the nodes, where the phase jumps by pi and the
+     fluid picture has no velocity. [computed]
+
+==============================================================================
+B. Quantisation: does the fluid choose whole numbers by itself? (Wallstrom 1994)
+==============================================================================
+  lambda   Bernoulli E (fluid)   w(|lambda|+1)   max|E(r) - E|   circulation (units hbar/m)
+   0.00     1.00000000          1.000000       3.6e-15        0.0000
+   0.37     1.37000000          1.370000       1.9e-14        2.3248
+   0.50     1.50000000          1.500000       2.8e-14        3.1416
+   1.00     2.00000000          2.000000       2.8e-14        6.2832
+   1.73     2.73000000          2.730000       1.3e-13       10.8699
+   2.00     3.00000000          3.000000       2.3e-13       12.5664
+  -> every real lambda gives a smooth, single-valued density and velocity that solve the stationary fluid equations
+     exactly, with energy w(|lambda| + 1): a CONTINUOUS spectrum.  The Schroedinger equation allows only integer lambda
+     (psi single-valued).  The fluid needs the extra rule 'circulation = 2 pi n hbar/m' put in by hand. [computed]
+     Measured spectra are discrete (atoms, quantum dots), so the rule is real; a superfluid substrate supplies it only
+     because its own order parameter is a single-valued complex field, i.e. a quantum wavefunction underneath.
+
+==============================================================================
+C. Two particles: the fluid lives in (x1, x2); an operation on particle 2 only
+==============================================================================
+  Schmidt weights of the initial state: 0.5030, 0.4970, next 2.4e-31  (a product of two fluids has one weight = 1)
+  operation on particle 2 only at t = 0: phase plate, phase pi on the x2 > 0 side (edge width 0.5); free evolution to t = 8
+  (C1) particle 1's marginal density, max relative change over the whole run: 1.4e-14  -> no signal
+  (C2) 400 fluid elements drawn from |psi|^2, run twice from the same start (with / without the plate on particle 2):
+       particle 1 ends in the other branch (left/right) in 11.0 % of runs; median |shift| 0.65, max 16.01 (branch separation at t = 8: ~19)
+       the fraction ending left is 0.492 without and 0.472 with the plate (400 samples: +-0.025 statistical;
+       the exact marginal (C1) is unchanged, so the difference is sampling noise)
+  control: a uniform momentum kick on particle 2 (Galilean boost) moves particle 1's final position by median 3.4e-04
+       (Bohmian flow is Galilean covariant), so the effect above is not a numerical artefact
+  -> what happens to particle 1's fluid element depends at once on an operation done only to particle 2, while
+     nothing measurable at particle 1 changes. The flow is in configuration space; it is not a flow in 3D space. [computed]
+
+==============================================================================
+D. Spin: 360 or 720 degrees?  (neutron interferometer)
+==============================================================================
+  medium with vector/scalar local variables (returns after 360 deg): predicted period 360 deg, measured 704 +- 38 -> -9.1 sigma
+  spinor medium (returns after 720 deg): predicted period 720 deg, measured 704 +- 38 -> +0.4 sigma
+  The Pauli equation itself has an exact fluid form (Takabayasi 1955; Bohm, Schiller & Tiomno 1955): density, velocity
+  and a spin-vector field.  Those local fields are all unchanged by a 360 deg rotation; the 720 deg period sits in the phase,
+  and the fluid needs a HALF-integer version of rule B to reproduce it.  A substrate must therefore carry a spinor order
+  parameter (as superfluid 3He and spinor condensates do: half-quantum vortices, Autti et al. 2016), not just a vector. [established + computed]
+
+==============================================================================
+E. Bell / CHSH: local medium vs measurement
+==============================================================================
+  local 3D medium (any model, Bell bound): S <= 2; audit a03 local model S = 1.999; Tsirelson 2 sqrt 2 = 2.828
+  Hensen et al. 2015 (Delft, NV spins, loophole-free): S = 2.42 +- 0.2 -> above the local bound by 2.1 sigma
+  Storz et al. 2023 (ETH, superconducting, loophole-free): S = 2.0747 +- 0.0033 -> above the local bound by 22.6 sigma
+  -> no medium whose state lives in 3D space and acts locally reproduces the data; the configuration-space fluid of C
+     (= Bohmian mechanics) does, and it is non-local in exactly the way C shows. [measured + established]

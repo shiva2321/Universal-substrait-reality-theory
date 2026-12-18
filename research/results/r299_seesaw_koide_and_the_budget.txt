@@ -1,0 +1,68 @@
+
+==============================================================================
+A. The exact universal seesaw against Koide
+==============================================================================
+  measured masses give  u^2 = 1.99998678  (Koide: 2; deficit 1.32e-05),  delta = -0.22222 rad  (ordering tau, mu, e; -2/9 = -0.22222)
+  d(u^2)/d(m_tau) = 3.387e-04 per MeV  ->  1 sigma (0.09 MeV) = 3.05e-05 in u^2 (muon and electron errors are negligible)
+  so the data say u^2 = 2 - 1.3e-05 +- 3.0e-05: consistent with exactly 2 at 0.4 sigma
+
+  Exact seesaw  m_n = (sqrt(M_F^2 + 4 g_n^2) - M_F)/2,  g_n = A (1 + u cos(delta + 2 pi n/3)); refit (A, u, delta) to the measured masses:
+         M_F     u^2 needed      u^2 - 2  shift vs LO (u^2)  delta shift
+         1 TeV     2.00099728     9.97e-04          1.010e-03     2.06e-04
+         3 TeV     2.00032383     3.24e-04          3.371e-04     6.86e-05
+        10 TeV     2.00008792     8.79e-05          1.011e-04     2.06e-05
+        17 TeV     2.00004628     4.63e-05          5.950e-05     1.21e-05
+        30 TeV     2.00002050     2.05e-05          3.371e-05     6.86e-06
+        77 TeV     1.99999992    -8.36e-08          1.314e-05     2.67e-06
+       100 TeV     1.99999690    -3.10e-06          1.011e-05     2.06e-06
+       300 TeV     1.99999015    -9.85e-06          3.372e-06     6.86e-07
+      1000 TeV     1.99998779    -1.22e-05          1.011e-06     2.06e-07
+     10000 TeV     1.99998688    -1.31e-05          1.011e-07     2.06e-08
+  the shift is linear in 1/M_F:  u^2(M_F) = u^2_data + 1.010e-03 x (1 TeV / M_F)   [relative size m_tau / M_F]
+  => 'u^2 = 2 exactly at the g level' needs M_F = 76 TeV (central).  With the 1-sigma room in m_tau:
+     m_tau shifted by -1 sigma: u^2 data already above 2; any M_F >= 0 would need a negative shift: not reachable
+     m_tau shifted by +0 sigma: needs M_F = 76 TeV
+     m_tau shifted by +1 sigma: needs M_F = 23 TeV
+     m_tau shifted by +2 sigma: needs M_F = 14 TeV
+  Lower bound at the +1 sigma edge of m_tau: M_F >~ 23 TeV;  the E265 range 1 to 20 TeV (y = 0.24 to 1.1) is OUT unless u^2 differs from 2 by 1e-4 to 1e-3 at the g level.
+  M_F = y^2 x 17.0 TeV  ->  y_tau = 2.12 for M_F = 76 TeV (a large but not absurd Yukawa).
+
+  Prediction of m_tau from  u = sqrt 2 (exactly, at the g level) with m_e and m_mu as inputs:
+    M_F =       10 TeV: m_tau = 1776.6705 MeV  (-2.88 sigma from PDG 1776.93 +- 0.09)
+    M_F =       17 TeV: m_tau = 1776.7934 MeV  (-1.52 sigma from PDG 1776.93 +- 0.09)
+    M_F =       30 TeV: m_tau = 1776.8695 MeV  (-0.67 sigma from PDG 1776.93 +- 0.09)
+    M_F =       77 TeV: m_tau = 1776.9302 MeV  (+0.00 sigma from PDG 1776.93 +- 0.09)
+    M_F =      300 TeV: m_tau = 1776.9591 MeV  (+0.32 sigma from PDG 1776.93 +- 0.09)
+    M_F =    10000 TeV: m_tau = 1776.9687 MeV  (+0.43 sigma from PDG 1776.93 +- 0.09)
+
+==============================================================================
+B. The Gram structure: mirror L and R zero modes + a positive condensate = mass is a profile squared (no seesaw needed)
+==============================================================================
+  profile matrix singular values [1.91567 0.54217 0.54217];  mass-matrix eigenvalues [0.29394 0.29394 3.66978]  (= squares: max |ev - sv^2| = 2.2e-15)
+  So 'mass = square of a circulant eigenvalue' comes for free when (i) the right-handed zero modes mirror the left-handed ones and (ii) the condensate
+  that couples them is positive and sits at three symmetric points: the squares need NO heavy partner.  What it still needs is the symmetric points (Z3).
+  With reflection symmetry the circulant is real-symmetric: eigenvalues g_0, g_1 = g_2 (a degenerate pair).  A third distinct mass needs a
+  phase (flux) that breaks reflection, E172-E174 / E265: delta ~ 2/9 rad = 12.7 degrees of a 120-degree spacing, which nothing here supplies.
+
+==============================================================================
+C. What a random medium does to a Z3 ring
+==============================================================================
+  E265: Z3 symmetry must hold to 1.1e-05.  Three family sites at random places on a ring: two independent spacings must each be 120 degrees to 1.1e-05
+  of the circumference: probability ~ (2 x 1.1e-05)^2 = 4.8e-10 per medium.  A random medium (E291) cannot supply the ring;
+  an exactly symmetric compact hidden direction (an orbifold or a regular lattice in the hidden direction) can, by construction.  Then the ring is a
+  property of the hidden space, and the Z3 symmetry has to be an exact discrete symmetry of the whole medium (it is also the label, E71 / E221).
+
+==============================================================================
+D. The budget: three routes to the lepton masses, what each costs and what each predicts
+==============================================================================
+  Route 1  overlap of walls (E290-E293): m_i = c M0 exp(-x_i).
+     e-folds x_e = 14.5 (M0 = 1 TeV) .. 51.5 (Planck); three exponents = scale + 2 ratios = 3 INPUTS (E269: no pattern); no exponential-free explanation of ratios.
+     extra costs: hidden size rigid to 3e-12 (E293); chirally protected layers 40-150 grains (E292); pockets rarer than 1e-23 (E292).
+     predicts: heavy partners at M0 >= ~1 TeV; nothing numerical.
+  Route 2  Z3 circulant seesaw (E260, E265, this entry): m = g^2/M_F (exact: sqrt-form).
+     no exponentials: lightness of the electron is a 1.7 % cancellation inside the circulant (sqrt(m_e/m_tau) = 0.0170) and v^2/M_F.
+     costs: u^2 = 2 (~16 bits), delta ~ 2/9 (~8 bits), Z3 exact to 1e-5, mirror L/R to 3e-5, common M_F to 4e-5 (E265).
+     predicts: partners with one common mass M_F >~ 24 TeV (central 76 TeV, y = 2.1) IF the g-level circulant is exactly Koide; with M_F = 10 / 17 / 30 TeV the same assumption puts m_tau 2.9 / 1.5 / 0.7 sigma low.
+  Route 3  plain Yukawas: m_i = y_i v.  y_e = 2.9e-6, y_mu = 6.1e-4, y_tau = 1.0e-2: three inputs, no cost, no prediction, technically natural (chiral symmetry).
+  Common to all: the three masses are not predicted; Koide's u^2 = 2 is reachable only in Route 2 and only as an input.  Route 1's special feature is that it
+  is the only one that explains why a mass can be 1e-23 of the wall scale without a small coupling (a geometric number M0 d), but it costs the most rigidity.

@@ -1,0 +1,77 @@
+
+==============================================================================
+r207 / E202  Gauge forces as medium features: sign of the force, and an entropic Coulomb law
+==============================================================================
+A. sign of the force between two sources in a fluid (secondary Bjerknes force), incompressible, linear
+   two pulsating spheres, volumes V0(1 + eps cos(wt + psi)); F > 0 repels, F < 0 attracts; |F| in N for d = 2 mm, 1 mm^3 bubbles at 1 kHz
+     phase difference    mean force
+     in phase          -3.927e-06 N   attract
+     quarter period    -2.061e-20 N   attract
+     opposite          +3.927e-06 N   repel
+   analytic <F> = -rho w^2 V0^2 eps1 eps2 cos(dpsi) / (8 pi d^2) = -3.927e-06 N  (numerics -3.927e-06)
+   => in-phase sources attract, out-of-phase repel: sign(force) = + (same kind attracts), the OPPOSITE of electrostatics
+      (like charges repel). Gravity (like masses attract) matches the flow-source channel; electromagnetism cannot be one.
+      Spin-0 and spin-2 exchange attract like with like; spin-1 exchange repels like with like (Feynman, Weinberg).
+      So a medium needs a vector channel for EM (circulation / phase / flux), in addition to its texture for gravity.
+
+B1. vacuum (no defects), L = 16: transverse flux fluctuations, K(k) = N / <|n_t(k)|^2>   (4 chains x 12000 samples)
+    mean n^2 per link = 0.6039 (uniform over {-1,0,1} would be 0.6667)
+    m = k L/2pi     k          K(k)           +- 
+    1             0.393      1.1053      0.0057
+    2             0.785      1.1060      0.0028
+    3             1.178      1.1118      0.0025
+    4             1.571      1.1039      0.0016
+    extrapolation to k -> 0 (K = K0 + a k^2): K0 = 1.1097
+
+B2. +/- defect pair on an 8^3 periodic box: 4 chains x 1.5e6 sweeps; samples per displacement vector: 11742 (mean)
+    distance   #vectors   P per vector     U = -ln P      lattice G(d)
+     1.000        6     2.094e-03      +0.0000       0.0583
+     1.414       12     2.019e-03      +0.0363       0.0277
+     1.732        8     2.000e-03      +0.0457       0.0164
+     2.000        6     1.992e-03      +0.0499       0.0162
+     2.236       24     1.979e-03      +0.0564       0.0094
+     2.449       24     1.974e-03      +0.0589       0.0057
+     2.828       12     1.952e-03      +0.0699       0.0023
+     3.000       30     1.958e-03      +0.0672       0.0011
+     3.162       24     1.962e-03      +0.0648       0.0010
+     3.317       24     1.958e-03      +0.0669       -0.0004
+     3.464        8     1.960e-03      +0.0659       -0.0024
+     3.606       24     1.949e-03      +0.0716       -0.0021
+     3.742       48     1.954e-03      +0.0691       -0.0030
+     4.000        3     1.961e-03      +0.0655       -0.0002
+     4.123       36     1.948e-03      +0.0723       -0.0036
+     4.243       24     1.951e-03      +0.0708       -0.0034
+     4.359       24     1.941e-03      +0.0756       -0.0050
+     4.472       12     1.950e-03      +0.0709       -0.0035
+     4.583       24     1.953e-03      +0.0694       -0.0042
+     4.690       24     1.945e-03      +0.0735       -0.0062
+     4.899       12     1.936e-03      +0.0783       -0.0055
+     5.000       12     1.947e-03      +0.0727       -0.0053
+     5.099       24     1.946e-03      +0.0731       -0.0058
+     5.196        8     1.944e-03      +0.0743       -0.0073
+     5.385       24     1.941e-03      +0.0757       -0.0068
+     5.657        3     1.955e-03      +0.0684       -0.0060
+     5.745        6     1.945e-03      +0.0739       -0.0064
+     5.831       12     1.939e-03      +0.0769       -0.0077
+     6.000        6     1.945e-03      +0.0738       -0.0072
+     6.403        6     1.943e-03      +0.0746       -0.0080
+     6.928        1     1.940e-03      +0.0760       -0.0084
+    fit U(d) = c - K G(d) for d >= 1.9:  K = 1.062 +- 0.041   (chi2 = 44.3 for 26 points)
+    prediction with K from the VACUUM (K0 = 1.110, only the constant free): chi2 = 48.3 for 27 points
+    null model 'no force' (U = constant), d >= 1.9: chi2 = 720.4 for 27 points   -> Coulomb term improves chi2 by 676
+    same fit with every shell (d >= 1): K = 1.094 +- 0.030   (chi2 = 46.4 for 29 points)
+    (errors come from the scatter of only 4 independent chains, so they are rough; chi2/dof ~ 1.7 says they are not too small by much)
+    => opposite defects attract (P is larger when they are close): the force is purely entropic (energy of every
+       allowed configuration is zero). With K = 1.11, U changes by 0.03 between d = 2 and d = 6.
+       The force scales as T (F = -T dS/dd). Coulomb law with charge^2 coupling K/(4 pi) per unit cubic cell.
+
+C. what this does and does not give
+   * A medium with a conserved-flux (Gauss-law) constraint produces a long-range 1/r potential between its defects
+     with no field energy at all; the coupling is a stiffness of the medium (K), and an isotropic one on a cubic grid.
+     This is the same mathematical structure as gravity's constraint in E150 (div F = 8 pi G rho): a Gauss law.
+   * Established realisations: spin ice (monopoles, Castelnovo-Moessner-Sondhi 2008), U(1) quantum spin liquids and
+     string-net condensates (Levin-Wen 2005: emergent photons AND electrons), 3He-A (Volovik).
+   * Not delivered: the value of the coupling (alpha = 1/137), the non-abelian groups SU(2), SU(3), chirality (parity violation).
+   * Duality (established): a 2+1-dimensional superfluid is exactly a U(1) gauge theory (vortices = charges); in 3+1 D
+     the dual of a superfluid is a 2-form gauge field (vortex LINES are the charged objects), not Maxwell. So a plain
+     fluid does not give point charges in 3+1 D; a flux-constrained or loop-condensed medium does.

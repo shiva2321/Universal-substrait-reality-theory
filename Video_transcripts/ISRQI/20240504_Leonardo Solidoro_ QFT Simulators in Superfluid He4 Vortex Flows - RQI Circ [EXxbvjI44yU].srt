@@ -1,0 +1,147 @@
+1
+00:00:09,960 --> 00:00:46,810
+Okay, and now I'd like to welcome Leonardo Soledoro to the stage to talk about QFT simulators in superfluid helium vortex flows. Hi everyone, thanks for having me. So yeah, basically this is the first presentation where we present our experiment where we try to simulate QFT uncurred spacetime using draining vortex in superfluid helium 4.
+
+2
+00:00:47,110 --> 00:01:17,470
+So in particular, I will focus more or less on the theory background, as Silke introduced, and on how we can characterize and detect such surface waves propagating on top of our system, such that we can study this analog gravity effect. So, as Silke introduced, the idea of analog gravity is that we can map the dynamics of perturbation propagating on top of the continuous system to the dynamics of fields on curved spacetime.
+
+3
+00:01:17,830 --> 00:01:44,250
+and there are many systems that exhibit this kind of behavior. For example, the original paper proposed this perturbation to be sound waves, so pressure and density perturbation, but the same thing happens when gravity surface waves are concerned. So, the model that we study is basically modeled as a fluid propagating between a basin and a free surface.
+
+4
+00:01:44,550 --> 00:02:04,860
+in the shallow limits. So in the hypothesis that the landscape defining the heights of the field is much lower than the typical landscape of the waves. In particular, the physical system we consider is made of an inviscid fluid flowing irrotationally.
+
+5
+00:02:05,030 --> 00:02:30,360
+So, invasive fluids means the governing equations are basically the Euler's equation, and the rotational means we can introduce this scalar field quantity called the velocity potential, from which we can retrieve the velocity. So, by perturbing the equation of first order, we get this couple of equations for the perturbation of the velocity potential and the height field.
+
+6
+00:02:30,500 --> 00:02:57,590
+which can be recast as an effective Klein-Gordon equation for these perturbations, whose metric is given in terms of the velocity flow of the field, and it depends on the propagation speed of the perturbations, which can vary as the Bayesian changes.
+
+7
+00:02:58,150 --> 00:03:17,050
+So, this is basically the idea behind it, but we focus on a particular class of flows, vortex flows, that in general have this form. This is the general form of a rotational flow satisfying all this equation.
+
+8
+00:03:17,090 --> 00:03:41,400
+azimutal symmetry, so in cylindrical coordinates, where this is the radial coordinate, this is the angle and d and c are two constants. So following this description in terms of the metric we have an effective spacetime whose line elements reads in this way.
+
+9
+00:03:41,640 --> 00:04:05,850
+But despite the technicality, we can identify two regions and surfaces which are relevant for our analogy with black holes and gravity. In particular, we can identify an horizon that is defined as the surface within which the velocity of the fluid exceeds the propagation speed of the perturbations.
+
+10
+00:04:06,020 --> 00:04:34,430
+And this way, this perturbation cannot propagate outward, and so it creates an effective causally disconnected region, as an event horizon for us, for a black hole. And, in particular, if this constant here, see, the circulation is not zero, we even can identify an ergo region, which is a region within the module of the velocity field exceeds the propagation speed of the waves.
+
+11
+00:04:34,690 --> 00:05:02,520
+and acts as an ergo region for our authentic black hole. In particular, this kind of flow, as Silke mentioned, has been established here in Nottingham, in our big vortex, big bathtub in the lab, and they've proven that phenomena related to the presence of an ergo region, namely superradiance, for example, what are predicted in black hole physics.
+
+12
+00:05:02,730 --> 00:05:20,790
+find their place even when surface waves propagating on water are concerned. But of course, finite viscosity prevents more invasive phenomena to be detected, so this is why people moved to quantum fluids.
+
+13
+00:05:21,220 --> 00:05:50,550
+These quantum fluids are, in general, multi-particle systems, where most of the components are in the same state. In particular, an example of these are boson-Einstein condensate, where most of the atoms composing the system are in the ground state. Such phase coherence emerges from this configuration allows us to describe the system in terms of complex order parameters.
+
+14
+00:05:51,370 --> 00:06:17,400
+And, in turn, we can, remarkably, the dynamics of such systems can be mapped to the dynamics of an inviscid flow by identifying the velocity with the gradient of the phase of these ordered parameters. And with this identification, we have that naturally such systems have an irrotational flow, which is one of the hypotheses that we need for analog gravity to work.
+
+15
+00:06:17,700 --> 00:06:43,580
+in any simply connected region, of course. But, circulation can still be present in such systems, but it can appear around some topological defects in the system and, remarkably, it is quantized. There is an integer multiple of a circulation quantum, where m is the mass of the boson composing the system.
+
+16
+00:06:45,320 --> 00:07:11,640
+Among the different quantum fluids that one can consider, such as Bohus-Einstein condensate or polaritone fluids, we, as Silke mentioned, chose to work with superfluid helium-4. Remarkably, superfluid helium allows us to build a macroscopic system, over which we have a full control of the characterization of the surface. And, of course, our system can possess a free surface.
+
+17
+00:07:11,850 --> 00:07:37,980
+on which we can construct and study the analog theory. Superfluidium is quite a peculiar quantum fluid because it's liquid helium when below 2.17 Kelvin when it undergoes this phase transition and acquires new features. In particular, it's a quantum fluid because it presents this kind of quantization of circulation.
+
+18
+00:07:38,180 --> 00:07:54,230
+and remarkably, when you start spinning, steering it or introducing some circulation, you will see the emergence of such a topological defect as line defects propagated throughout the system, each of those carrying one quantum of circulation.
+
+19
+00:07:55,010 --> 00:08:24,920
+As we approach zero Kelvin, it becomes a perfect superfluid, but at finite temperatures, when we operate, it behaves or is phenomenologically described as a mixture of two fluids, a regular one, a viscous one, and an invasive one. Still, even if the viscosity is not completely zero, it's still a very low viscosity system when we can study our analog gravity.
+
+20
+00:08:25,220 --> 00:08:54,970
+In particular, let me just mention a remarkable property caveat when dealing with quantum fluids because, of course, we have this macroscopic sample of helium and we steer it. We're introducing a macroscopic circulation which exceeds considerably the dimension of a circulation quantum. So we expect such system, if used for analog gravity purpose, to present a larger number of circulation.
+
+21
+00:08:55,430 --> 00:09:23,960
+Still the circulation is quantized, but the problem is that a vortex carrying more than one circulation quantum is in a stable state and it rapidly decays in a bundle of singly quantized vortices. And this is quite unfortunate because they have their own dynamics and they tend to repel each other and spread throughout the system. This is quite inconvenient for us because
+
+22
+00:09:24,070 --> 00:09:47,640
+Even if the surrounding flow is rotational, the spreading of these quantum vortices introduces or imprints a solid body rotation to the system. So effectively we can recognize the presence of such vortices as a solid body rotation which is imprinted in our flow.
+
+23
+00:09:48,100 --> 00:09:57,400
+And this spoils the analogy with the ineffective space-time, because irrotationality is required as an hypothesis.
+
+24
+00:09:57,960 --> 00:10:27,990
+we managed to build a setup which consists of a stationary draining vortex when we confine the bundle of vortices in the center outside the experimental zone, as Pietro will show you later. Now I will present you how we detect the waves which propagates on our sample. The idea behind how we can detect with
+
+25
+00:10:29,380 --> 00:10:58,110
+enough resolution both in space and time and by sampling the whole surface of the fluid is by exploiting this synthetic shielding imaging, which is based on the idea which everyone of us may have experienced, then when we look at the fluid from above with some known background below it, where the surface is perturbed is not just flat.
+
+26
+00:10:58,150 --> 00:11:28,250
+these waves will produce an effective distortion of whatever is below it. And the idea is that if these waves are small enough, we can parameterize this distortion as an effective displacement, which happens locally in this background below the waves. So if this is our background, as seen when the wave passes by, it can be parameterized as the background
+
+27
+00:11:28,420 --> 00:11:55,900
+without the wave, so the known background, but with the introduction of this displacement vector, which acts locally. The idea is that we can obtain the information and reconstruct the surface by getting numerically this displacement vector. For this, we use this technique called fast checkboard demodulation, which exploits a two-dimensional periodic pattern.
+
+28
+00:11:56,040 --> 00:12:25,820
+And the effect of this local displacement will be modulation in the phase on this non-checkboard pattern. And by analyzing it, using this pattern, we can extrapolate the component of the displacement vector immediately. In particular, this is a frame of our experimental setup.
+
+29
+00:12:26,020 --> 00:12:52,830
+So this is the pattern that we use, that is when the vortex is created. You can imagine that on top of this there is just a superfluid helium, which is almost perfectly transparent. So what we do is that it's recording an image of the imperturb surface, so without any weight on it, and by a fast Fourier transfer we can extract this
+
+30
+00:12:52,930 --> 00:13:14,010
+carrier waves, which are the frequencies associated with the periodicity of our pattern. Then, when the wave passes through, the effect is to modify locally the spectrum of our images.
+
+31
+00:13:14,280 --> 00:13:42,110
+So we can easily identify the peaks corresponding to the two carrier waves and the effect of this perturbation with just to modulate nearby these peaks, the spectrum of the image. So by identifying these two peaks and the modulation introduced by the displacement vector, we can just extract numerically the faces for each pixel as detected by our camera.
+
+32
+00:13:42,210 --> 00:14:10,870
+And since we have two carrier weights because we have two perpendicular modulations, we have just a system of two equations for the two components of displacement vector. So, once we get the two components, we have this relation which gives us the gradient of the height field in terms of this displacement vector.
+
+33
+00:14:11,240 --> 00:14:33,880
+This is just the distance between the surface and the pattern, and this is the ratio between the refractive index of the medium above the liquid and the liquid itself. So, by integrating this formula, we are able to reconstruct the surface of our sample. This is an example.
+
+34
+00:14:34,790 --> 00:14:52,830
+how we reconstruct the surface, and then to facilitate the analysis that Pietro will present you. So, of course, this method has some pros and cons. The pros is that this is a very non-intrusive method. We don't need to introduce any external body to the sample, because usually...
+
+35
+00:14:52,930 --> 00:15:19,740
+when liquid helium is concerned, some flow visualization technique involves the introduction of particles in the fluid which spoils the sample and can even affect considerably the flow itself. Then, what's remarkable for us is that with this method we look only at the surface, where our physics, our prediction of analog gravity, are relevant.
+
+36
+00:15:20,680 --> 00:15:49,470
+Unfortunately, there are a lot of parameters that enter with this technique, for example the resolution of the camera versus the resolution of the pattern. So this makes it kind of very hard to predict, a priori, the performances of our reconstruction technique, but we are working on it by performing some numerical simulations. And eventually we want to reduce the circulation injected in our system and be able to
+
+37
+00:15:49,570 --> 00:16:15,320
+resolve individual vortices. But this method is not well fit for it because it has a macrometric resolution. We can identify perturbation up to the micrometer state. But fortunately enough, as Vitor will present you, we are moving toward a new technique called digital holography that will allow us to probe event this new regime. And yeah, that's it. Thank you.

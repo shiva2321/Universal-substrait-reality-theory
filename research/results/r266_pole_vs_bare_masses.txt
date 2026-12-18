@@ -1,0 +1,45 @@
+r266 / E261 -- pole versus bare masses: where a Koide-type relation can live
+  pole masses: Q = 0.6666645 +- 5.1e-06  (|Q - 2/3| = 2.2e-06)
+
+==============================================================================
+A. The cutoff-dependent part of the QED dressing is the same for every flavour
+==============================================================================
+  m_bare,i = M_i [1 - (3 alpha/2pi) ln(L/M_i) - c alpha/pi]   (cut-off L; c is a scheme constant, same for all i)
+  => d ln m_i = const(L) + (3 alpha/2pi) ln M_i; the const(L) cancels in Q (Q is scale-free).
+  dQ/dln m_i = [-0.00879 -0.09153  0.10032]  (sum = 0.0e+00: Q is scale-free)
+  first-order shift Q(bare) - Q(pole) = (3 alpha/2pi) sum_i (dQ/dln m_i) ln M_i = +1.150e-03  = +226 x the measurement precision, for ANY cutoff L above m_tau
+
+==============================================================================
+B. Numerical check: MS-bar masses and cut-off masses
+==============================================================================
+  MS-bar at mu = m_tau: alpha(mu) = 1/133.93, masses [4.94930e-01 1.04344e+02 1.77271e+03] MeV, Q = 0.667851  (Q - Q_pole = +1.19e-03)
+  MS-bar at mu = 1 GeV: alpha(mu) = 1/134.51, masses [4.96042e-01 1.04565e+02 1.77635e+03] MeV, Q = 0.667843  (Q - Q_pole = +1.18e-03)
+  MS-bar at mu = M_Z: alpha(mu) = 1/128.42, masses [4.86758e-01 1.02741e+02 1.74651e+03] MeV, Q = 0.667921  (Q - Q_pole = +1.26e-03)
+  published MS-bar values at M_Z (Xing-Zhang-Zhou 2012, typed from memory): Q = 0.667929  (Q - Q_pole = +1.26e-03); same size and sign as the formula
+  cut-off (leading-log, resummed in the common factor) bare masses; Q does not depend on L:
+    L = 2 GeV .. 1.2e19 GeV: Q(bare) ranges 0.667827 .. 0.668514; offset from pole +1.16e-03 .. +1.85e-03
+    (the growth with L comes from mass-dependent second-order terms alpha^2 ln L ln M, which this crude resummed formula
+     keeps only roughly; the first-order result in A is the controlling number. Sign and size (>= 200 sigma) do not depend on L.)
+
+==============================================================================
+C. What a high-scale relation would have to be, and how a cancellation would have to work
+==============================================================================
+  If the pole masses obey Q = 2/3 exactly, the bare (any-cutoff) masses obey Q_UV = 2/3 - (+1.150e-03) = 0.665517,
+  which is not a simple number (0.66556; closest simple fractions 2/3 and 0.6667).  A simple relation fixed in the UV
+  and then dressed by ordinary QED misses the pole value by 226 sigma: ruled out unless a flavour-
+  dependent counter-term cancels the dressing.
+  A Sumino-type counter-term has the same ln M_i form with strength f: Q(pole) - 2/3 = (1 - f) * shift.
+    measurement precision 5.1e-06 -> f must equal 1 within 0.44 %  (5e-6 / 1.1e-03).
+    In the audit (E51, r56) the family-boson check used f = 1 by construction; a real one-loop calculation of the
+    family sector is not in the repository.
+  Medium reading: mass = total trapped energy includes the dressing (self-field), so the relation is naturally an
+  on-shell statement; what is NOT natural is a UV (grain-scale) pattern that survives the dressing at 1.5e-5.
+
+==============================================================================
+D. Size of the dressing at a few cut-offs
+==============================================================================
+    L = collider-limit grain 1 TeV          : delta m/m = e   5.0 %, mu   3.2 %, tau   2.2 %   spread e-tau 2.84 %
+    L = 2.8e-19 m point-like bound ~0.7 TeV : delta m/m = e   4.9 %, mu   3.1 %, tau   2.1 %   spread e-tau 2.84 %
+    L = GUT-ish 1e16 GeV                    : delta m/m = e  15.5 %, mu  13.6 %, tau  12.6 %   spread e-tau 2.84 %
+    L = Planck 1.2e19 GeV                   : delta m/m = e  18.0 %, mu  16.1 %, tau  15.1 %   spread e-tau 2.84 %
+  The spread (flavour-dependent part) is 2.8 % at every cutoff (= (3 alpha/2pi) ln(m_tau/m_e)).

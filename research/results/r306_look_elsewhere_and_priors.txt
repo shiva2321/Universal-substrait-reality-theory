@@ -1,0 +1,42 @@
+r306  E301  look-elsewhere and priors for the size match
+Lambda_obs = 2.0547 H0^2 (= 2.849e-122 in Planck units); all lengths in c/H0
+
+1. Look-elsewhere: Lambda_c = k / L^2 for 8 natural lengths L and 12 natural coefficients k (1/8pi ... 8pi)
+   96 (L, k) pairs;  median log10(Lambda_c / Lambda_obs) = -0.32,  16-84 % range -1.36 to +0.65
+   within 17 %         :   5 of 96 pairs = 5.2%
+   within 50 %         :  15 of 96 pairs = 15.6%
+   within a factor 2   :  21 of 96 pairs = 21.9%
+   pairs within 17 %:
+      L = Hubble radius c/H0                     k = 2       Lambda_c / Lambda_obs = 0.973
+      L = age c*t0                               k = 2       Lambda_c / Lambda_obs = 1.077
+      L = event horizon                          k = 3       Lambda_c / Lambda_obs = 1.105
+      L = de Sitter radius 1/H_L                 k = 3       Lambda_c / Lambda_obs = 1.000
+      L = Hubble 4-volume^(1/4)                  k = 4       Lambda_c / Lambda_obs = 0.951
+   A theory that says 'Lambda ~ k/L^2' and is free to choose L and k from this list hits within 17 % with probability 5% by construction.
+   So a 17 % hit by ONE pair is worth log2(1/0.05) = 4.3 bits at most, and the choice of the pair (here: V^(1/4) of the cone, k near 1) is made after the fact.
+
+2. Bayes factors for the size statement, with the null's width stated  (Lambda in Planck units: log10 Lambda_obs = -121.55)
+   model B (Lambda = alpha N / sqrt(V), alpha log-uniform in [1/8pi, 8pi], N unit normal): probability density at the observed value = 0.175 per decade
+   model B' (alpha log-uniform in [0.5, 2], 'order one'): 0.468 per decade
+   null models for log10 Lambda (Planck units), each log-uniform with the stated width (the usual expectation, a spike at 0 dex, would give 120 more decades):
+     null width [dex]   K = pB / pnull   bits    K (B-prime)   bits
+                    5              0.9   -0.2            2.3    1.2
+                   10              1.7    0.8            4.7    2.2
+                   30              5.2    2.4           14.0    3.8
+                  122             21.3    4.4           57.1    5.8
+   against another horizon rule (Lambda = k/L^2 for any L in the table, same coefficient range): K = 1, 0 bits: the size does not tell them apart.
+   against an anthropic expectation (a flat prior on Lambda cut off where galaxies stop forming; Weinberg 1987, Martel-Shapiro-Weinberg 1998; the observed value
+   is within about a factor 3 of the middle of that distribution, [recalled from the literature, not recomputed]): density per decade 0.1 to 0.8, so K(B / anthropic) = 0.2 to 1.7.
+
+3. Chance that an observer at a random time sees the match for a constant Lambda  (random = log-uniform in t over the stated window)
+   tolerance                window in t / t0  ln-width  P(window [0.1,10] t0)  P(window [0.01,100] t0)
+   17 %                      1.10 to  1.30      0.17                   3.7%                     1.8%
+   factor 2                  0.83 to  1.77      0.76                  16.4%                     8.2%
+   factor 3                  0.67 to  2.27      1.22                  26.5%                    13.2%
+   The factor-3 row is the same statement as 'rho_L and rho_m differ by less than a factor 3 today' (the coincidence problem): 8 to 30 % for a log-uniform observer.
+
+4. Reading
+   [computed] the number Lambda_obs * sqrt(V) is a pure cosmological number, 0.72 for the real history, 1.20 for E255's Lambda = 0 background, and 4 to 23 for other
+   natural volumes; a coefficient of order 1 to 8 pi in front is all that is claimed.  By itself it carries the same information as 'Omega_L ~ 1 now'.
+   [computed] a look-elsewhere over 96 natural (length, coefficient) pairs hits within 17 % for 5 % of them; within a factor 2 for 22 %.
+   [computed] against a log-uniform null of 10 to 122 decades the size is worth 0.8 to 4.4 bits; against other horizon rules 0; against the anthropic estimate about 0.

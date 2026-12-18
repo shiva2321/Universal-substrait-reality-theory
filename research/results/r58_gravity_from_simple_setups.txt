@@ -1,0 +1,148 @@
+
+==============================================================================
+S1a. One mass at rest: flow from the constraint law, and the push it gives a particle carried by it
+==============================================================================
+Field law (GUESS taken from GR's Hamiltonian constraint in river form):  (1/r^2) d(r v^2)/dr = 8 pi G rho  =>  r v^2 = 2 G m(r),
+m(r) = mass inside r.  Uniform star of radius R = 5 (G = M = 1).  A particle that drifts with a steady flow accelerates by
+a = (v . grad) v = d(v^2/2)/dr (radial).  Compare with Newton  g = G m(r)/r^2.
+    OUTSIDE the star: max |a_flow - g_Newton| / g_Newton = 2.50e-04  (finite differences only): Newton's 1/r^2 law, exactly.
+    INSIDE the star:  a_flow / g_Newton = -2.000  (v^2/2 = r^2/R^3 grows outward, so the drift push points OUTWARD, twice
+                      Newton's size).  The constraint-law river FAILS inside a static star.  [observation, not expected going in]
+    Control: a river with v^2/2 = -Phi_Newton (the velocity of a test body falling from rest at infinity through a
+    transparent star) gives max error 2.50e-04 inside and outside.  So the 'raindrop' river is right, the constraint law is not,
+    inside matter that is held up by pressure.
+    Why (checked by hand in GR's 3+1 form, flat slices, lapse alpha = 1): the momentum constraint D_j(K^ij - g^ij K) = 8 pi G j^i
+    is IDENTICALLY zero for any radial river, so it allows only j = 0: matter must fall WITH the flow (dust collapse, Oppenheimer-
+    Snyder, where r v^2 = 2Gm is exact).  A star that stands still against the flow has j != 0 in the river frame, and needs a
+    second field: the lapse alpha (local clock rate) != 1 inside.  In medium language: the substrate needs a 'clock-rate' or
+    pressure-like field as well as a velocity wherever matter resists the flow.  Outside matter one field (v) is enough.
+    Universality of free fall is automatic: the particle's own mass never enters, every particle rides the same flow.
+
+==============================================================================
+S1b. Orbits in the flow's acoustic metric: perihelion precession
+==============================================================================
+Sound (or any wave of the medium) in a flow v sees the metric ds^2 = -c^2 dt^2 + (dr + v dt)^2 + r^2 dOmega^2 (Unruh 1981).
+With v = c sqrt(r_s/r) this IS Schwarzschild in Painleve-Gullstrand coordinates.  Integrate a timelike geodesic numerically in
+the flow coordinates and measure the perihelion advance; compare with exact Schwarzschild quadrature and the weak-field formula.
+    r_peri =    30, r_apo =    60 r_s:  flow-metric orbit 2.498591e-01 rad/orbit,  exact Schwarzschild 2.498591e-01,  ratio 1.000000;  weak-field 3 pi r_s/(a(1-e^2)) = 2.3562e-01  (6 periapses)
+    r_peri =   100, r_apo =   200 r_s:  flow-metric orbit 7.190927e-02 rad/orbit,  exact Schwarzschild 7.190927e-02,  ratio 1.000000;  weak-field 3 pi r_s/(a(1-e^2)) = 7.0686e-02  (6 periapses)
+    r_peri =     8, r_apo =    20 r_s:  flow-metric orbit 1.036790e+00 rad/orbit,  exact Schwarzschild 1.036790e+00,  ratio 1.000000;  weak-field 3 pi r_s/(a(1-e^2)) = 8.2467e-01  (6 periapses)
+    Mercury (a = 5.7909e10 m, e = 0.2056 [typed]): 5.0199e-07 rad/orbit = 42.99 arcsec/century (observed GR part 42.98 +/- 0.04; the same number because the flow metric is Schwarzschild).
+    So for ONE static mass the flow with the escape-speed profile gives all of GR's classic tests (bending: r34; precession: here).
+    This is a check of the kinematics, not a derivation: the profile came from the constraint law, which was taken from GR.
+
+==============================================================================
+S2a. A star that explodes: what moves outward, and how fast
+==============================================================================
+Constraint law r v^2 = 2 G m(r,t).  A star of mass 1 throws off a thin spherical shell of mass f at speed u_shell.  Then
+m(r,t) = 1 - f for r < R_shell(t) and 1 for r > R_shell(t).  The flow outside the shell is unchanged (Birkhoff's theorem);
+inside, it drops at once.  So in the spherical case the 'news' of the explosion travels WITH THE EJECTA, not as a wave at c.
+A mass that 'appears from nothing' is forbidden: GR's momentum constraint ties dm/dt at radius r to the energy flux through r
+(conservation).  In a medium picture: the substrate cannot create a sink without matter flowing in from somewhere.
+Non-spherical changes (a lopsided explosion, an orbiting pair) DO send waves at c: gravitational waves (GW170817: |c_gw/c - 1| < ~1e-15).
+
+==============================================================================
+S2b. What an orbiting planet keeps as a record of the explosion (the 'history' lives in the motion)
+==============================================================================
+Planet on a circular orbit a = 1 around a star of mass 1 (G = 1).  The star loses a fraction f, either suddenly (shell passes the
+planet in << 1 orbit) or slowly (steady wind over 200 orbits).  Integrate the orbit with g = G m_enclosed(t) / r^2.
+    f = 0.3, sudden: bound: a = 1.7500, e = 0.4286          (theory e = f/(1-f) = 0.4286, a = (1-f)/(1-2f) = 1.7500)
+    f = 0.3, slow  : bound: a = 1.4286, e = 0.0005          (adiabatic theory: a = 1/(1-f) = 1.4286, e ~ 0)
+    f = 0.6, sudden: UNBOUND (E = +0.1000): the planet leaves (theory: unbound for f >= 1/2)
+    f = 0.6, slow  : bound: a = 2.5001, e = 0.0070          (adiabatic theory: a = 1/(1-f) = 2.5000, e ~ 0)
+    The final field (1 - f) is the same in every case; what differs is the ORBIT.  Same final field, different history -> different
+    motion forever.  This is the honest version of 'motion follows the history of disturbances': in GR the field itself keeps no
+    memory of a spherical explosion (only the tiny gravitational-wave memory of the non-spherical part), but the bodies do.
+    Real cases: binaries unbound by supernova mass loss (Blaauw 1961 kick), runaway OB stars, wide-orbit planets around white dwarfs.
+
+==============================================================================
+S3. Two masses: do single-mass rivers add?
+==============================================================================
+Masses 1 and 1 at (-1, 0) and (+1, 0) (G = 1).  Newtonian potential Phi = -sum 1/|x - x_i| on the plane z = 0 (3D potential).
+Candidate A: vector sum of the two single-mass rivers  v = v_1 + v_2,  v_i = -sqrt(2/|x-x_i|) (x - x_i)/|x - x_i|.
+Candidate B: the zero-energy Hamilton-Jacobi flow  v = -grad S, |grad S|^2 = -2 Phi  (eikonal; solved by fast marching inward from
+a circle of radius 30, where S = 0).  This is 'the velocity of the observer who fell from rest far away' for the pair.
+Test: does a particle drifting with the flow accelerate with Newton's g = -grad Phi?  a = (v . grad) v on a grid.
+    grid 1201 x 1201, spacing 0.050; statistics over |x| < 12 excluding 0.4 around each mass
+    A (vector sum):  median error 0.949,  90th percentile 0.982
+    B (eikonal)   :  median error 0.002,  90th percentile 0.008  (away from the seam y = 0, |x| < 1)
+    B on the seam (y = 0, |x| < 0.6): median error 17.82  (the eikonal flow has a kink there)
+    vertical flow just above / below the seam: +2.060 / -2.060  (opposite signs: flow converges onto the seam)
+    div v_B on the seam: median +22.5  vs  +0.06 away from it
+    Why A fails: each single river is curl-free, so the sum is too (a = grad(|v|^2/2)), but |v1 + v2|^2/2 = -Phi + v1.v2:
+    the cross term v1.v2 is a median 0.98 of |Phi| -> wrong forces.  Rivers add in v^2 only along a line.
+    Reading:  (i) two rivers do NOT add as vectors; the cross term v1.v2 gives O(1) wrong forces between and beside the masses.
+    (ii) A single potential flow with v^2/2 = -Phi does give Newton's law exactly wherever it is smooth, because (v.grad)v = grad(v^2/2)
+    for a curl-free flow.  But the flow coming down onto the pair from above and from below meets on the sheet between the masses (a
+    shock line of the eikonal: Hamilton-Jacobi characteristics cross there); there the flow converges
+    from both sides: a fluid would pile up there, or the sheet must be a sink.  The 'law' the medium obeys is non-linear in v
+    (linear in v^2 only for spherical symmetry).  In full GR, two bodies have no flat river slicing at all: the river picture
+    needs a non-flat spatial metric plus a shift (numerical relativity's lapse/shift), or extra 'twist' (Hamilton & Lisle 2008 for spin).
+
+==============================================================================
+S4a. The 'history' idea as a delayed pull: each body pulled toward where the other WAS
+==============================================================================
+Equal-mass circular binary, G = 1, masses 0.5 each, separation 1, each moving at v = 0.5.  Signal speed c_sig (the medium's c).
+  retarded    : pull toward the other's position at the retarded time t_r (the plain 'history' rule)
+  extrapolated: pull toward the retarded position + retarded velocity x (t - t_r)  (what Lienard-Wiechert / linearised GR give: the
+                velocity-dependent terms of the field make the pull point at the CURRENT position to this order; Carlip 2000)
+  instant     : control
+    c_sig =    50 (v/c = 0.010), retarded    : d ln a / dt = +1.586e-02 per unit time (e-folding time 10 orbits; a after 12 orbits = 2.0066)   [2s]
+    c_sig =    50 (v/c = 0.010), extrapolated: d ln a / dt = +2.673e-06 per unit time (e-folding time 5.95e+04 orbits; a after 12 orbits = 1.0002)   [2s]
+    c_sig =    50 (v/c = 0.010), instant     : d ln a / dt = -7.659e-14 per unit time (e-folding time none: no secular growth; a after 12 orbits = 1.0000)   [0s]
+    c_sig =   100 (v/c = 0.005), retarded    : d ln a / dt = +8.826e-03 per unit time (e-folding time 18 orbits; a after 12 orbits = 1.5833)   [1s]
+    c_sig =   100 (v/c = 0.005), extrapolated: d ln a / dt = +3.397e-07 per unit time (e-folding time 4.69e+05 orbits; a after 12 orbits = 1.0000)   [2s]
+    c_sig =   100 (v/c = 0.005), instant     : d ln a / dt = -7.659e-14 per unit time (e-folding time none: no secular growth; a after 12 orbits = 1.0000)   [0s]
+    c_sig =   200 (v/c = 0.003), retarded    : d ln a / dt = +4.684e-03 per unit time (e-folding time 34 orbits; a after 12 orbits = 1.3242)   [2s]
+    c_sig =   200 (v/c = 0.003), extrapolated: d ln a / dt = +4.498e-08 per unit time (e-folding time 3.54e+06 orbits; a after 12 orbits = 1.0000)   [2s]
+    c_sig =   200 (v/c = 0.003), instant     : d ln a / dt = -7.659e-14 per unit time (e-folding time none: no secular growth; a after 12 orbits = 1.0000)   [0s]
+    first-order estimate for c_sig = 50: d ln a/dt = 4 v^2/(c a) . Omega-units = 2.000e-02   (simulation 1.586e-02)
+    first-order estimate for c_sig = 100: d ln a/dt = 4 v^2/(c a) . Omega-units = 1.000e-02   (simulation 8.826e-03)
+    first-order estimate for c_sig = 200: d ln a/dt = 4 v^2/(c a) . Omega-units = 5.000e-03   (simulation 4.684e-03)
+    The initial rates scale as 1/c and agree with the first-order estimate to ~20% (the estimate ignores that the orbit widens).
+    Pure retardation pumps energy into the orbit at first order in v/c: orbits spiral OUT.  Laplace (1805) used this to bound
+    the speed of gravity; it is why a naive 'history' field is excluded.  The extrapolated rule cancels the first-order term;
+    its small leftover growth scales as (v/c)^3 here and is an artefact of this toy rule (GR's own leftover is a SHRINKING orbit at
+    order (v/c)^5, gravitational radiation, see S4b).
+
+==============================================================================
+S4b. Scaled to the Hulse-Taylor binary pulsar PSR B1913+16 (circular approximation, eccentricity ignored for this rule)
+==============================================================================
+    a = 1.9493e+09 m, v_rel = 439 km/s, v/c ~ 1.5e-03
+    retarded-pull rule:  dP/dt = +1.38e-02  (period GROWS; orbit doubles in ~24 days)
+    GR quadrupole (Peters-Mathews, e = 0.617): dP/dt = -2.4036e-12
+    observed (intrinsic): dP/dt = -2.398e-12 +/- 0.004e-12
+    retarded rule / observed = -5.8e+09 (wrong sign, ~6e+09 too big).  GR / observed = 1.0023
+    So: changes DO propagate at c (GW170817), but the pull of a moving body is not 'from where it was'.  The medium must carry the
+    source's momentum (a velocity-dependent field, like the magnetic part of electromagnetism: 'gravitomagnetism') so that the
+    lag cancels; what is left over is the tiny radiation-reaction term at order (v/c)^5, which GR gets right to 0.2%.
+
+==============================================================================
+S4c. Nested flows (galaxy -> Sun -> Earth) in numbers: what of an outer flow can be felt locally?
+==============================================================================
+    Sun's pull at the Earth:                        5.932e-03 m/s^2
+    Sgr A* (black hole) pull at the Sun:             8.745e-15 m/s^2   river speed sqrt(2GM/R0) = 2.1 km/s
+    whole Galaxy's pull at the Sun (Vc^2/R0):        2.126e-10 m/s^2   (24308 x the black hole's); 'galactic river' ~ v_esc ~ 550 km/s
+    Galactic TIDE across 1 AU (~4 Omega^2 r):        4.980e-19 m/s^2   = 8.4e-17 of the Sun's pull
+    distance where tide ~ Sun's pull:                2.28e+05 AU  (1.11 pc)  -> outer Oort cloud; the Galactic tide is
+                                                     what sends Oort-cloud comets inward (Heisler & Tremaine 1986).
+    Equivalence principle: the Sun, Earth and the space around them all ride the galactic flow together, so its uniform part
+    (hundreds of km/s, ~1e-10 m/s^2) has NO local effect; only its gradient (the tide) does.  So the nested picture is right as
+    bookkeeping of where motions came from, but each outer layer only reaches inner motion through tides and through the initial
+    conditions it left behind (S2b).  The supernova before the Sun is in the second category: by Birkhoff its field is gone, but the
+    gas motion it drove (and its 26Al / 60Fe in meteorites, the evidence for a nearby massive star) is still with us.
+
+==============================================================================
+Summary
+==============================================================================
+  S1 one mass: outside matter the constraint-law flow gives Newton exactly and, as an acoustic metric, Schwarzschild exactly
+     (precession matches to 1e-6, Mercury 42.99"/cy).  INSIDE a pressure-supported star it pushes the wrong way (-2 x Newton):
+     a velocity field alone is not enough; a second, clock-rate (lapse) field is needed where matter resists the flow.
+  S2 explosion: the constraint makes the field follow the matter (Birkhoff); 'appearing from nothing' is forbidden; the record of
+     the explosion survives in the orbits, not in the field.
+  S3 two masses: rivers do not add as vectors; a single eikonal river gives Newton where smooth but has a seam where flows collide.
+  S4 history: a pull from the other body's past position is ruled out (Hulse-Taylor: wrong sign, ~1e10 too large);
+     the medium must carry momentum (gravitomagnetic part) so the pull points at the present position.
+  Open: a field law for the flow that is not copied from GR, and that handles S3's seam and S4's momentum part.
+
+(run time 19 s)

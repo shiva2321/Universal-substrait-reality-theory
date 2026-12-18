@@ -1,0 +1,14 @@
+rotation loop 1x2pi: closed in SO(3) err=2.4e-16, lift sign=-1
+rotation loop 2x2pi: closed in SO(3) err=4.9e-16, lift sign=+1
+rotation loop 3x2pi: closed in SO(3) err=7.3e-16, lift sign=-1
+rotation loop 4x2pi: closed in SO(3) err=9.8e-16, lift sign=+1
+random closed loops: class matches parity of winding m in 300 of 300 {1: 148, -1: 152}
+belt trick: homotopy s: 4pi rotation loop -> constant; loop closure error and max angle swept
+  alpha=1.571  closure err=4.9e-16  lift sign=+1  max rotation angle=3.142
+  alpha=1.309  closure err=4.6e-16  lift sign=+1  max rotation angle=2.618
+  alpha=1.047  closure err=3.7e-16  lift sign=+1  max rotation angle=2.094
+  alpha=0.785  closure err=2.4e-16  lift sign=+1  max rotation angle=1.571
+  alpha=0.524  closure err=2.1e-16  lift sign=+1  max rotation angle=1.047
+  alpha=0.262  closure err=1.2e-16  lift sign=+1  max rotation angle=0.524
+  alpha=0.000  closure err=0.0e+00  lift sign=+1  max rotation angle=0.000
+2 pi loop (lift is a half great circle, endpoints antipodal) cannot be contracted: sign -1 is invariant under all deformations tested in (b).

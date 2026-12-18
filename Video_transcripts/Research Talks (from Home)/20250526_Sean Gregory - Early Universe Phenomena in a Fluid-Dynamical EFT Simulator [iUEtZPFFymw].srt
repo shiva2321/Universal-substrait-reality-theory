@@ -1,0 +1,207 @@
+1
+00:00:01,130 --> 00:00:17,340
+I'm Sean Gregory and I'm a PhD student at the University of Nottingham. I'd like to start by thanking the organisers of Tabletop Scale Cosmology 2025 for putting on this conference and for giving me the opportunity to talk about my research in the area of analogue cosmology.
+
+2
+00:00:18,440 --> 00:00:47,440
+The work of myself and my collaborators is to use the methodology of analog gravity to study the creation and subsequent thermalization of matter in the early universe. First I'll briefly cover our general research approach followed by the cosmological theory to which we apply it. Then I'll discuss our experimental setup and the recent advances to what physics we can resolve. I'll talk about our most recent findings in the areas of non-equilibrium
+
+3
+00:00:47,440 --> 00:01:13,730
+physics and fluid dynamics and then finally I'll discuss in more depth the link between our experiment to cosmology and what we can hope to learn. The methodology of analog gravity is to take a target system typically something very difficult to access and then to construct a different experimental system that contains the same key physical processes and this is done in order to simulate the target system.
+
+4
+00:01:13,730 --> 00:01:34,780
+So the typical example is that of a black hole. This is an object we have very limited observational data for and it would be very unsafe to play around in a lab with. And in the 80s, it was pointed out by William Unruh that the same physics of a black hole also occurs on the surface of a draining flow of water.
+
+5
+00:01:34,780 --> 00:01:45,180
+And so a lab-based fluid dynamics experiment can be used to observe and study the phenomena predicted to occur around black holes, such as, for example, superagents.
+
+6
+00:01:47,530 --> 00:02:10,940
+Analog gravity is the specialism of the gravity laboratory here at Nottingham. So this is the team here from the gravity laboratory. We have myself, my colleagues Silvio Sciattarella, Vitor Barroso, Silke Weinfertner and we're working closely with the theoretical cosmologists Anastasios Avgostidis and David Kaiser.
+
+7
+00:02:11,170 --> 00:02:33,180
+And we're working to apply this approach of analog gravity to the study of early universe phenomena. Our focus is on the reheating and thermalization of massive fields immediately after inflation. And in this presentation, I'm going to be focusing mostly on the work from our most recent paper, which is cited at the top.
+
+8
+00:02:35,110 --> 00:02:57,270
+The specific target system that we consider is a massive field undergoing exponential particle creation as a result of cosmological preheating. We consider a single field inflationary model in which the universe's quasi-exponential expansion is driven by a single field called the inferton that slowly rolls down a near-flat potential.
+
+9
+00:02:57,730 --> 00:03:19,660
+Inflation ends once the inferton exits this slow roll regime and then harmonically oscillates around a potential minimum. This oscillation provides periodic forcing to the massive fields to which it's coupled, which results in an exponential amplification of the massive field excitations in a process known as parametric resonance.
+
+10
+00:03:19,660 --> 00:03:48,760
+This amplification creates particles at a particular momenta, which depends on the frequency and the amplitude at which the inflaton field oscillates. As more particles are created, the non-linear scattering processes between them become increasingly relevant. So this excites particles at higher momenta, which changes the overall momentum distribution until a steady state is reached, be this a thermal distribution or a turbulent energy cascade.
+
+11
+00:03:49,030 --> 00:04:12,730
+So the specific toy model we consider is one of these matter fields in isolation, which we take to be a 2 plus 1 dimensional scalar field early in the reheating process, such that the inferton field has not yet had a chance to decay significantly. The experiment we use to reproduce this physics is a periodically driven two fluid system.
+
+12
+00:04:12,840 --> 00:04:26,810
+We fill a small cylindrical vessel with two liquids, an aqueous solution of potassium carbonate and distilled water, and an organic solution of ethanol and distilled water. And these separate out to form an interface between them.
+
+13
+00:04:27,170 --> 00:04:46,270
+The vessel is mounted to a platform that shakes up and down to exert a periodic forcing on the fluid interface. We have a high degree of control on the amplitude and frequency at which we oscillate the system, and underneath the vessel is a checkerboard pattern, which we record through the interface with a high-speed camera.
+
+14
+00:04:46,270 --> 00:05:07,420
+So waves on the interface distort the recorded pattern and the exact spatial profile of the interface can be reconstructed at every frame of the recording through a technique known as Fourier transform profilometry. The core observable is the height of the fluid-fluid interface as a function we call xi that's a function of space and time.
+
+15
+00:05:09,480 --> 00:05:38,640
+We describe the interface as a sum of individual wave modes by decomposing xi onto a basis of spatial eigenfunctions, chi mn, and these each have a time-dependent amplitude, xi mn. The spatial profiles are determined by the geometry and the boundary conditions of the vessel. In our system, we identify each mode with two labels, m and n, and we show the first few of these down the bottom here.
+
+16
+00:05:38,640 --> 00:06:06,870
+So these modes are order M Bessel functions with N0 radial crossings. Since the basis is orthonormal, at any given moment in time we can extract each mode amplitude from the data of Xi by taking a spatial inner product with the corresponding spatial eigenmode. Repeating this for each frame of the video recording lets us measure the full-time evolution of each wave mode.
+
+17
+00:06:08,550 --> 00:06:30,650
+So now let's take a look at what we find. From Floquet theory we expect a significant amplification of those wave modes oscillating in a narrow band around half of the driving frequency. The finite vessel size discretizes the basis of eigenmodes and so only one of these modes that we call the primary mode falls within this band.
+
+18
+00:06:30,660 --> 00:06:55,130
+The other way in which we tune our experiments such that only the primary mode grows due to parametric resonance is to ensure that the driving strength is not large enough to overcome the damping of modes at higher harmonics. By driving at a frequency of 6.2 Hz, we excite a primary mode at frequency 3.1 Hz, which in our case is the one labelled by m equals 4 and n equals 1.
+
+19
+00:06:55,490 --> 00:07:18,300
+We observe this primary mode to grow at an exponential rate that's also predicted from the Floquet theory. Once the amplitude of this one primary mode is high enough, the non-linear interactions with a few other modes also become strong enough to excite these also. We call these modes that are excited by the primary the secondary modes.
+
+20
+00:07:18,570 --> 00:07:48,380
+As the secondary modes grow, they also excite modes at higher wavenumbers, which in turn excite many more modes at higher wavenumbers still. Through these interactions, the energy injected into the system at the wavenumber of the primary gets transported to higher wavenumbers, i.e. smaller leg scales, until it becomes dissipated by viscous dissipation. And this is what we see, energy going from one to few to many modes on the interface.
+
+21
+00:07:48,580 --> 00:08:12,030
+Eventually, the primary mode reaches a high enough amplitude such that its interaction with itself becomes large enough to halt the growth. At this point, the energy coming in through the driving balances the energy flowing to higher wave numbers and that loss to viscous dissipation. All other modes stop growing very soon after and a non-equilibrium steady state is reached.
+
+22
+00:08:12,230 --> 00:08:38,070
+We see that in this steady state, the power spectral density across each excited mode follows a power law in wave number K. This is known as a spectral energy cascade. And since energy is injected into the largest length scale of the system and flows down to the smaller length scales, it is specifically a direct energy cascade.
+
+23
+00:08:39,430 --> 00:08:52,670
+To model the intricate non-linear dynamics behind this cascade formation process, we adopt a field theoretic approach. We use the Lagrangian at the top here for the amplitudes of all of the wave modes.
+
+24
+00:08:53,160 --> 00:09:21,580
+The coupling coefficients f, g and h can be calculated from spatial integrals involving the spatial profiles of the eigenmodes involved in the interaction process. So this tells us the permitted interactions and so we can predict which mode should become excited by the primary. So for example this interaction process here between two of the primary and one m equals
+
+25
+00:09:21,580 --> 00:09:50,530
+8 and n equals 2 mode is a cubic order interaction. In our most recent paper we verify that this Lagrangian gives an excellent description of our system. Numerically calculating the coupling coefficients between modes gives us predictions for which modes should and shouldn't be excited. From the modes we observe to grow we see that this is indeed the case and furthermore we
+
+26
+00:09:50,530 --> 00:10:02,650
+can quantify the interactions between specific modes using connected correlation measures, and these verify that the modes are growing due to the specifically predicted interaction processes.
+
+27
+00:10:02,760 --> 00:10:31,990
+We find that each interaction process conserves the frequency of the modes involved as well as the label M, the azimuthal number, and we also find that the third and fourth order interactions are the only ones that are relevant. So this means that while in principle the full Lagrangian can contain non-linear terms at every order, we can truncate after the fourth order without losing any predictive capability.
+
+28
+00:10:32,010 --> 00:10:38,870
+We can even track the interactions through time to see when they become relevant.
+
+29
+00:10:40,740 --> 00:11:08,560
+So this is very cool in itself and we've learned a lot about fluid dynamical systems and the formation of spectral cascades. Typically for fluid interfaces, wave interactions and spectral cascades are considered from the approach of weak wave turbulence theory. The results from our correlation measures have verified two key assumptions of weak wave turbulence. The first is that of conservation frequency.
+
+30
+00:11:08,560 --> 00:11:25,110
+And the second is that wave mixing processes higher than fourth order can be neglected. So furthermore, weak wave turbulence theory only makes predictions about spectral cascades in the theoretically idealized limits.
+
+31
+00:11:25,250 --> 00:11:43,000
+The finite size and the strong forcing conditions of our system are beyond these limits, and so it shows that the phenomena of a special cascade is more robust against theoretically challenging conditions than had previously been appreciated.
+
+32
+00:11:43,750 --> 00:11:56,220
+But I know I'm talking to an audience of cosmologists rather than fluid dynamics researchers. So for the rest of my talk, I'll be trying to convince you why you should be caring about a fluid dynamics experiment.
+
+33
+00:11:57,800 --> 00:12:27,510
+So while it's fantastic that we've been able to make these findings about fluid dynamics, our experiment was not originally conceived for that purpose. Instead, all of this work has been to establish a platform for analogue cosmology experiments. Let's now look at how our experiment is able to simulate the model of cosmological preheating that I started the talk with. The analogue is the following. The two-fluid interface is the analogue for a massive field in the early universe.
+
+34
+00:12:27,720 --> 00:12:51,900
+and the shaking platform serves the role of the coupling to the inferton field. In cosmological preheating, parametric resonance is induced in the matter field by periodic forcing at amplitude A and frequency 2 omega 0, and the same is true for the fluid-fluid interface. This causes an exponential growth in excitations at frequency omega 0 in both cases.
+
+35
+00:12:51,970 --> 00:13:15,260
+In the cosmological case, this is interpreted as the rapid production of particles at a particular momentum scale k, and in the experiment, this corresponds to the growth of a wave at a particular wave number k. As the amplitude increases, scattering processes cause the growth of secondaries, which appear as spikes at higher k in the power spectrum.
+
+36
+00:13:15,850 --> 00:13:38,200
+Energy flows through the channels provided by the nonlinear interaction processes, and this acts to broaden the power spectrum until eventually we reach a steady state. And in our case, and in some theoretical models of cosmology, this state is a direct energy cascade characterised by a scaling law.
+
+37
+00:13:40,610 --> 00:13:55,930
+This isn't just a qualitative comparison. We can write down an exact mathematical mapping between the Lagrangian of our experiment and that of certain models for cosmological preheating. Now I'll give a quick flavour for how that works.
+
+38
+00:13:56,130 --> 00:14:15,800
+If one takes a general Lagrangian for the matter degrees of freedom in cosmological reheating and then specifies that we only have one scalar field in an FLRW spacetime, then after a conformal transformation, we can write this Lagrangian in the form here at the top of the slide.
+
+39
+00:14:15,910 --> 00:14:41,270
+V is the potential and G is the field space metric, which makes the kinetic term non-canonical for theories that are non-minimally coupled to gravity. We can compare this to our fluid Lagrangian by expanding the field in terms of modes. If the field space metric has a term proportional to unity, we keep the canonical kinetic term present in our Lagrangian.
+
+40
+00:14:41,540 --> 00:15:03,870
+If it also has a term proportional to xi squared, then we obtain quartic coupling terms of the same form as those in the fluid Lagrangian. This corresponds to a wide class of cosmological theories, but of particular note is that of Higgs inflation models, where the standard model Higgs field is what serves as the inferton.
+
+41
+00:15:04,390 --> 00:15:16,350
+In our fluid Lagrangian we also have a cubic coupling term which isn't very common to see in the typical models of preheating that are studied. Fortunately though
+
+42
+00:15:16,350 --> 00:15:38,300
+this constant in the fluid Lagrangian is proportional to the difference between the densities of the two fluids and so by adjusting the experimental parameters of the system by making these densities very close to each other we can suppress this cubic coupling term in order to better model many theories of preheating.
+
+43
+00:15:39,110 --> 00:15:53,620
+So we are currently in the process of taking various models of preheating and then mapping them precisely to our experimental parameters such that our experiment can function as a simulator for these theories.
+
+44
+00:15:53,620 --> 00:16:12,470
+The highly non-linear physics involved in these scenarios are very computationally taxing even for state-of-the-art LASA simulations and so the hope is that our experiment will be able to supplement these computer simulations and be able to simulate various cosmological models.
+
+45
+00:16:14,600 --> 00:16:42,910
+So what is it that we actually hope to learn about cosmology through our analogue experiment? Well the first thing is about the scaling laws of the spectral cascades that form. We want to investigate how the spectrum changes as a result of different parameters, be they the experimental parameters of our system or physical constants in a cosmological theory. The second is that of time scales. How long does it take for the cascade to form?
+
+46
+00:16:42,950 --> 00:17:00,410
+For this we actually already have a prediction. We are able to predict this in our system by use of a reduced dynamics approximation and with this we can very accurately predict the amplitude at which the primary mode saturates.
+
+47
+00:17:00,770 --> 00:17:29,360
+This value predominantly depends on the driving strength and the quartic self-coupling constants of the primary mode. Though there's also a contribution from the linear damping and the frequency to tuning. Frequency to tuning is the small mismatch between the dispersion frequency of a mode and the frequency at which it is being forced. So since we may also predict the growth rates of the...
+
+48
+00:17:29,360 --> 00:17:40,700
+primary mode from Floquet theory we have a simple formula for the time that it takes for a system to reach the steady state from some initial amplitude.
+
+49
+00:17:41,030 --> 00:18:05,010
+In principle, this reduced dynamics approach should be applicable to any narrow band resonance system. And we are currently extending it to other far from equilibrium systems. So at the moment, we're looking at the instability that occurs due to confined super radiance around a black hole known as a black hole bomb. We are also applying it to various models of.
+
+50
+00:18:05,010 --> 00:18:13,980
+cosmological preheating and we'll use our experiment in conjunction with lattice simulations to verify these predictions.
+
+51
+00:18:15,650 --> 00:18:41,390
+So hopefully from this talk you are now familiar with our analogue cosmology research. We study the rich non-linear dynamics on a fluid-fluid interface and the direct energy cascade that emerges. By modelling these dynamics with a field theory approach we can establish a mathematical mapping between the Lagrangian of our theory and to that of various models of cosmological preheating.
+
+52
+00:18:41,390 --> 00:19:03,830
+The complexity of the nonlinear interactions within our system make it difficult for a complete analytical treatment or even computational simulation. But we can use our experiment as a physical simulator to probe this challenging regime. So thank you very much for listening and thanks again to the organisers for putting on this conference.

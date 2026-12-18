@@ -1,0 +1,95 @@
+
+
+==============================================================================
+P1. The substrate's dispersion in the standard language of Lorentz-violation tests
+==============================================================================
+Substrate (A): 1 - omega/(ck) = beta (ka)^2 with beta = 0.0407 (r62, 3D, the same in every direction to 0.5 %).
+Squaring: E^2 = p^2 c^2 [1 - 2 beta (p a / hbar)^2] = p^2 c^2 + eta_2 p^4 c^4 / E_P^2 with  eta_2 = -2 beta (a / lP)^2.
+Auger's convention (arXiv:2112.06773 eq. 2.2): E^2 - p^2 = m^2 + delta_n E^(2+n)  =>  delta_2 = eta_2 / E_P^2.
+Sign: NEGATIVE (subluminal, slower than c at high energy) for every substrate measured in r62: a grain can only slow waves.
+Odd powers (eta_1, birefringence) vanish for a parity-symmetric random substrate (r62), so the leading effect is quadratic.
+
+    spacing a / lP    eta_2 (beta=0.0407)       range beta 0.03-0.07
+              0.50                 -0.020       -0.015 .. -0.035    
+              1.00                 -0.081       -0.060 .. -0.140    
+              2.00                 -0.326       -0.240 .. -0.560    
+              3.20                 -0.834       -0.614 .. -1.434    
+              5.00                 -2.035       -1.500 .. -3.500    
+             10.00                 -8.140       -6.000 .. -14.000   
+  => at Jacobson's spacing (a = 3.2 lP, E59) the substrate predicts eta_2 = -0.83: an O(1) Planck-scale coefficient,
+     i.e. NOT tuned small.  Substrate (B) (spacetime-random, causal set) predicts eta_2 = 0 exactly (no frame to disperse in).
+
+Caveats:  [1] beta is measured for SCALAR waves; the photon is a vector wave on the cell complex (Maxwell via discrete exterior
+calculus is open, THEORY_CURRENT 8.3), so beta_photon is assumed equal to O(1) accuracy [guess].  [2] Dimension-4 Lorentz
+violation induced by loops (Collins et al. 2004) is E80's separate tuning problem; this test assumes it is somehow absent.
+
+==============================================================================
+P2. The sharp test: ultra-high-energy photons and the CMB (pair-production threshold)
+==============================================================================
+Derivation (head-on, at threshold the e+ e- share E equally):  energy  E + eps = 2 E_e,  momentum  p - eps = 2 p_e.
+  (E+eps)^2 - (p-eps)^2 = 4 (E_e^2 - p_e^2)  ->  eta_g p^4/E_P^2 + 4 eps E = 4 m_e^2 + 4 eta_e (p/2)^4 / E_P^2
+  ->  eps_th(E) = m_e^2 / E + (eta_e/4 - eta_g) E^3 / (4 E_P^2).
+  GR: eps_th falls as 1/E (higher-energy photons need softer partners).  Substrate (eta_e = eta_g = eta < 0): the second
+  term (3/4)|eta| E^3 / (4 E_P^2) RISES as E^3 and wins above E_x = (16 m_e^2 E_P^2 / (3|eta|))^(1/4).
+  eta =   -0.07:  E_x = 2.33e+17 eV;  threshold back above 10 kT_CMB (CMB effectively transparent) at E = 2.99e+18 eV
+  eta =   -0.83:  E_x = 1.26e+17 eV;  threshold back above 10 kT_CMB (CMB effectively transparent) at E = 1.31e+18 eV
+  eta =   -7.00:  E_x = 7.38e+16 eV;  threshold back above 10 kT_CMB (CMB effectively transparent) at E = 6.45e+17 eV
+
+Attenuation length on the CMB (Breit-Wheeler, s_eff = s - Delta; radio background not included -> GR lengths above 1e19 eV
+are upper limits; the LIV shift acts on the radio background even more strongly since its photons are softer):
+      E (eV)             GR / substrate (B)        substrate (A), a = 1 lP      substrate (A), a = 3.2 lP
+    1.00e+17                       0.0534 Mpc                       0.0534 Mpc                        0.053 Mpc
+    3.16e+17                        0.132 Mpc                        0.127 Mpc                        0.108 Mpc
+    1.00e+18                        0.342 Mpc                        0.233 Mpc                          2.7 Mpc
+    3.16e+18                        0.911 Mpc                     2.41e+04 Mpc                        1e+09 Mpc
+    1.00e+19                         2.49 Mpc                        1e+09 Mpc                        1e+09 Mpc
+    3.16e+19                         6.92 Mpc                        1e+09 Mpc                        1e+09 Mpc
+    1.00e+20                         19.5 Mpc                        1e+09 Mpc                        1e+09 Mpc
+    3.16e+20                         55.7 Mpc                        1e+09 Mpc                        1e+09 Mpc
+    1.00e+21                          161 Mpc                        1e+09 Mpc                        1e+09 Mpc
+  Sanity check (GR): at 2.2e15 eV the CMB attenuation length is 7.1 kpc (literature: ~8-10 kpc, the Galactic PeV horizon).
+
+Auger photon bound (conditional on a sub-dominant proton component above 1e19 eV, 5 sigma):  |eta_gamma,2| < 0.0149
+  (photon-only LIV).  With electrons sharing the substrate's eta the threshold shift is 3/4 as large -> |eta| < 0.0199.
+  substrate (A) prediction at Jacobson's spacing: |eta| = 0.83  ->  42x above the bound.
+  allowed spacing: a < 0.49 lP (beta = 0.0407);  0.38-0.58 lP over beta 0.03-0.07.
+  Jacobson's G needs a = lP sqrt(4 N_s eta_1) (E59): a < 0.49 lP means N_s < 2 species,
+  but the Standard Model alone has ~100.  => IF the highest-energy cosmic rays contain some protons, substrate (A) with photons
+  dispersing like its scalar waves is RULED OUT.  If they are all heavy nuclei (as Auger's composition trend suggests), the
+  bound disappears and the test moves to the next generation (AugerPrime composition, GRAND, IceCube-Gen2 radio).
+Substrate (B) predicts GR's attenuation exactly: a UHE photon flux far above GR's cosmogenic expectation would rule out (B);
+a flux consistent with GR, together with a proven proton fraction, rules out (A).  The test DISCRIMINATES between the two.
+
+Other bounds on the same coefficient (both much weaker than the threshold test):
+  time of flight, LHAASO GRB 221009A: E_QG,2 > 6.9e+11 GeV;  substrate: E_QG,2 = 1.1e+19 GeV -> factor 1.6e+07 too small to see (E57 found the same).
+  photon decay / vacuum Cherenkov (LHAASO Crab): need SUPERluminal photons / electrons -> not triggered by a subluminal
+  substrate.  If electrons and photons have different beta, electrons are superluminal RELATIVE to light; the Crab bound
+  E_LV,e2 > 2e16 GeV allows |eta_e - eta_gamma| up to 3.7e+05: no constraint at O(1).
+  Auger hadrons: bound only superluminal hadrons (|eta| < 0.15); a subluminal substrate is untested there.
+
+==============================================================================
+P3. Every other candidate: predicted size vs best current sensitivity (log10 of the ratio; >= 0 means testable now)
+==============================================================================
+  interferometer: arm L = 4 km, beam w = 6 cm, speed through the substrate v = 370 km/s (CMB frame):
+    path-length noise ASD = sqrt(2 a^3 L / (w v)) = 2.2e-52 m/sqrt(Hz) (per-cell index variance 1, an upper bound)
+    vs LIGO ~4e-20 m/sqrt(Hz) at 100 Hz;  Holometer (Hogan-type noise) is less sensitive in this form.
+  everpresent Lambda (r146): typical change of dark energy since z = 1 vs DESI's ~25 % precision -> log10 ratio +0.7
+
+  candidate                                                substrate    log10(prediction / sensitivity)
+  UHE photon threshold (Auger, if protons present)                 A                                1.6
+  Photon time of flight, quadratic (LHAASO GRB)                    A                              -14.4
+  Light-speed anisotropy, lab cavities (1e-18)                     A                              -30.5
+  Direction-dependent G, pulsars (1.6e-9)                          A                              -25.9
+  GW dispersion at 100 Hz (GW170817, 1e-15)                        A                              -66.3
+  LIGO noise from moving through frozen grain                      A                              -32.3
+  Bounce-cap correction to M87* shadow (EHT ~10 %)               A+B                              -94.5
+  Bounce-cap correction to 10 Msun ringdown (LIGO ~10 %)         A+B                              -76.9
+  Everpresent Lambda: dark energy wanders (DESI, r146)             B                                0.7
+
+  Not predictions (free parameters, or no signal):
+   * Preferred-frame couplings c13, c14, c2 (alpha_1, alpha_2): bounded (E60) but not fixed by the substrate.
+   * Black-hole echoes: the river horizon is smooth (E62), the cap acts only near the centre -> NO echoes; agrees with LIGO's
+     null searches but GR says the same, so it does not discriminate.
+   * Bounce of primordial black holes of ~1e23 kg today (E62): signal depends on whether such black holes exist; no bound.
+   * Causal-set 'swerves' (momentum diffusion): its rate is a free parameter in the literature; only bounded.
+   * Minimum black-hole mass 0.83 m_P (E64): remnants are not directly observable.

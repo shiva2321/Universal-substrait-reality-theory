@@ -1,0 +1,17 @@
+layers needed for each lepton, D = ln(M/m)/kappa
+M=1 TeV {'e': 18.1, 'mu': 11.4, 'tau': 7.9}
+M=M_Planck {'e': 64.4, 'mu': 57.7, 'tau': 54.2}
+gaps in sites (kappa=0.80): e-mu 6.66, mu-tau 3.53 (not integers; E510 ratio 1.889)
+
+right-handed leak eps_R = K (m/M)^2
+ M=1e+03 GeV: {'e': '1.44e-09', 'mu': '6.14e-05', 'tau': '1.74e-02'}
+ M=1e+04 GeV: {'e': '1.44e-11', 'mu': '6.14e-07', 'tau': '1.74e-04'}
+ M=1e+05 GeV: {'e': '1.44e-13', 'mu': '6.14e-09', 'tau': '1.74e-06'}
+ratio eps(tau)/eps(e) = 1.21e+07, eps(mu)/eps(e)=4.28e+04 (pure mass^2: no free parameter)
+eps_R<0.17^2=0.029 (weight reading); K=5.5e+02: wall scale M > 245 GeV
+eps_R<0.17^2=0.029 (weight reading); K=5.5e+03: wall scale M > 775 GeV
+eps_R<0.17^2=0.029 (weight reading); K=5.5e+04: wall scale M > 2451 GeV
+eps_R<0.17 (amplitude-like reading); K=5.5e+02: wall scale M > 101 GeV
+eps_R<0.17 (amplitude-like reading); K=5.5e+03: wall scale M > 320 GeV
+eps_R<0.17 (amplitude-like reading); K=5.5e+04: wall scale M > 1011 GeV
+at M=775 GeV electron needs 17.8 sites; at Planck 64 sites

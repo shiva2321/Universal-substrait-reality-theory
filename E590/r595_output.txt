@@ -1,0 +1,37 @@
+N=3000  columns: mode k relax/grow -> dim (mean over 3 seeds), max radius
+random k=2 rel=  0  d= 4.20 +-0.02  rmax=8
+random k=2 rel=  2  d= 3.77 +-0.11  rmax=9
+random k=2 rel= 10  d= 3.78 +-0.00  rmax=6
+/mnt/attach/project-files/E590/r595_grow_relax.py:61: RuntimeWarning: Mean of empty slice
+  print(f"{mode:6s} k={k} rel={rel:3d}  d={np.nanmean(ds):5.2f} +-{np.nanstd(ds):4.2f}  rmax={np.mean(Ls):.0f}",flush=True)
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+random k=2 rel= 40  d=  nan +- nan  rmax=3
+random k=3 rel=  0  d=  nan +- nan  rmax=6
+random k=3 rel=  2  d=  nan +- nan  rmax=7
+random k=3 rel= 10  d=  nan +- nan  rmax=7
+random k=3 rel= 40  d=  nan +- nan  rmax=4
+random k=4 rel=  0  d=  nan +- nan  rmax=6
+random k=4 rel=  2  d=  nan +- nan  rmax=6
+random k=4 rel= 10  d=  nan +- nan  rmax=6
+random k=4 rel= 40  d=  nan +- nan  rmax=7
+random k=6 rel=  0  d=  nan +- nan  rmax=5
+random k=6 rel=  2  d=  nan +- nan  rmax=5
+random k=6 rel= 10  d=  nan +- nan  rmax=5
+random k=6 rel= 40  d=  nan +- nan  rmax=5
+local  k=2 rel=  0  d= 3.40 +-0.25  rmax=10
+local  k=2 rel=  2  d= 3.53 +-0.22  rmax=8
+local  k=2 rel= 10  d=  nan +- nan  rmax=3
+local  k=2 rel= 40  d=  nan +- nan  rmax=2
+local  k=3 rel=  0  d=  nan +- nan  rmax=8
+local  k=3 rel=  2  d=  nan +- nan  rmax=8
+local  k=3 rel= 10  d=  nan +- nan  rmax=6
+local  k=3 rel= 40  d=  nan +- nan  rmax=3
+local  k=4 rel=  0  d=  nan +- nan  rmax=7
+local  k=4 rel=  2  d=  nan +- nan  rmax=7
+local  k=4 rel= 10  d=  nan +- nan  rmax=6
+local  k=4 rel= 40  d=  nan +- nan  rmax=3
+local  k=6 rel=  0  d=  nan +- nan  rmax=6
+local  k=6 rel=  2  d=  nan +- nan  rmax=6
+local  k=6 rel= 10  d=  nan +- nan  rmax=5
+local  k=6 rel= 40  d=  nan +- nan  rmax=5

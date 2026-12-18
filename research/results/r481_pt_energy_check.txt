@@ -1,0 +1,12 @@
+Energy per element E/N = S4/N + mu*N0/N.  4D sprinkling (measured) vs the lowest-T parallel-tempering state (T = 1.0).
+   N   mu | sprinkling E/N  (S4/N, N0/N) | PT T=1 E/N (r, height, N0/N)
+   48  4.0 |     10.31   (+2.84, 1.87)   |      1.64  (r 0.054, h 3.0, N0/N 1.15);  lowest over ladder 1.64
+   96  4.0 |     14.17   (+0.69, 3.37)   |      6.29  (r 0.041, h 2.0, N0/N 1.97);  lowest over ladder 6.29
+  160  4.0 |     20.21   (+0.76, 4.86)   |      9.50  (r 0.042, h 2.0, N0/N 3.32);  lowest over ladder 9.50
+  256  4.0 |     30.36   (+1.46, 7.22)   |     14.13  (r 0.041, h 2.0, N0/N 5.28);  lowest over ladder 14.13
+   96  1.0 |      3.16   (-0.59, 3.75)   |     -9.86  (r 0.269, h 3.0, N0/N 12.63);  lowest over ladder -9.86
+  256  1.0 |      6.06   (-1.59, 7.65)   |    -19.22  (r 0.258, h 2.0, N0/N 32.94);  lowest over ladder -19.22
+
+Equilibration check, N = 96, mu = 4: 3000 sweeps vs 20000 sweeps (r at T = 1.0, 2.1, 4.6; height)
+  sweeps   3000: T=1.0: r 0.041 h 2.0   T=2.6: r 0.137 h 2.0   T=5.6: r 0.192 h 2.0   (26 s)
+  sweeps  20000: T=1.0: r 0.041 h 2.0   T=2.6: r 0.143 h 2.0   T=5.6: r 0.198 h 2.0   (177 s)

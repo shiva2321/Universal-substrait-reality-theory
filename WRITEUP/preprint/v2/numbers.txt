@@ -1,0 +1,16 @@
+Sun: Schwarzschild radius rs = 2.954 km
+Unruh temperature for a=9.81 m/s^2: 3.98e-20 K
+Hawking T for 1 solar mass: 6.17e-08 K
+Induced G proportional to 1/eta:  [np.float64(10.34), np.float64(8.93), np.float64(8.15)]  spread (max-min)/max = 21.2%
+Koide Q (PDG masses) = 0.6666605 ; 2/3 = 0.6666667 ; difference = -6.16e-06
+Q range from m_tau +-0.12 MeV: 0.6666537 .. 0.6666673
+random log-uniform triples (me..mtau) with |Q-2/3|<0.01 : 2.34e-02
+random log-uniform triples (me..mtau) with |Q-2/3|<0.001 : 2.37e-03
+random log-uniform triples (me..mtau) with |Q-2/3|<0.0001 : 2.28e-04
+fraction within the observed distance 6.2e-06 of 2/3 : 1.40e-05
+min sum NO = 0.0589 eV, IO = 0.1005 eV
+bits of evidence for a hit at the error level: {'1/α': np.float64(12.1), 'm_p/m_e': np.float64(16.2), 'sin²θ_W': np.float64(-8.7), 'α_s': np.float64(-14.1), '1/α at grain': np.float64(-15.1)}
+alpha_G=(m_p/M_Pl)^2 = 5.906e-39 ; 1/alpha_G = 1.693e+38
+c*t0 = 1.306e+26 m ; ct0/lP = 8.079e+60
+Lambda*lP^2 = 2.845e-122 ; 1/(ct0/lP)^2 = 1.532e-122 ; ratio = 1.86
+if V ~ (ct0)^4 : 1/sqrt(N) = 1.532e-122 (vs Lambda lP^2 = 2.845e-122)

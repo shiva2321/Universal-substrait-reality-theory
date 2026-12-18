@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "video_id": "McsgRggUjE4",
+    "url": "https://www.youtube.com/watch?v=McsgRggUjE4",
+    "title": "What Planet Is Super Mario World?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 372,
+    "upload_date": "20150211",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 7.011,
+  "created_at": "2026-12-15T05:25:12.950858+00:00",
+  "text": "Super Mario can jump higher than a kangaroo on steroids, but how does he do that? And is there any real life planet where you could jump like Mario? My name is Gabe, and this is Space Time. So how can we understand Mario's crazy jumping ability? Let's start with how gravity affects motion, because that has a huge effect on jumping. Now on Earth, an object rising straight upward will lose 9.8 meters per second of its speed each second. Likewise, a falling object will gain 9.8 meters per second of extra speed each second. For simplicity, let's round the 9.8 to 10. So drop a ball out a window. One second later, it's moving at 10 meters per second. Two seconds later, 20 meters per second. Three seconds later, 30. and so forth. Now, mass and shape are irrelevant. If you took air resistance out of the picture, Bowser and a mushroom would slow down when rising or speed up when falling in lockstep. That rate, around 10 meters per second per second, or 10 meters per second squared, is called the acceleration due to gravity, or the surface gravity of Earth. And it's usually denoted by a lowercase letter g. Now, a planet's surface gravity has a huge effect on how high you can jump on that world. Low gravity, for instance, is why astronauts in heavy spacesuits could jump so high on the moon. But on any given planet, there's a simple relationship between its g value the maximum height you reach during a jump from the surface of that planet, and the amount of time it takes you to reach that height. G equals twice the height divided by the square of the rise time. If you're interested in where that formula comes from, you can check out the link in the description. But we are going to use the formula to measure G on Super Mario World. All we need to do is time one of Mario's jumps and measure the height of that jump. Time we can measure with a simple stopwatch. Jump height we can measure by using Mario himself as a ruler. Careful internet research, which you can also find in the description, reveals that Mario's official stature is 1.55 meters, or about 5 feet 1 inches tall. Now, I did a crude version of this experiment with Super Mario World on a Super Nintendo Entertainment System circa 1991. I had Mario do regular jumps in place, not the spin jumps. And I used some tape to mark where the top of his hat was at the apex of the jump and before the jump. I found that he jumps about two and a quarter Marios. Multiply that by his height of 1.55 meters, and you find that his jump height is almost three and a half meters. Timing the jump is trickier, though, because it happens so fast. I ended up timing 15 successive jumps, dividing that by 15 to get the up and down time for one jump, and then dividing that by two to get the time to reach the apex. My result is about 0.3 seconds. from launch to apex. Now let's put these numbers into the formula from before. If we set h to 3.5 meters and t to 0.3 seconds, we get a final g value of around 78 meters per second per second, or almost eight Earth g's. That means Super Mario World has about eight times the surface gravity of Earth. Now, as it turns out, other people have done more sophisticated versions of these measurements, using Nintendo emulators, screen capture programs, and actual mathematical software. Their results show some variation, but all give surface gravities of between 5 and 10 Earth Gs, which is consistent with my crude calculation. Moreover, their more detailed analyses confirm that Super Mario World respects the rules of gravity, meaning Mario's speed does indeed change at a steady rate whenever he jumps or falls, so that our method of measuring Gs should be kosher. And the bottom line is that G is bigger on Super Mario World than on Earth, so that weaker gravity is not, in fact, the key to Mario's jumping prowess. What is it? Crazy leg strength, like superhuman leg strength. Remember, gravity is eight times stronger on Super Mario World than it is on Earth, yet Mario jumps much higher than we can on Earth. So his takeoff speed must be really big. How big? If Mario were on Earth, he would have a takeoff speed of over 50 miles an hour and be able to jump about 28 meters or over 90 feet. That means Mario could hurdle the Rockefeller Center Christmas tree with room to spare. So it's highly implausible that Mario is even human. And not just because of the jumping. On a planet with eight times Earth's surface gravity, your blood is eight times as heavy. Now, a human heart couldn't pump that up to the brain so an actual Italian plumber would be unconscious or dead. So in terms of human physiology, at least, Super Mario gets a realism fail. But what about Super Mario World itself? Do any real life planets have that large a G? Well, G on a given planet? is determined by a combination of that planet's mass and its radius. You can compute it with the following formula using Earth's mass and radius as a reference. What you find is that all the major rocky bodies, that means the moon, Mars, Venus, Mercury, All of them have smaller g values than Earth does. The gas giant planets like Uranus, Neptune, and Saturn don't have solid surfaces to stand on, per se. But just for comparison, the g values they would have are all within 15% or so of Earth. Even on Jupiter, g is only 2 and 1 half times or so Earth's value. So Super Mario World is clearly not in our solar system. Comparisons to planets outside the solar system are trickier because astronomers don't have good estimates of both mass and radius for most exoplanets. Exoplanets.org has a table where you can search through the ones for which we can estimate the surface gravity, and you find that those with values that are many times Earth Gs are thought to be gas giants. In fact, G values this large would more likely occur on stars. Now, though the jury is still out, most models of planet formation also suggest that it's hard to have both a high G and a solid surface. What planet is Super Mario World? Well, a planet with a solid surface where Mario could jump exactly the way he does in the game is unlikely to exist, at least in our universe. Now, I suppose Super Mario World could be a platform at the edge of some gas giant, but then what's holding up the platform? Donkey Kong. Remember, you can try this experiment yourself, even with rough measurements like mine. It'd actually be cool to know how strong gravity is in other versions of Super Mario games, or in other games altogether. If you find out, and especially if you find a game that mimics the gravity of any actual planet, please let me know in the comments, along with your measurements. I'll report any interesting discoveries on the next episode of Space Time. And hey, if you like space stuff, please subscribe.",
+  "segments": [
+    {
+      "start": 2.76,
+      "end": 13.08,
+      "text": "Super Mario can jump higher than a kangaroo on steroids, but how does he do that? And is there any real life planet where you could jump like Mario? My name is Gabe, and this is Space Time."
+    },
+    {
+      "start": 18.44,
+      "end": 47.81,
+      "text": "So how can we understand Mario's crazy jumping ability? Let's start with how gravity affects motion, because that has a huge effect on jumping. Now on Earth, an object rising straight upward will lose 9.8 meters per second of its speed each second. Likewise, a falling object will gain 9.8 meters per second of extra speed each second. For simplicity, let's round the 9.8 to 10. So drop a ball out a window. One second later, it's moving at 10 meters per second. Two seconds later, 20 meters per second. Three seconds later, 30."
+    },
+    {
+      "start": 47.81,
+      "end": 57.79,
+      "text": "and so forth. Now, mass and shape are irrelevant. If you took air resistance out of the picture, Bowser and a mushroom would slow down when rising or speed up when falling in lockstep."
+    },
+    {
+      "start": 57.99,
+      "end": 83.1,
+      "text": "That rate, around 10 meters per second per second, or 10 meters per second squared, is called the acceleration due to gravity, or the surface gravity of Earth. And it's usually denoted by a lowercase letter g. Now, a planet's surface gravity has a huge effect on how high you can jump on that world. Low gravity, for instance, is why astronauts in heavy spacesuits could jump so high on the moon. But on any given planet, there's a simple relationship between its g value"
+    },
+    {
+      "start": 83.1,
+      "end": 105.28,
+      "text": "the maximum height you reach during a jump from the surface of that planet, and the amount of time it takes you to reach that height. G equals twice the height divided by the square of the rise time. If you're interested in where that formula comes from, you can check out the link in the description. But we are going to use the formula to measure G on Super Mario World. All we need to do is time one of Mario's jumps and measure the height of that jump."
+    },
+    {
+      "start": 105.28,
+      "end": 133.6,
+      "text": "Time we can measure with a simple stopwatch. Jump height we can measure by using Mario himself as a ruler. Careful internet research, which you can also find in the description, reveals that Mario's official stature is 1.55 meters, or about 5 feet 1 inches tall. Now, I did a crude version of this experiment with Super Mario World on a Super Nintendo Entertainment System circa 1991. I had Mario do regular jumps in place, not the spin jumps. And I used some tape to mark where the top of his hat was at the apex of the jump and before the jump."
+    },
+    {
+      "start": 133.6,
+      "end": 156.54,
+      "text": "I found that he jumps about two and a quarter Marios. Multiply that by his height of 1.55 meters, and you find that his jump height is almost three and a half meters. Timing the jump is trickier, though, because it happens so fast. I ended up timing 15 successive jumps, dividing that by 15 to get the up and down time for one jump, and then dividing that by two to get the time to reach the apex. My result is about 0.3 seconds."
+    },
+    {
+      "start": 156.54,
+      "end": 174.87,
+      "text": "from launch to apex. Now let's put these numbers into the formula from before. If we set h to 3.5 meters and t to 0.3 seconds, we get a final g value of around 78 meters per second per second, or almost eight Earth g's. That means Super Mario World has about eight times the surface gravity of Earth."
+    },
+    {
+      "start": 175.08,
+      "end": 202.54,
+      "text": "Now, as it turns out, other people have done more sophisticated versions of these measurements, using Nintendo emulators, screen capture programs, and actual mathematical software. Their results show some variation, but all give surface gravities of between 5 and 10 Earth Gs, which is consistent with my crude calculation. Moreover, their more detailed analyses confirm that Super Mario World respects the rules of gravity, meaning Mario's speed does indeed change at a steady rate whenever he jumps or falls, so that our method of measuring Gs should be kosher."
+    },
+    {
+      "start": 202.54,
+      "end": 210.91,
+      "text": "And the bottom line is that G is bigger on Super Mario World than on Earth, so that weaker gravity is not, in fact, the key to Mario's jumping prowess. What is it?"
+    },
+    {
+      "start": 211.01,
+      "end": 238.66,
+      "text": "Crazy leg strength, like superhuman leg strength. Remember, gravity is eight times stronger on Super Mario World than it is on Earth, yet Mario jumps much higher than we can on Earth. So his takeoff speed must be really big. How big? If Mario were on Earth, he would have a takeoff speed of over 50 miles an hour and be able to jump about 28 meters or over 90 feet. That means Mario could hurdle the Rockefeller Center Christmas tree with room to spare. So it's highly implausible that Mario is even human."
+    },
+    {
+      "start": 238.66,
+      "end": 261.47,
+      "text": "And not just because of the jumping. On a planet with eight times Earth's surface gravity, your blood is eight times as heavy. Now, a human heart couldn't pump that up to the brain so an actual Italian plumber would be unconscious or dead. So in terms of human physiology, at least, Super Mario gets a realism fail. But what about Super Mario World itself? Do any real life planets have that large a G? Well, G on a given planet?"
+    },
+    {
+      "start": 261.47,
+      "end": 273.7,
+      "text": "is determined by a combination of that planet's mass and its radius. You can compute it with the following formula using Earth's mass and radius as a reference. What you find is that all the major rocky bodies, that means the moon, Mars, Venus, Mercury,"
+    },
+    {
+      "start": 273.7,
+      "end": 292.02,
+      "text": "All of them have smaller g values than Earth does. The gas giant planets like Uranus, Neptune, and Saturn don't have solid surfaces to stand on, per se. But just for comparison, the g values they would have are all within 15% or so of Earth. Even on Jupiter, g is only 2 and 1 half times or so Earth's value. So Super Mario World is clearly not in our solar system."
+    },
+    {
+      "start": 292.02,
+      "end": 321.41,
+      "text": "Comparisons to planets outside the solar system are trickier because astronomers don't have good estimates of both mass and radius for most exoplanets. Exoplanets.org has a table where you can search through the ones for which we can estimate the surface gravity, and you find that those with values that are many times Earth Gs are thought to be gas giants. In fact, G values this large would more likely occur on stars. Now, though the jury is still out, most models of planet formation also suggest that it's hard to have both a high G and a solid surface."
+    },
+    {
+      "start": 321.41,
+      "end": 337.31,
+      "text": "What planet is Super Mario World? Well, a planet with a solid surface where Mario could jump exactly the way he does in the game is unlikely to exist, at least in our universe. Now, I suppose Super Mario World could be a platform at the edge of some gas giant, but then what's holding up the platform? Donkey Kong."
+    },
+    {
+      "start": 338.02,
+      "end": 361.85,
+      "text": "Remember, you can try this experiment yourself, even with rough measurements like mine. It'd actually be cool to know how strong gravity is in other versions of Super Mario games, or in other games altogether. If you find out, and especially if you find a game that mimics the gravity of any actual planet, please let me know in the comments, along with your measurements. I'll report any interesting discoveries on the next episode of Space Time. And hey, if you like space stuff, please subscribe."
+    }
+  ]
+}

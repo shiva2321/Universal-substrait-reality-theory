@@ -1,0 +1,56 @@
+
+==============================================================================
+r167  (1) Independent check of the Collins et al. leak: one fermion loop, cutoff on spatial momentum only
+==============================================================================
+Quantity: (Z_space - Z_time)/g^2 = difference of the p_x^2 and p_0^2 coefficients of the scalar self-energy.
+Lorentz invariance would make it exactly 0.  Collins et al. predict |.| = (1/(6 pi^2)) [1 + 2 I_f],  I_f = Int x f'(x)^2 dx,
+independent of Lambda.  We report ratio = computed / [(1+2I_f)/(6 pi^2)]; a constant ratio confirms their shape law and
+Lambda-independence.  (A constant of -1/2 is a normalisation/sign convention, see the docstring.)
+  Gaussian exp(-x^2)   I_f = 0.5000  prediction 0.03377 | computed at Lambda/M = 30: -0.01653, 100: -0.01683, 300: -0.01686, 1000: -0.01687   ratios: -0.4895, -0.4982, -0.4993, -0.4995
+  exp(-x^4)            I_f = 1.0000  prediction 0.05066 | computed at Lambda/M = 30: -0.02518, 100: -0.02529, 300: -0.02529, 1000: -0.02530   ratios: -0.4970, -0.4991, -0.4993, -0.4993
+  1/(1+x^2)^2          I_f = 0.4000  prediction 0.03040 | computed at Lambda/M = 30: -0.01463, 100: -0.01511, 300: -0.01518, 1000: -0.01519   ratios: -0.4813, -0.4971, -0.4993, -0.4996
+  exp(-x^8)            I_f = 2.0000  prediction 0.08443 | computed at Lambda/M = 30: -0.04204, 100: -0.04214, 300: -0.04215, 1000: -0.04215   ratios: -0.4979, -0.4991, -0.4992, -0.4992
+
+Reading: the computed difference does not shrink as Lambda grows (Lambda = 30 -> 1000 M), and its dependence on the
+cutoff shape follows 1 + 2 I_f.  The leak is a property of having a preferred frame for the cutoff, not of its size.
+
+==============================================================================
+(2) Lower bound for ANY spatial cutoff shape
+==============================================================================
+Because I_f = Int x f'(x)^2 dx >= 0 for every shape (with f(0)=1, f(inf)=0):   |delta c / c| >= g^2 / (24 pi^2).
+Electromagnetic-size coupling g^2 = e^2 = 4 pi alpha = 0.09170 (Yukawa stand-in for QED, order of magnitude):
+      |delta c / c| >= 3.87e-04   (= alpha / (6 pi))
+Strong coupling at 2 GeV (alpha_s ~ 0.30): |delta c / c| >= 1.59e-02
+Gravity (the substrate itself couples to everything with strength E^2/E_Pl^2 at energy E): negligible at lab energies, but the
+Standard-Model loops above are enough.
+
+==============================================================================
+(3) Spatial rest-frame substrate: predictions vs. measurements
+==============================================================================
+  - tree-level species speed difference (k -> 0)
+      predicted: 0 exactly (r165 Hodge identities)
+      allowed:   < 1e-23 (Coleman-Glashow)
+      verdict:   passes
+  - rods / clocks leftovers for an electron moving at 370 km/s
+      predicted: ~ (a/lambda_C)^2 v^2/c^2 ~ 3e-50
+      allowed:   Michelson-Morley 1e-18 (Nagel 2015)
+      verdict:   passes
+  - quadratic dispersion of light (E_QG,2)
+      predicted: ~ 1.4 E_Pl (beta ~ 0.05, a = 3.2 lP)
+      allowed:   > 6e-8 E_Pl (LHAASO GRB 221009A)
+      verdict:   passes by ~1e7
+  - photon vs matter speed from one loop (kappa_tr-like)
+      predicted: >= alpha/(6 pi) = 3.9e-04
+      allowed:   < 6e-20 (Auger, Klinkhamer-Schreck 2008)
+      verdict:   fails by 6e+15
+  - proton vs photon speed from one loop (QCD)
+      predicted: >= alpha_s/(6 pi) ~ 2e-02
+      allowed:   < 1e-23 (Coleman-Glashow 1999)
+      verdict:   fails by 2e+21
+
+Michelson-Morley bridge (r166): an arm-direction asymmetry dT/T = (v/c)^2 (c_m - c)/c.  With v = 370 km/s (CMB frame)
+and (c_m - c)/c = alpha/(6 pi) = 3.9e-4 this is 5.9e-10.  Modern resonators reach ~1e-18 in frequency (Nagel 2015), but that
+number is a combination of photon and electron effects, and the older direct bound on the isotropic parameter is only |kappa_tr| < 2e-7
+(Klinkhamer & Schreck 2008, quoted from their text).  So treat the resonator comparison as indicative.  The decisive bounds are the
+cosmic-ray ones (6e-20 Auger, 1e-23 protons), which do not depend on how the cavity is read.
+Fine tuning needed to hide the leak: photon vs electron 2e-16, proton vs light 6e-22 (bare parameters must cancel the loop to these accuracies).

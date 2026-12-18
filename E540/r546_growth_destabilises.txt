@@ -1,0 +1,15 @@
+N, p-rule, ordering fraction (related pairs/all pairs), longest chain, chain/N^(1/2)
+ 200 p=0.01 fixed                 f=0.020 chain=6.8 chain/sqrtN=0.48
+ 200 p=1/N                        f=0.006 chain=4.6 chain/sqrtN=0.33
+ 200 p=2/sqrt(N)... ~ sqrt rule   f=0.846 chain=44.8 chain/sqrtN=3.17
+ 200 p=10/N                       f=0.481 chain=20.0 chain/sqrtN=1.41
+ 400 p=0.01 fixed                 f=0.055 chain=11.4 chain/sqrtN=0.57
+ 400 p=1/N                        f=0.004 chain=5.2 chain/sqrtN=0.26
+ 400 p=2/sqrt(N)... ~ sqrt rule   f=0.872 chain=70.6 chain/sqrtN=3.53
+ 400 p=10/N                       f=0.378 chain=21.8 chain/sqrtN=1.09
+ 800 p=0.01 fixed                 f=0.203 chain=18.8 chain/sqrtN=0.66
+ 800 p=1/N                        f=0.002 chain=5.4 chain/sqrtN=0.19
+ 800 p=2/sqrt(N)... ~ sqrt rule   f=0.896 chain=100.6 chain/sqrtN=3.56
+ 800 p=10/N                       f=0.300 chain=22.4 chain/sqrtN=0.79
+Interpretation target: does the uniform (unrelated) state persist (f->0) or is it destroyed by growth alone?
+Gunas->3 parts assignments: 3! = 6

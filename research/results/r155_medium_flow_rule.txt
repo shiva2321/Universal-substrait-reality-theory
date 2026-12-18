@@ -1,0 +1,207 @@
+
+==============================================================================
+P1. Spatial relabelling symmetry -> the flow is a constraint field
+==============================================================================
+Variation under spatial relabelling  dh = d z + d z, dn = dz/dt  (k along z):
+  kinetic (K.K - lambda K^2) invariant for every lambda : True
+  curvature energy (sqrt g R)^(2) invariant              : True
+  clock coupling phi R1 invariant                         : True
+  elastic memory (mu, B) invariant                        : False
+     non-zero pieces of its variation: [-I*k*zeta3*(3*B - 2*mu)/12, -I*k*zeta3*(3*B - 2*mu)/12, -I*k*zeta3*(3*B + 4*mu)/12]
+  => an energy with no memory of where each element sits (no reference shape
+     or reference volume) is exactly what makes the flow n_i a pure constraint:
+     dS/dn_i = -2A d_j(K_ij - lambda delta_ij K)   (Noether's second theorem).
+     A medium that remembers its shape (an elastic solid) or its volume (a
+     fluid whose elements are counted) breaks it.
+
+Mode count by helicity (k along z; number of propagating wave modes):
+  GR-like: no memory, local clocks, lambda=1, C=D=A=1        tensor 2  vector 0  scalar 0   total 2
+      tensor det: -(k - omega)*(k + omega)/2
+  shear memory (elastic solid) mu>0                          tensor 2  vector 0  scalar 0   total 2
+      tensor det: -(k**2 + mu - omega**2)/2
+  volume memory (counted fluid) B>0                          tensor 2  vector 0  scalar 0   total 2
+      tensor det: -(k - omega)*(k + omega)/2
+  shear + volume memory                                      tensor 2  vector 0  scalar 0   total 2
+      tensor det: -(k**2 + mu - omega**2)/2
+  no memory, lambda != 1 (preferred now)                     tensor 2  vector 0  scalar 0   total 2
+      tensor det: -(k - omega)*(k + omega)/2
+      scalar det: k**6*(lambda - 1)
+  no memory, lambda=1, clocks tick together (no lapse)       tensor 2  vector 0  scalar 1   total 3
+      tensor det: -(k - omega)*(k + omega)/2
+      scalar det: -k**2*omega**2
+  Measured: exactly two tensor polarisations (GW170817 etc.) -> only the
+  no-memory, local-clock substrate passes without tuning.
+  Memory does NOT add wave modes here (the flow and clocks stay auxiliary), but
+  shear memory gives the tensor waves a mass: w^2 = k^2 + mu (bounded in P7).
+  lambda != 1: scalar determinant has no w -> no linear mode, strongly coupled (E60).
+  Clocks that tick together (no local lapse): an extra scalar mode w^2 = 0 (E60).
+
+Static field of a mass (w = 0). Matter couples as -rho* (1 + phi), rho* = rest
+mass per coordinate volume (fixed by the matter itself). phi = clock-rate
+(Newton) potential; a = transverse space stretch (light bending); the k_i k_j part
+of h is a coordinate effect for test bodies.
+  GR-like                a = rho/(2*k**2),   phi = -rho/(4*k**2)
+  shear memory           a = rho/(2*k**2),   phi = -rho/(4*k**2)
+  volume memory          a = rho/(2*k**2),   phi = -rho/(4*k**2)
+  shear + volume memory  a = rho/(2*k**2),   phi = -rho*(3*B*k**2 - 9*B*mu + 4*k**2*mu)/(4*k**4*(3*B + 4*mu))
+  => shear alone or volume alone: Newton's pull and light bending unchanged.
+     Both together: phi gains + 9 B mu rho / (4 k^4 (3B + 4 mu)) -- a potential
+     growing ~ r at distances beyond the graviton Compton length (P7: > 3 pc),
+     i.e. a correction ~ (r / 3 pc)^2 < 1e-8 inside the solar system.
+
+==============================================================================
+P2. Time relabelling ('no preferred now') -> lambda = 1 and c_gw = c
+==============================================================================
+Variation of  A(K.K - lambda K^2) + C phi R1 + D V2  under
+   delta phi = d xi/dt,  delta n_i = -c^2 d_i xi   (relabelling of each clock):
+   must vanish:  I*A*c**2*k**2*omega*xi0*(lambda - 1)/2
+   must vanish:  I*A*c**2*k**3*xi0*(lambda - 1)
+   must vanish:  I*k**2*omega*xi0*(A*c**2*lambda - C)/2
+   => unique solution: [{C: A*c**2, lambda: 1}]
+   lambda = 1 exactly, and the clock coupling C = A c^2.
+If each element's clock rate multiplies that element's whole energy (lapse
+multiplies the energy density, H = int N(...)), the same functional gives the
+phi R1 term and the quadratic curvature energy, so D = C. Then the tensor wave
+speed^2 = D/A = c^2: gravitational waves travel on the same light cone as the
+clocks that may be relabelled.
+   c_gw^2 = D/A = c**2
+
+==============================================================================
+P3. A substrate whose action is a spacetime scalar gives lambda = 1 (Bianchi I)
+==============================================================================
+sqrt(-g) R for  ds^2 = -N^2 dt^2 + a1^2 dx^2 + a2^2 dy^2 + a3^2 dz^2 equals
+   N sqrt(gamma)(K.K - lambda K^2) + d/dt(2 sqrt(gamma) K)   with lambda = [1]
+   residual at lambda = 1 (general N(t), a_i(t)): 0
+A substrate defined without any slicing (points random in spacetime, E80) can
+only build a spacetime scalar; its 3+1 form then has lambda = 1 automatically.
+
+==============================================================================
+P4. The flow rule in fluid language (flat 'now'), and the Kepler theorem
+==============================================================================
+Hamiltonian constraint on a flat 'now' (gamma = delta, K_ij = -S_ij,
+S = symmetric part of grad v):   (theta^2 - S:S) = 16 pi G rho
+   i.e.  sigma_2(S) = 8 pi G rho   (sum of pairwise products of principal strain rates)
+   identity  div F - sigma_2(S) - |w|^2/4 = 0
+   with F = [ v (div v) - (v.grad) v ] / 2.  So the flow rule is a GAUSS LAW:
+       div F = 8 pi G rho + |w|^2 / 4
+   flux of F through any closed surface = 8 pi G x (enclosed mass) (+ swirl energy)
+
+Momentum constraint d_j(K_ij - lambda delta_ij K) = -8 pi G j_i on a flat 'now':
+   identity  d_j(S_ij - lambda d_ij theta) = (1-lambda) grad(theta) - curl(w)/2 : residual [0, 0, 0]
+   lambda = 1:  curl w = 16 pi G j   (Ampere law: swirl is dragged by moving
+                matter; reproduces E58's frame dragging s_phi = 2GJ sin(th)/r^2)
+   lambda != 1, vacuum, no swirl:  grad(div v) = 0  -> the flow must be
+                incompressible, which cannot carry a mass's gravity (below).
+
+Radial flow v(r) r_hat, flat 'now':
+   momentum constraint = -(lambda - 1)*(r**2*Derivative(v(r), (r, 2)) + 2*r*Derivative(v(r), r) - 2*v(r))/r**2
+   for lambda != 1 its solutions: Eq(v(r), C1/r**2 + C2*r)
+   Hamiltonian (lambda K^2 - K.K) on that family = 9*a**2*lambda - 3*a**2 - 6*b**2/r**6  (must be 16 pi G rho)
+   vacuum outside a mass -> b = 0 and a^2(9 lambda - 3) = 0 -> no inflow at all.
+   Kepler river v = -sqrt(2GM/r): momentum residual = -9*sqrt(2)*sqrt(M)*(lambda - 1)/(4*r**(5/2))
+THEOREM: a medium flowing through flat space can carry a mass's gravity (the
+Kepler river r v^2 = 2GM) if and only if lambda = 1. With lambda != 1 the only
+flat-'now' flows are uniform cosmic expansion. 'Gravity is flow' therefore
+REQUIRES the exact negative volume coefficient, i.e. time-relabelling symmetry.
+(With lambda != 1 a mass's field still exists, but as a medium at rest in
+ curved space, K_ij = 0 -- not as a flow.)
+
+Evolution on a flat 'now' with free-falling clocks (lapse 1, dust), from ADM:
+   dK/dt = -DDalpha + alpha(R_ij - 2KK + K K_ij) - 8piG alpha(S_ij - g(S-rho)/2) + L_beta K
+   with beta = -v, K = -S, irrotational flow:
+       D S_ij/Dt + theta S_ij = 4 pi G rho delta_ij
+   Compare Euler's equation for the velocity gradient, D S/Dt = -S.S - Hess(P):
+       Hess(P) = theta S - S.S - 4 pi G rho I ,  trace: lap P = 2 sigma_2 - 12 pi G rho
+       = 16 pi G rho - 12 pi G rho = 4 pi G rho   -> Newton's potential, exactly.
+   exact check on inhomogeneous marginally-bound dust collapse (LTB), G = c = 1,
+   v = -sqrt(2 m(t,r)/r), dm/dt + v dm/dr = 0:
+     Gauss law residual        : 0
+     Euler law radial residual : 0
+     Euler law tangential resid: 0
+
+==============================================================================
+P5. 3D grid check on exact inhomogeneous collapse (Cartesian, no symmetry used)
+==============================================================================
+Initial radius 10.0, mass 1.0 (G=c=1, so 2GM = 2). Shell-crossing-free profile.
+   centre reaches zero size at t = 3.455; edge at t = 14.907
+   t =   0.00  N =  64^3 (h = 0.500):  Gauss-law max rel. error 3.17e-04;  Newton-trace (lap P = 4 pi G rho) error 8.35e-04
+   t =   0.00  N =  96^3 (h = 0.333):  Gauss-law max rel. error 1.21e-04;  Newton-trace (lap P = 4 pi G rho) error 2.63e-04
+   t =   0.00  N = 128^3 (h = 0.250):  Gauss-law max rel. error 4.69e-05;  Newton-trace (lap P = 4 pi G rho) error 9.48e-05
+   t =   1.73  N =  64^3 (h = 0.500):  Gauss-law max rel. error 2.38e-03;  Newton-trace (lap P = 4 pi G rho) error 5.48e-03
+   t =   1.73  N =  96^3 (h = 0.333):  Gauss-law max rel. error 3.55e-04;  Newton-trace (lap P = 4 pi G rho) error 7.91e-04
+   t =   1.73  N = 128^3 (h = 0.250):  Gauss-law max rel. error 1.55e-04;  Newton-trace (lap P = 4 pi G rho) error 4.25e-04
+   t =   3.11  N =  64^3 (h = 0.500):  Gauss-law max rel. error 8.35e-03;  Newton-trace (lap P = 4 pi G rho) error 2.77e-02
+   t =   3.11  N =  96^3 (h = 0.333):  Gauss-law max rel. error 5.20e-03;  Newton-trace (lap P = 4 pi G rho) error 1.62e-02
+   t =   3.11  N = 128^3 (h = 0.250):  Gauss-law max rel. error 3.28e-03;  Newton-trace (lap P = 4 pi G rho) error 9.84e-03
+   Flux of F through cubes (half-width s) vs 8 pi G x enclosed mass, N = 128:
+     t =   0.00  s =  2.88  flux =   7.9815   8 pi M_enc =   7.9757   ratio 1.0007
+     t =   0.00  s =  4.88  flux =  17.6356   8 pi M_enc =  17.6314   ratio 1.0002
+     t =   0.00  s =  6.88  flux =  23.7713   8 pi M_enc =  23.7682   ratio 1.0001
+     t =   0.00  s =  8.88  flux =  25.1070   8 pi M_enc =  25.1081   ratio 1.0000
+     t =   0.00  s = 11.88  flux =  25.1314   8 pi M_enc =  25.1327   ratio 0.9999
+     t =   1.73  s =  2.88  flux =  11.2851   8 pi M_enc =  11.2788   ratio 1.0006
+     t =   1.73  s =  4.88  flux =  20.5269   8 pi M_enc =  20.5230   ratio 1.0002
+     t =   1.73  s =  6.88  flux =  24.6802   8 pi M_enc =  24.6793   ratio 1.0000
+     t =   1.73  s =  8.88  flux =  25.1302   8 pi M_enc =  25.1325   ratio 0.9999
+     t =   1.73  s = 11.88  flux =  25.1314   8 pi M_enc =  25.1327   ratio 0.9999
+     t =   3.11  s =  2.88  flux =  14.3950   8 pi M_enc =  14.3910   ratio 1.0003
+     t =   3.11  s =  4.88  flux =  22.4982   8 pi M_enc =  22.4955   ratio 1.0001
+     t =   3.11  s =  6.88  flux =  25.0113   8 pi M_enc =  25.0125   ratio 1.0000
+     t =   3.11  s =  8.88  flux =  25.1304   8 pi M_enc =  25.1327   ratio 0.9999
+     t =   3.11  s = 11.88  flux =  25.1314   8 pi M_enc =  25.1327   ratio 0.9999
+   convergence order at t = 0.00: 2.75
+   convergence order at t = 1.73: 3.94
+   convergence order at t = 3.11: 1.35
+   flow first exceeds light speed (horizon forms) at t = 4.180 at R = 0.003; final horizon R -> 2GM = 2.000
+
+==============================================================================
+P6. Path independence: constraints kept for ANY clock choice only if lambda = 1
+==============================================================================
+   lambda = 1.00, clock choice = zero  : max |R1| over t in [0,6] = 9.57e-15  (start 4.6e-16);  max momentum-constraint = 7.91e-16
+   lambda = 1.00, clock choice = random: max |R1| over t in [0,6] = 1.79e-14  (start 4.4e-16);  max momentum-constraint = 2.00e-15
+   lambda = 1.05, clock choice = zero  : max |R1| over t in [0,6] = 6.87e-01  (start 3.4e-16);  max momentum-constraint = 9.45e-16
+   lambda = 1.05, clock choice = random: max |R1| over t in [0,6] = 1.43e+00  (start 3.4e-16);  max momentum-constraint = 1.98e-15
+   lambda = 0.90, clock choice = zero  : max |R1| over t in [0,6] = 8.33e-01  (start 4.5e-16);  max momentum-constraint = 5.15e-16
+   lambda = 0.90, clock choice = random: max |R1| over t in [0,6] = 2.03e+00  (start 2.8e-16);  max momentum-constraint = 1.69e-15
+   lambda = 1: the lapse ('now') can be chosen at will and the constraints stay
+   satisfied -> the evolution does not depend on how the medium is sliced.
+   lambda != 1: they drift for every generic clock choice; keeping them needs the
+   lapse to obey an extra equation, i.e. a physical, preferred 'now'.
+
+==============================================================================
+P7. Elastic memory of space: graviton mass bound -> shear stiffness of space
+==============================================================================
+   LIGO-Virgo-KAGRA (GWTC-3): m_g < 1.27e-23 eV/c^2
+   => shear modulus of space mu < 9.97e+09 Pa
+      Planck pressure c^7/(hbar G^2) = 4.63e+113 Pa ; ratio mu/P_Planck < 2.2e-104
+      Planck pressure        4.63e+113 Pa
+      diamond (shear)        5.30e+11 Pa
+      steel (shear)          7.90e+10 Pa
+      space, max allowed     9.97e+09 Pa
+      rubber                 6.00e+05 Pa
+   A Planck-scale solid would have mu ~ P_Planck; space must be at least 10^104
+   times less rigid -- no shape memory at all, as P1 requires.
+   Volume memory (a counted fluid, B > 0): adds the scalar mode found in P1. Its
+   bound depends on how it couples to matter; not pursued here.
+
+==============================================================================
+P8. The negative volume term from links (E65): b = -a/5 exactly
+==============================================================================
+   link term a<(n.K.n)^2> + volume term b K^2 has lambda_eff = (-a - 15*b)/(2*a)
+   time relabelling (lambda = 1) => b = -a/5   (E65's 15/2 and -3/2 are this ratio)
+   So the volume term must be NEGATIVE and exactly one fifth of the link coefficient.
+   It is a kinetic (rate) term, not a compression energy: the medium's volume
+   change plays the role of its clock (York time), just as -E^2 sits in a particle's
+   mass shell -E^2 + p^2 + m^2 = 0 because of reparametrising its proper time.
+   N =    6 random links per cell: lambda_eff = 1.0224 +/- 0.2622
+   N =   12 random links per cell: lambda_eff = 1.0002 +/- 0.1811
+   N =   24 random links per cell: lambda_eff = 1.0033 +/- 0.1231
+   N =   48 random links per cell: lambda_eff = 1.0028 +/- 0.0815
+   N =   96 random links per cell: lambda_eff = 0.9933 +/- 0.0589
+   N =  192 random links per cell: lambda_eff = 0.9980 +/- 0.0481
+   N =  384 random links per cell: lambda_eff = 1.0061 +/- 0.0287
+   N =  768 random links per cell: lambda_eff = 0.9997 +/- 0.0194
+   scatter ~ N^-0.53  (cell-to-cell; averages out over many cells)
+   BBN: G_cosmo/G_N = 2/(3 lambda - 1) within 1/8  ->  0.926 < lambda < 1.095
+
+[runtime 14.5 s]

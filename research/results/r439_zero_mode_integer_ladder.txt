@@ -1,0 +1,31 @@
+
+==============================================================================
+1. Kitaev chain: end-mode energy vs length (t = Delta_p = 1, mu = 0.5), with disorder in mu
+==============================================================================
+L= 10  E0 = 1.788e-06   ln E0 =  -13.234
+L= 15  E0 = 1.746e-09   ln E0 =  -20.166
+L= 20  E0 = 1.705e-12   ln E0 =  -27.098
+L= 25  E0 = 1.581e-15   ln E0 =  -34.081
+L= 30  E0 = 5.331e-17   ln E0 =  -37.470
+L= 35  E0 = 2.639e-16   ln E0 =  -35.871
+fit ln E0 = -1.386 L + 0.63  -> xi = 0.721 sites (exponential splitting, as expected; floor at ~1e-13 from numerics)
+L=20, disorder in mu of +-0.0: median E0 = 1.70e-12, max = 1.70e-12
+L=20, disorder in mu of +-0.2: median E0 = 9.59e-13, max = 3.19e-12
+L=20, disorder in mu of +-0.4: median E0 = 2.82e-14, max = 2.55e-12
+Here xi = 0.72 sites, so L/xi = 51.5 needs L = 37 sites, and the three leptons L_i/xi = 51.5, 46.2, 43.4 (differences 5.33, 2.82 xi): three different lengths, no rule gives them.
+The exponential smallness needs NO tuning and survives chemical-potential disorder: this is a genuine natural mechanism for a tiny gap (needs L/xi = 51.5).
+
+==============================================================================
+2. The integer ladder: masses e^(a n) with integer n?
+==============================================================================
+ln(m_mu/m_e) = 5.33160, ln(m_tau/m_mu) = 2.82237, ratio 1.88905; 17/9 = 1.88889; relative offset 8.49e-05
+a = 0.31361 (from the two): predicted m_mu/m_e = 206.721 (obs 206.768), m_tau/m_mu = 16.819 (obs 16.817)
+propagated 1-sigma on d2/d1 from the tau mass: relative 2.4e-05 -> offset is 3.5 sigma from 17/9 (so 17/9 is DISFAVOURED by the data at this level, if the tau mass error is right)
+random ratios in [1,4]: fraction within 8.5e-05 of a fraction p/q with q<=9: 0.0099
+random ratios in [1,4]: fraction within 8.5e-05 of a fraction p/q with q<=12: 0.0174
+random ratios in [1,4]: fraction within 8.5e-05 of a fraction p/q with q<=20: 0.0472
+Reading: ~1 % to 5 % chance for denominators up to 9-20 -- mildly interesting but then the data exclude 17/9 at ~3.5 sigma, so NOT significant, and the larger the allowed denominator the weaker.
+The integers are (n_e, n_mu, n_tau) = (N, N-17, N-26) with an overall offset N free (the Planck-mass scale): N = ln(W/m_e)/a = 164.3
+N = 164.31 is not an integer: the ladder fixes only DIFFERENCES; the overall scale is a separate free number.
+If a chain of integer length: lengths L_i = L_tau + (26, 9, 0) sites with xi = 1/a = 3.189 sites; tau chain L_tau ~ 138.3 xi-units.
+Check of a second ladder: any other masses?  Quark ladders (u,c,t) as integers n for a given a would be a real test, but a differs by sector: not run.

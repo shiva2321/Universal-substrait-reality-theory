@@ -1,0 +1,39 @@
+
+==============================================================================
+A. Tension, G mu and deficit angle for a BPS string of scale eta
+==============================================================================
+  Planck mass (G = 1/MP^2): MP = 1.2209e+19 GeV.  mu = 2 pi eta^2,  G mu = 2 pi (eta/MP)^2,  deficit angle = 8 pi G mu.
+  scale                     eta [GeV]   mu [GeV^2]    mu [kg/m]     G mu        deficit angle [arcsec]
+  hadronic flux tube (sigma) 1.713e-01    1.843e-01    1.665e-12   1.236e-39     6.410e-33
+  electroweak (v/sqrt2)      1.741e+02    1.905e+05    1.721e-06   1.278e-33     6.624e-27
+  1e9 GeV                    1.000e+09    6.283e+18    5.676e+07   4.215e-20     2.185e-13
+  1e12 GeV                   1.000e+12    6.283e+24    5.676e+13   4.215e-14     2.185e-07
+  1e14 GeV                   1.000e+14    6.283e+28    5.676e+17   4.215e-10     2.185e-03
+  1e15 GeV                   1.000e+15    6.283e+30    5.676e+19   4.215e-08     2.185e-01
+  GUT 2e16 GeV               2.000e+16    2.513e+33    2.271e+22   1.686e-05     8.741e+01
+  Planck                     1.221e+19    9.366e+38    8.461e+27   6.283e+00     3.257e+07
+  (For the hadronic line eta is the BPS-equivalent scale sqrt(sigma / 2 pi); the hadronic tube is not a BPS Higgs string, see E243.)
+
+==============================================================================
+B. How big may eta be?
+==============================================================================
+  CMB Planck, G mu < 1e-7 (from memory)                                    eta = 1.540e+15 GeV  (mu^(1/2) = 3.86e+15 GeV)
+  pulsar timing, G mu = 1e-10 (NANOGrav 15-yr Nambu-Goto fit centre-ish)   eta = 4.871e+13 GeV  (mu^(1/2) = 1.22e+14 GeV)
+  pulsar timing 68% range, low end 10^-11.99                               eta = 4.927e+12 GeV  (mu^(1/2) = 1.24e+13 GeV)
+  pulsar timing 68% range, high end 10^-9.90                               eta = 5.465e+13 GeV  (mu^(1/2) = 1.37e+14 GeV)
+  G mu = 1: eta = MP/sqrt(2 pi) = 4.871e+18 GeV. A string of PLANCK-scale tension has G mu = 6.28 and a deficit
+  angle 8 pi G mu = 158 rad (25 full turns): not a small gravitating defect at all (the weak-field cone formula is meaningless there).
+
+==============================================================================
+C. What this says about 'strings are just waves in the medium' (reading, no new computation)
+==============================================================================
+  1. A line defect of Planck-scale tension cannot be an ordinary cosmological string: it is excluded by a factor 6e7 in G mu (about 8e3 in eta).
+     So if the medium's elementary line were string-theory-like (tension ~ MP^2) it could not exist freely in space today.
+  2. The tension that IS allowed (eta <~ 1.5e15 GeV from the CMB, ~5e13 GeV from the pulsar-timing fit) is 4 to 5.5 orders below Planck.
+     Our own line-like objects, hadronic flux tubes, sit about 30 orders lower again (G mu ~ 1e-39).
+  3. Where such a network would come from: a phase transition early in the medium's history (the 'first stirring' of E210).
+     Field-theory (vortex) strings reconnect almost always (probability ~1) and radiate; fundamental strings may reconnect
+     with probability 1e-3..1 and can form junctions (Jackson, Jones, Polchinski 2005, from memory). So 'medium vortex line' and
+     'string-theory string' differ in a measurable way, but the difference only shows if a network exists.
+  4. The pulsar-timing fit lands in the allowed band but the signal is also explained by supermassive black-hole binaries;
+     no detection of a string network is claimed. NOT evidence for or against Shivam's idea.

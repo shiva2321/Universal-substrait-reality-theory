@@ -1,0 +1,47 @@
+r309  E304  constant-Lambda rules: when is the value fixed, and by what?
+background: flat LCDM, Omega_m 0.315, Omega_L 0.685, 1/H0 = 14.51 Gyr, t0 = 13.79 Gyr; Lambda_obs = 2.055 H0^2
+
+(a) Frozen value:  Lambda = alpha / sqrt(V(t_f)).  Observed Lambda  <=>  alpha = Lambda_obs sqrt(V(t_f)) = xi(t_f).  Freezing time that works, per coefficient:
+       alpha meaning                             t_f [Gyr]  t_f / t0        z
+       0.040 1/8pi (smallest natural)                 3.17      0.23     2.06
+       0.080 1/4pi                                    4.49      0.33     1.41
+       0.250 1/4                                      8.00      0.58     0.58
+       0.500 1/2                                     11.43      0.83     0.19
+       1.000 1 (loose 'Lambda ~ 1/sqrt V')           16.51      1.20    -0.16
+       2.000 2                                       24.56      1.78    -0.49
+      12.566 4pi                                    113.10      8.20    -1.00
+      25.133 8pi = Delta Lambda Delta V >= 8 pi l_P^2     248.46     18.01    -1.00
+   So a Lambda frozen at ANY time between 0.23 and 18 times the present age has the observed size for some natural coefficient.  The value does not pick the time;
+   the time (an epoch of order t0, when matter and Lambda are comparable) is what has to be put in.  With 'alpha = 1' the time is 1.20 t0; for the factors the theory could give (1/4pi to 4pi) 0.33 to 8.2 t0.
+   For the whole-volume version (conjugate variable, Lambda = alpha / sqrt(V_end), V_end the 4-volume of the whole history, 'end' = crunch or cut-off):
+   an eternal de Sitter future has V_end = infinity, so Lambda -> 0; a finite value needs an end time of the same order (table above, t_end = t_f).
+
+(b) Whole-history average (global constraint): rho_L = (1/4) <rho_m>_4-volume = (1/4) rho_m0 t_end / int_0^t_end a^3 dt   (a0 = 1; radiation is traceless)
+    t_end [Gyr]  t_end/t0    a_end  <rho_m> / rho_m0  (1/4)<rho_m> / rho_L,obs
+            6.9      0.50     0.57            17.350                     1.995
+           11.0      0.80     0.82             6.109                     0.702
+           13.8      1.00     1.00             3.547                     0.408
+           15.3      1.11     1.11             2.718                     0.313
+           18.1      1.31     1.32             1.696                     0.195
+           20.7      1.50     1.55             1.123                     0.129
+           27.6      2.00     2.34             0.396                     0.046
+           41.4      3.00     5.16             0.052                     0.006
+           69.1      5.01    25.03             0.001                     0.000
+          138.0     10.00  1274.44             0.000                     0.000
+   kappa = 1/4 (Kaloper-Padilla: Lambda = <T>/4): the observed Lambda needs <rho_m> = 8.70 rho_m0, reached only for an end time t_end <= 9.4 Gyr = 0.68 t0 (a = 0.72)
+   kappa = 1: the observed Lambda needs <rho_m> = 2.17 rho_m0, reached only for an end time t_end <= 16.5 Gyr = 1.20 t0 (a = 1.20)
+   The average <rho_m> falls steeply as the end moves out (the 4-volume is dominated by the latest, emptiest epochs): at t_end = t0 the rule gives 0.41 of the observed dark energy
+   (kappa = 1/4), 1.6 with kappa = 1; 0.13 at 1.5 t0 and 0.006 at 3 t0 (kappa = 1/4).  This is the observed history cut at t_end with NO collapse modelled; a real crunch adds
+   matter-dense epochs at small volume, which raises the average only slightly because the volume weight a^3 is small there.
+   => a whole-history average gives the size only if the 4-volume ends within about one present age (for kappa = 1/4 not at all, for kappa = 1 within 20 % of now); a long-lived
+   future (the collapse in 100 Gyr that Kaloper-Padilla estimate) gives a Lambda 10^2 to 10^3 too small by this rule.  It gives w = -1 exactly, so the timing is right, but the size is
+   NOT derived from the history: it is set by when the history ends.
+
+(c) Whole-history average of the zero-mean noise:  Lambda_bar = (alpha / V_end) int S dV / V  ~ alpha N' / sqrt(V_end) with N' a unit variable
+   (S a Wiener process in V: its V-average has variance V_end / 3 -> 1/sqrt(3) of the end value):  Lambda_bar has zero mean and size alpha / sqrt(3 V_end) -> 0.
+   Averaging a zero-mean noise over the whole history cannot make a positive constant: it only moves the fluctuation scale to the end of the history.
+
+Summary of (a)-(c)
+   [computed] (a) a frozen Lambda fits the timing (it is LCDM, dchi2 = 0 in r308) and its size is reproduced by a freezing time between 0.23 and 18 t0 for natural coefficients (1/4 to 2: 0.58 to 1.78 t0);
+   [computed] (b) a whole-history average (observed history cut at t_end) reproduces the size only for t_end of about one present age or less; a long future makes it far too small; it moves the coincidence to the end time;
+   [proved by construction] (c) averaging zero-mean noise gives zero.

@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "video_id": "qNCCDX32XYE",
+    "url": "https://www.youtube.com/watch?v=qNCCDX32XYE",
+    "title": "The Universe Is Racing Apart. We May Finally Know Why.",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1255,
+    "upload_date": "20260219",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 21.468,
+  "created_at": "2026-12-14T19:32:38.710417+00:00",
+  "text": "Thank you to The Economist for supporting PBS. In 2014, the pale electromagnetic ghosts of an ancient exploded star barely grazed the camera of the Hubble Space Telescope. Four points of dim light revealing the same supernova, framing the galaxies whose gravitational field had bent this light to us. After a 9.3 billion year journey, the images arrived in rapid succession. But other longer paths wove the spacetime contortions of the surrounding galaxy cluster. Astronomers spun up their models and predicted a single explosive encore the following year. They waited, they prepared the Hubble, and 12 months later there it was, the laggard afterimage of the supernova just as predicted. Ridiculous that we were even able to predict this. But more incredible is its scientific value. In a 1964 paper, Sieur Revsdal pointed out that the time delay between gravitationally lensed supernova images can give us a way to measure the expansion rate of the whole universe. We've now done that with the eponymous supernova rev style, but we've now also built this up into what may become the most powerful method for unlocking the nature of dark energy. We've got a couple of quick announcements before we start. First, our eternal battle against the algorithm continues. The best way to encourage YouTube to share our videos is to like and comment. Doing both really makes a difference. And if you're new here, subscribe, hit the bell, and introduce yourself in the comments. We're friendly. Next up, we're excited to launch our Composition of the Universe nickel and enamel pin, now with a holofoil backing. If you want to flex your knowledge of dark energy, dark matter, and the terrifyingly small slice of ordinary matter that you and our world is made of, check out our first pin of 2026. And if you prefer your mornings fueled by dark energy, we've also got a brand new dark energy mug. Plus, our UVGlo Kerr rotating black hole hoodies and shirts are still available. Links in the description. Now, onto the episode. We've known that the universe is expanding since 1929, and that that expansion is accelerating since 1998. The culprit behind the acceleration is unknown, so we live with the stand-in term dark energy. Our modern cosmological model assumes that dark energy has a constant density, always the same amount of outward-shoving stuff per volume of space. But there's recent evidence to the contrary. Which may be why our primary efforts to measure the expansion rate of the universe disagree with each other. Let's review those methods. On the one hand, studying the oldest light in the universe, the cosmic microwave background, the CMB, gives us exquisite information about a time soon after the Big Bang. Combined with our cosmological model, we can predict how fast the universe should be expanding now, and that modern expansion is characterized as the Hubble On the other hand, observations of supernova explosions allow us to track the expansion history in the relatively modern universe. Exploding white dwarf stars have very predictable intrinsic brightnesses allowing us to determine distances based on how faint they appear to us, and those distances give us another measure of the Hubble constant. In a sense, more directly measuring that modern expansion rate. If our measurements are good and our cosmological model is good, then the CMB and the supernova results should match. But they don't. The supernova program finds an expansion rate a few percent higher than the extrapolation of the CMB measurements. So either the CMB or the supernova result is flawed, or the cosmological model that we use to extrapolate between the two is wrong. This so-called Hubble tension has been lurking around for some years and stubbornly refuses to go away even as we improve our measurements. That hints that we may really need new physics in our cosmological model. For example, the model assumes constant dark energy, but what if dark energy really changes over time? But before we jump to conclusions, it's absolutely critical that we make independent measurements of the expansion history. The supernova results are particularly vulnerable to systematic errors because they need to be bootstrapped off a series of distance calibration steps. More room for weak links in the calculation chain. Some would say, me included, that one of the most promising independent methods is something called time-delay cosmography. This is the method outlined by Sue Riefstahl and was applied to the eponymous supernova. But it turns out that we can use a different type of cosmic cataclysm that's actually far brighter and more common than the supernova. The quasar. And the best time delay cosmography has been done with quasars. So I will start by talking about quasars, but supernovae do have a bright future in this field, as we'll see. So a quasar is what you get when a supermassive black hole in the center of a galaxy enters a feeding frenzy, as happens from time to time. Active galactic nucleus is the more general term, and quasars are the bright ones that we care about. So matter driven into the galactic core is coiled in the colossal gravitational field and spirals in to feed the black hole. The gas also generates such prodigious heat on its way that these accretion disks glow bright enough to be seen across the universe. Quasars are messy eaters. The infalling material comes in fits and bursts, and the bright central region fluctuates wildly. This causes the entire beast to flicker on timescales of hours to months. By itself, a quasar isn't great for measuring distances. But if we introduce a new level of chaos, then the magic happens. In Einstein's universe, light does not travel to us in straight lines. Mass curves spacetime, and light is bound to follow those curves. We see the effects of this gravitational lensing everywhere in the universe. Most of the lensing is subtle, manifesting as changes in brightness and warping of shapes. But in rare cases, a gravitational lens is so perfectly situated between us and the distant source that the latter's light follows multiple paths to reach us. We literally see the same object through different paths through space, and that looks like duplications of the source around the lens. This is strong lensing, and strongly lensed quasars are going to become our new cosmic expansion tracker. The two or four different paths taken by the quasar's light are different lengths, and so the light that we see in each of the images has taken a different amount of time to reach us. So although we're looking at the same quasar in each image, we're looking at the quasar as it was at slightly different times. And this is where the quasar variability comes in. The brightness fluctuations are pretty random, but they still form distinct patterns in the light curve, the plot of brightness over time. If we can record the light curves of different images in one lensed quasar, then we can find where the light curve patterns match up, and that gives us the time difference of the paths for the different images. We call this the time delay. That in turn gives us a way to measure the actual distances to the lens and to the quasar. This is just the first level description. Let's dig deeper because it's not as easy as it sounds. First up, the actual math. It's based on Fermat's principle of least time. Light will always take the path between two points that takes the least time. This can be used to derive the bending of light by regular lenses, but it also applies to gravitational lenses. The paths taken in a gravitational lens represent local minima in the light travel time. Paths for which the photon, if deviated slightly, would take longer to reach us. The path lengths give us one aspect of the time delay. The other is the Shapiro or gravitational time delay. Just passing through different parts of the galaxy's gravitational field leads to an additional time difference. The resulting time delay formula is surprisingly simple for such a complex system, and the most important thing about this expression is that the front term scales with the Hubble constant with the expansion speed of the universe. That means the time delay goes straight to a Hubble constant measurement. And none of this depends on a chain of other distance measurements. Sounds too easy. So why hasn't this become the standard for measuring cosmic expansion over the supernova method? Several reasons, actually. One is the rarity of good gravitationally lensed quasars. These objects are rare already due to the precise alignment needed between observer lens and quasar. And most lensed quasars aren't actually great for this purpose due to the next issue, modeling the lensing galaxy. This is by far the biggest challenge. Galaxies make pretty terrible lenses compared to, say, precision ground glass lenses. They are lumpy, irregular objects made of stars and dark matter. And in order to properly calculate time delays, we need to know the gravitational field of that galaxy. It's kind of amazing that lens modeling is even possible. One particular trick is especially important. We can pretend that all of the galaxy's mass is collapsed into a flat plane due to the extreme distances involved compared to the size of the galaxy. This is the thin lens approximation, and it turns gravitational lensing into a classic geometric optics problem. So we build a lens model based on the light of the lensing galaxy's stars and the positions of the lensed images themselves. That works pretty well when the lensing galaxy is simple. And that requirement for an easily modelable lens reduces the number of useful objects for time-delayed cosmography dramatically. But even in the case of a simple lens, there are confounding factors that we can't completely rule out. Even if we can see the light from the lens of stars, we can't see its dark matter. So we have to make some assumptions about how it's spread through the galaxy. We also have to try to model the gravitational effects of nearby objects like other galaxies. One of the trickiest issues is called the mass sheet degeneracy. We tend to assume that the Lansing galaxy is the only significant source of bending for a given quasar's light, but that light is actually traveling billions of light years and may well pass through other gravitational fields, other mass sheets, on the way. It's very difficult to rule that out. These issues are best solved by making a different type of measurement of the lens's gravitational field. The stars of a galaxy move in the mutual gravity of each other, and it's possible to get a bead on that motion by looking for average Doppler shifts in their starlight. This lets us build a much less ambiguous map of the galaxy's gravitational field. But these sorts of kinematic measurements are very difficult to make, and typically only possible for relatively nearby lensing galaxies. Okay, so let's say we have a perfect lens model. How do we get time delays? By monitoring the system for years with a decent sized professional telescope and building a light curve for each image in the lens. But even building the light curve isn't easy. The separation between lens images is tiny, and they're often blended together when observed from the ground. They need to be pried apart with clever algorithms. That plus the faintness of these objects means that every measurement has an uncertainty attached to it. On top of that, we can't monitor continuously. There are gaps in the light curve during the day and during a long season gap every year when the sun gets in the way of our lens. All of this adds to the uncertainty in the time delay measurement when we try to line up the light curves from different quasar images. Combine the observing constraints with the lens model uncertainties and we end up with some big Error bars in our measurement of the time delay and in the resulting Hubble constant for any one lens. Okay, so where are we with this whole program? In 2019, the Holy Cow collaboration published their latest measurement of the Hubble constant based on the six best lensed quasars, getting a value of 73.3 plus or minus. And just last year... Holy cow successor TD Cosmo improved the analysis and added two more lenses to get a slightly smaller 71.6. These numbers are more consistent with the late universe supernova value than the early universe CMB value. But the error bars are larger than the supernova uncertainties. Taken on their own, the Time delay cosmography results don't confirm the tension between the late and early expansion measurements. But when these new results are actually combined with the supernova results, they actually do strengthen that tension and suggest a less than 1 in 10 million chance that these values are so different just due to random noise. But we're not quite there in confirming the Hubble tension. There could be some Unknown systematic error that is pushing the supernova result to be higher than the CMB result. In that case, the lensing value on its own isn't tight enough to confirm the tension. I'll come back to how that's soon going to change. First, though, quasars are awesome for this work because they are perhaps horrifically extremely abundant in the universe. But time-delay cosmography was first conceived for use with supernovae. So how do supernovae do? Well, precise measurement of time delay for the late fifth image of supernova Refstall gave us a Hubble constant measurement of around 70, but with pretty large error bars. There's also the lens supernova Cien Hope, which is extra special because it's the same sort of type Ia supernova that are used to do our other late-universe Hubble constant measurements. So in a sense, this one gave us two independent measures of the Hubble constant in one object. In practice, the two methods were combined. The lensing side gave us a fairly direct Hubble constant measurement, while the type 1a supernova analysis allowed us to break some of the degeneracies in the lensing analysis. Hope yielded a Hubble constant that's also consistent with other modern universe expansion measurements, but again with huge aerobars. For both of these supernovae, the aerobars are large, but no larger than we get for any single quasar. The advantage of quasars is that we have more of them. Statistics lets us whittle down the uncertainty. In general, increasing the number of both lensed quasars and lensed supernovae is going to be the key to moving forward. And that is about to happen. In early 2026, the Vera Rubin Observatory will start its LSST survey, in which it will image the entire southern sky every few days for a full 10 years. Combined with other new facilities like ESO's Euclid satellite, we expect to discover thousands of new lens quasars and hundreds of lensed supernovae. It's been estimated that the Hubble constant uncertainty will be pushed down to Around a percent or less, which, if it happens, will render the Hubble tension incontrovertible. But Rubin may be able to do a lot more. With enough lens quasars and supernovae, we may be able to do more than measure the modern expansion rate. We may be able to trace the evolution of the expansion history over cosmic time. In the current cosmological model, lambda CDM, dark energy is assumed to have this constant density. There's evidence that it's not the case, as I mentioned earlier. In 2025, the dark energy spectroscopic instrument team reported the results of its expansion history study using baryon acoustic oscillations, and we obviously covered that. When combined with the CMB and supernova results, DESE reports a strong indication that dark energy has weakened over cosmic time. This was the dark energy news of the decade. If we can measure that cosmic change somewhat accurately, we can actually start to nail down the physics of dark energy and figure out what the stuff actually is. Time-delay cosmography with gravitational lensing may be the key to doing that. In fact, this could be the most important result that will come out of Rubin LSST, and many people are working on it. No big deal really. We just clock the flickering echoes of a thousand ancient cataclysms and discover the culprit behind our accelerating spacetime. Thank you to The Economist for supporting PBS. From reporting on scientific innovation to the shifting landscape of global politics, The Economist's mission is to deliver comprehensive coverage that goes beyond the headlines. The Economist aims to make complex topics accessible and engaging, such as a recent long feature exploring how we might export life to Mars, and the emerging field of applied astrobiology. The Economist app includes daily journalism, plus subscriber-only podcasts and newsletters, narrated audio articles, and Insider, a new weekly video series where senior editors unpack the stories shaping today's world, from geopolitics to technology. As a viewer of PBS Space Time, you can get a special 35% off to enjoy The Economist.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.14,
+      "text": "Thank you to The Economist for supporting PBS. In 2014, the pale electromagnetic ghosts of an ancient exploded star barely grazed the camera of the Hubble Space Telescope. Four points of dim light revealing the same supernova, framing the galaxies whose gravitational field had bent this light to us. After a 9.3 billion year journey, the images arrived in rapid succession."
+    },
+    {
+      "start": 27.14,
+      "end": 54.78,
+      "text": "But other longer paths wove the spacetime contortions of the surrounding galaxy cluster. Astronomers spun up their models and predicted a single explosive encore the following year. They waited, they prepared the Hubble, and 12 months later there it was, the laggard afterimage of the supernova just as predicted. Ridiculous that we were even able to predict this."
+    },
+    {
+      "start": 55.01,
+      "end": 73.69,
+      "text": "But more incredible is its scientific value. In a 1964 paper, Sieur Revsdal pointed out that the time delay between gravitationally lensed supernova images can give us a way to measure the expansion rate of the whole universe."
+    },
+    {
+      "start": 73.8,
+      "end": 87.45,
+      "text": "We've now done that with the eponymous supernova rev style, but we've now also built this up into what may become the most powerful method for unlocking the nature of dark energy."
+    },
+    {
+      "start": 93.45,
+      "end": 122.18,
+      "text": "We've got a couple of quick announcements before we start. First, our eternal battle against the algorithm continues. The best way to encourage YouTube to share our videos is to like and comment. Doing both really makes a difference. And if you're new here, subscribe, hit the bell, and introduce yourself in the comments. We're friendly. Next up, we're excited to launch our Composition of the Universe nickel and enamel pin, now with a holofoil backing."
+    },
+    {
+      "start": 122.18,
+      "end": 147.16,
+      "text": "If you want to flex your knowledge of dark energy, dark matter, and the terrifyingly small slice of ordinary matter that you and our world is made of, check out our first pin of 2026. And if you prefer your mornings fueled by dark energy, we've also got a brand new dark energy mug. Plus, our UVGlo Kerr rotating black hole hoodies and shirts are still available. Links in the description."
+    },
+    {
+      "start": 147.3,
+      "end": 176.47,
+      "text": "Now, onto the episode. We've known that the universe is expanding since 1929, and that that expansion is accelerating since 1998. The culprit behind the acceleration is unknown, so we live with the stand-in term dark energy. Our modern cosmological model assumes that dark energy has a constant density, always the same amount of outward-shoving stuff per volume of space. But there's recent evidence to the contrary."
+    },
+    {
+      "start": 176.55,
+      "end": 205.57,
+      "text": "Which may be why our primary efforts to measure the expansion rate of the universe disagree with each other. Let's review those methods. On the one hand, studying the oldest light in the universe, the cosmic microwave background, the CMB, gives us exquisite information about a time soon after the Big Bang. Combined with our cosmological model, we can predict how fast the universe should be expanding now, and that modern expansion is characterized as the Hubble"
+    },
+    {
+      "start": 205.57,
+      "end": 234.33,
+      "text": "On the other hand, observations of supernova explosions allow us to track the expansion history in the relatively modern universe. Exploding white dwarf stars have very predictable intrinsic brightnesses allowing us to determine distances based on how faint they appear to us, and those distances give us another measure of the Hubble constant. In a sense, more directly measuring that modern expansion rate."
+    },
+    {
+      "start": 234.95,
+      "end": 261.59,
+      "text": "If our measurements are good and our cosmological model is good, then the CMB and the supernova results should match. But they don't. The supernova program finds an expansion rate a few percent higher than the extrapolation of the CMB measurements. So either the CMB or the supernova result is flawed, or the cosmological model that we use to extrapolate between the two is wrong."
+    },
+    {
+      "start": 262.05,
+      "end": 290.55,
+      "text": "This so-called Hubble tension has been lurking around for some years and stubbornly refuses to go away even as we improve our measurements. That hints that we may really need new physics in our cosmological model. For example, the model assumes constant dark energy, but what if dark energy really changes over time? But before we jump to conclusions, it's absolutely critical that we make independent measurements of the expansion history."
+    },
+    {
+      "start": 291.01,
+      "end": 319.1,
+      "text": "The supernova results are particularly vulnerable to systematic errors because they need to be bootstrapped off a series of distance calibration steps. More room for weak links in the calculation chain. Some would say, me included, that one of the most promising independent methods is something called time-delay cosmography. This is the method outlined by Sue Riefstahl and was applied to the eponymous supernova."
+    },
+    {
+      "start": 319.72,
+      "end": 329.4,
+      "text": "But it turns out that we can use a different type of cosmic cataclysm that's actually far brighter and more common than the supernova."
+    },
+    {
+      "start": 329.51,
+      "end": 354.07,
+      "text": "The quasar. And the best time delay cosmography has been done with quasars. So I will start by talking about quasars, but supernovae do have a bright future in this field, as we'll see. So a quasar is what you get when a supermassive black hole in the center of a galaxy enters a feeding frenzy, as happens from time to time."
+    },
+    {
+      "start": 354.41,
+      "end": 381.63,
+      "text": "Active galactic nucleus is the more general term, and quasars are the bright ones that we care about. So matter driven into the galactic core is coiled in the colossal gravitational field and spirals in to feed the black hole. The gas also generates such prodigious heat on its way that these accretion disks glow bright enough to be seen across the universe. Quasars are messy eaters."
+    },
+    {
+      "start": 381.63,
+      "end": 404.47,
+      "text": "The infalling material comes in fits and bursts, and the bright central region fluctuates wildly. This causes the entire beast to flicker on timescales of hours to months. By itself, a quasar isn't great for measuring distances. But if we introduce a new level of chaos, then the magic happens."
+    },
+    {
+      "start": 404.81,
+      "end": 414.2,
+      "text": "In Einstein's universe, light does not travel to us in straight lines. Mass curves spacetime, and light is bound to follow those curves."
+    },
+    {
+      "start": 414.25,
+      "end": 438.59,
+      "text": "We see the effects of this gravitational lensing everywhere in the universe. Most of the lensing is subtle, manifesting as changes in brightness and warping of shapes. But in rare cases, a gravitational lens is so perfectly situated between us and the distant source that the latter's light follows multiple paths to reach us."
+    },
+    {
+      "start": 438.63,
+      "end": 466.46,
+      "text": "We literally see the same object through different paths through space, and that looks like duplications of the source around the lens. This is strong lensing, and strongly lensed quasars are going to become our new cosmic expansion tracker. The two or four different paths taken by the quasar's light are different lengths, and so the light that we see in each of the images has taken a different amount of time to reach us."
+    },
+    {
+      "start": 466.46,
+      "end": 476.89,
+      "text": "So although we're looking at the same quasar in each image, we're looking at the quasar as it was at slightly different times. And this is where the quasar variability comes in."
+    },
+    {
+      "start": 477.16,
+      "end": 501.05,
+      "text": "The brightness fluctuations are pretty random, but they still form distinct patterns in the light curve, the plot of brightness over time. If we can record the light curves of different images in one lensed quasar, then we can find where the light curve patterns match up, and that gives us the time difference of the paths for the different images. We call this the time delay."
+    },
+    {
+      "start": 501.22,
+      "end": 507.87,
+      "text": "That in turn gives us a way to measure the actual distances to the lens and to the quasar."
+    },
+    {
+      "start": 508.39,
+      "end": 537.02,
+      "text": "This is just the first level description. Let's dig deeper because it's not as easy as it sounds. First up, the actual math. It's based on Fermat's principle of least time. Light will always take the path between two points that takes the least time. This can be used to derive the bending of light by regular lenses, but it also applies to gravitational lenses. The paths taken in a gravitational lens represent local minima in the light travel time."
+    },
+    {
+      "start": 537.02,
+      "end": 559.19,
+      "text": "Paths for which the photon, if deviated slightly, would take longer to reach us. The path lengths give us one aspect of the time delay. The other is the Shapiro or gravitational time delay. Just passing through different parts of the galaxy's gravitational field leads to an additional time difference."
+    },
+    {
+      "start": 559.49,
+      "end": 585.43,
+      "text": "The resulting time delay formula is surprisingly simple for such a complex system, and the most important thing about this expression is that the front term scales with the Hubble constant with the expansion speed of the universe. That means the time delay goes straight to a Hubble constant measurement. And none of this depends on a chain of other distance measurements."
+    },
+    {
+      "start": 585.7,
+      "end": 611.45,
+      "text": "Sounds too easy. So why hasn't this become the standard for measuring cosmic expansion over the supernova method? Several reasons, actually. One is the rarity of good gravitationally lensed quasars. These objects are rare already due to the precise alignment needed between observer lens and quasar."
+    },
+    {
+      "start": 611.88,
+      "end": 632.35,
+      "text": "And most lensed quasars aren't actually great for this purpose due to the next issue, modeling the lensing galaxy. This is by far the biggest challenge. Galaxies make pretty terrible lenses compared to, say, precision ground glass lenses. They are lumpy, irregular objects made of stars and dark matter."
+    },
+    {
+      "start": 632.49,
+      "end": 658.55,
+      "text": "And in order to properly calculate time delays, we need to know the gravitational field of that galaxy. It's kind of amazing that lens modeling is even possible. One particular trick is especially important. We can pretend that all of the galaxy's mass is collapsed into a flat plane due to the extreme distances involved compared to the size of the galaxy."
+    },
+    {
+      "start": 658.69,
+      "end": 678.52,
+      "text": "This is the thin lens approximation, and it turns gravitational lensing into a classic geometric optics problem. So we build a lens model based on the light of the lensing galaxy's stars and the positions of the lensed images themselves. That works pretty well when the lensing galaxy is simple."
+    },
+    {
+      "start": 678.63,
+      "end": 704.67,
+      "text": "And that requirement for an easily modelable lens reduces the number of useful objects for time-delayed cosmography dramatically. But even in the case of a simple lens, there are confounding factors that we can't completely rule out. Even if we can see the light from the lens of stars, we can't see its dark matter. So we have to make some assumptions about how it's spread through the galaxy."
+    },
+    {
+      "start": 704.67,
+      "end": 734.01,
+      "text": "We also have to try to model the gravitational effects of nearby objects like other galaxies. One of the trickiest issues is called the mass sheet degeneracy. We tend to assume that the Lansing galaxy is the only significant source of bending for a given quasar's light, but that light is actually traveling billions of light years and may well pass through other gravitational fields, other mass sheets, on the way."
+    },
+    {
+      "start": 734.12,
+      "end": 743.19,
+      "text": "It's very difficult to rule that out. These issues are best solved by making a different type of measurement of the lens's gravitational field."
+    },
+    {
+      "start": 743.56,
+      "end": 769.91,
+      "text": "The stars of a galaxy move in the mutual gravity of each other, and it's possible to get a bead on that motion by looking for average Doppler shifts in their starlight. This lets us build a much less ambiguous map of the galaxy's gravitational field. But these sorts of kinematic measurements are very difficult to make, and typically only possible for relatively nearby lensing galaxies."
+    },
+    {
+      "start": 770.34,
+      "end": 796.95,
+      "text": "Okay, so let's say we have a perfect lens model. How do we get time delays? By monitoring the system for years with a decent sized professional telescope and building a light curve for each image in the lens. But even building the light curve isn't easy. The separation between lens images is tiny, and they're often blended together when observed from the ground."
+    },
+    {
+      "start": 797.13,
+      "end": 807.9,
+      "text": "They need to be pried apart with clever algorithms. That plus the faintness of these objects means that every measurement has an uncertainty attached to it."
+    },
+    {
+      "start": 808.2,
+      "end": 835.9,
+      "text": "On top of that, we can't monitor continuously. There are gaps in the light curve during the day and during a long season gap every year when the sun gets in the way of our lens. All of this adds to the uncertainty in the time delay measurement when we try to line up the light curves from different quasar images. Combine the observing constraints with the lens model uncertainties and we end up with some big"
+    },
+    {
+      "start": 835.9,
+      "end": 863.62,
+      "text": "Error bars in our measurement of the time delay and in the resulting Hubble constant for any one lens. Okay, so where are we with this whole program? In 2019, the Holy Cow collaboration published their latest measurement of the Hubble constant based on the six best lensed quasars, getting a value of 73.3 plus or minus. And just last year..."
+    },
+    {
+      "start": 863.62,
+      "end": 886.62,
+      "text": "Holy cow successor TD Cosmo improved the analysis and added two more lenses to get a slightly smaller 71.6. These numbers are more consistent with the late universe supernova value than the early universe CMB value. But the error bars are larger than the supernova uncertainties. Taken on their own, the"
+    },
+    {
+      "start": 886.69,
+      "end": 914.61,
+      "text": "Time delay cosmography results don't confirm the tension between the late and early expansion measurements. But when these new results are actually combined with the supernova results, they actually do strengthen that tension and suggest a less than 1 in 10 million chance that these values are so different just due to random noise. But we're not quite there in confirming the Hubble tension. There could be some"
+    },
+    {
+      "start": 914.61,
+      "end": 932.19,
+      "text": "Unknown systematic error that is pushing the supernova result to be higher than the CMB result. In that case, the lensing value on its own isn't tight enough to confirm the tension. I'll come back to how that's soon going to change."
+    },
+    {
+      "start": 932.77,
+      "end": 960.76,
+      "text": "First, though, quasars are awesome for this work because they are perhaps horrifically extremely abundant in the universe. But time-delay cosmography was first conceived for use with supernovae. So how do supernovae do? Well, precise measurement of time delay for the late fifth image of supernova Refstall gave us a Hubble constant measurement of around 70, but with pretty large error bars."
+    },
+    {
+      "start": 960.87,
+      "end": 986.42,
+      "text": "There's also the lens supernova Cien Hope, which is extra special because it's the same sort of type Ia supernova that are used to do our other late-universe Hubble constant measurements. So in a sense, this one gave us two independent measures of the Hubble constant in one object. In practice, the two methods were combined."
+    },
+    {
+      "start": 986.42,
+      "end": 1015.55,
+      "text": "The lensing side gave us a fairly direct Hubble constant measurement, while the type 1a supernova analysis allowed us to break some of the degeneracies in the lensing analysis. Hope yielded a Hubble constant that's also consistent with other modern universe expansion measurements, but again with huge aerobars. For both of these supernovae, the aerobars are large, but no larger than we get for any single quasar."
+    },
+    {
+      "start": 1015.88,
+      "end": 1034.43,
+      "text": "The advantage of quasars is that we have more of them. Statistics lets us whittle down the uncertainty. In general, increasing the number of both lensed quasars and lensed supernovae is going to be the key to moving forward. And that is about to happen."
+    },
+    {
+      "start": 1034.92,
+      "end": 1063.6,
+      "text": "In early 2026, the Vera Rubin Observatory will start its LSST survey, in which it will image the entire southern sky every few days for a full 10 years. Combined with other new facilities like ESO's Euclid satellite, we expect to discover thousands of new lens quasars and hundreds of lensed supernovae. It's been estimated that the Hubble constant uncertainty will be pushed down to"
+    },
+    {
+      "start": 1063.6,
+      "end": 1093.27,
+      "text": "Around a percent or less, which, if it happens, will render the Hubble tension incontrovertible. But Rubin may be able to do a lot more. With enough lens quasars and supernovae, we may be able to do more than measure the modern expansion rate. We may be able to trace the evolution of the expansion history over cosmic time. In the current cosmological model, lambda CDM, dark energy is assumed to have this constant density."
+    },
+    {
+      "start": 1093.35,
+      "end": 1121.82,
+      "text": "There's evidence that it's not the case, as I mentioned earlier. In 2025, the dark energy spectroscopic instrument team reported the results of its expansion history study using baryon acoustic oscillations, and we obviously covered that. When combined with the CMB and supernova results, DESE reports a strong indication that dark energy has weakened over cosmic time. This was the dark energy news of the decade."
+    },
+    {
+      "start": 1121.99,
+      "end": 1135.0,
+      "text": "If we can measure that cosmic change somewhat accurately, we can actually start to nail down the physics of dark energy and figure out what the stuff actually is."
+    },
+    {
+      "start": 1135.46,
+      "end": 1162.96,
+      "text": "Time-delay cosmography with gravitational lensing may be the key to doing that. In fact, this could be the most important result that will come out of Rubin LSST, and many people are working on it. No big deal really. We just clock the flickering echoes of a thousand ancient cataclysms and discover the culprit behind our accelerating spacetime. Thank you to The Economist for supporting PBS."
+    },
+    {
+      "start": 1162.96,
+      "end": 1186.84,
+      "text": "From reporting on scientific innovation to the shifting landscape of global politics, The Economist's mission is to deliver comprehensive coverage that goes beyond the headlines. The Economist aims to make complex topics accessible and engaging, such as a recent long feature exploring how we might export life to Mars, and the emerging field of applied astrobiology."
+    },
+    {
+      "start": 1187.17,
+      "end": 1211.9,
+      "text": "The Economist app includes daily journalism, plus subscriber-only podcasts and newsletters, narrated audio articles, and Insider, a new weekly video series where senior editors unpack the stories shaping today's world, from geopolitics to technology. As a viewer of PBS Space Time, you can get a special 35% off to enjoy The Economist."
+    }
+  ]
+}

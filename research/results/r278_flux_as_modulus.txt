@@ -1,0 +1,39 @@
+
+==============================================================================
+A. Exact lattice: fermion masses agree with r179; the boson band is a Lame band
+==============================================================================
+  kink spacing 10.0 -> modulus k = 0.9996375241, 1 - k^2 = 7.248e-04; band width W = (1-k^2)/k^2 = 7.2535e-04
+  theta = 0.00: light fermion masses  product ansatz [1.4731e-15 1.5704e-04 1.5704e-04]  exact [9.3326e-16 1.5701e-04 1.5701e-04]
+  theta = 1.00: light fermion masses  product ansatz [3.0083e-05 1.3982e-04 1.6991e-04]  exact [3.0078e-05 1.3980e-04 1.6988e-04]
+  theta = 3.14: light fermion masses  product ansatz [9.0668e-05 9.0668e-05 1.8134e-04]  exact [9.0652e-05 9.0652e-05 1.8130e-04]
+  theta = 0.00: boson lambda (omega^2), 6 lowest: [-4.668e-14  1.809e-04  1.809e-04  5.436e-04  5.436e-04  7.253e-04]   band formula W sin^2((2 pi j + theta)/12): [0.    0.    0.    0.001 0.001 0.001]   max diff 4.4e-07
+  theta = 1.00: boson lambda (omega^2), 6 lowest: [5.009e-06 1.314e-04 2.354e-04 4.889e-04 5.932e-04 7.203e-04]   band formula W sin^2((2 pi j + theta)/12): [5.025e-06 1.317e-04 2.360e-04 4.894e-04 5.936e-04 7.203e-04]   max diff 5.2e-07
+  theta = 3.14: boson lambda (omega^2), 6 lowest: [4.844e-05 4.844e-05 3.621e-04 3.621e-04 6.766e-04 6.766e-04]   band formula W sin^2((2 pi j + theta)/12): [4.859e-05 4.859e-05 3.627e-04 3.627e-04 6.768e-04 6.768e-04]   max diff 5.9e-07
+  Scale check: fermion light mass ~ e^-g (s = 1.57e-04); boson translation frequency ~ e^(-g/2) (omega = 1.35e-02); ratio 86.
+  So the supersymmetric reading 'the boson's omega equals the fermion's s' is false on this ring: the boson operator is a
+  Lame operator, not D^dagger D (the fermion mass changes sign at every kink, the boson's potential does not).
+
+==============================================================================
+B. Flux energy: one Dirac fermion against one complex boson, and where the minimum sits
+==============================================================================
+  peak-to-peak flux energy: fermion 4.858e-05 M, complex boson 3.546e-03 M, ratio boson/fermion = 73.0
+  fermion: minimum at theta = 3.142 (maximum at 6.283);  boson: minimum at theta = 0.000, maximum at 3.142
+  minimum of V = r V_F + V_B (r = N_F/N_B; V_F is the sea energy, negative): theta_min = 0 for r < 73.7, theta_min = pi for r > 73.7  [analytic ratio of amplitudes 73.0]
+  number of r values (of 301) with a minimum strictly between 0 and pi: 0 on the coarse scan
+  shape correlation of the two curves: -1.0000 (-1 = exactly mirror images).  E174's 'same shape' holds to this accuracy;
+  what does not hold is the amplitude: x73.
+  fine scan: interior minima exist for r in [72.928, 73.004] (width 0.076, 0.104 % of r), at theta from 3.19 to 3.27 rad
+  at the exact balance r = 72.99: residual peak-to-peak flux energy 1.52e-05 M = 0.43 % of one boson's
+  => E174's verdict (flux is 0 or pi, never generic) survives.  r179's 'equal and opposite' holds in SHAPE (correlation -1.0000) but not in
+     WEIGHT: a charged boson's flux energy is ~73x a Dirac fermion's (omega ~ e^(-g/2) against s ~ e^(-g)).  Fermion-dominated
+     (N_F > 73 N_B) -> masses (1,1,2), no light state; boson-dominated -> theta = 0, masses (0,1,1): one massless state and a degenerate pair.
+     A flat flux (a modulus) needs N_F = 73 N_B to 0.1 %: not a natural count and not a supersymmetric one (omega != s).
+  Link to E272: (0,1,1) is the inverted-ordering neutrino pattern.  A boson-dominated vacuum selects it.  [guess: not a derivation]
+
+==============================================================================
+C. If the flux were a flat modulus: sensitivity of the lepton masses and how still it must be
+==============================================================================
+  Koide form at delta = 2/9: m ratios [1.000000e+00 2.875684e-04 5.945987e-02];  d ln m_k / d delta = [ -0.26 -51.49   4.66]
+  steepest 51.5: m_e/m_tau moves by 51 d delta.  m_p/m_e constant to ~1e-07 over ~7 Gyr [typed],
+  so a flat flux could have moved by at most ~1.9e-09 rad since z ~ 1 (proton mass fixed).  A modulus lighter than H0 would
+  need a tiny initial velocity; a flat flux therefore needs a mass above ~1e-32 eV or a lock.  No fifth-force bound computed.

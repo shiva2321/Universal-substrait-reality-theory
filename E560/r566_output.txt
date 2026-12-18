@@ -1,0 +1,28 @@
+M_min in GeV = m sqrt(K/eps_max)
+K=40  (w=1, clean 1D/3D, r561)
+   tau (weight, 0.17^2)               M >       67.4 GeV
+   tau (amplitude, 0.17)              M >       27.8 GeV
+   mu (weight, QRR+QLR<8.2e-4)        M >       23.8 GeV
+   mu (amplitude, 0.017)              M >        5.2 GeV
+   mu (weight, 0.017^2)               M >       40.1 GeV
+K=5.5e3 (w=4, E520 toy)
+   tau (weight, 0.17^2)               M >      775.2 GeV
+   tau (amplitude, 0.17)              M >      319.6 GeV
+   mu (weight, QRR+QLR<8.2e-4)        M >      273.6 GeV
+   mu (amplitude, 0.017)              M >       60.1 GeV
+   mu (weight, 0.017^2)               M >      460.9 GeV
+K=1e5 (wider field, r560 w=4, m_in=-0.8 ~1e7 excluded)
+   tau (weight, 0.17^2)               M >     3305.4 GeV
+   tau (amplitude, 0.17)              M >     1362.8 GeV
+   mu (weight, QRR+QLR<8.2e-4)        M >     1166.8 GeV
+   mu (amplitude, 0.017)              M >      256.3 GeV
+   mu (weight, 0.017^2)               M >     1965.4 GeV
+
+predicted weights eps_l=K(m/M)^2
+ M=1e+03 K=41.6: e:1.1e-11, mu:4.6e-07, tau:1.3e-04
+ M=1e+03 K=5.5e+03: e:1.4e-09, mu:6.1e-05, tau:1.7e-02
+ M=1e+04 K=41.6: e:1.1e-13, mu:4.6e-09, tau:1.3e-06
+ M=1e+04 K=5.5e+03: e:1.4e-11, mu:6.1e-07, tau:1.7e-04
+
+needed to be visible: Michel-parameter precision is ~1e-3..1e-2 for tau, ~1e-4 (weight) for mu -> tau needs eps>~1e-2 => M<115 GeV (K=40), 1318 GeV (K=5.5e3)
+mu: weight eps>~8e-4 =>  M<24 GeV (K=40), 274 GeV (K=5.5e3)

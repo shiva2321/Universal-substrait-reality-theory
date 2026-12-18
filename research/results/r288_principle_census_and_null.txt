@@ -1,0 +1,50 @@
+
+==============================================================================
+A. Census of families and what their natural values give for u^2 (target 2)
+==============================================================================
+  zero-point cluster, rho = kappa/k0                             [E281]  u^2 at [0.3333333333333333, 0.5, 1, 2, 3]: [2.8284, 2.5298, 2.0, 1.5119, 1.2649]   HIT at [1]
+  thermal cluster, rho = kappa/k0                                [E281]  u^2 at [0.3333333333333333, 0.5, 1, 2, 3]: [2.0, 1.6, 1.0, 0.5714, 0.4]   HIT at [0.3333333333333333]
+  chiral one-quantum-each, rho = kappa/k0                        [E281]  u^2 at [0.3333333333333333, 0.5, 1, 2, 3]: [1.4142, 1.2649, 1.0, 0.7559, 0.6325]   no hit
+  defect on 3-ring, V/t                                          [E282]  u^2 at [-3, -2, -1, -0.5, -0.3333333333333333]: [0.5359, 1.0, 2.0, 2.8431, 3.1909]   HIT at [-1]
+  elastic, equal vol/shape ENERGY, K/mu = 2/3 (nu = 0)           [E280]  u^2 at [0.3333333333333333, 0.5, 0.6666666666666666, 1, 2]: [1.0, 1.5, 2.0, 3, 6]   HIT at [0.6666666666666666]
+  elastic, thermal 6-dof, K/mu                                   [E280]  u^2 at [0.3333333333333333, 0.5, 0.6666666666666666, 1, 2]: [5.0, 7.5, 10.0, 15, 30]   no hit
+  DeWitt/Horava kinetic null, lambda_K                           [E280]  u^2 at [0.3333333333333333, 0.5, 0.6666666666666666, 1, 1.5]: [0.0, 1.0, 2.0, 4, 7.0]   HIT at [0.6666666666666666]
+  Gamma shape of the sqrt-masses, kappa (exponential = 1)        [E280]  u^2 at [0.5, 1, 2, 3, 4]: [4.0, 2.0, 1.0, 0.6667, 0.5]   HIT at [1]
+  U(3) quartic, ratio B/C (x* = -B/(6C))                         [E263]  u^2 at [-2, -3, -4, -5, -6]: [4.0, 2.0, 1.0, 0.4, 0.0]   HIT at [-3]
+  n-site tetrahedron K_{n+1} equal springs, n                    [E281]  u^2 at [2, 3, 4, 5, 6]: [1.1547, 2.0, 2.6833, 3.266, 3.7796]   HIT at [3]
+  families with an exact hit at a natural value: 8 of 10
+  CAUTION: every family here was written down AFTER the target 2 was known, so the hit fraction is a biased count (a garden of forking paths).
+  The n-site row uses D/S = (n-1)/sqrt(1+n rho) with rho = 1 and u^2 = 2 D/S (it hits at n = 3).
+
+==============================================================================
+B. Null: random small algebraic families, exact hits at a natural ratio
+==============================================================================
+  9720 random families (c (a + b rho)^p / (d + e rho)^q, a,b,d,e in 0..3, c in {1,2,3,4,6}, p in {1/2,1,2}, q in {0,1/2,1}), natural rho in {1/3,1/2,1,2,3}
+   probability that a family hits u^2 = 1 exactly at some natural rho:  8.31 %
+   probability that a family hits u^2 = 2 exactly at some natural rho: 12.20 %
+   probability that a family hits u^2 = 3 exactly at some natural rho: 10.82 %
+   probability that a family hits u^2 = 4 exactly at some natural rho: 13.28 %
+   probability that a family hits u^2 = 6 exactly at some natural rho: 13.51 %
+   any of the integer targets 1,2,3,4,6: 43.22 %
+  so a family with ONE natural ratio hits the target 2 at about 12.2 % by algebra alone.
+   with k =  5 independently chosen families: P(at least one hit) =  47.8 %
+   with k = 10 independently chosen families: P(at least one hit) =  72.8 %
+   with k = 20 independently chosen families: P(at least one hit) =  92.6 %
+   with k = 30 independently chosen families: P(at least one hit) =  98.0 %
+
+==============================================================================
+C. What a hit is worth, in bits
+==============================================================================
+  u^2 = 2 as a bare input: window 3.0e-05 out of a range of 4.0: 17.0 bits (E260 quotes ~16 after choosing the family of relations)
+  a principle with one natural ratio replaces it by: pick the family (log2 of ~10 to 30 = 3.3-4.9 bits)
+     + pick the natural value (log2 5 = 2.3 bits) + the unproved steps (ensemble -> triple, exactness 1e-5) = about 6-8 bits
+  net gain: about 9 to 11 bits IF the family is real.  But the family count is a look-elsewhere factor that
+  I cannot bound, and the null above says hits at natural ratios are generic (12.2 % per family), so a hit is weak evidence by itself.
+  evidence carried by the hits: under the null (u^2 = 2 is just an input) the chance of finding at least one hit in 10 searched families is 73 %;
+  if a principle existed the chance would be ~100 %.  Likelihood ratio 1.37 = 0.5 bits: finding that a natural family hits 2 adds only that much
+  to what the 1e-5 coincidence itself already says (E260: something forces u^2 = 2, or luck at ~1e-5).  The hits are suggestions of where to look,
+  and no one of them is made more likely than the others by the search.
+  A principle is credible only with a SECOND prediction that the bare input does not give.  Candidates checked in E280-E282:
+   - the phase delta (E282: the ring needs flux ~1.000 rad and V = -0.126 t, no natural value),
+   - the tau mass (the same 1776.969 MeV as plain Koide: no discrimination),
+   - neutrino or quark triples (E264: they need other ratios).  None.

@@ -1,0 +1,151 @@
+1
+00:00:03,080 --> 00:00:27,900
+This episode is supported by CuriosityStream. Quantum field theory is stunningly successful at describing the smallest scales of reality, but its equations are also stunningly complex. A lot of the genius in QFT's development was in finding brilliant hacks to make these equations workable. The most famous of these are the incredible Feynman diagrams.
+
+2
+00:00:33,000 --> 00:01:01,780
+The equations of quantum field theory allow us to calculate the behavior of subatomic particles by expressing them as vibrations in quantum fields. But even the most elegant and complete formulations of quantum field theory, like the Dirac equation or Feynman's path integral, become impossibly complicated when we try to use them on anything but the most simple systems. But physicists tend to interpret that's impossible as
+
+3
+00:01:01,780 --> 00:01:31,260
+I dare you to try. And try they did. First they expressed these impossible equations in approximate but solvable forms. Then they tackled the pesky infinities that kept appearing in these new approximate equations. Finally, the entire mess was ordered into a system that mere humans could deal with using the famous Feynman diagrams. To give you an idea of how messy quantum field theory can be,
+
+4
+00:01:31,260 --> 00:01:58,520
+Let's look at what should be a simple phenomenon, electron scattering, when two electrons repel each other. In old-fashioned classical electrodynamics, we think of each electron as producing an electromagnetic field. That field then exerts a repulsive force on the other electron. At least in the simplest cases, the Coulomb equation governing this subatomic billiard shot is really easy to solve.
+
+5
+00:01:58,760 --> 00:02:25,730
+But in quantum field theory, specifically quantum electrodynamics, or QED, the story is very different. We think of the electromagnetic field as existing everywhere in space, whether or not there's an electron present. Vibrations in the EM field are called photons, what we experience as light. The electron itself is just an excitation, a vibration, in a different field, the electron field.
+
+6
+00:02:25,730 --> 00:02:43,320
+And the electron and EM fields are connected. Vibrations in one can cause vibrations in the other. This is how QED describes electron scattering. One electron excites a photon, and that photon delivers a bit of the first electron's momentum to the second electron.
+
+7
+00:02:43,720 --> 00:03:07,580
+It's arguable exactly how real that exchange photon is. In fact, we call it a virtual photon, and it only exists long enough to communicate this force. There are other types of virtual particle whose existence is similarly ambiguous. We'll get back to those in another episode. This is a good time to introduce our first Feynman diagram.
+
+8
+00:03:07,810 --> 00:03:35,220
+The brilliant Richard Feynman developed these pictorial tools to organize the painful mathematics of quantum field theory. But they also serve to give a general idea of what these interactions look like. In a Feynman diagram, one direction is for time, in this case up. The other axis represents space, although the actual distances aren't relevant. Here we see two electrons entering in the beginning and moving towards each other. They exchange a virtual photon, this squiggly line here.
+
+9
+00:03:35,220 --> 00:03:42,750
+And the two electrons move apart at the end. But Feynman diagrams aren't really just drawings of the interaction.
+
+10
+00:03:42,950 --> 00:04:09,120
+They're actually equations in disguise. Each part of the Feynman diagram represents a chunk of the math. Incoming lines are associated with the initial electron states, and outgoing lines represent the final electron states. The squiggle represents the quantized fueled excitation of the photon, and the connecting points, the vertices, represent the absorption and emission of the photon.
+
+11
+00:04:09,120 --> 00:04:36,760
+The equation you string together from this one diagram represents all of the ways that two electrons can deflect involving only a single virtual photon. And from that equation, it's possible to perfectly calculate the effect of that simple exchange. Unfortunately, real electrons scattering at a quantum level is a good deal more complicated than this. For that reason, this simple calculation gives the wrong repulsive effect between two electrons.
+
+12
+00:04:37,000 --> 00:05:02,300
+If we observe two electrons bouncing off each other, all we really see is two electrons going in and two electrons going out. The quantum event around the scattering is a mystery. There are literally infinite ways that scattering could have occurred. In fact, according to some interpretations, all infinite intermediate events that lead to the same final result actually do happen, sort of.
+
+13
+00:05:02,410 --> 00:05:30,970
+We talked about this weirdness when we discussed the Feynman path integral recently. Just as with the path integral, to perfectly calculate the scattering of two electrons, we need to add up all of the ways the electrons can be scattered. And this is where Feynman diagrams start to come in handy, because they keep track of the different families of possibilities. For example, the electrons might exchange just a single virtual photon.
+
+14
+00:05:31,140 --> 00:05:53,080
+But they might also exchange two or three or more. The electrons might also emit and reabsorb a virtual photon. Or any of those photons might do something crazy, like momentarily split into a virtual antiparticle-particle pair. Those last two events are actually hugely complicating, as we'll see.
+
+15
+00:05:53,350 --> 00:06:14,940
+With infinite possible interactions behind this one simple process, a perfectly complete quantum field theoretic solution is impossible. But if you can't do something perfectly, maybe near enough is good enough. This is the philosophy behind perturbation theory, an absolutely essential tool to solving quantum field theory problems.
+
+16
+00:06:15,240 --> 00:06:31,670
+The idea is that if the correct equation is unsolvable, just find a similar equation that you can solve, then make small modifications to it. So it's a bit closer to the equation that you want. It'll never be exact, but it might get you pretty close.
+
+17
+00:06:31,940 --> 00:06:59,840
+In the case of electron scattering, the most likely interaction is the exchange of a single photon. Every other way to scatter the electrons contributes less to the probability of the event. In fact, the more complicated the interaction, the less it contributes. Here, Feynman diagrams are indispensable. It turns out that the probability amplitude of a particular interaction depends on the number of connections or vertices in the diagram.
+
+18
+00:06:59,840 --> 00:07:29,760
+Every additional vertex in an interaction reduces its contribution to the probability by a factor of around 100. So the most probable interaction for electron scattering is the simple case of one photon exchange with its two vertices. A three vertex interaction would contribute about 1% of the probability of the main two vertex interaction. However, it turns out that for electron scattering, there are no three vertex interactions.
+
+19
+00:07:29,760 --> 00:07:56,450
+However, there are several interactions that include four vertices, and each contributes about 1% of 1% of the two vertex interaction. And this is true even though those complex interactions are very different to each other. They include exchanging two virtual photons, or one electron emitting and reabsorbing a virtual photon, or the exchange photon momentarily exciting a virtual electron-positron pair.
+
+20
+00:07:56,450 --> 00:08:14,270
+And more complicated interactions add even less to the probability. So with Feynman diagrams, you very quickly get an idea of which are the important additions to your equation and which you can ignore. Perturbation theory, with the help of Feynman diagrams, make the calculation possible.
+
+21
+00:08:14,410 --> 00:08:41,360
+But that doesn't mean we're done. Including all of these weird intermediate states really opens up a can of worms. This is especially true for so-called loop interactions, like when a photon momentarily becomes a virtual particle-antiparticle pair and then reverts to a photon again, or when a single electron emits and reabsorbs the same photon. This latter case can be thought of as the electron causing a constant disturbance in the EM field.
+
+22
+00:08:41,360 --> 00:09:06,490
+Electrons are constantly interacting with virtual photons. This impedes the electron's motion and actually increases its effect of mass. The effect is called self-energy. But if you try to calculate the self-energy correction to an electron's mass using quantum electrodynamics, you get that the electron has infinite extra mass. This sounds like a problem.
+
+23
+00:09:06,890 --> 00:09:33,270
+To calculate the mass correction due to one of these self-energy loops, you need to add up all possible photon energies. But those energies can be arbitrarily large, sending the self-energy, and hence the mass, to infinity. In reality, something must limit the maximum energy of these photons. We don't know what that limit is. The answer probably lies within a theory of quantum gravity, which we don't yet have.
+
+24
+00:09:33,610 --> 00:10:01,590
+But just as with perturbation theory, physicists found a cunning trick to get around this mathematical inconvenience. It's called renormalization. Obviously, electrons do not have infinite mass. And we know that because we've measured that mass. Although any measurement we make actually includes some of this self-energy. So our measurements are never of the fundamental or bare mass of the electron.
+
+25
+00:10:02,020 --> 00:10:27,190
+And that is where the trick lies. Instead of trying to start with the unmeasurable fundamental mass of the electron and solve the equations from there, you fold in a term for the self-energy corrected mass based on your measurement. In a sense, you capture the theoretical infinite terms within an experimental finite number.
+
+26
+00:10:27,490 --> 00:10:51,390
+This renormalization trick can be used to eliminate many of the infinities that arise in quantum field theory. For example, the infinite shielding of electric charge due to virtual particle-antiparticle pairs popping into and out of existence. However, you pay a price for renormalization. For every infinity you want to get rid of, you have to measure some property in the lab.
+
+27
+00:10:51,650 --> 00:11:08,410
+That means the theory can't predict that particular property from scratch. It can only make predictions of other properties relative to your lab measurements. Nonetheless, renormalization saved quantum field theory from this plague of infinities.
+
+28
+00:11:08,710 --> 00:11:38,330
+Feynman diagrams successfully describe everything from particle scattering, self-energy interactions, matter-antimatter creation and annihilation, to all sorts of decay processes. We'll go further into the nuts and bolts of Feynman diagrams in an upcoming challenge episode. A set of relatively straightforward rules governs what diagrams are possible. And these rules make Feynman's doodles an incredibly powerful tool for using quantum field theory
+
+29
+00:11:38,410 --> 00:12:07,770
+To predict the behavior of the subatomic world, the results led to the standard model of particle physics. In future episodes, we'll talk more about what is now the most complete description we have for the smallest scales of space time. This episode is brought to you by CuriosityStream, a subscription streaming service that offers documentaries and nonfiction titles from some of the world's best filmmakers, including exclusive originals.
+
+30
+00:12:07,850 --> 00:12:29,150
+The two-episode documentary, The Ultimate Formula, gives a really nice history of the development of quantum field theory. Get unlimited access today. And for our audience, the first two months are free if you sign up at curiositystream.com slash spacetime and use the promo code spacetime during the signup process.
+
+31
+00:12:29,510 --> 00:12:44,220
+As always, a huge thanks to our supporters on Patreon. This week we'd like to give an extra big thanks to Eugene Lawson, who's contributing at the Big Bang level. Eugene, it's an incredible help, and you make our jobs much easier.
+
+32
+00:12:44,490 --> 00:13:11,870
+And another reminder to current or would-be Patreon patrons, we made some space-time eclipse glasses. Super handy for not going blind watching the great American eclipse in August. We're sending out a set to every Patreon contributor at the $5 level or above. And that includes anyone who signs up at or increases to the $5 level in the month of July, at least until we run out of glasses. It'll be first come, first served.
+
+33
+00:13:12,200 --> 00:13:34,710
+Last week, we talked about Richard Feynman's brilliant contribution to the development of quantum field theory with his path integral formulation. You guys had a lot to say. Christian Haas asked how Feynman's path integral method, which is compatible with special relativity, can derive Schrodinger's equation when Schrodinger's equation is not compatible.
+
+34
+00:13:35,010 --> 00:13:47,740
+So the deal is that Schrodinger's equation is a special case of a more general formulation of quantum mechanics. In Schrodinger's equation, all the particles are tracked according to one universal master clock.
+
+35
+00:13:47,850 --> 00:14:09,850
+In Feynman's approach, each particle is tracked according to its own proper time clock, which can vary in its tick speed depending on how fast the particle is traveling. Derivation of Schrodinger from Feynman requires approximating all of the separate proper time coordinates to give a single time coordinate. That approximation is OK at low speeds, but breaks when things get close to the speed of light.
+
+36
+00:14:10,020 --> 00:14:25,340
+Sykosh points out that the final probability for a particle journey is the square of the length of the complex probability amplitude vector. And yeah, that's right. Probability is the square of the probability amplitude. That's the Born rule right there.
+
+37
+00:14:25,450 --> 00:14:51,610
+However, the sense I wanted to relay is that the total probability depends on the length of the summed probability amplitudes, so the square of the real plus the square of the complex components. Psi also correctly points out that the individual paths don't have different probability amplitude lengths taken separately, but rather their pointing in the complex vector space rotates so that each path adds differently to the total probability.
+
+38
+00:14:51,910 --> 00:15:19,510
+Lofat points out that the wildly divergent paths would require superluminal speeds to reach their destination at the same time as the straight line paths. Yeah, that's right. Feynman didn't limit particle velocity to the speed of light. By applying the principle of least action in the determination of probability amplitudes, it turns out that the crazy paths, including the superluminal ones, cancel out and add little to the probability.

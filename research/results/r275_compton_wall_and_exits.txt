@@ -1,0 +1,63 @@
+
+==============================================================================
+A. The wall: kappa = M c^2 R / (hbar c) must be >= about 2 for a confined relativistic field
+==============================================================================
+  electron : kappa allowed by point-likeness (R < 2.8e-19 m) = 7.25e-07;  wall needs >= 1.99:  too big by x2.74e+06   (E191 bag: 2.7e6, 1.3e4, 7.9e2)
+  muon     : kappa allowed by point-likeness (R < 2.8e-19 m) = 1.50e-04;  wall needs >= 1.99:  too big by x1.33e+04   (E191 bag: 2.7e6, 1.3e4, 7.9e2)
+  tau      : kappa allowed by point-likeness (R < 2.8e-19 m) = 2.52e-03;  wall needs >= 1.99:  too big by x7.89e+02   (E191 bag: 2.7e6, 1.3e4, 7.9e2)
+
+  The same wall in the other kills (numbers from the entries, not recomputed):
+    pressure bag         E191: 2.7e6 / 1.3e4 / 7.9e2   (e / mu / tau)
+    closed string loop   E245: 8.7e6 / 4.2e4 / 2.5e3
+    knotted soliton      E220: kappa >= 2 for every real soliton, against <= 7e-7 needed for the electron
+    point-defect cloud   E267: M >= sqrt(4 pi K hbar c): 1e23 electron masses with gravity's stiffness
+    vibration levels     E267: not a size problem; photon decay needs 1e-17 to 1e-28 suppression
+  => one theorem, not five failures: 'mass = confined field energy' is dead for point-like leptons.
+
+==============================================================================
+B. Real objects that beat the wall (the exits), with kappa = m c R_rms / (hbar c)
+==============================================================================
+  proton           M =   938.272 MeV, R_rms = 0.841 fm [typed]: kappa =  4.00   obeys the wall
+  neutron          M =   939.565 MeV, R_rms = 0.800 fm [typed]: kappa =  3.81   obeys the wall
+  pion (charged)   M =   139.570 MeV, R_rms = 0.659 fm [typed]: kappa =  0.47   BEATS the wall (kappa < 2)
+  kaon (charged)   M =   493.677 MeV, R_rms = 0.560 fm [typed]: kappa =  1.40   BEATS the wall (kappa < 2)
+  deuteron         M =  1875.610 MeV, R_rms = 2.130 fm [typed]: kappa = 20.25   obeys the wall
+  alpha particle   M =  3727.380 MeV, R_rms = 1.680 fm [typed]: kappa = 31.73   obeys the wall
+  The pion and kaon beat it: they are pseudo-Goldstone bosons of an approximate chiral symmetry, and m^2 ~ m_quark.
+  A composite electron at the point-like limit would need kappa = 7.3e-07, i.e. 6.4e+05 times
+  smaller than the pion's.  So the only exits are: (1) a symmetry-protected zero mode with a small breaking parameter
+  (the E70/E71 overlap route), (2) a very soft stiffness (E267: 1e-46), (3) dimensional transmutation (E171).  All three
+  turn the question into 'what sets one small number', and the wall then says how small: epsilon = m R / hbar c.
+  epsilon needed (R at the limit): electron 7.3e-07, muon 1.5e-04, tau 2.5e-03
+  (ratios 207 and 3477 reappear as 1 : 207 : 3477 in epsilon, i.e. the hierarchy is unchanged by this argument.)
+
+==============================================================================
+C. Pressure bag in a new role: as the neutrino (no charged-lepton size bound)
+==============================================================================
+  neutrino of 9.5 meV: R >= 41.5 micrometres for a trapped wave
+  neutrino of 50.0 meV: R >= 7.9 micrometres for a trapped wave
+  The dark-energy bag of E191 (B = rho_Lambda) gives 9.6 meV in 56 micrometres: a neutrino-like mass, but ~1e13 times
+  bigger than the neutrino's weak-interaction size (charge-radius and nu-e scattering bounds ~ 1e-18 m, [typed]).
+  VERDICT: killed again; the coincidence with the neutrino mass scale is numerology (E191 ~ 6 %).
+
+==============================================================================
+D. Rest-frame matter in a new role: Lorentz invariance emerging from a renormalisation-group flow
+==============================================================================
+  If speed differences flow as dc ~ (mu/Lambda)^gamma from an O(1) start at the Planck scale, reaching 1e-23 at 1 GeV
+  needs gamma >= ln(1e23)/ln(1.22e+19/1) = 1.21.
+  one-loop QED-size coupling alpha=1/137      : gamma ~ alpha/pi = 0.002  -> reaches 9.0e-01 (needs 1e-23)
+  SM weak coupling alpha_2 = 0.034            : gamma ~ alpha/pi = 0.011  -> reaches 6.2e-01 (needs 1e-23)
+  top Yukawa y^2/4pi = 0.08                   : gamma ~ alpha/pi = 0.025  -> reaches 3.3e-01 (needs 1e-23)
+  strong coupling alpha_s = 0.1 at 100 GeV    : gamma ~ alpha/pi = 0.032  -> reaches 2.5e-01 (needs 1e-23)
+  A perturbative flow shrinks the difference by only a factor 1.1 to 4 (not 1e23); the needed gamma is 1.2 (order 1: a strongly coupled fixed point).
+  [guess] emergent-Lorentz exponents at known critical points are well below 1 (typed from memory).  So the 'tuning 1e-23'
+  cost of A is not removed by running; it would need a strongly coupled fixed point with gamma >~ 1.2.  Kill stands.
+
+==============================================================================
+E. Texture waves as a thermal gas (E210's 4.4): a bound instead of a kill
+==============================================================================
+  two transverse texture modes at the CMB temperature give delta N_eff = 4.40  (E210: 4.4)
+  delta N_eff < 0.3: texture-wave gas must be colder than 0.51 x T_CMB  (Planck+BAO 95 % (N_eff = 2.99 +- 0.17) [typed])
+  delta N_eff < 0.5: texture-wave gas must be colder than 0.58 x T_CMB  (a looser 0.5)
+  so a thermal texture background is allowed only if it never shared the photon bath: that is a bound on the heating of
+  the texture, and on any early-universe process that dumps energy into it, not a kill of the texture itself.

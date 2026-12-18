@@ -1,0 +1,614 @@
+{
+  "metadata": {
+    "video_id": "YrUugL4A1YE",
+    "url": "https://www.youtube.com/watch?v=YrUugL4A1YE",
+    "title": "Hawking radiation on an analog white-black hole pair and its stimulated counterpart | Ivan Agullo",
+    "channel": "IIT Gandhinagar",
+    "channel_id": "UCbOCAa_fRS1qEOknCmEHzVw",
+    "channel_url": "https://www.youtube.com/channel/UCbOCAa_fRS1qEOknCmEHzVw",
+    "duration_seconds": 2986,
+    "upload_date": "20211115",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 42.255,
+  "created_at": "2026-12-15T06:34:36.077055+00:00",
+  "text": "Thank you very much, Samantha, for the invitation and for the introduction. As Samantha said, I am in Louisiana State University. I am not from the U.S. originally, as you can tell from my accent. I am from Spain, but I work here in the U.S. Is there any question? There was some mute and mute issue, so please go ahead. Okay. Okay. So I was asked to give a talk, and I was wondering which topic to describe. So I choose this topic, Hawking radiation in analog systems, or analog Hawking radiation, because I was told that there are many students in this audience. So I thought that this is a topic which is kind of... curious and interesting and well-sweeted to discuss with students. And also because there are many students, I will have a very pedagogical tone. So if you have technical questions, by any means, please stop me and ask me. So what I want to say... It's written here in this paper that I recently wrote with two of my students here in LSU, and I invite you to check it if you want to know more details. So let me start briefly talking about the Hawking effect on black holes. I have also been told that the audience is very broad, so I don't know if everybody is familiar with this topic, but I will give a summary. So I apologize for the experts in the audience. So, you know, black holes are these really mysterious and fascinating objects that appear in both in science fiction books and in physics books. And that is really, really nice. And from the physics perspective... They are solutions to Einstein equations, and we have evidence that they are real objects in the sky. And at the mathematical level, they are very interesting because they are extremely elegant from the mathematical viewpoint. There is enough material here to give entire talk about the properties of a black hole, but just let me emphasize one thing that I think is quite amazing. So you know very well the laws of thermodynamics that are here, the three laws. A body in equilibrium has a constant temperature, energy is conserved, and entropy never decreases. Well, these are laws. laws of physics experimentally tested. It happens that if you go to general relativity and you study the properties of a black hole, there are analogues to each of these laws. But they are rather theorems in general relativity. The first law, the zero law, sorry, is that black holes in equilibrium, they have a magnitude called the surface gravity. which tells you what is the intensity of gravity on the surface of the horizon, which remains constant in equilibrium. Energy is conserved. The mass of the black hole is the energy. And there is a first law of thermodynamics having to do with the area, the charge of the black hole, and the angular momentum. And the area never decreases in any process. And again, these are theorems in GR. And the analogy may tell you that This is not only a mathematical analogy, it's a physical analogy, because it is really compelling. But initially it was thought that this can never be a physical analogy. Why? Because a black hole can only, a classical black hole, can only absorb radiation and cannot emit anything. So it can never be in equilibrium with a thermal resource, right? If you put it in an oven, it will absorb heat, but will never emit anything because it's black. So no black body radiation for a black hole. Therefore, This can only be a mathematical analogy and not a physical analogy as one could desire. As you may know, this situation changed radically with the contribution of this amazing gentleman, Professor Stephen Hawking, who realized that when you go a step beyond GR and you put quantum mechanics, so you put h-bar on the problem, black holes, and you study quantum fields propagating on the top of a black hole or close to it, Hawking realizes that the presence of the event horizon makes the vacuum of quantum fields unstable. And that vacuum decays in pairs of particles, one that goes inside the black hole and the other that escapes to infinity. And it happens that the radiation that goes to infinity, it's called Hawking radiation, has precisely a black body spectrum. with a temperature that makes this analogy between GR loss theorems and loss of thermodynamics completely closed. So therefore, thanks to Hopkins and this amazing observation, now we believe that these are actually the physical loss of thermodynamics of black holes. And black holes are not black. but they rather emit thermal radiation and therefore they lose mass and finally evaporate. And this is a completely astonishing and amazing property. This relation between causal horizons and thermodynamics. And it becomes even more amazing if you look at the expression for the temperature of a black hole, the Hawking temperature. Because it really contains all the fundamental constant of nature, h-bar, speed of light, gravity, and the Boltzmann constant in a single formula. And of course, the properties of the black hole, which is just the mass. So this is one of the most beautiful expressions that I have ever found in physics. Okay, this is about astrophysical black holes. But now let me go a step beyond and speak about analog black holes and Hawking radiation. And as many of you may know, the next chapter in this story was written by Bill Unruh, who realized that this relation between causal horizons and thermodynamics and hot bodies is not intrinsic or is not unique to astrophysical black holes, but this relation is way more general. And in fact, he showed it using fluids. So first of all, let me describe what happens in a fluid with a picture. I apologize for the low quality of the picture. It's obvious I made it by hand. So this picture shows a pipe with a fluid. It can be water, for instance. And fluid runs from the right to the left. And Vs... is the speed of sound, the speed of sound waves along the fluid as measured by a lab frame. And Vf is the speed of the fluid. So on the right, the fluid is slow compared to the speed of sound, but we can shrink the pipe. And if we shrink the pipe, the velocity will increase. And I'm going to shrink it enough that the velocity of the fluid is larger than the speed of sound here. And then the pipe increases again and the speed is lower again. Then what is interesting is what happens if you now consider sound waves. This means the wavefront of a sound wave emitted here, and the sound, the front is distorted to the left because the fluid is moving, so the fluid is dragging the sound, so the sound propagates faster to the left than to the right. So if you have a microphone here, you will listen to this sound arriving to you. But it goes faster to the right, to the left. But that is not true if you emit the sound in the middle. If you emit the sound in the middle, because the fluid flows faster than the sound, the sound will be dragged. And this is a one-way propagation. Sound cannot be propagated to the right because the fluid drags the sound. But if you think a little bit, you know, then this line where this is the line where the speed of the fluid equals the split of sound acts like a black hole horizon because sound cannot exit, cannot propagate to the right of this vertical line, can only propagate to the left. So this is the analog of a black hole. So this is a sound horizon, sonic horizon. And for the same reason, this other barrier, where the speed of the fluid again equals the speed of sound, is such that waves can only propagate to the left. So waves cannot enter this barrier, and this acts like the... Time inverse of a black hole. This is a white hole. So here you can enter, but nothing can exit. Here you can exit, but nothing can enter. Black hole horizon, white hole horizon. What Ulru pointed out is that if you study now the sound propagating here, you will find the same equations as Hawking. Hawking found for the astrophysical case. And therefore Hawking conclusions also apply here, namely a black hole. This black hole should emit thermal pairs of particles and the radiation going to the right should have a thermal black body spectrum. So a spontaneous particle creation, particle emission for this black hole with a thermal spectrum and a well-defined temperature. And the same for the white hole with a few differences because this is a black hole and this is a white hole. The message here is that this Hawking effect is not unique for astrophysical objects, black holes, but rather is a generic effect. Any causal barrier with waves propagating thereon should emit Hawking radiation. There is a question there? Yeah, this is Shyam. This effect that you're describing is entirely classical, right? No, this is a quantum effect, as I will describe in a second. But the picture you are shown is only classical. The picture is classical, but the radiation is quantum radiation. In fact, imagine that... I mean, maybe I should explain it better. If you put sound waves in the vacuum... So no sound waves, only vacuum fluctuations. Then Hawking tells you that spontaneously from the vacuum, pairs of phonons will appear and they are quantum mechanically entangled. Two quantum effects here. One, it is originated from the vacuum. So sound waves start in the vacuum. And of course, classically, if you start with the vacuum, you remain in the vacuum because... The classical vacuum is zero. There is nothing there. But quantum mechanically, you have quantum fluctuations. And this horizon is able to transform quantum vacuum fluctuations into pairs of quanta, which are quantum mechanically entangled. They are, in fact, maximally entangled, as I will describe in a second. So this is fully quantum. There's another question. May I ask? So just a quick question regarding how, in this case, if you want to compare it to an astrophysical black hole, the background fluid is flowing. So this is not equilibrium in some sense, right? Is that ever an issue in the comparison? No, it's not. I mean, it's not an issue. Of course, you are completely right. There are differences because the chismes are not the same. But there is a close analogy and there is a sense in which this is exactly Hawking radiation. In the example I'm going to focus, which is optical black holes, you are going to see that there is a reference frame in which the black hole is at rest and there is nothing. But you're probably right. There are differences. Each system is different and you have different properties. But the message is that the relation between causal horizons and the quantum emission of thermal radiation is universal. That is the statement. This is what we are looking after. Okay, now let me go to optical analogs, because these analog black holes can also be created with optics. And let me show how. So now this is not a pipe, but rather optical fiber or a crystal. And now I put a strong pulse. This is a pulse of radiation propagating inside. And I'm going to consider weak pulses propagating on the top of that. So these weak pulses are my props, are what I want to use as the analog of phonons in the previous example. And this strong pulse is going to create the black hole. Why this can create an analog black hole white hole? Because there is something called the Kerr effect that tells you that if you are in a crystal, the presence of a strong pulse can modify the index of refraction. So the index of refraction that this weak pulse feels is not only n, the index of the crystal, but has a modification proportional to the intensity of this guy. So this big guy can slow down. weak props in such a way that when this weak prop, initially faster than the pulse, approaches the pulse, it slows down and can never, oops, sorry, and can never enter this surface. So now if you, if we change the frame and we sit on the top of the pulse, so we go to a co-moving frame, then this guy, this vertical line acts as a white hole horizon. Weak probes cannot enter here because they are slowed down by the pulse. So if you are sitting on the top of the pulse, you will see that the back, the rear part acts as a white hole and the front part acts as a black hole horizon. Everything can enter, but nothing can exit because they are not fast enough. So using this Kerr effect, one can create optical analogs of white holes and black hole pairs. co-moving with the pulse. So from now on, I'm going to sit down on the top of the pulse, so I'm going to be in a co-moving frame where the horizons are at rest. And again, as Sunru and Hawking pointed out, this black hole will emit Hawking pairs of entangled particles, and this white hole will emit Hawking pairs of entangled particles. Again, Hopkin effect. And the temperature is given by the properties of the pulse, essentially by the slope of this curve at the horizon. So that is the analog of the Hopkin temperature. So quite amazing that these horizons emit thermal radiation. It's not any kind of radiation. It's exactly black body spectrum. But the problem with this, the problem is that this Hawking radiation, the temperature, the Hawking temperature is so low that it's very difficult to observe. It is very challenging because any thermal noise overshines the Hawking radiation. There is only one group who has claimed the observation of Hawking radiation, the group of Jeff Eisenhower. He uses Bose-Einstein condensates and phonons in Bose-Einstein condensates, but because he's the only group claiming that the community is really awaiting for confirmation and the confirmation has not appeared yet. But then given, you know, Given the difficulty in observing the spontaneous Hawking radiation, the Hawking radiation originated from the vacuum, people came with the idea of stimulated Hawking radiation. And as you could guess, this is very similar to the quantum mechanics stimulated versus spontaneous. And the statement is that a spontaneous effect is that phonons or these probes start in the vacuum and the horizon emits. Stimulating is that now you stimulate the process by illuminating either the black hole or the white hole with radiation. And then it happens, we know it from quantum mechanics, that more Hawking radiation is generated. You can amplify the intensity of the Hawking radiation by stimulating it. So, wow, this is a nice idea. Maybe... you know, this stimulated process can help us to increase the intensity, to increase the brightness of the Hawking effect and observe it in the lab. So several people did experiments. Bill Unruh's group with water and Professor Leonhardt group with optical analogues. And they did measure stimulated Hawking radiation with water and with optical radiation, with optical analogues. So with a fluid analog and with an optical analog. However, and this goes back to the good questions that I had before. These authors argued that the stimulated process has nothing quantum on it. The spontaneous obviously has, because the spontaneous comes from the vacuum. But they said that the stimulated process can be explained using classical waves. It's just a scattering of classical waves. So it's nice that you can see that, but people consider that is not a confirmation of the Hopkin effect. of the quantumness of the Hawking effect. This is clearly agreed on these papers by the authors themselves. So this is a pity, right? Because we can measure this Hawking radiation, stimulate it, but we cannot confirm it is really quantum. So it was very promising, but we have this issue. This is where we want to contribute now. So our question, and this is what I want to explain, is the following. First of all, what is quantum and what is classical in the Hawking effect? I am coming back to the question before, which is a good question. And once we understand that... I want to go beyond previous experiments and ask if there is a way to amplify the quantum aspects of the Hawking radiation. Not only the classical intensities, but also whatever is quantum. If I can stimulate, if there is a way to stimulate the quantumness of the Hawking effect. If that is possible, that will make the stimulated process a very promising avenue to experimentally test Hawking and Unruh's ideas. So that is the goal. So I'm going to, just for pedagogical reasons, I'm going to give you the results in pieces like contribution one, contribution two, et cetera, because I think it's more clear, logical in that way. So the first contribution is that we build an analytical model to be able to think easier about the process by mapping the Hawking process to a quantum circuit. and I'm gonna show you what I mean by that. So the first, let me do it for a black hole only, just for simplicity, and then it will go to the white black hole pair. So first of all, let me identify what defines the Hawking effect, the Hawking process. So there are two things we need to keep in mind, is that first of all, a causal barrier creates entangled pairs of particles, of phonons or photons, whatever your system is. Entangled pairs, maximally entangled pairs. And second, if you look just one branch, you know, one site, and if you look different frequencies, the spectrum of just one site is a black body spectrum with a temperature given by the Hawking temperature. These two things, the quantumness are given are in this entanglement. So this entanglement has the quantum properties of the Hawking effect. Keep that in mind. But you know, if you are familiar with quantum information and quantum optics, the creation of entangled pairs is what that community calls a process of two-mode squeezing. So one can understand the Hawking effect. One can say that the Hawking effect is actually a process of two-mode squeezing, where the vacuum becomes a two-mode squeeze vacuum. Plus that if you look different frequencies, the spectrum is black-body spectrum. So these are the two elements, two-mode squeezing with black-body spectrum. But so what you want to say is that the Hawking process can be understood as follows. I can do the two plots are equivalent, one using Penrose diagrams and the other just using standard diagrams. Maybe I can go to the standard diagrams. So this is the vent horizon of the black hole. Two modes start in the vacuum. The horizon. acts as a squeezer and creates a two mode, a squeeze vacuum, which is just pairs of maximal entangled quanta. One goes inside the black hole, the other wants to escape to infinity. But in the way, it needs to cross the gravitational potential barrier around the black hole. The black hole creates gravity, and that is a gravitational potential. Therefore, this mode, part of it will be transmitted, part of it will be reflected back. And you can think about this other mode in the vacuum. So these are the two processes in a Hawking process. A squeezer at the horizon, and then A beam splitter, because this is just a beam splitter. Part of the mode goes through, part of the mode gets reflected. So a squeezer and beam splitter, I claim are the two key elements of the Hawking process. And here I write mathematically what a squeezer, how a squeezer acts on creation and annihilation variables, just for curiosity. So therefore, what I want to say is that the Hawking effect can be mapped to this quantum circuit, very quantum circuit, a combination of a squeezer and a beam splitter. The squeezer takes vacuum to two mode squeeze. There is entanglement here. And then this beam splitter splits the intensity and the entanglement between two channels. One channel that goes to infinity, the other channels that goes to the black hole again. And just looking at the circuit, I can guess many things. And I can do analytical computations in an extremely simple manner. I can tell you that this guy is entangled with these two guys and it's a matter of two lines to compute what entanglement is and what entanglement entropy, logarithmic negativity, whatever measure you want can be analytically extracted from this circuit. So this is what I meant by mapping the Hawking process to a quantum circuit. And I want to claim that this is extremely useful to compute and to understand many aspects of the Hawking process. And I will show you several examples. So what about black hole and white hole together? Then it is simple because remember, a white hole is the time reversal of a black hole. So if I want the quantum circuit for a white hole, all what I have to do is to take the circuit, take the time reversal, and put it together. And this is precisely what I want here. This is black hole circuit together with a white hole circuit. And I argue that this is the quantum circuit that reproduces the physics of a white black hole pair. And there is a question. Go ahead. Yeah. Just a small clarification. So if the beam splitter is removed, then there is no Hawking effect, right? No, no. The beam splitter plays the role of the potential barrier. So you know that the Hawking radiation emits the black hole, leaves the black hole, but not all reaches infinity because there is a potential barrier that the Hawking radiation needs to climb, and part is reflected, part is transmitted. And that is produced by the curvature, isn't it? But not by the horizon. Right. So if the beam splitter is removed, what happens is that the Hawking radiation is exactly thermal, black body. The beam splitter is just introducing gray body factors. It's telling you that not all the Hawking radiation reaches infinity. And it's purely classical. This is just... classical potential. The squeezer is what creates entanglement. This is what the Hawking effect is coming from. By the way, it's very nice to see you. Thank you for the questions. They helped me to clarify points. So I claim that this is the circuit for a wide black hole pair. And it depends on three parameters. One, Rh is the intensity of the squeezers. I call it the Hawking squeezing intensity. Phi is the squeezing angle of the squeezer, and theta is what characterizes the beam splitter. what tells you the transmission and reflection coefficients of the beam splitter. So this is the statement. This is the quantum circuit we are providing. Two questions that you may have. First of all, I give you the circuit, and how do I know what are the values of these parameters? And second, why should you believe me? How do we know that this circuit actually describes well the physics of pulses moving on an optical fiber? Because there is a lot of stuff going on. And I am telling you that that stuff can be modeled, described by this simple circuit. So why should you believe me? How can we check that this actually describes the physics that I want? This is where our second contribution comes, and it's just numerical simulations. So essentially, what we have done is to take the optical and nonlinear stuff, simulate it in a computer, just doing numerical calculations, solving the equations of motion in a computer, and comparing with our circuit, because that comparison... will tell us whether the circuit works well or not. And if it works well, will tell us what are the values of the parameters. So we have used a model also described by Unruh for the medium, diamond in particular, but that can be true for other media. And this is just what I said. From our simulations, we can compute the evolution and we can extract the parameters. So this is just an example of what we obtained from the simulations. There is a lot of information here, but let me just focus on the red points. The red points are the value of the Hawking squeezing intensity. And I take this, the log of the hyperbolic or tangent square, because if the spectrum is Planckian, that should be a straight line. That combination for the Hawking-Planckian spectrum should be a straight line. The red points are the result of the numerical simulations, and you see that it is perfectly, you know, fits very well as straight line. So therefore, even before using the circuit, we just check that this UNRUS prediction of thermal radiation is true using numerical calculations. But then we check that the circuit description works extremely well. I don't give you details here just because of time, but that's the point. I was even surprised how well this circuit describes the physics of the problem. Physically, it should, but it actually does very well. And we also identify other effects due to dispersion and subtleties of the medium that I don't have time to describe, but they are in our paper. So well, with the circuit and the numerics, we can confirm the circuit works well and extract the parameters. So now we have the circuit, we trust it, and we can use it. So contribution three. The third contribution is to, in our arguments, we are going to include two extra ingredients that, you know, thermal noise, you know, ambient noise that you have in your lab, and losses and inefficiencies in your detectors. Why I want to include this? I mean, one reason is obvious, because these features are always present in real experiments. So we should take them into account. And second is because they are going to play a crucial role. So they are going to play a role more important than what you could believe in the quantumness of the Hawking effect. Give me a second and I will explain that. So thermal noise, I parameterize it by the ambient temperature. Te tells me how much thermal noise there is in my experiment. And eta gives me losses or inefficiencies. Ita equals one is perfect experiment. No losses equals zero is you lose everything. Main message here is that these effects are extremely damaging for the entanglement generated in the Hawking effect. They are entanglement degrading effects. And this is very important. Because remember, the entanglement carries the quantumness of the Hawking process. If we lose the entanglement, the quantumness of the Hawking process is gone. So this is why we focus on these two features, because they are essential to keep track and to measure the quantumness of the Hawking process in the experiment. My statements can be summarized in this plot. So rather than showing you derivations, I'm going to show you a plot. Here in this plot, I focus on a Hawking pair, the Hawking particle and the partner that in the ideal case are maximally entangled. And the color here is the amount of entanglement, which I measure using a quantity called the logarithmic negativity. This is just a quantifier of entanglement. And I study how entanglement changes when I change the inefficiencies or the thermal noise. And you see that, for instance, if you increase the inefficiencies, entanglement decreases, decreases, decreases because blue is a smaller entanglement and disappears. So inefficiencies degrade entanglement. And that is quite amazing because, you know, it's something very quantum. So if you give me two beams that are entangled, just by losing a few photons, the entanglement disappears. So this is something quite subtle from quantum mechanics and very important for these processes. That inefficiencies degrade entanglement in an extremely fast manner. And also thermal noise. You know, imagine you have no inefficiencies. you have a lot of entanglement, you increase the thermal noise, and whenever entanglement decreases, and whenever the ambient temperature is twice the Hawking temperature, entanglement is gone. So therefore, be very careful that your experiment is extremely cold. Even if you stimulate it, if the ambient temperature is large, you lose the entanglement. So extremely important message for experiments, of course. So there is no way to look for the quantumness of the Hawking effect if you are working in the wide area regime. The Hawking outputs are not entangled at all. They are classical. So very important for experiments. Most experiments, for instance, water in a tank, which is an ambient temperature, work in a regime where Hawking entanglement is gone, is absent. So go ahead and question. Yeah, just one again, small clarification. So when you say that the inefficiency is increasing, destroys the quantumness of this. Is it the case of signal being buried in noise or signal is actually absent? I mean it's a little meaning the state may be entangled but its effect is not manifested because the noise just overwhelms it right the statement is that if you have a detector if you have a detector sorry the detector is not perfect it cannot it's going to detect both signal and noise and noise is too large that's what they mean but even if the answer is of noise so imagine that you have no noise you have zero ambient temperature just by missing a few of the photons you will the signal is not entangled with the other oh okay so you're saying it's really physical effect of destroying the entanglement Exactly, exactly. So imagine we work at zero temperature, ambient temperature, so no noise. And you just decrease the inefficiency, sorry. Increase the inefficiency, the entanglement decreases and eventually is gone. So these are two independent factors. In efficiencies, just by losing a few photons, the entanglement disappears. And that is very quantum. I don't have an intuition for that. And of course, the other is more natural. If you have noise, the noise overshines the signal, and therefore the entanglement is gone. So these are the two messages. These effects degrade the entanglement. So most experiments have been done in regimes where entanglement is done. So I fully agree with them that the experiments are classical, but for this reason that it was not identified before. And we can identify it because this circuit is so useful that this can be done analytically. That is why we were able to notice this. If you don't have the circuit, it's not so easy to realize these effects. But with the circuit, this becomes a simple exercise. Contribution four. And this is my last contribution. We have done a detailed analysis of the output of the signal for different inputs. In fact, we were wondering, OK, let me come back. Entanglement gets degraded by noise and inefficiencies. Is there a way to revival the entanglement? Is there a way to amplify the entanglement so the losses are compensated? And the answer is yes, if we choose appropriate inputs. I mean, if we illuminate, if we stimulate the process with appropriate inputs. And these are the conclusions. It happens that if you illuminate the system with a coherent state, remember coherent state is a laser or any classical radiation is a coherent state. the coherent state if you go to the quantum formalist and you study the first moments you know the expectation values of the creation or annihilation operators just fair moments are different from zero but the second moments are the same as the vacuum so the quantum fluctuations in a coherent state are the same as the vacuum and because Entanglement has to do with the second moments. This tells me immediately that for a coherent state, you are not going to increase the entanglement because second moments are the same as for the vacuum. Anyway, the message here is entanglement in the final state is the same as if you had used a vacuum input. So with the circuit, we obtain that If you use coherent states to stimulate the process, as it was done in experiments, intensities are amplified, but no extra entanglement is generated. This explains or provides an explanation for the previous claims by Yunru and Leonhard and other people that stimulating the process with coherent states is a purely classical experiment. But we add. That changes if you choose a different input. If you use an input in which the second moments are different from zero, you can also amplify the entanglement. And we find that using one mode squeezed states, illuminating the black hole with the squeezed states, is able to increase, to amplify not only the intensities, but also the entanglement, and to compensate for the losses produced by noise and inefficiencies. So this is just a plot. There is a lot of information here, but this is log negativity, which is a measure of entanglement in a Hawking pair in the final state, as a function of the initial squeezing intensity. So moving to the right here is increasing the squeezing in the input. And if you take one curve here, this tells you that the entanglement in the final state increases as you increase the initial squeezing. And remember, the initial is single mode squeezing. There is no entanglement in the initial state. So all entanglement is produced by the Hawking process. And this plot... tells you that you can stimulate, you can amplify the final entanglement if you are clever and use appropriate quantum inputs rather than coherent states. And this increase seems very small, but this is a log scale, so this increase is significant. And in particular, it can overcome the degradation due to noise and inefficiencies. Oh, one more contribution, but this is truly the last one. We have proposed a protocol to amplify and observe this quantum aspect. So we have proposed an experimental protocol to go to the lab and measure things to extract the two predictions of the Hawking effect. Entanglement, you know, tumult squeezing, and thermal black body spectrum for the output. And in our protocol, we propose to illuminate the white hole with this mode, it's called K3, put it in a one mode, a squeeze state, illuminate, and observe K1 and K4 emitted by the white hole. This is a Hawking pair. And our statement is that measuring the entanglement in this Hawking pair As a function of the initial squeezing, one can, in one stroke, test the two predictions of the Hawking effect. The quantumness, because one is measuring entanglement, and second, the Planckian spectrum of the outputs. And I don't want to bother you with the questions. We can go over them if you have questions. But the message is that. The message is in this plot that, you know. Imagine that black dots are experimental results, entanglement as a function of the initial squeezing for a single frequency. Of course, this is for a single frequency. And these lines are... theoretical curves for different values of the Hawking squeezer intensity. So matching theory and experiment, you know that in your experiment the Hawking intensity is 0.63. And if you do that for different frequencies, you can measure, you can confirm whether this Hawking intensity corresponds to a Planckian spectrum or not. Therefore, in a single measurement, a single protocol, you can check the entanglement and the Planckianity. So the two main aspects of the Hawking effect. So let me stop here. Let me just read the conclusions for you. So the conclusion is that... that using this circuit, one has a simple mapping the process, the Hawking process, which is complicated. Remember, it's just waves propagating on the top of waves. But our statement is that that can be described in a simple, generic, and powerful manner using quantum circuits made of squeezers and beam splitters. We have done numerical simulations and they are also very powerful because they are just simulations of the process with no assumptions. So they can tell you what the parameters are, identify subtle effects having to do with dispersive effects in the crystal, the limitations of the analogy with gravity, etc. And we have studied all that. We have combined both to identify and quantify what are the quantum aspects of the Hawking process and to delimit the region where these quantum aspects survive or not. in a concrete experiment because of the degradation produced by noise and inefficiencies. And second, we have claimed that it is not true that the stimulated process is classical. It is classical only if you use classical inputs. If you use quantum inputs, the stimulated process also amplifies the quantum aspects. So I want to claim that this stimulated process is a very promising avenue to measure the Hawking radiation in the lab in a controlled manner, because you can tune the initial input to tune how much you amplify different aspects. So I want to push this idea and claim that this is one of the best avenues we have to confirm Hawking and Unruh's ideas. to confirm this deep relation, profound relation between coastal barriers and thermodynamics and quantum mechanics. And I want to stop here. Thank you. Thank you very much, Professor Agullo, for such a nice talk.",
+  "segments": [
+    {
+      "start": 7.88,
+      "end": 37.27,
+      "text": "Thank you very much, Samantha, for the invitation and for the introduction. As Samantha said, I am in Louisiana State University. I am not from the U.S. originally, as you can tell from my accent. I am from Spain, but I work here in the U.S. Is there any question?"
+    },
+    {
+      "start": 37.99,
+      "end": 66.96,
+      "text": "There was some mute and mute issue, so please go ahead. Okay. Okay. So I was asked to give a talk, and I was wondering which topic to describe. So I choose this topic, Hawking radiation in analog systems, or analog Hawking radiation, because I was told that there are many students in this audience. So I thought that this is a topic which is kind of..."
+    },
+    {
+      "start": 66.96,
+      "end": 90.78,
+      "text": "curious and interesting and well-sweeted to discuss with students. And also because there are many students, I will have a very pedagogical tone. So if you have technical questions, by any means, please stop me and ask me. So what I want to say..."
+    },
+    {
+      "start": 91.33,
+      "end": 112.76,
+      "text": "It's written here in this paper that I recently wrote with two of my students here in LSU, and I invite you to check it if you want to know more details. So let me start briefly talking about the Hawking effect on black holes."
+    },
+    {
+      "start": 113.03,
+      "end": 129.69,
+      "text": "I have also been told that the audience is very broad, so I don't know if everybody is familiar with this topic, but I will give a summary. So I apologize for the experts in the audience."
+    },
+    {
+      "start": 129.93,
+      "end": 148.44,
+      "text": "So, you know, black holes are these really mysterious and fascinating objects that appear in both in science fiction books and in physics books. And that is really, really nice. And from the physics perspective..."
+    },
+    {
+      "start": 148.58,
+      "end": 163.51,
+      "text": "They are solutions to Einstein equations, and we have evidence that they are real objects in the sky. And at the mathematical level, they are very interesting because they are extremely elegant from the mathematical viewpoint."
+    },
+    {
+      "start": 163.62,
+      "end": 192.42,
+      "text": "There is enough material here to give entire talk about the properties of a black hole, but just let me emphasize one thing that I think is quite amazing. So you know very well the laws of thermodynamics that are here, the three laws. A body in equilibrium has a constant temperature, energy is conserved, and entropy never decreases. Well, these are laws."
+    },
+    {
+      "start": 192.42,
+      "end": 219.45,
+      "text": "laws of physics experimentally tested. It happens that if you go to general relativity and you study the properties of a black hole, there are analogues to each of these laws. But they are rather theorems in general relativity. The first law, the zero law, sorry, is that black holes in equilibrium, they have a magnitude called the surface gravity."
+    },
+    {
+      "start": 219.56,
+      "end": 249.5,
+      "text": "which tells you what is the intensity of gravity on the surface of the horizon, which remains constant in equilibrium. Energy is conserved. The mass of the black hole is the energy. And there is a first law of thermodynamics having to do with the area, the charge of the black hole, and the angular momentum. And the area never decreases in any process. And again, these are theorems in GR. And the analogy may tell you that"
+    },
+    {
+      "start": 249.67,
+      "end": 262.65,
+      "text": "This is not only a mathematical analogy, it's a physical analogy, because it is really compelling. But initially it was thought that this can never be a physical analogy."
+    },
+    {
+      "start": 262.69,
+      "end": 289.07,
+      "text": "Why? Because a black hole can only, a classical black hole, can only absorb radiation and cannot emit anything. So it can never be in equilibrium with a thermal resource, right? If you put it in an oven, it will absorb heat, but will never emit anything because it's black. So no black body radiation for a black hole. Therefore,"
+    },
+    {
+      "start": 289.07,
+      "end": 298.87,
+      "text": "This can only be a mathematical analogy and not a physical analogy as one could desire."
+    },
+    {
+      "start": 299.37,
+      "end": 327.41,
+      "text": "As you may know, this situation changed radically with the contribution of this amazing gentleman, Professor Stephen Hawking, who realized that when you go a step beyond GR and you put quantum mechanics, so you put h-bar on the problem, black holes, and you study quantum fields propagating on the top of a black hole or close to it, Hawking realizes"
+    },
+    {
+      "start": 327.41,
+      "end": 357.37,
+      "text": "that the presence of the event horizon makes the vacuum of quantum fields unstable. And that vacuum decays in pairs of particles, one that goes inside the black hole and the other that escapes to infinity. And it happens that the radiation that goes to infinity, it's called Hawking radiation, has precisely a black body spectrum."
+    },
+    {
+      "start": 357.41,
+      "end": 382.81,
+      "text": "with a temperature that makes this analogy between GR loss theorems and loss of thermodynamics completely closed. So therefore, thanks to Hopkins and this amazing observation, now we believe that these are actually the physical loss of thermodynamics of black holes. And black holes are not black."
+    },
+    {
+      "start": 382.89,
+      "end": 409.18,
+      "text": "but they rather emit thermal radiation and therefore they lose mass and finally evaporate. And this is a completely astonishing and amazing property. This relation between causal horizons and thermodynamics. And it becomes even more amazing if you look at the expression for the temperature of a black hole, the Hawking temperature."
+    },
+    {
+      "start": 409.48,
+      "end": 437.63,
+      "text": "Because it really contains all the fundamental constant of nature, h-bar, speed of light, gravity, and the Boltzmann constant in a single formula. And of course, the properties of the black hole, which is just the mass. So this is one of the most beautiful expressions that I have ever found in physics. Okay, this is about astrophysical black holes."
+    },
+    {
+      "start": 437.89,
+      "end": 465.56,
+      "text": "But now let me go a step beyond and speak about analog black holes and Hawking radiation. And as many of you may know, the next chapter in this story was written by Bill Unruh, who realized that this relation between causal horizons and thermodynamics and hot bodies is not"
+    },
+    {
+      "start": 465.77,
+      "end": 485.24,
+      "text": "intrinsic or is not unique to astrophysical black holes, but this relation is way more general. And in fact, he showed it using fluids. So first of all, let me describe what happens in a fluid with a picture."
+    },
+    {
+      "start": 485.64,
+      "end": 507.42,
+      "text": "I apologize for the low quality of the picture. It's obvious I made it by hand. So this picture shows a pipe with a fluid. It can be water, for instance. And fluid runs from the right to the left. And Vs..."
+    },
+    {
+      "start": 507.69,
+      "end": 538.23,
+      "text": "is the speed of sound, the speed of sound waves along the fluid as measured by a lab frame. And Vf is the speed of the fluid. So on the right, the fluid is slow compared to the speed of sound, but we can shrink the pipe. And if we shrink the pipe, the velocity will increase. And I'm going to shrink it enough that the velocity of the fluid is larger than the speed of sound here."
+    },
+    {
+      "start": 538.66,
+      "end": 550.97,
+      "text": "And then the pipe increases again and the speed is lower again. Then what is interesting is what happens if you now consider sound waves."
+    },
+    {
+      "start": 551.14,
+      "end": 570.07,
+      "text": "This means the wavefront of a sound wave emitted here, and the sound, the front is distorted to the left because the fluid is moving, so the fluid is dragging the sound, so the sound propagates faster to the left than to the right."
+    },
+    {
+      "start": 570.44,
+      "end": 600.54,
+      "text": "So if you have a microphone here, you will listen to this sound arriving to you. But it goes faster to the right, to the left. But that is not true if you emit the sound in the middle. If you emit the sound in the middle, because the fluid flows faster than the sound, the sound will be dragged. And this is a one-way propagation. Sound cannot be propagated to the right because the fluid drags the sound."
+    },
+    {
+      "start": 600.97,
+      "end": 628.12,
+      "text": "But if you think a little bit, you know, then this line where this is the line where the speed of the fluid equals the split of sound acts like a black hole horizon because sound cannot exit, cannot propagate to the right of this vertical line, can only propagate to the left. So this is the analog of a black hole. So this is a sound horizon, sonic horizon."
+    },
+    {
+      "start": 628.9,
+      "end": 648.79,
+      "text": "And for the same reason, this other barrier, where the speed of the fluid again equals the speed of sound, is such that waves can only propagate to the left. So waves cannot enter this barrier, and this acts like the..."
+    },
+    {
+      "start": 649.57,
+      "end": 677.88,
+      "text": "Time inverse of a black hole. This is a white hole. So here you can enter, but nothing can exit. Here you can exit, but nothing can enter. Black hole horizon, white hole horizon. What Ulru pointed out is that if you study now the sound propagating here, you will find the same equations as Hawking."
+    },
+    {
+      "start": 678.05,
+      "end": 700.51,
+      "text": "Hawking found for the astrophysical case. And therefore Hawking conclusions also apply here, namely a black hole. This black hole should emit thermal pairs of particles and the radiation going to the right should have a thermal black body spectrum."
+    },
+    {
+      "start": 700.74,
+      "end": 717.37,
+      "text": "So a spontaneous particle creation, particle emission for this black hole with a thermal spectrum and a well-defined temperature. And the same for the white hole with a few differences because this is a black hole and this is a white hole."
+    },
+    {
+      "start": 717.61,
+      "end": 749.47,
+      "text": "The message here is that this Hawking effect is not unique for astrophysical objects, black holes, but rather is a generic effect. Any causal barrier with waves propagating thereon should emit Hawking radiation. There is a question there? Yeah, this is Shyam. This effect that you're describing is entirely classical, right? No, this is a quantum effect, as I will describe in a second."
+    },
+    {
+      "start": 749.54,
+      "end": 769.56,
+      "text": "But the picture you are shown is only classical. The picture is classical, but the radiation is quantum radiation. In fact, imagine that... I mean, maybe I should explain it better. If you put sound waves in the vacuum..."
+    },
+    {
+      "start": 769.7,
+      "end": 798.71,
+      "text": "So no sound waves, only vacuum fluctuations. Then Hawking tells you that spontaneously from the vacuum, pairs of phonons will appear and they are quantum mechanically entangled. Two quantum effects here. One, it is originated from the vacuum. So sound waves start in the vacuum. And of course, classically, if you start with the vacuum, you remain in the vacuum because..."
+    },
+    {
+      "start": 798.76,
+      "end": 826.43,
+      "text": "The classical vacuum is zero. There is nothing there. But quantum mechanically, you have quantum fluctuations. And this horizon is able to transform quantum vacuum fluctuations into pairs of quanta, which are quantum mechanically entangled. They are, in fact, maximally entangled, as I will describe in a second. So this is fully quantum. There's another question."
+    },
+    {
+      "start": 826.79,
+      "end": 847.13,
+      "text": "May I ask? So just a quick question regarding how, in this case, if you want to compare it to an astrophysical black hole, the background fluid is flowing. So this is not equilibrium in some sense, right? Is that ever an issue in the comparison?"
+    },
+    {
+      "start": 847.62,
+      "end": 875.55,
+      "text": "No, it's not. I mean, it's not an issue. Of course, you are completely right. There are differences because the chismes are not the same. But there is a close analogy and there is a sense in which this is exactly Hawking radiation. In the example I'm going to focus, which is optical black holes, you are going to see that there is a reference frame in which the black hole is at rest and there is nothing."
+    },
+    {
+      "start": 875.55,
+      "end": 899.42,
+      "text": "But you're probably right. There are differences. Each system is different and you have different properties. But the message is that the relation between causal horizons and the quantum emission of thermal radiation is universal. That is the statement. This is what we are looking after."
+    },
+    {
+      "start": 902.09,
+      "end": 932.44,
+      "text": "Okay, now let me go to optical analogs, because these analog black holes can also be created with optics. And let me show how. So now this is not a pipe, but rather optical fiber or a crystal. And now I put a strong pulse. This is a pulse of radiation propagating inside. And I'm going to consider weak pulses propagating on the top of that."
+    },
+    {
+      "start": 932.74,
+      "end": 961.27,
+      "text": "So these weak pulses are my props, are what I want to use as the analog of phonons in the previous example. And this strong pulse is going to create the black hole. Why this can create an analog black hole white hole? Because there is something called the Kerr effect that tells you that if you are in a crystal, the presence of a strong pulse can modify the index of refraction."
+    },
+    {
+      "start": 961.8,
+      "end": 979.96,
+      "text": "So the index of refraction that this weak pulse feels is not only n, the index of the crystal, but has a modification proportional to the intensity of this guy. So this big guy can slow down."
+    },
+    {
+      "start": 980.2,
+      "end": 1009.95,
+      "text": "weak props in such a way that when this weak prop, initially faster than the pulse, approaches the pulse, it slows down and can never, oops, sorry, and can never enter this surface. So now if you, if we change the frame and we sit on the top of the pulse, so we go to a co-moving frame, then this guy, this vertical line acts as a white hole horizon."
+    },
+    {
+      "start": 1010.25,
+      "end": 1039.33,
+      "text": "Weak probes cannot enter here because they are slowed down by the pulse. So if you are sitting on the top of the pulse, you will see that the back, the rear part acts as a white hole and the front part acts as a black hole horizon. Everything can enter, but nothing can exit because they are not fast enough. So using this Kerr effect, one can create optical analogs of white holes and black hole pairs."
+    },
+    {
+      "start": 1039.33,
+      "end": 1065.56,
+      "text": "co-moving with the pulse. So from now on, I'm going to sit down on the top of the pulse, so I'm going to be in a co-moving frame where the horizons are at rest. And again, as Sunru and Hawking pointed out, this black hole will emit Hawking pairs of entangled particles, and this white hole will emit Hawking pairs of entangled particles."
+    },
+    {
+      "start": 1066.15,
+      "end": 1092.79,
+      "text": "Again, Hopkin effect. And the temperature is given by the properties of the pulse, essentially by the slope of this curve at the horizon. So that is the analog of the Hopkin temperature. So quite amazing that these horizons emit thermal radiation. It's not any kind of radiation. It's exactly black body spectrum."
+    },
+    {
+      "start": 1093.93,
+      "end": 1112.03,
+      "text": "But the problem with this, the problem is that this Hawking radiation, the temperature, the Hawking temperature is so low that it's very difficult to observe. It is very challenging because any thermal noise overshines the Hawking radiation."
+    },
+    {
+      "start": 1112.07,
+      "end": 1142.39,
+      "text": "There is only one group who has claimed the observation of Hawking radiation, the group of Jeff Eisenhower. He uses Bose-Einstein condensates and phonons in Bose-Einstein condensates, but because he's the only group claiming that the community is really awaiting for confirmation and the confirmation has not appeared yet. But then given, you know,"
+    },
+    {
+      "start": 1142.47,
+      "end": 1173.05,
+      "text": "Given the difficulty in observing the spontaneous Hawking radiation, the Hawking radiation originated from the vacuum, people came with the idea of stimulated Hawking radiation. And as you could guess, this is very similar to the quantum mechanics stimulated versus spontaneous. And the statement is that a spontaneous effect is that phonons or these probes start in the vacuum and the horizon emits."
+    },
+    {
+      "start": 1173.09,
+      "end": 1202.2,
+      "text": "Stimulating is that now you stimulate the process by illuminating either the black hole or the white hole with radiation. And then it happens, we know it from quantum mechanics, that more Hawking radiation is generated. You can amplify the intensity of the Hawking radiation by stimulating it. So, wow, this is a nice idea. Maybe..."
+    },
+    {
+      "start": 1202.28,
+      "end": 1217.91,
+      "text": "you know, this stimulated process can help us to increase the intensity, to increase the brightness of the Hawking effect and observe it in the lab. So several people did experiments."
+    },
+    {
+      "start": 1217.99,
+      "end": 1246.52,
+      "text": "Bill Unruh's group with water and Professor Leonhardt group with optical analogues. And they did measure stimulated Hawking radiation with water and with optical radiation, with optical analogues. So with a fluid analog and with an optical analog. However, and this goes back to the good questions that I had before."
+    },
+    {
+      "start": 1246.69,
+      "end": 1276.03,
+      "text": "These authors argued that the stimulated process has nothing quantum on it. The spontaneous obviously has, because the spontaneous comes from the vacuum. But they said that the stimulated process can be explained using classical waves. It's just a scattering of classical waves. So it's nice that you can see that, but people consider that is not a confirmation of the Hopkin effect."
+    },
+    {
+      "start": 1276.1,
+      "end": 1306.97,
+      "text": "of the quantumness of the Hawking effect. This is clearly agreed on these papers by the authors themselves. So this is a pity, right? Because we can measure this Hawking radiation, stimulate it, but we cannot confirm it is really quantum. So it was very promising, but we have this issue. This is where we want to contribute now. So our question, and this is what I want to explain, is the following."
+    },
+    {
+      "start": 1307.3,
+      "end": 1318.33,
+      "text": "First of all, what is quantum and what is classical in the Hawking effect? I am coming back to the question before, which is a good question. And once we understand that..."
+    },
+    {
+      "start": 1318.5,
+      "end": 1348.02,
+      "text": "I want to go beyond previous experiments and ask if there is a way to amplify the quantum aspects of the Hawking radiation. Not only the classical intensities, but also whatever is quantum. If I can stimulate, if there is a way to stimulate the quantumness of the Hawking effect. If that is possible, that will make the stimulated process a very promising avenue to experimentally test Hawking and Unruh's"
+    },
+    {
+      "start": 1348.02,
+      "end": 1379.58,
+      "text": "ideas. So that is the goal. So I'm going to, just for pedagogical reasons, I'm going to give you the results in pieces like contribution one, contribution two, et cetera, because I think it's more clear, logical in that way. So the first contribution is that we build an analytical model to be able to think easier about the process by mapping the Hawking process to a quantum circuit."
+    },
+    {
+      "start": 1380.2,
+      "end": 1403.45,
+      "text": "and I'm gonna show you what I mean by that. So the first, let me do it for a black hole only, just for simplicity, and then it will go to the white black hole pair. So first of all, let me identify what defines the Hawking effect, the Hawking process. So there are two things we need to keep in mind, is that first of all,"
+    },
+    {
+      "start": 1404.17,
+      "end": 1432.73,
+      "text": "a causal barrier creates entangled pairs of particles, of phonons or photons, whatever your system is. Entangled pairs, maximally entangled pairs. And second, if you look just one branch, you know, one site, and if you look different frequencies, the spectrum of just one site is a black body spectrum with a temperature given by the Hawking temperature."
+    },
+    {
+      "start": 1432.84,
+      "end": 1460.57,
+      "text": "These two things, the quantumness are given are in this entanglement. So this entanglement has the quantum properties of the Hawking effect. Keep that in mind. But you know, if you are familiar with quantum information and quantum optics, the creation of entangled pairs is what that community calls a process of two-mode squeezing."
+    },
+    {
+      "start": 1461.45,
+      "end": 1487.74,
+      "text": "So one can understand the Hawking effect. One can say that the Hawking effect is actually a process of two-mode squeezing, where the vacuum becomes a two-mode squeeze vacuum. Plus that if you look different frequencies, the spectrum is black-body spectrum. So these are the two elements, two-mode squeezing with black-body spectrum."
+    },
+    {
+      "start": 1487.85,
+      "end": 1512.86,
+      "text": "But so what you want to say is that the Hawking process can be understood as follows. I can do the two plots are equivalent, one using Penrose diagrams and the other just using standard diagrams. Maybe I can go to the standard diagrams. So this is the vent horizon of the black hole. Two modes start in the vacuum. The horizon."
+    },
+    {
+      "start": 1513.0,
+      "end": 1527.61,
+      "text": "acts as a squeezer and creates a two mode, a squeeze vacuum, which is just pairs of maximal entangled quanta. One goes inside the black hole, the other wants to escape to infinity."
+    },
+    {
+      "start": 1527.94,
+      "end": 1557.56,
+      "text": "But in the way, it needs to cross the gravitational potential barrier around the black hole. The black hole creates gravity, and that is a gravitational potential. Therefore, this mode, part of it will be transmitted, part of it will be reflected back. And you can think about this other mode in the vacuum. So these are the two processes in a Hawking process. A squeezer at the horizon, and then"
+    },
+    {
+      "start": 1558.18,
+      "end": 1581.72,
+      "text": "A beam splitter, because this is just a beam splitter. Part of the mode goes through, part of the mode gets reflected. So a squeezer and beam splitter, I claim are the two key elements of the Hawking process. And here I write mathematically what a squeezer, how a squeezer acts on creation and annihilation variables, just for curiosity."
+    },
+    {
+      "start": 1582.09,
+      "end": 1594.01,
+      "text": "So therefore, what I want to say is that the Hawking effect can be mapped to this quantum circuit, very quantum circuit, a combination of a squeezer and a beam splitter."
+    },
+    {
+      "start": 1594.98,
+      "end": 1622.17,
+      "text": "The squeezer takes vacuum to two mode squeeze. There is entanglement here. And then this beam splitter splits the intensity and the entanglement between two channels. One channel that goes to infinity, the other channels that goes to the black hole again. And just looking at the circuit, I can guess many things. And I can do analytical computations in an extremely simple manner."
+    },
+    {
+      "start": 1622.57,
+      "end": 1648.47,
+      "text": "I can tell you that this guy is entangled with these two guys and it's a matter of two lines to compute what entanglement is and what entanglement entropy, logarithmic negativity, whatever measure you want can be analytically extracted from this circuit. So this is what I meant by mapping the Hawking process to a quantum circuit."
+    },
+    {
+      "start": 1648.97,
+      "end": 1681.08,
+      "text": "And I want to claim that this is extremely useful to compute and to understand many aspects of the Hawking process. And I will show you several examples. So what about black hole and white hole together? Then it is simple because remember, a white hole is the time reversal of a black hole. So if I want the quantum circuit for a white hole, all what I have to do is to take the circuit, take the time reversal, and put it together."
+    },
+    {
+      "start": 1681.41,
+      "end": 1710.62,
+      "text": "And this is precisely what I want here. This is black hole circuit together with a white hole circuit. And I argue that this is the quantum circuit that reproduces the physics of a white black hole pair. And there is a question. Go ahead. Yeah. Just a small clarification. So if the beam splitter is removed, then there is no Hawking effect, right?"
+    },
+    {
+      "start": 1710.95,
+      "end": 1739.32,
+      "text": "No, no. The beam splitter plays the role of the potential barrier. So you know that the Hawking radiation emits the black hole, leaves the black hole, but not all reaches infinity because there is a potential barrier that the Hawking radiation needs to climb, and part is reflected, part is transmitted. And that is produced by the curvature, isn't it?"
+    },
+    {
+      "start": 1739.65,
+      "end": 1764.09,
+      "text": "But not by the horizon. Right. So if the beam splitter is removed, what happens is that the Hawking radiation is exactly thermal, black body. The beam splitter is just introducing gray body factors. It's telling you that not all the Hawking radiation reaches infinity. And it's purely classical. This is just..."
+    },
+    {
+      "start": 1764.23,
+      "end": 1789.53,
+      "text": "classical potential. The squeezer is what creates entanglement. This is what the Hawking effect is coming from. By the way, it's very nice to see you. Thank you for the questions. They helped me to clarify points. So I claim that this is the circuit for a wide black hole pair."
+    },
+    {
+      "start": 1790.53,
+      "end": 1812.35,
+      "text": "And it depends on three parameters. One, Rh is the intensity of the squeezers. I call it the Hawking squeezing intensity. Phi is the squeezing angle of the squeezer, and theta is what characterizes the beam splitter."
+    },
+    {
+      "start": 1812.52,
+      "end": 1835.64,
+      "text": "what tells you the transmission and reflection coefficients of the beam splitter. So this is the statement. This is the quantum circuit we are providing. Two questions that you may have. First of all, I give you the circuit, and how do I know what are the values of these parameters? And second, why should you believe me?"
+    },
+    {
+      "start": 1835.91,
+      "end": 1864.76,
+      "text": "How do we know that this circuit actually describes well the physics of pulses moving on an optical fiber? Because there is a lot of stuff going on. And I am telling you that that stuff can be modeled, described by this simple circuit. So why should you believe me? How can we check that this actually describes the physics that I want?"
+    },
+    {
+      "start": 1866.92,
+      "end": 1890.52,
+      "text": "This is where our second contribution comes, and it's just numerical simulations. So essentially, what we have done is to take the optical and nonlinear stuff, simulate it in a computer, just doing numerical calculations, solving the equations of motion in a computer, and comparing with our circuit, because that comparison..."
+    },
+    {
+      "start": 1890.63,
+      "end": 1915.83,
+      "text": "will tell us whether the circuit works well or not. And if it works well, will tell us what are the values of the parameters. So we have used a model also described by Unruh for the medium, diamond in particular, but that can be true for other media."
+    },
+    {
+      "start": 1915.97,
+      "end": 1940.79,
+      "text": "And this is just what I said. From our simulations, we can compute the evolution and we can extract the parameters. So this is just an example of what we obtained from the simulations. There is a lot of information here, but let me just focus on the red points. The red points are the value of the Hawking squeezing intensity."
+    },
+    {
+      "start": 1941.96,
+      "end": 1956.44,
+      "text": "And I take this, the log of the hyperbolic or tangent square, because if the spectrum is Planckian, that should be a straight line. That combination for the Hawking-Planckian spectrum should be a straight line."
+    },
+    {
+      "start": 1957.03,
+      "end": 1977.69,
+      "text": "The red points are the result of the numerical simulations, and you see that it is perfectly, you know, fits very well as straight line. So therefore, even before using the circuit, we just check that this UNRUS prediction of thermal radiation is true using numerical calculations."
+    },
+    {
+      "start": 1980.13,
+      "end": 2002.69,
+      "text": "But then we check that the circuit description works extremely well. I don't give you details here just because of time, but that's the point. I was even surprised how well this circuit describes the physics of the problem. Physically, it should, but it actually does very well."
+    },
+    {
+      "start": 2002.69,
+      "end": 2027.42,
+      "text": "And we also identify other effects due to dispersion and subtleties of the medium that I don't have time to describe, but they are in our paper. So well, with the circuit and the numerics, we can confirm the circuit works well and extract the parameters. So now we have the circuit, we trust it, and we can use it."
+    },
+    {
+      "start": 2027.72,
+      "end": 2060.03,
+      "text": "So contribution three. The third contribution is to, in our arguments, we are going to include two extra ingredients that, you know, thermal noise, you know, ambient noise that you have in your lab, and losses and inefficiencies in your detectors. Why I want to include this? I mean, one reason is obvious, because these features are always present in real experiments. So we should take them into account."
+    },
+    {
+      "start": 2060.2,
+      "end": 2085.95,
+      "text": "And second is because they are going to play a crucial role. So they are going to play a role more important than what you could believe in the quantumness of the Hawking effect. Give me a second and I will explain that. So thermal noise, I parameterize it by the ambient temperature. Te tells me how much thermal noise there is in my experiment."
+    },
+    {
+      "start": 2086.05,
+      "end": 2116.22,
+      "text": "And eta gives me losses or inefficiencies. Ita equals one is perfect experiment. No losses equals zero is you lose everything. Main message here is that these effects are extremely damaging for the entanglement generated in the Hawking effect. They are entanglement degrading effects. And this is very important."
+    },
+    {
+      "start": 2116.33,
+      "end": 2141.98,
+      "text": "Because remember, the entanglement carries the quantumness of the Hawking process. If we lose the entanglement, the quantumness of the Hawking process is gone. So this is why we focus on these two features, because they are essential to keep track and to measure the quantumness of the Hawking process in the experiment."
+    },
+    {
+      "start": 2142.34,
+      "end": 2172.47,
+      "text": "My statements can be summarized in this plot. So rather than showing you derivations, I'm going to show you a plot. Here in this plot, I focus on a Hawking pair, the Hawking particle and the partner that in the ideal case are maximally entangled. And the color here is the amount of entanglement, which I measure using a quantity called the logarithmic negativity."
+    },
+    {
+      "start": 2172.68,
+      "end": 2202.52,
+      "text": "This is just a quantifier of entanglement. And I study how entanglement changes when I change the inefficiencies or the thermal noise. And you see that, for instance, if you increase the inefficiencies, entanglement decreases, decreases, decreases because blue is a smaller entanglement and disappears. So inefficiencies degrade entanglement."
+    },
+    {
+      "start": 2202.52,
+      "end": 2232.47,
+      "text": "And that is quite amazing because, you know, it's something very quantum. So if you give me two beams that are entangled, just by losing a few photons, the entanglement disappears. So this is something quite subtle from quantum mechanics and very important for these processes. That inefficiencies degrade entanglement in an extremely fast manner. And also thermal noise. You know, imagine you have no inefficiencies."
+    },
+    {
+      "start": 2232.58,
+      "end": 2258.91,
+      "text": "you have a lot of entanglement, you increase the thermal noise, and whenever entanglement decreases, and whenever the ambient temperature is twice the Hawking temperature, entanglement is gone. So therefore, be very careful that your experiment is extremely cold. Even if you stimulate it, if the ambient temperature is large, you lose the entanglement."
+    },
+    {
+      "start": 2259.49,
+      "end": 2279.77,
+      "text": "So extremely important message for experiments, of course. So there is no way to look for the quantumness of the Hawking effect if you are working in the wide area regime. The Hawking outputs are not entangled at all. They are classical. So very important for experiments."
+    },
+    {
+      "start": 2281.67,
+      "end": 2312.44,
+      "text": "Most experiments, for instance, water in a tank, which is an ambient temperature, work in a regime where Hawking entanglement is gone, is absent. So go ahead and question. Yeah, just one again, small clarification. So when you say that the inefficiency is increasing, destroys the quantumness of this. Is it the case of signal being buried in noise or signal is actually absent?"
+    },
+    {
+      "start": 2312.84,
+      "end": 2338.11,
+      "text": "I mean it's a little meaning the state may be entangled but its effect is not manifested because the noise just overwhelms it right the statement is that if you have a detector if you have a detector sorry the detector is not perfect it cannot it's going to detect both signal and noise and noise is too large that's what they mean but even if the answer is of noise"
+    },
+    {
+      "start": 2338.37,
+      "end": 2355.71,
+      "text": "so imagine that you have no noise you have zero ambient temperature just by missing a few of the photons you will the signal is not entangled with the other oh okay so you're saying it's really physical effect of destroying the entanglement"
+    },
+    {
+      "start": 2356.07,
+      "end": 2370.49,
+      "text": "Exactly, exactly. So imagine we work at zero temperature, ambient temperature, so no noise. And you just decrease the inefficiency, sorry. Increase the inefficiency, the entanglement decreases and eventually is gone."
+    },
+    {
+      "start": 2371.56,
+      "end": 2401.27,
+      "text": "So these are two independent factors. In efficiencies, just by losing a few photons, the entanglement disappears. And that is very quantum. I don't have an intuition for that. And of course, the other is more natural. If you have noise, the noise overshines the signal, and therefore the entanglement is gone. So these are the two messages. These effects degrade the entanglement."
+    },
+    {
+      "start": 2402.57,
+      "end": 2426.2,
+      "text": "So most experiments have been done in regimes where entanglement is done. So I fully agree with them that the experiments are classical, but for this reason that it was not identified before. And we can identify it because this circuit is so useful that this can be done analytically. That is why we were able to notice this."
+    },
+    {
+      "start": 2426.31,
+      "end": 2454.04,
+      "text": "If you don't have the circuit, it's not so easy to realize these effects. But with the circuit, this becomes a simple exercise. Contribution four. And this is my last contribution. We have done a detailed analysis of the output of the signal for different inputs. In fact, we were wondering, OK, let me come back."
+    },
+    {
+      "start": 2455.08,
+      "end": 2483.03,
+      "text": "Entanglement gets degraded by noise and inefficiencies. Is there a way to revival the entanglement? Is there a way to amplify the entanglement so the losses are compensated? And the answer is yes, if we choose appropriate inputs. I mean, if we illuminate, if we stimulate the process with appropriate inputs."
+    },
+    {
+      "start": 2483.56,
+      "end": 2495.55,
+      "text": "And these are the conclusions. It happens that if you illuminate the system with a coherent state, remember coherent state is a laser or any classical radiation is a coherent state."
+    },
+    {
+      "start": 2495.81,
+      "end": 2519.23,
+      "text": "the coherent state if you go to the quantum formalist and you study the first moments you know the expectation values of the creation or annihilation operators just fair moments are different from zero but the second moments are the same as the vacuum so the quantum fluctuations in a coherent state are the same as the vacuum and because"
+    },
+    {
+      "start": 2520.49,
+      "end": 2549.02,
+      "text": "Entanglement has to do with the second moments. This tells me immediately that for a coherent state, you are not going to increase the entanglement because second moments are the same as for the vacuum. Anyway, the message here is entanglement in the final state is the same as if you had used a vacuum input. So with the circuit, we obtain that"
+    },
+    {
+      "start": 2549.13,
+      "end": 2578.2,
+      "text": "If you use coherent states to stimulate the process, as it was done in experiments, intensities are amplified, but no extra entanglement is generated. This explains or provides an explanation for the previous claims by Yunru and Leonhard and other people that stimulating the process with coherent states is a purely classical experiment."
+    },
+    {
+      "start": 2579.59,
+      "end": 2600.15,
+      "text": "But we add. That changes if you choose a different input. If you use an input in which the second moments are different from zero, you can also amplify the entanglement. And we find that using one mode squeezed states, illuminating the black hole with the squeezed states,"
+    },
+    {
+      "start": 2600.65,
+      "end": 2631.67,
+      "text": "is able to increase, to amplify not only the intensities, but also the entanglement, and to compensate for the losses produced by noise and inefficiencies. So this is just a plot. There is a lot of information here, but this is log negativity, which is a measure of entanglement in a Hawking pair in the final state, as a function of the initial squeezing intensity."
+    },
+    {
+      "start": 2631.91,
+      "end": 2658.07,
+      "text": "So moving to the right here is increasing the squeezing in the input. And if you take one curve here, this tells you that the entanglement in the final state increases as you increase the initial squeezing. And remember, the initial is single mode squeezing. There is no entanglement in the initial state. So all entanglement is produced by the Hawking process. And this plot..."
+    },
+    {
+      "start": 2658.18,
+      "end": 2687.16,
+      "text": "tells you that you can stimulate, you can amplify the final entanglement if you are clever and use appropriate quantum inputs rather than coherent states. And this increase seems very small, but this is a log scale, so this increase is significant. And in particular, it can overcome the degradation due to noise and inefficiencies."
+    },
+    {
+      "start": 2687.81,
+      "end": 2716.57,
+      "text": "Oh, one more contribution, but this is truly the last one. We have proposed a protocol to amplify and observe this quantum aspect. So we have proposed an experimental protocol to go to the lab and measure things to extract the two predictions of the Hawking effect. Entanglement, you know, tumult squeezing, and thermal black body spectrum for the output."
+    },
+    {
+      "start": 2717.54,
+      "end": 2748.51,
+      "text": "And in our protocol, we propose to illuminate the white hole with this mode, it's called K3, put it in a one mode, a squeeze state, illuminate, and observe K1 and K4 emitted by the white hole. This is a Hawking pair. And our statement is that measuring the entanglement in this Hawking pair"
+    },
+    {
+      "start": 2749.06,
+      "end": 2776.35,
+      "text": "As a function of the initial squeezing, one can, in one stroke, test the two predictions of the Hawking effect. The quantumness, because one is measuring entanglement, and second, the Planckian spectrum of the outputs. And I don't want to bother you with the questions. We can go over them if you have questions. But the message is that. The message is in this plot that, you know."
+    },
+    {
+      "start": 2776.42,
+      "end": 2794.81,
+      "text": "Imagine that black dots are experimental results, entanglement as a function of the initial squeezing for a single frequency. Of course, this is for a single frequency. And these lines are..."
+    },
+    {
+      "start": 2794.89,
+      "end": 2818.97,
+      "text": "theoretical curves for different values of the Hawking squeezer intensity. So matching theory and experiment, you know that in your experiment the Hawking intensity is 0.63. And if you do that for different frequencies, you can measure, you can confirm whether this Hawking intensity corresponds to a Planckian spectrum or not."
+    },
+    {
+      "start": 2819.49,
+      "end": 2844.09,
+      "text": "Therefore, in a single measurement, a single protocol, you can check the entanglement and the Planckianity. So the two main aspects of the Hawking effect. So let me stop here. Let me just read the conclusions for you. So the conclusion is that..."
+    },
+    {
+      "start": 2844.68,
+      "end": 2870.78,
+      "text": "that using this circuit, one has a simple mapping the process, the Hawking process, which is complicated. Remember, it's just waves propagating on the top of waves. But our statement is that that can be described in a simple, generic, and powerful manner using quantum circuits made of squeezers and beam splitters."
+    },
+    {
+      "start": 2871.49,
+      "end": 2899.23,
+      "text": "We have done numerical simulations and they are also very powerful because they are just simulations of the process with no assumptions. So they can tell you what the parameters are, identify subtle effects having to do with dispersive effects in the crystal, the limitations of the analogy with gravity, etc. And we have studied all that."
+    },
+    {
+      "start": 2900.36,
+      "end": 2912.31,
+      "text": "We have combined both to identify and quantify what are the quantum aspects of the Hawking process and to delimit the region where these quantum aspects survive or not."
+    },
+    {
+      "start": 2912.45,
+      "end": 2937.31,
+      "text": "in a concrete experiment because of the degradation produced by noise and inefficiencies. And second, we have claimed that it is not true that the stimulated process is classical. It is classical only if you use classical inputs. If you use quantum inputs, the stimulated process also amplifies the quantum aspects."
+    },
+    {
+      "start": 2937.64,
+      "end": 2967.0,
+      "text": "So I want to claim that this stimulated process is a very promising avenue to measure the Hawking radiation in the lab in a controlled manner, because you can tune the initial input to tune how much you amplify different aspects. So I want to push this idea and claim that this is one of the best avenues we have to confirm Hawking and Unruh's ideas."
+    },
+    {
+      "start": 2967.33,
+      "end": 2985.97,
+      "text": "to confirm this deep relation, profound relation between coastal barriers and thermodynamics and quantum mechanics. And I want to stop here. Thank you. Thank you very much, Professor Agullo, for such a nice talk."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+r195 / E190 -- mass as trapped wave energy held by the medium's pressure (a bag in a medium)
+
+==============================================================================
+A. Rigid bag: wave energy N x / R against the medium's energy B V
+==============================================================================
+  Spin-1/2 massless wave in a sphere (MIT boundary condition), eigenvalue x = E R:
+     1s1/2  x = 2.0428   energy ratio to 1s1/2 at the same bag constant = (x/x1)^(3/4) = 1.000
+     1p3/2  x = 3.2039   energy ratio to 1s1/2 at the same bag constant = (x/x1)^(3/4) = 1.402
+     1p1/2  x = 3.8115   energy ratio to 1s1/2 at the same bag constant = (x/x1)^(3/4) = 1.596
+     1d5/2  x = 4.3273   energy ratio to 1s1/2 at the same bag constant = (x/x1)^(3/4) = 1.756
+     1d3/2  x = 5.1231   energy ratio to 1s1/2 at the same bag constant = (x/x1)^(3/4) = 1.993
+     2s1/2  x = 5.3960   energy ratio to 1s1/2 at the same bag constant = (x/x1)^(3/4) = 2.072
+  (textbook: 2.0428, 3.2043, 3.8120, 4.3249 ...  The ratios are O(1): the excited 'partners' sit at 1.4-2x.)
+  Scalar wave, Dirichlet wall: x = 3.1416, 4.4934, 5.7635, 6.2832  (l = 0, 1, 2, 2s)
+
+  Minimise E(R) = N x/R + (4 pi/3) B R^3 numerically and compare with the closed form:
+     N x =   2.043: R_num = 0.63495, R_formula = 0.63497;  E_num = 4.28952, E_formula = 4.28952;  E/(B V) = 4.0000,  E_wave/(B V) = 3.0000
+     N x =   6.128: R_num = 0.83565, R_formula = 0.83567;  E_num = 9.77799, E_formula = 9.77799;  E/(B V) = 4.0000,  E_wave/(B V) = 3.0000
+     N x =  40.856: R_num = 1.34276, R_formula = 1.34280;  E_num = 40.56776, E_formula = 40.56776;  E/(B V) = 4.0000,  E_wave/(B V) = 3.0000
+  At the minimum: E = 4 B V, the wave carries 3/4 of it, and the wave's outward pressure E_wave/(3V) = B
+  equals the medium's inward pressure B.  M = (4/3)(N x)^(3/4) (4 pi B)^(1/4): mass scales as B^(1/4).
+  Size and mass are tied:  M R = (4/3) N x  (>= 2.72 for one spin-1/2 quantum).  [E190 key relation]
+
+==============================================================================
+B. Dynamic medium (Friedberg-Lee type): sigma is the medium, phi is the trapped wave
+==============================================================================
+  Parameters (units v = 1): lam = 2.0, g = 3.0, B = 0.05;  medium mass m_sigma = 1.140; wave mass outside g v = 3.00; false vacuum stable = True
+  thin-wall bag constant B = U(0) - U(v) = 0.0500;  wall tension S = sqrt(lam/2) v^3/6 = 0.1667
+   N =       1: M = E =     3.0010  omega = 3.0010  R_wall = 0.000  M*R_rms = 63.242  int T^ii / E = +6.48e-04  Tolman/E = 1.000648  sigma(0) = 1.000
+   N =       2: M = E =     6.0019  omega = 3.0009  R_wall = 0.000  M*R_rms = 125.152  int T^ii / E = +6.09e-04  Tolman/E = 1.000609  sigma(0) = 1.000
+   N =       4: M = E =    11.6319  omega = 2.5452  R_wall = 0.000  M*R_rms = 15.349  int T^ii / E = +1.41e-04  Tolman/E = 1.000141  sigma(0) = 0.505
+   N =       8: M = E =    20.5663  omega = 2.0042  R_wall = 1.110  M*R_rms = 28.178  int T^ii / E = +3.02e-04  Tolman/E = 1.000302  sigma(0) = 0.174
+   N =      16: M = E =    34.6685  omega = 1.5887  R_wall = 1.632  M*R_rms = 56.378  int T^ii / E = +3.48e-04  Tolman/E = 1.000348  sigma(0) = 0.041
+   N =      32: M = E =    57.1481  omega = 1.2714  R_wall = 2.193  M*R_rms = 113.089  int T^ii / E = +3.38e-04  Tolman/E = 1.000338  sigma(0) = 0.006
+   N =      64: M = E =    93.2482  omega = 1.0233  R_wall = 2.846  M*R_rms = 225.592  int T^ii / E = +2.98e-04  Tolman/E = 1.000298  sigma(0) = 0.000
+   N =     128: M = E =   151.5036  omega = 0.8272  R_wall = 3.620  M*R_rms = 447.818  int T^ii / E = +2.41e-04  Tolman/E = 1.000241  sigma(0) = 0.000
+   N =     256: M = E =   245.8860  omega = 0.6713  R_wall = 4.544  M*R_rms = 885.936  int T^ii / E = +1.98e-04  Tolman/E = 1.000198  sigma(0) = 0.000
+   N =     512: M = E =   399.3623  omega = 0.5467  R_wall = 5.647  M*R_rms = 1749.016  int T^ii / E = +1.63e-04  Tolman/E = 1.000163  sigma(0) = 0.000
+   N =    1024: M = E =   649.8059  omega = 0.4467  R_wall = 6.966  M*R_rms = 3449.127  int T^ii / E = +1.36e-04  Tolman/E = 1.000136  sigma(0) = 0.000
+  (int T^ii = 0 is the von Laue condition: the wave's outward pressure and the medium's pull cancel in total;
+   then the Tolman gravitating mass int(T^00 + T^ii) equals E, and the inertial mass is E too.)
+
+  Local slope d ln M / d ln N: 1.000, 0.955, 0.822, 0.753, 0.721, 0.706, 0.700, 0.699, 0.700, 0.702
+  (3/4 = relativistic bag;  1 = free quanta that do not interact with each other's cavity.)
+   thin-wall prediction N =    64: M = 84.732, R = 3.025   full solution: M = 93.248, R_wall = 2.846   ratio 1.1005
+   thin-wall prediction N =   256: M = 227.639, R = 4.623   full solution: M = 245.886, R_wall = 4.544   ratio 1.0802
+   thin-wall prediction N =  1024: M = 613.093, R = 7.025   full solution: M = 649.806, R_wall = 6.966   ratio 1.0599
+  local slope of the thin-wall formula over the same N range (N = 32 ... 1024): 0.715, 0.715, 0.711, 0.716, 0.714
+  (the wall tension term 4 pi S R^2 ~ N^(1/2) keeps the slope below 3/4 until N is far larger; both curves agree.)
+
+   N =     8: dM/dN = 2.00426  vs  omega = 2.00420  (ratio 1.00003)
+   N =    64: dM/dN = 1.02337  vs  omega = 1.02335  (ratio 1.00003)
+   N =   512: dM/dN = 0.54669  vs  omega = 0.54667  (ratio 1.00003)
+
+  Net pressure against volume for bags that are NOT in balance (medium profile stretched by a factor s,
+  wave re-solved).  Identity: int T^ii = -s dE/ds = -dE/d ln R.  At s = 1 both vanish.
+   E(s) minimum at s = 1.000;  E(1) = 93.2482
+   s = 0.800: int T^ii =   +27.1195   -s dE/ds =   +27.0968   (E = 96.4706, Tolman mass / E = 1.2811)
+   s = 0.900: int T^ii =   +14.1919   -s dE/ds =   +14.1683   (E = 94.0179, Tolman mass / E = 1.1509)
+   s = 1.000: int T^ii =    +0.0278   -s dE/ds =    -0.0019   (E = 93.2482, Tolman mass / E = 1.0003)
+   s = 1.100: int T^ii =   -15.6782   -s dE/ds =   -15.7033   (E = 93.9726, Tolman mass / E = 0.8332)
+   s = 1.200: int T^ii =   -33.1894   -s dE/ds =   -33.2148   (E = 96.0763, Tolman mass / E = 0.6546)
+   correlation of int T^ii with -s dE/ds over s in [0.75,1.35]: 1.00000;  max |difference| / max |int T^ii| = 0.0005 (finite-difference derivative)
+   i.e. int T^ii = -dE/d ln R = -3 V dE/dV: the net pressure is minus the slope of the energy against the volume.
+   An unbalanced bag (s != 1) has a Tolman mass that differs from E: weight and inertia agree at the balance (and, for a bag that breathes, on time average: E193).
+
+  Grid convergence of the von Laue integral (N = 64):
+     n =   400 (h = 0.1000): E = 93.19186,  int T^ii / E = +1.19e-03
+     n =   800 (h = 0.0500): E = 93.24816,  int T^ii / E = +2.98e-04
+     n =  1600 (h = 0.0250): E = 93.26223,  int T^ii / E = +6.52e-05
+
+==============================================================================
+C. Random 'natural' parameters: does a bag form, how small can it be, is M * R ever small?
+==============================================================================
+  120 random parameter sets (lam 0.3-10, g 0.5-5, B/(lam v^4/12) = 0.03-0.9, all log-uniform), each solved for N = 1, 3, 10, 30, 60 quanta.
+  'bubble' = the minimiser keeps a false-vacuum bubble;  'bound' = bubble AND lighter than N free quanta (N g v).
+   N =   1: bubble in   0 of 120 sets;  bound in   0
+   N =   3: bubble in  14 of 120 sets;  bound in  14
+   N =  10: bubble in  45 of 120 sets;  bound in  45
+   N =  30: bubble in  74 of 120 sets;  bound in  72
+   N =  60: bubble in  84 of 120 sets;  bound in  82
+  Among bound bags: M * R_rms / N: min 2.96, median 3.54, max 4.83  (rigid scalar-wave bag: M R_wall / N = (4/3) pi = 4.19; rigid spin-1/2 bag: M R_rms = 1.99 per quantum)
+  Smallest M * R_rms among bound bags: 10.39  at N = 3
+  smallest N that binds, over parameter sets that bind at some N <= 60: N=1: 0, N=3: 14, N=10: 31, N=30: 27, N=60: 10;  never binds: 38
+  So with natural parameters a SINGLE trapped quantum does not form a bag: the wall (surface tension) costs more than the
+  quantum can pay.  A bag needs a minimum number of quanta (or an unnaturally small wall tension).  Once it forms, M * R grows
+  with N, never below the rigid-bag bound.
+
+==============================================================================
+D. Consequence for point-like particles (numbers used in E191)
+==============================================================================
+  rigid spin-1/2 bag, one quantum: M R = (4/3) x = 2.724  (hbar = c = 1)
+  Any particle whose mass is trapped-wave energy therefore has R >= 2.7 hbar/(M c): about its Compton size.
+
+[total time 146 s]

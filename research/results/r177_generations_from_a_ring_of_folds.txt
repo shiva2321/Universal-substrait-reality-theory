@@ -1,0 +1,54 @@
+r177 / E172 -- three generations from a quantum ring of folds?
+
+==============================================================================
+A. Evenly spaced folds (winding 6): masses vs flux theta
+==============================================================================
+  lattice N=300, M=0.3/site, fold spacing 50 sites
+  light masses (theta=0):   [1.91093470e-16 9.41373553e-06 9.41373553e-06]   next level 1.863e-01
+  light masses (theta=pi):  [5.43502271e-06 5.43502271e-06 1.08700455e-05]
+  sum rule  m_heavy = m_1 + m_2  holds to max relative 1.0e-08 over 121 theta values
+  (3x3 model: M = t (1 + e^{i(theta+2 pi k)/3}...) circulant -> |cos| triple with
+   cos x - cos(x+60deg) + cos(x+120deg) = 0: one mass is always the sum of the other two)
+  gap to the 4th level: factor 2.0e+04 -> exactly 3 light states
+
+==============================================================================
+B. Test against the charged leptons
+==============================================================================
+  sum rule predicts m_tau = m_e + m_mu = 106.1694 MeV;  measured 1776.93 +- 0.09
+  miss = -18564 sigma -> RULED OUT (any theta, any spacing scale)
+  Koide Q = sum m / (sum sqrt m)^2 for the ring: range 0.3431 .. 0.5000 over theta
+  leptons: Q = 0.666664 (2/3 = 0.666667); the even ring can never reach it
+  -> the evenly spaced quantum ring gives 3 generations but the wrong mass pattern:
+     two of the three are always close (degenerate at theta=0 and pi), the leptons are not.
+
+==============================================================================
+C. What it would take: least-uneven spacing that gives e, mu, tau
+==============================================================================
+  effective model: hoppings t_j = e^{-M g_j} around the ring of 6 gaps g_j (units 1/M), flux theta.
+  Minimise the spread of the gaps subject to m_e/m_tau and m_mu/m_tau exact (300 random starts).
+  Tuning measure: max_j |d ln m_e / d g_j| (O(1) = natural; >> 1 = a cancellation).
+  [free flux] theta = 3.1416; gap deviations [-2.38 -0.39  1.19  0.78  1.19 -0.39] /M; rms 1.25/M, largest 2.38/M; tuning 43.9
+  [flux fixed pi/2] theta = 1.5708; gap deviations [ 0.62 -3.8   0.62  1.77 -0.97  1.77] /M; rms 1.93/M, largest 3.80/M; tuning 0.7
+  The free-flux optimum sits at theta = pi, where an exact massless state exists; its electron
+  is light only through a cancellation (tuning ~44). The pi/2 solution has no cancellation
+  (tuning ~0.7) and needs gaps uneven by up to ~3.8 decay lengths.
+  only gap DIFFERENCES matter for the ratios; the mean gap sets the overall scale.
+  with the electron/Planck scale the mean gap is ~50/M, so the folds must sit up to 8% off even spacing
+  lattice check of the pi/2 solution (M=0.25/site, gaps [50, 32, 50, 54, 43, 54] sites):
+     m/m_3 = [2.68781e-04 7.81603e-02 1.00000e+00];  target [2.87574e-04 5.94612e-02 1.00000e+00]
+     m_mu/m_e lattice 291 vs 206.77;  m_tau/m_mu 12.8 vs 16.82
+     (agrees to ~30%: gaps rounded to whole sites, smooth walls change the prefactors)
+  -> possible, but it needs 6 fold positions + 1 flux = 7 medium inputs for 2 ratios and a
+     scale; and something must hold the folds UNEVEN against their mutual repulsion (E71).
+     No prediction; the 'why' moves to what pins the folds.
+
+==============================================================================
+D. How many light generations? = half the winding (index)
+==============================================================================
+  winding  2: light states 1 (largest light 7.1e-07, next 1.7e-01)
+  winding  4: light states 2 (largest light 1.4e-06, next 1.7e-01)
+  winding  6: light states 3 (largest light 1.4e-06, next 1.7e-01)
+  winding  8: light states 4 (largest light 1.5e-06, next 1.7e-01)
+  winding 10: light states 5 (largest light 1.4e-06, next 1.7e-01)
+  -> three generations <=> winding 6. The count is topological (protected) but chosen,
+     not derived: nothing here prefers 6 over 2 or 10.

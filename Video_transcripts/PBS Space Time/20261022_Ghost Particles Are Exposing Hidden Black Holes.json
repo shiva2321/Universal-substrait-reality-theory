@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "video_id": "eb8x2tz_pgc",
+    "url": "https://www.youtube.com/watch?v=eb8x2tz_pgc",
+    "title": "Ghost Particles Are Exposing Hidden Black Holes. They Just Won a Nobel Prize.",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1146,
+    "upload_date": "20261022",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 18.409,
+  "created_at": "2026-12-14T19:20:25.031780+00:00",
+  "text": "Thank you to Hungry Minds for supporting PBS. This year's Nobel Prize is for building the largest telescope in the world in order to see the most elusive particle in the universe. It's for neutrino astronomy, which is already poking at the secrets of black holes and at the edges of quantum theory. Before we get started, when a new spacetime launches, liking, commenting, and subscribing helps our algorithm signal all the other curious minds who like thinking about this stuff. And if you want to go deeper, come visit us on Planet Patreon. It's got fun perks, and it's the single best way to help us keep expanding spacetime. Okay, back to the universe. They say. The mind, once stretched by a new idea, never regains its original dimensions, which means after watching enough spacetime, your brain is apparently ruined forever. So celebrate the good damage with our new spacetime shirt and hoodie, featuring a psychedelic astronaut and one of our favorite descriptions of what learning actually does to you. Links to the merch store in the description. The universe is firing bullets at us. Mysterious processes accelerate particles to near light speed and send them careening through the cosmos. Cosmic rays. We see them slam into our atmosphere, we watch the cascade of particles created. The most energetic of them carry millions of times more energy than the particles in the Large Hadron Collider. There are vast, natural particle accelerators out there that presumably we could understand if only we could find them. The problem is that these high energy cosmic rays are electrically charged atomic nuclei, and they bend and bounce as they travel through the tangled magnetic fields of the galaxy and the cosmos beyond. The bullets ricochet. So by the time they reach us there's no tracing them back to the smoking guns of their origins. But there's good news, and also bad news. There is an uncharged particle producing those same energetic events that produce the cosmic rays, a particle that's immune to magnetic fields that can travel at near light speed straight towards us. It's the neutrino. Unfortunately the neutrino is immune to almost all interaction. The same quality that makes a neutrino's path retraceable also makes it undetectable. And figuring out how to detect the undetectable is what got Francis Halzen the Nobel Prize in Physics this year. And it was for decisive contributions to the IceCube Neutrino Observatory and the discovery of high energy neutrinos of astrophysical origin. Now, hundreds of scientists and engineers worked on IceCube and its predecessors, and many of them were driving forces or provided critical expertise. But Francis Halson is unusual as the most persistent driver of this whole program, and that's why he's the first solo awardee of the physics Nobel in 34 years. Today we're going to talk about why Halzen and his ice cube experiment are Nobel-level contributions to our understanding of the universe. But first, some neutrino-101. Neutrinos interact only by the weak force, and the even weaker gravity. The former is weak because of its short range, which is due to the masses of the mediating W and Z bosons. That means a neutrino has to get very close to another particle, typically an atomic nucleus, in order to have any chance of interacting. Neutrinos don't just stream through matter unimpeded, they stream through atoms, the electron cloud, and even the nucleus. But very rarely they can interact with an electron or a quark when they have a head-on collision, to speak very loosely. Although these aren't solid little objects bumping into each other, more accurately they get close enough to exchange weak force bosons, and then things get interesting. Let's say The interaction produces a muon, a common enough thing to happen, and one of the most useful as we'll see. That muon is born with a ton of kinetic energy, and it zips off at a good fraction of the speed of light. If the interaction happens in some medium like air or water, then the muon finds itself traveling faster than the local reduced speed of light in that medium. The result is something like a photonic equivalent of a sonic boom. Trink of radiation. This cone of blue light trails the rapidly decelerating muon, and it's this Cherenkov radiation that is detectable. It points to the fast-moving muon, and by extension to the neutrino that created it. And because the Cherenkov cone gives away the muon's direction of motion, it also tells us the neutrinos, which means we can learn where the neutrino came from in the first place. The challenge is to get the neutrino to interact in the first place, and the key to that is just a numbers game. Given a sufficiently large block or tank of Whatever, and a sufficiently large number of neutrinos, and some will eventually interact. The first efforts used giant water tanks with extremely sensitive photon detectors. By the 80s such detectors like Japan's Kamiokande were using this technique to detect solar neutrinos in real time. In 1987 Kamiokande Caught neutrinos from the supernova 1987A. Its much larger successor, Super Kamiokande, in Canada's Sudbury Neutrino Observatory, would go on to revolutionize neutrino physics. But these relatively small tanks worked because the sun or, say, a nearby supernovae blasts us with huge numbers of neutrinos. But high-energy cosmic rays are rare, and so presumably are the high-energy neutrinos produced in the same types of events. In order to detect enough high-energy neutrinos to really study the universe, we need a tank of water on the scale of a cubic kilometer that would weigh a billion tons. Not really in the scope of human engineering, at least not yet. And that's where Francis Halzen comes in. In the late 80s, Halzen was one of the central people pushing the idea of using an Antarctic glacier as a neutrino detector. The idea was that nature has already given us these kilometer-scale H2O tanks frozen at the South Pole, laced them with photon detectors, and they should work as giant neutrino detectors. The prototype experiment was AMANDA, the Antarctic Muon and Neutrino detector array. Boreholes were drilled to around a kilometer depth, really melted with hot water, and photomultiplier tubes were strung down. The sensors saw Cherenkov light. But instead of preserving the clean, timing geometry of a track, the light arrived hopelessly scrambled. It turns out that glacial ice is full of trapped air bubbles and that scatters light, destroying useful directional geometry of these Cherenkov cones. It was physicist Buford Price who stepped in to see if it was worth actually going deeper. He and his colleagues figured out that below around 1.4 kilometers the increased pressure would cause bubbles to disappear into air hydrate crystals, whose refractive index is almost the same as that of the surrounding ice. No refraction means no scattering, and so ice at that depth should be clear enough to be used in this experiment, and presumably in the most hipster of cocktail bars. Ten new holes were bored down to two kilometers and transparency increased enormously. But Amanda was still only a few hundred meters across. Francis Halzen led the movement pushing for a full cubic kilometer observatory. The National Science Foundation agreed, and in 2004 the full IceCube observatory began construction with Halzen as principal investigator. It incorporated all of the learnings from Amanda in terms of drilling, the detectors, and most of all the size and needed depth. The original phase consisted of a cubic kilometer of photomultiplier chains starting at 1.5 kilometers beneath the South Pole Glacier. And that includes more than 5,000 optical sensors suspended on 86 vertical strings. It was really Antarctica transformed into a telescope. Let's go into a little more detail on how the full-scale ice cube works. Different neutrino interactions produce different event shapes. Neutrinos come in three varieties, one for each of the charged lepton family, so there are electron, muon, and tau neutrinos. On interacting with matter, a neutrino will tend to produce the corresponding charged lepton type. Each looks different in ice cube. The muons produced by muon neutrinos often create long tracks, which are especially useful for determining the direction of origin of the neutrino. Electron neutrinos result in more compact bursts, which provide a better measure of the amount of energy deposited. And tau neutrinos can produce distinctive double flashes that reveal the flavor composition of the cosmic neutrino beam. Now, IceCube doesn't directly detect neutrinos. It detects Cherenkov photons produced by electrons, muons and taus, and they may not have been produced by their neutrino counterparts. So how do we know that these heavy leptons were created by a neutrino collision in the first place? Well, the answer is especially neat for muons. These particles are produced in large numbers as cosmic rays strike our atmosphere. IceCube sees tons of these, characterized by Cherenkov cones tracking downwards through the glacier. It's almost impossible to pick out the ones that are sourced from neutrino strikes. But IceCube also sees a much smaller number of muon tracks coming from below. These are essentially all neutrino-induced because the literally rock-solid Earth blocks almost everything except neutrinos. Except at the most extreme energies, a neutrino will slip through the Earth as though it wasn't even there. A tiny fraction gets intercepted within the Earth's interior and an even tinier fraction makes it through the Earth and then collides within the ice cube's glacier, producing a muon and providing proof positive that a muon neutrino came from. Below. For electron and tau neutrinos, simply having the Cherenkov burst start within the detector is a big part of the solution because unlike muons, electrons and tau particles can't travel long distances through the atmosphere or ice after they first form. Pretty much right after IceCube was completed, the scientific payoff came. In 2011 and 2012 the detector recorded two extraordinarily energetic events, each depositing around a Peta-electron volt of energy. They were named Bert and Ernie. And more events followed, before long dozens of high energy neutrino events that could not be explained by the atmosphere background alone were seen. And this represents IceCube's first major scientific discovery, the continual bombardment of Earth by very high energy neutrinos coming from beyond the solar system. Not from the Sun, not even from supernovae, so from what? The first clue came on September 22nd. In 2017, when IceCube detected a very high energy muon neutrino, an event called IceCube 1709228. The Cherenkov path was reconstructed relatively well enough so that IceCube could send an alert to observatories around the world, and above the world. Telescope swiveled to that location on the sky and there they found the potential culprit, a blazar. That's a supermassive black hole feeding on a whirlpool of gas, generically an active galactic nucleus. The most well-known type of those is the quasar, but the blazar is a very special type. It has a jet launched in the magnetic fields around the rotating black hole that happens to be pointing right at us. And this blazar happened to be in a very active state at that time. The Fermi satellite saw that it was popping off in gamma rays. Now, matter blasted out in one of these jets is one way to make high energy cosmic rays, the type that can't be traced back to the source. But it's also a way to make high energy neutrinos which can be traced, and in this case this one event pointed to this blazer. This clue led ice cubers to do a search of archived neutrino detections and they found that several past neutrinos came from the same general direction. Other Blazars have also been associated with these sorts of neutrino excesses, but they're probably not the only source of ice cube neutrinos. For example, in 2022 the collaboration reported strong evidence for neutrino emission from NGC 1068, also known as M77. This galaxy contains a feeding supermassive black hole also, but unlike Blazars, its central engine is heavily obscured, in this case making it a safer galaxy. That matters because the dense radiation and matter surrounding an active black hole can absorb high energy gamma rays and other light before they escape. Some of the best cosmic particle accelerators may therefore hide themselves from conventional high energy telescopes. But neutrinos don't have that problem. Neutrinos can escape directly from regions where photons are absorbed, so NGC 1068 showed that neutrino astronomy was not merely another way to look at the same objects we already knew, it could reveal hidden parts of the high energy universe that light itself might not be able to show us. More recent IceCube work has strengthened this possibility, with growing evidence that X-ray bright Seyford galaxies as a population may contribute significantly to the cosmic neutrino flux. That is an especially interesting direction for the field because it suggests that some of the universe's most important particle accelerators might not be the spectacularly bright jets that first drew our attention, but rather be deeply buried environments. Close to actively feeding black holes. So far we've just talked about IceCube finding the neutrinos created in the vicinity of giant black holes, but in 2023 the collaboration reported the first detection of diffuse high energy neutrino emission associated with the plane of our own galaxy. Now those blazar neutrinos come from other very distant galaxies, which are distributed randomly across the sky. So a correlation with the Milky Way's disk suggests a different source, probably from galactic cosmic rays colliding with interstellar gas. These collisions create pions, which then decay into gamma rays and neutrinos. So we've come from finding that a cosmic neutrino flux exists, to finding individual sources, to probing those sources in ways that we couldn't previously, and now to mapping the Milky Way galaxy in neutrinos, and that's what the birth of a new type of astronomy looks like. But IceCube isn't just a telescope and an astronomy experiment, it's also a particle physics experiment. One particularly beautiful example comes from the Glashow resonance. In 1960, Scheldon Glashow showed that an electron antineutrino with just the right energy around 6.3 peta electron volts could collide with an electron and produce a W boson. Nice idea, Scheldon. If only we could build a neutrino beam that gets us literally anywhere close to that energy to test this. But wait, the universe can. In 2016 IceCube saw an enormous 6 peta electron volt-ish cascade that was consistent with a glacial resonance interaction, and it's now broadly agreed that we've actually seen this now in IceCube. Another cool particle physics result is to measure the interaction cross-section of extreme energy neutrinos. Probability of interaction actually increases with energy. Solar neutrinos pass straight through the Earth with basically 100% efficiency. But above a certain energy, neutrinos start getting blocked by the Earth. From around 100 tera electron volts, long passages through the middle of the planet start getting blocked, and by a few peta electron volts, only glancing passages make it to ice cube. And that's enabled physicists to figure out the interaction cross-section of high energy neutrinos, and that's something that could never be done with a human-made neutrino beam. Neutrinos are already the most mysterious particle in the standard model, and maybe they're our best bet for pushing us beyond the current understanding of particle physics. And IceCube is our best bet for exploring the behavior of the most extreme neutrinos, which is often where current theories break. I've really just given you some of the IceCube highlights, and there's plenty of other science besides both in astro and particle physics. All by turning a cubic kilometer of Antarctic ice into a telescope. That's how Francis Halson and the IceCube collaboration allowed us to catch and track messages from the edges of black holes and the sites of the most extreme particle collisions. They helped usher in a new type of astronomy and a regime of particle physics beyond any human engineering. Worth a Nobel? Well, being able to see the universe in neutrino seems pretty worthy to me, so here's to IceCube and to Francis Hallison for leveraging the clarity of the ice to the clarity of our view of spacetime. Thank you to Hungry Minds for supporting PBS. If civilization collapsed, what knowledge would you want to preserve? That's the question behind the book, The Ultimate Guide to Rebuilding a Civilization. Inside you'll find hundreds of illustrated explorations of the systems, inventions, and ideas that help build the modern world. You can open it almost anywhere and fall down a completely different rabbit hole. One page might be about lenses and refraction, another about the battery, while elsewhere you'll find engineering, architecture, medicine, or ancient technologies. Hungry Mind set out to publish a book you can pick up looking for one thing and half an hour later realize you've been exploring something completely different. And there's even a hidden quest running through the book, which we won't spoil here. If that sounds like your kind of rabbit hole, for either yourself or as a holiday gift, check out the book using the link in the description and use the code PBSSpace10 for 10% off.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 17.66,
+      "text": "Thank you to Hungry Minds for supporting PBS. This year's Nobel Prize is for building the largest telescope in the world in order to see the most elusive particle in the universe. It's for neutrino astronomy, which is already poking at the secrets of black holes and at the edges of quantum theory."
+    },
+    {
+      "start": 23.94,
+      "end": 44.35,
+      "text": "Before we get started, when a new spacetime launches, liking, commenting, and subscribing helps our algorithm signal all the other curious minds who like thinking about this stuff. And if you want to go deeper, come visit us on Planet Patreon. It's got fun perks, and it's the single best way to help us keep expanding spacetime. Okay, back to the universe. They say."
+    },
+    {
+      "start": 44.49,
+      "end": 73.28,
+      "text": "The mind, once stretched by a new idea, never regains its original dimensions, which means after watching enough spacetime, your brain is apparently ruined forever. So celebrate the good damage with our new spacetime shirt and hoodie, featuring a psychedelic astronaut and one of our favorite descriptions of what learning actually does to you. Links to the merch store in the description. The universe is firing bullets at us. Mysterious processes accelerate particles to near light speed and send them careening through the cosmos. Cosmic rays."
+    },
+    {
+      "start": 73.28,
+      "end": 94.36,
+      "text": "We see them slam into our atmosphere, we watch the cascade of particles created. The most energetic of them carry millions of times more energy than the particles in the Large Hadron Collider. There are vast, natural particle accelerators out there that presumably we could understand if only we could find them."
+    },
+    {
+      "start": 94.53,
+      "end": 117.54,
+      "text": "The problem is that these high energy cosmic rays are electrically charged atomic nuclei, and they bend and bounce as they travel through the tangled magnetic fields of the galaxy and the cosmos beyond. The bullets ricochet. So by the time they reach us there's no tracing them back to the smoking guns of their origins. But there's good news, and also bad news."
+    },
+    {
+      "start": 117.54,
+      "end": 139.67,
+      "text": "There is an uncharged particle producing those same energetic events that produce the cosmic rays, a particle that's immune to magnetic fields that can travel at near light speed straight towards us. It's the neutrino. Unfortunately the neutrino is immune to almost all interaction. The same quality that makes a neutrino's path retraceable also makes it undetectable."
+    },
+    {
+      "start": 140.26,
+      "end": 158.33,
+      "text": "And figuring out how to detect the undetectable is what got Francis Halzen the Nobel Prize in Physics this year. And it was for decisive contributions to the IceCube Neutrino Observatory and the discovery of high energy neutrinos of astrophysical origin."
+    },
+    {
+      "start": 158.63,
+      "end": 180.54,
+      "text": "Now, hundreds of scientists and engineers worked on IceCube and its predecessors, and many of them were driving forces or provided critical expertise. But Francis Halson is unusual as the most persistent driver of this whole program, and that's why he's the first solo awardee of the physics Nobel in 34 years."
+    },
+    {
+      "start": 180.81,
+      "end": 210.3,
+      "text": "Today we're going to talk about why Halzen and his ice cube experiment are Nobel-level contributions to our understanding of the universe. But first, some neutrino-101. Neutrinos interact only by the weak force, and the even weaker gravity. The former is weak because of its short range, which is due to the masses of the mediating W and Z bosons. That means a neutrino has to get very close to another particle, typically an atomic nucleus, in order to have any chance of interacting."
+    },
+    {
+      "start": 210.3,
+      "end": 237.25,
+      "text": "Neutrinos don't just stream through matter unimpeded, they stream through atoms, the electron cloud, and even the nucleus. But very rarely they can interact with an electron or a quark when they have a head-on collision, to speak very loosely. Although these aren't solid little objects bumping into each other, more accurately they get close enough to exchange weak force bosons, and then things get interesting. Let's say"
+    },
+    {
+      "start": 237.25,
+      "end": 262.64,
+      "text": "The interaction produces a muon, a common enough thing to happen, and one of the most useful as we'll see. That muon is born with a ton of kinetic energy, and it zips off at a good fraction of the speed of light. If the interaction happens in some medium like air or water, then the muon finds itself traveling faster than the local reduced speed of light in that medium. The result is something like a photonic equivalent of a sonic boom. Trink of radiation."
+    },
+    {
+      "start": 262.64,
+      "end": 270.17,
+      "text": "This cone of blue light trails the rapidly decelerating muon, and it's this Cherenkov radiation that is detectable."
+    },
+    {
+      "start": 270.28,
+      "end": 297.66,
+      "text": "It points to the fast-moving muon, and by extension to the neutrino that created it. And because the Cherenkov cone gives away the muon's direction of motion, it also tells us the neutrinos, which means we can learn where the neutrino came from in the first place. The challenge is to get the neutrino to interact in the first place, and the key to that is just a numbers game. Given a sufficiently large block or tank of"
+    },
+    {
+      "start": 297.66,
+      "end": 318.29,
+      "text": "Whatever, and a sufficiently large number of neutrinos, and some will eventually interact. The first efforts used giant water tanks with extremely sensitive photon detectors. By the 80s such detectors like Japan's Kamiokande were using this technique to detect solar neutrinos in real time. In 1987 Kamiokande"
+    },
+    {
+      "start": 318.29,
+      "end": 347.26,
+      "text": "Caught neutrinos from the supernova 1987A. Its much larger successor, Super Kamiokande, in Canada's Sudbury Neutrino Observatory, would go on to revolutionize neutrino physics. But these relatively small tanks worked because the sun or, say, a nearby supernovae blasts us with huge numbers of neutrinos. But high-energy cosmic rays are rare, and so presumably are the high-energy neutrinos produced in the same types of events."
+    },
+    {
+      "start": 347.26,
+      "end": 371.8,
+      "text": "In order to detect enough high-energy neutrinos to really study the universe, we need a tank of water on the scale of a cubic kilometer that would weigh a billion tons. Not really in the scope of human engineering, at least not yet. And that's where Francis Halzen comes in. In the late 80s, Halzen was one of the central people pushing the idea of using an Antarctic glacier as a neutrino detector."
+    },
+    {
+      "start": 372.13,
+      "end": 401.82,
+      "text": "The idea was that nature has already given us these kilometer-scale H2O tanks frozen at the South Pole, laced them with photon detectors, and they should work as giant neutrino detectors. The prototype experiment was AMANDA, the Antarctic Muon and Neutrino detector array. Boreholes were drilled to around a kilometer depth, really melted with hot water, and photomultiplier tubes were strung down. The sensors saw"
+    },
+    {
+      "start": 401.82,
+      "end": 425.02,
+      "text": "Cherenkov light. But instead of preserving the clean, timing geometry of a track, the light arrived hopelessly scrambled. It turns out that glacial ice is full of trapped air bubbles and that scatters light, destroying useful directional geometry of these Cherenkov cones. It was physicist Buford Price who stepped in to see if it was worth actually going deeper."
+    },
+    {
+      "start": 425.09,
+      "end": 450.08,
+      "text": "He and his colleagues figured out that below around 1.4 kilometers the increased pressure would cause bubbles to disappear into air hydrate crystals, whose refractive index is almost the same as that of the surrounding ice. No refraction means no scattering, and so ice at that depth should be clear enough to be used in this experiment, and presumably in the most hipster of cocktail bars."
+    },
+    {
+      "start": 450.08,
+      "end": 456.28,
+      "text": "Ten new holes were bored down to two kilometers and transparency increased enormously."
+    },
+    {
+      "start": 456.71,
+      "end": 481.63,
+      "text": "But Amanda was still only a few hundred meters across. Francis Halzen led the movement pushing for a full cubic kilometer observatory. The National Science Foundation agreed, and in 2004 the full IceCube observatory began construction with Halzen as principal investigator. It incorporated all of the learnings from Amanda in terms of drilling, the detectors, and most of all the size and needed depth."
+    },
+    {
+      "start": 481.63,
+      "end": 497.59,
+      "text": "The original phase consisted of a cubic kilometer of photomultiplier chains starting at 1.5 kilometers beneath the South Pole Glacier. And that includes more than 5,000 optical sensors suspended on 86 vertical strings. It was really Antarctica transformed into a telescope."
+    },
+    {
+      "start": 497.99,
+      "end": 522.54,
+      "text": "Let's go into a little more detail on how the full-scale ice cube works. Different neutrino interactions produce different event shapes. Neutrinos come in three varieties, one for each of the charged lepton family, so there are electron, muon, and tau neutrinos. On interacting with matter, a neutrino will tend to produce the corresponding charged lepton type. Each looks different in ice cube."
+    },
+    {
+      "start": 522.54,
+      "end": 544.73,
+      "text": "The muons produced by muon neutrinos often create long tracks, which are especially useful for determining the direction of origin of the neutrino. Electron neutrinos result in more compact bursts, which provide a better measure of the amount of energy deposited. And tau neutrinos can produce distinctive double flashes that reveal the flavor composition of the cosmic neutrino beam."
+    },
+    {
+      "start": 545.32,
+      "end": 572.06,
+      "text": "Now, IceCube doesn't directly detect neutrinos. It detects Cherenkov photons produced by electrons, muons and taus, and they may not have been produced by their neutrino counterparts. So how do we know that these heavy leptons were created by a neutrino collision in the first place? Well, the answer is especially neat for muons. These particles are produced in large numbers as cosmic rays strike our atmosphere."
+    },
+    {
+      "start": 572.13,
+      "end": 590.87,
+      "text": "IceCube sees tons of these, characterized by Cherenkov cones tracking downwards through the glacier. It's almost impossible to pick out the ones that are sourced from neutrino strikes. But IceCube also sees a much smaller number of muon tracks coming from below."
+    },
+    {
+      "start": 590.95,
+      "end": 620.14,
+      "text": "These are essentially all neutrino-induced because the literally rock-solid Earth blocks almost everything except neutrinos. Except at the most extreme energies, a neutrino will slip through the Earth as though it wasn't even there. A tiny fraction gets intercepted within the Earth's interior and an even tinier fraction makes it through the Earth and then collides within the ice cube's glacier, producing a muon and providing proof positive that a muon neutrino came from."
+    },
+    {
+      "start": 620.14,
+      "end": 648.32,
+      "text": "Below. For electron and tau neutrinos, simply having the Cherenkov burst start within the detector is a big part of the solution because unlike muons, electrons and tau particles can't travel long distances through the atmosphere or ice after they first form. Pretty much right after IceCube was completed, the scientific payoff came. In 2011 and 2012 the detector recorded two extraordinarily energetic events, each depositing around a"
+    },
+    {
+      "start": 648.32,
+      "end": 653.5,
+      "text": "Peta-electron volt of energy. They were named Bert and Ernie."
+    },
+    {
+      "start": 653.86,
+      "end": 679.25,
+      "text": "And more events followed, before long dozens of high energy neutrino events that could not be explained by the atmosphere background alone were seen. And this represents IceCube's first major scientific discovery, the continual bombardment of Earth by very high energy neutrinos coming from beyond the solar system. Not from the Sun, not even from supernovae, so from what? The first clue came on September 22nd."
+    },
+    {
+      "start": 679.25,
+      "end": 706.58,
+      "text": "In 2017, when IceCube detected a very high energy muon neutrino, an event called IceCube 1709228. The Cherenkov path was reconstructed relatively well enough so that IceCube could send an alert to observatories around the world, and above the world. Telescope swiveled to that location on the sky and there they found the potential culprit, a blazar. That's a supermassive black hole feeding on a whirlpool of gas, generically an active galactic nucleus."
+    },
+    {
+      "start": 706.58,
+      "end": 735.02,
+      "text": "The most well-known type of those is the quasar, but the blazar is a very special type. It has a jet launched in the magnetic fields around the rotating black hole that happens to be pointing right at us. And this blazar happened to be in a very active state at that time. The Fermi satellite saw that it was popping off in gamma rays. Now, matter blasted out in one of these jets is one way to make high energy cosmic rays, the type that can't be traced back to the source."
+    },
+    {
+      "start": 735.02,
+      "end": 753.66,
+      "text": "But it's also a way to make high energy neutrinos which can be traced, and in this case this one event pointed to this blazer. This clue led ice cubers to do a search of archived neutrino detections and they found that several past neutrinos came from the same general direction."
+    },
+    {
+      "start": 754.09,
+      "end": 783.46,
+      "text": "Other Blazars have also been associated with these sorts of neutrino excesses, but they're probably not the only source of ice cube neutrinos. For example, in 2022 the collaboration reported strong evidence for neutrino emission from NGC 1068, also known as M77. This galaxy contains a feeding supermassive black hole also, but unlike Blazars, its central engine is heavily obscured, in this case making it a safer galaxy."
+    },
+    {
+      "start": 783.46,
+      "end": 803.07,
+      "text": "That matters because the dense radiation and matter surrounding an active black hole can absorb high energy gamma rays and other light before they escape. Some of the best cosmic particle accelerators may therefore hide themselves from conventional high energy telescopes. But neutrinos don't have that problem."
+    },
+    {
+      "start": 803.07,
+      "end": 821.25,
+      "text": "Neutrinos can escape directly from regions where photons are absorbed, so NGC 1068 showed that neutrino astronomy was not merely another way to look at the same objects we already knew, it could reveal hidden parts of the high energy universe that light itself might not be able to show us."
+    },
+    {
+      "start": 821.25,
+      "end": 850.64,
+      "text": "More recent IceCube work has strengthened this possibility, with growing evidence that X-ray bright Seyford galaxies as a population may contribute significantly to the cosmic neutrino flux. That is an especially interesting direction for the field because it suggests that some of the universe's most important particle accelerators might not be the spectacularly bright jets that first drew our attention, but rather be deeply buried environments."
+    },
+    {
+      "start": 850.64,
+      "end": 866.84,
+      "text": "Close to actively feeding black holes. So far we've just talked about IceCube finding the neutrinos created in the vicinity of giant black holes, but in 2023 the collaboration reported the first detection of diffuse high energy neutrino emission associated with the plane of our own galaxy."
+    },
+    {
+      "start": 866.89,
+      "end": 883.83,
+      "text": "Now those blazar neutrinos come from other very distant galaxies, which are distributed randomly across the sky. So a correlation with the Milky Way's disk suggests a different source, probably from galactic cosmic rays colliding with interstellar gas."
+    },
+    {
+      "start": 884.2,
+      "end": 912.77,
+      "text": "These collisions create pions, which then decay into gamma rays and neutrinos. So we've come from finding that a cosmic neutrino flux exists, to finding individual sources, to probing those sources in ways that we couldn't previously, and now to mapping the Milky Way galaxy in neutrinos, and that's what the birth of a new type of astronomy looks like. But IceCube isn't just a telescope and an astronomy experiment, it's also a particle physics experiment."
+    },
+    {
+      "start": 912.77,
+      "end": 940.5,
+      "text": "One particularly beautiful example comes from the Glashow resonance. In 1960, Scheldon Glashow showed that an electron antineutrino with just the right energy around 6.3 peta electron volts could collide with an electron and produce a W boson. Nice idea, Scheldon. If only we could build a neutrino beam that gets us literally anywhere close to that energy to test this. But wait, the universe can."
+    },
+    {
+      "start": 940.5,
+      "end": 967.79,
+      "text": "In 2016 IceCube saw an enormous 6 peta electron volt-ish cascade that was consistent with a glacial resonance interaction, and it's now broadly agreed that we've actually seen this now in IceCube. Another cool particle physics result is to measure the interaction cross-section of extreme energy neutrinos. Probability of interaction actually increases with energy. Solar neutrinos pass straight through the Earth with basically 100% efficiency."
+    },
+    {
+      "start": 967.79,
+      "end": 992.67,
+      "text": "But above a certain energy, neutrinos start getting blocked by the Earth. From around 100 tera electron volts, long passages through the middle of the planet start getting blocked, and by a few peta electron volts, only glancing passages make it to ice cube. And that's enabled physicists to figure out the interaction cross-section of high energy neutrinos, and that's something that could never be done with a human-made neutrino beam."
+    },
+    {
+      "start": 993.38,
+      "end": 1021.62,
+      "text": "Neutrinos are already the most mysterious particle in the standard model, and maybe they're our best bet for pushing us beyond the current understanding of particle physics. And IceCube is our best bet for exploring the behavior of the most extreme neutrinos, which is often where current theories break. I've really just given you some of the IceCube highlights, and there's plenty of other science besides both in astro and particle physics."
+    },
+    {
+      "start": 1021.62,
+      "end": 1042.74,
+      "text": "All by turning a cubic kilometer of Antarctic ice into a telescope. That's how Francis Halson and the IceCube collaboration allowed us to catch and track messages from the edges of black holes and the sites of the most extreme particle collisions. They helped usher in a new type of astronomy and a regime of particle physics beyond any human engineering. Worth a Nobel?"
+    },
+    {
+      "start": 1042.74,
+      "end": 1064.57,
+      "text": "Well, being able to see the universe in neutrino seems pretty worthy to me, so here's to IceCube and to Francis Hallison for leveraging the clarity of the ice to the clarity of our view of spacetime. Thank you to Hungry Minds for supporting PBS. If civilization collapsed, what knowledge would you want to preserve? That's the question behind the book, The Ultimate Guide to Rebuilding a Civilization."
+    },
+    {
+      "start": 1064.71,
+      "end": 1084.79,
+      "text": "Inside you'll find hundreds of illustrated explorations of the systems, inventions, and ideas that help build the modern world. You can open it almost anywhere and fall down a completely different rabbit hole. One page might be about lenses and refraction, another about the battery, while elsewhere you'll find engineering, architecture, medicine, or ancient technologies."
+    },
+    {
+      "start": 1085.0,
+      "end": 1108.51,
+      "text": "Hungry Mind set out to publish a book you can pick up looking for one thing and half an hour later realize you've been exploring something completely different. And there's even a hidden quest running through the book, which we won't spoil here. If that sounds like your kind of rabbit hole, for either yourself or as a holiday gift, check out the book using the link in the description and use the code PBSSpace10 for 10% off."
+    }
+  ]
+}

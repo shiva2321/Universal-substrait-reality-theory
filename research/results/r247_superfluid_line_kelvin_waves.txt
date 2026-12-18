@@ -1,0 +1,45 @@
+[loaded cached simulation from results/ ; use --rerun to redo]
+
+==============================================================================
+Setup
+==============================================================================
+  GP box hard-walled 63x63 (L = 32.0) x periodic z 64 (Lz = 32.0), dx = 0.5, bend amplitude 0.25, dt = 0.02, run 60.0; circulation kappa = 2 pi, healing length 1, sound speed 1
+  mean density after run: 0.8542 .. 0.8938 (conserved; the relaxed boundary layers leave a dip)
+
+==============================================================================
+Results: Kelvin-wave frequency omega(k)
+==============================================================================
+  n    k       omega      (+-)      omega/k    omega/k^2   0.5 k^2 ln(1/k)     amplitude kept   line drift from centre
+  2  0.3927  0.12803  0.00088  0.3260   0.8302     +0.07207      0.48..1          0.00
+  3  0.5890  0.24831  0.00082  0.4215   0.7156     +0.09182      0.56..1          0.00
+  4  0.7854  0.41137  0.00083  0.5238   0.6669     +0.07450      0.54..1          0.00
+  5  0.9817  0.60532  0.00081  0.6166   0.6280     +0.00888      0.50..1          0.00
+  6  1.1781  0.83153  0.00072  0.7058   0.5991     -0.11374      0.58..1          0.00
+
+==============================================================================
+Exact linear theory of the same model (Bogoliubov-de Gennes, vortex in unbounded fluid)
+==============================================================================
+  k        omega_BdG    omega_simulation   sim/BdG      omega_BdG/k^2    phase speed omega/k
+  0.3927   0.12903      0.12803          0.9923      0.8367          0.3286
+  0.5890   0.25168      0.24831          0.9866      0.7253          0.4273
+  0.7854   0.40837      0.41137          1.0073      0.6620          0.5200
+  0.9817   0.59948      0.60532          1.0097      0.6220          0.6106
+  1.1781   0.82569      0.83153          1.0071      0.5949          0.7009
+
+  Long-wave exact results (BdG), omega/k^2 against ln(1/k):
+    k = 0.02: omega = 0.000891, omega/k^2 = 2.2274, phase speed omega/k = 0.0445
+    k = 0.03: omega = 0.001759, omega/k^2 = 1.9541, phase speed omega/k = 0.0586
+    k = 0.05: omega = 0.004220, omega/k^2 = 1.6881, phase speed omega/k = 0.0844
+    k = 0.07: omega = 0.007487, omega/k^2 = 1.5279, phase speed omega/k = 0.1070
+    k = 0.10: omega = 0.013650, omega/k^2 = 1.3650, phase speed omega/k = 0.1365
+    k = 0.15: omega = 0.026762, omega/k^2 = 1.1894, phase speed omega/k = 0.1784
+    k = 0.20: omega = 0.042922, omega/k^2 = 1.0731, phase speed omega/k = 0.2146
+    k = 0.30: omega = 0.083166, omega/k^2 = 0.9241, phase speed omega/k = 0.2772
+  Straight-line fit over k = 0.02-0.3:  omega/k^2 = 0.475 ln(1/k) + 0.301   (theory: coefficient kappa/4 pi = 0.5; local slopes between neighbours: [0.67 0.52 0.48 0.46 0.43 0.4  0.37])
+  The coefficient is 0.5 within the numerical noise of the extrapolation (about +-0.1); this is not a precision test.
+  The qualitative facts are exact: omega -> 0 faster than k as k -> 0 (the phase speed goes to ZERO, 4 % of the sound speed at k = 0.02),
+  and omega grows like k^2 ln(1/k). A Nambu-Goto string has phase speed c at every long wavelength.
+
+  Simulation alone: power-law fit omega ~ k^p over k = 0.39-1.18: p = 1.71 (light-cone string p = 1; Kelvin 2 with a log, so 1.5-2 here)
+  omega/k from k = 0.39 to 1.18: 0.326 -> 0.706; it keeps growing with k, a light cone would hold it at 1
+  Wall check at n = 3: box 32 gives 0.24831, box 24 gives 0.25008: difference 0.7 %

@@ -1,0 +1,24 @@
+clean medium: D  E_mass  w_(major)_in_A  w_(minor)_in_A  eps=minor/major
+    6  5.585e-03   0.4998  8.521e-02   1.705e-01   totals L=0.500 R=0.500
+    8  1.131e-03   0.4998  3.492e-03   6.988e-03   totals L=0.500 R=0.500
+   10  2.290e-04   0.4998  1.432e-04   2.865e-04   totals L=0.500 R=0.500
+   12  4.637e-05   0.4998  5.872e-06   1.175e-05   totals L=0.500 R=0.500
+   14  9.390e-06   0.4998  2.408e-07   4.818e-07   totals L=0.500 R=0.500
+   16  1.901e-06   0.4998  9.874e-09   1.976e-08   totals L=0.500 R=0.500
+   20  7.797e-08   0.4998  1.660e-11   3.322e-11   totals L=0.500 R=0.500
+   24  3.197e-09   0.4998  2.792e-14   5.586e-14   totals L=0.500 R=0.500
+   28  1.311e-10   0.4998  4.694e-17   9.393e-17   totals L=0.500 R=0.500
+   32  5.376e-12   0.4997  7.894e-20   1.580e-19   totals L=0.500 R=0.500
+fit: ln E vs D slope -0.799 (kappa); ln eps vs ln E slope 2.000 (expect 2)
+with 10% random bond/mass noise (5 seeds), D=20: E, eps
+  seed 0: E=8.814e-08 eps=4.137e-11
+  seed 1: E=4.979e-08 eps=3.393e-11
+  seed 2: E=4.770e-08 eps=1.165e-11
+  seed 3: E=1.430e-07 eps=1.025e-10
+  seed 4: E=9.891e-08 eps=8.768e-11
+same 5 seeds, D=20, strong noise 60%:
+  seed 0: E=3.377e-08 eps=1.066e-11
+  seed 1: E=1.853e-09 eps=1.140e-11
+  seed 2: E=7.293e-10 eps=4.223e-15
+  seed 3: E=2.716e-06 eps=3.690e-08
+  seed 4: E=1.881e-07 eps=2.111e-08

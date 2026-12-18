@@ -1,0 +1,93 @@
+
+==============================================================================
+0. Setup: s_k = a(1 + u cos(d + 2 pi k/3)),  k = 0,1,2
+==============================================================================
+  e1 = sum s       = 3*a
+  sum s^2          = 3*a**2*(u**2 + 2)/2
+  e2 = sum_i<j s s = 3*a**2*(4 - u**2)/4
+  e3 = s0 s1 s2    = a**3*(u*sin(d + pi/6) - 1)*(u*cos(d) + 1)*(u*cos(d + pi/3) - 1)
+  Q = sum m / (sum sqrt m)^2 = sum s^2/(sum s)^2 = u**2/6 + 1/3   (exact: 1/3 + u^2/6)
+
+==============================================================================
+1. The ten faces: each is written as an expression that vanishes iff u^2 = 2; sympy checks the factor
+==============================================================================
+  F1  Koide: 3 sum s^2 - 2 (sum s)^2 = 0                                       -> 9*a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F2  circulant amplitude: u^2 - 2 = 0 (times 3a^2/2)                          -> 3*a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F3  equal Fourier power: c0^2 - (sum s^2 - c0^2) = 0 (singlet = doublet)     -> -3*a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F4  45 deg to (1,1,1): (sum s)^2 - (3/2) sum s^2 = 0                         -> -9*a**2*(u**2 - 2)/4   [prop. to (u^2-2), d-independent: True]
+  F5  null in R^{1,2}: -c0^2 + c1^2 + c2^2 = 0                                 -> 3*a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F6a e2 = e1^2/6  : e1^2 - 6 e2 = 0                                           -> 9*a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F6b sum s^2 = 4 sum_{i<j} s_i s_j                                            -> 9*a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F6c sum of squared gaps = (sum s)^2                                          -> 9*a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F7  CV = 1: var(s) - mean(s)^2 = 0 (exponential-distribution ratio)          -> a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F8  position space: on-site^2 - (hop_L^2 + hop_R^2) = a^2 - 2 (u a/2)^2 = 0  -> -a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F9  in masses: sum m - 4 sum sqrt(m_i m_j) = 0                               -> 9*a**2*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  F10 elastic: W_vol - W_shape with lam=0, i.e. nu=0                           -> -3*a**2*mu*(u**2 - 2)/2   [prop. to (u^2-2), d-independent: True]
+  All ten vanish exactly at u^2 = 2 for EVERY phase d (they carry no phase information): the phase is a separate input.
+  F11 (bonus) K_ij K^ij - (2/3) K^2 (a Horava/DeWitt kinetic form with lambda_K = 2/3): 3*a**2*(u**2 - 2)/2  -> vanishes at u^2 = 2 as well
+      GR has lambda_K = 1 (its null cone passes through the axis direction, Q = 1), the conformal point is lambda_K = 1/3 (u = 0).
+
+==============================================================================
+2. Position-space face (F8): what it says about the three-site wave function
+==============================================================================
+  The first row of the circulant S is (a, eps a e^{+i d}, eps a e^{-i d}) with eps = u/2.  F8 says |on-site|^2 = |hop_L|^2 + |hop_R|^2.
+  Normalised: |amplitude|^2 = (1/2, 1/4, 1/4): stay with weight 1/2, move left 1/4, move right 1/4.
+  Equivalently the row is (|0> + (|1>+|2>)/sqrt2)/sqrt2: an equal-weight (50:50) superposition of 'here' and 'not here'.
+  Eigenvalues of S (the sqrt-masses) are the Fourier transform of this row; F3 is the same equation on the other side of the transform.
+
+==============================================================================
+3. What the real leptons say for every face (each is the same number to the same precision)
+==============================================================================
+  Q = 0.6666645 +- 5.1e-06;  u^2 = 6(Q - 1/3) = 1.999987 (target 2; miss 1.3e-05 = 0.43 sigma)
+  F3  singlet power / doublet power = 1.0000066
+  F4  angle to (1,1,1) = 44.99991 deg  (45 deg)
+  F6a e2 / e1^2 = 0.1666678  (1/6 = 0.1666667)
+  F6c sum of squared gaps / (sum s)^2 = 0.9999934  (1)
+  F7  population std / mean of sqrt(m) = 0.9999967  (1)
+  F8  on-site^2 / (hop^2 + hop^2) = 1/(u^2/2) = 1.0000066  (1)
+  F9  sum m / (4 sum sqrt(m_i m_j)) = 0.9999901  (1)
+  All the same equation, so they all hold to the same 1.5e-5 in u^2: there is no independent evidence in having ten faces.
+
+==============================================================================
+4. The phase: what the faces do and do not say about delta
+==============================================================================
+  with u^2 = 2 exactly, (m_e, m_mu) give |delta| = 0.222222047  vs 2/9 = 0.222222222  (relative miss 7.9e-07)
+  loop phase of the three-site ring, 3 delta = 0.6666661 rad  vs  Q = 2/3 = 0.6666667: a rational-number coincidence
+  (2/9 = (2/3)/3 is just 'Q/3'; no mechanism ties a flux in radians to a mass ratio; E263: 2/9 is not a rational multiple of pi.)
+  Lode angle of the strain triple = delta = 12.732 deg of the 0-60 deg sector (E268).  None of the ten faces fixes it.
+
+==============================================================================
+5. What each face would need as a principle (the cost ledger starts here)
+==============================================================================
+  F1/F2/F4  (Koide, ratio, 45 deg)
+       reads as: restatement
+       needs   : none: this is the number itself
+  F3/F5  equal singlet and doublet power / null cone in R^{1,2}
+       reads as: an 'equipartition' between the zero mode and the other two
+       needs   : a dynamics that shares weight 1:1 between ONE mode and TWO modes (per-mode equipartition gives 1:2, i.e. u^2 = 4, Q = 1)
+  F6  e2 = e1^2/6, squared gaps = squared sum
+       reads as: a polynomial relation among the three roots
+       needs   : a Cayley-Hamilton type constraint on the mass matrix: coefficient of s^1 fixed by that of s^2; no known symmetry
+  F7  CV(sqrt m) = 1
+       reads as: exponential / maximum-entropy shape
+       needs   : the three roots must be like draws from a single exponential law; for three numbers this is a moment condition, not a symmetry
+  F8  stay 1/2 : hop 1/4 + 1/4
+       reads as: a ring wave function with a 50:50 here/not-here split
+       needs   : a defect whose depth equals the hopping (V = -t on a 3-ring, E283), or equal springs (E281): one coupling ratio equal to 1
+  F9  sum m = 4 sum sqrt(m_i m_j)
+       reads as: restatement of F6b in masses
+       needs   : same as F6
+  F10 volume energy = shape energy at Poisson ratio 0
+       reads as: an isotropic medium with Lame lambda = 0 and strain energy shared equally
+       needs   : lambda = 0 is a special medium (ruled out as default by E54/E268: plane-stress nu fits -0.33..+0.20, nothing selects 0)
+  F11 DeWitt-type kinetic form with lambda_K = 2/3
+       reads as: a kinetic term of the texture null on this cone
+       needs   : GR's own value is 1; 2/3 is not a standard point of any gravity theory
+
+==============================================================================
+6. Plain reading
+==============================================================================
+  1. Koide's relation has at least ten exact faces; they are one equation and carry no extra evidence between them.
+  2. Every face is a 'two quantities weigh the same' statement (singlet = doublet, on-site = hops, volume = shape, mean = spread).
+     Per-mode equipartition would give weight 1 : 2 (u^2 = 4, Q = 1, one heavy lepton); Koide asks for 1 : 1, i.e. the doublet counts HALF per mode.
+  3. None of the faces says anything about the phase delta (2/9 rad), which stays a separate input of about 8 bits (E260).

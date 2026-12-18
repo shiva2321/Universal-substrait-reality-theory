@@ -1,0 +1,64 @@
+
+==============================================================================
+A. Toy: 5 gravitating bodies, the algorithm sees only the curve in configuration space
+==============================================================================
+curve points: 59996; true E = -9.999415206; energy conserved to 3.0e-11
+E fitted from the shape alone = -9.999415206   (E_fit/E_true - 1 = +8.36e-12)
+recovered duration 59.999213 vs true 59.999213
+max |t_rec - t_true| = 8.75e-09   (= 1.5e-10 of the span; innermost orbital period = 1.99)
+Newton-law residual with the recovered time (rms over bodies and points): 1.0e-07
+
+Bad clocks: label the same states with another time t_b and test Newton's second law with it.
+clock                                          Newton residual (rms rel.)
+true time                                                        0.00e+00
+true time, rate 1+1e-6 (a slightly fast clock)                     2.00e-06
+rate drifting 1e-3 per period (slow wobble)                      5.75e-02
+rate wobbling by 5% (a poor clock)                               2.82e+00
+a clock that runs with the outermost body's speed                     1.02e+03
+
+==============================================================================
+B. Real Solar System (JPL DE421, 1900-2050; the file runs to 2200): time from the planets' changing shape
+==============================================================================
+bodies: Sun, Mercury, Venus, Earth+Moon, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto (masses = GM in AU^3/day^2 from DE421); file span 300 yr, used: 150 yr
+curve points: 219136 (parameter step 0.25, distorted so that d(true time)/d(parameter) ranges 0.956..1.044); mean true E = -9.831952184316e-12; E varies along the path by 7.4e-09 (the missing 1PN, asteroids, J2)
+
+E fitted from the shape alone using outer planets (Jupiter-Neptune):
+  E_fit / E_true - 1 = -4.65e-09
+  rate of recovered time minus rate of ephemeris time = -2.31e-09 (a negative number means it runs slow) over 149.8 yr -> accumulated difference -10.9 s; largest excursion 10.9 s
+  after removing the linear drift (the unit of time), wobble = 0.10 s peak
+  Newton-law residual (rms relative, per body): Mercury 7.6e-08, Venus 3.6e-08, Earth+Moon 1.5e-07, Mars 1.5e-08, Jupiter 1.4e-08, Saturn 3.5e-08, Uranus 1.0e-07, Neptune 1.9e-07
+
+E fitted from the shape alone using all eight planets:
+  E_fit / E_true - 1 = -1.59e-08
+  rate of recovered time minus rate of ephemeris time = -7.97e-09 (a negative number means it runs slow) over 149.8 yr -> accumulated difference -37.7 s; largest excursion 37.7 s
+  after removing the linear drift (the unit of time), wobble = 0.10 s peak
+  Newton-law residual (rms relative, per body): Mercury 6.5e-08, Venus 2.5e-08, Earth+Moon 1.6e-07, Mars 4.9e-09, Jupiter 1.8e-08, Saturn 3.7e-08, Uranus 1.0e-07, Neptune 1.9e-07
+
+Sensitivity: Newton residual (outer planets) if E is off by a factor (1+d):
+  d =   0e+00   residual 1.11e-07
+  d =   1e-08   residual 1.11e-07
+  d =   1e-07   residual 1.52e-07
+  d =   1e-06   residual 1.04e-06
+  d =   1e-05   residual 1.03e-05
+  d =   1e-04   residual 1.03e-04
+
+==============================================================================
+C. Real clocks: Earth rotation (UT1) against atomic time (TT), IERS 1962-2026
+==============================================================================
+    year   TT-UT1 [s]
+  1962.0       33.222
+  1970.0       39.376
+  1980.0       50.540
+  1990.0       56.855
+  2000.0       63.829
+  2010.0       66.070
+  2020.0       69.361
+  2025.0       69.138
+mean rate of UT1 relative to atomic time over 64.0 yr: 1.78e-08 (Earth's day was longer than 86400 SI s by 1.54 ms on average over this window)
+
+Three clocks, compared as rates (this is all that 'time' ever is):
+  atomic time (TT) vs ephemeris time (TDB): equal by definition on average (periodic terms only)
+  planets' shape-derived time vs TDB: see section B (2e-9 outer planets, 8e-9 all planets)
+  Earth rotation (UT1) vs atomic time: 1.78e-08 over 1962-2026, i.e. 8x to 8x worse than the planets' shape clock
+
+(runtime 64 s)

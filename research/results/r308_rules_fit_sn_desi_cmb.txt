@@ -1,0 +1,45 @@
+r308  E303  rules that keep the size idea, fitted to SN + DESI DR2 BAO + Planck (omega_m, theta_*), with the early limits
+data: Pantheon+ (1580 SNe, shape only, diagonal errors), DESI DR2 BAO (13 numbers, absolute with r_d from omega_m), Planck 2018 omega_m = 0.1430 +- 0.0011,
+100 theta_* = 1.04110 +- 0.00031.  chi^2 totals; 'dchi2' is against the best LCDM on the same data.  limits from E250 (lam_bench.LIMITS).
+
+LCDM: omega_m = 0.1409, h = 0.6815 (Omega_m = 0.3033), chi2 = 718.31: SN 700.3, BAO 14.1, theta 0.24, omega_m 3.71
+(fits took 15 s)
+
+rule            k      chi2    dchi2     dAIC       SN    BAO  theta  best parameters
+LCDM            2    718.31    +0.00    +0.00    700.3  14.10   0.24  [omega_m, h] = 0.1409, 0.6815   H0 = 68.15
+CPL             4    704.77   -13.54    -9.54    694.1   9.71   0.06  [omega_m, h, w0, wa] = 0.1420, 0.6718, -0.8101, -0.6573   H0 = 67.18
+HDE-future      3    780.68   +62.37   +64.37    708.1  39.03   1.55  [omega_m, h, c] = 0.1368, 0.6732, 0.7151   H0 = 67.32
+Ricci           3   2183.73 +1465.42 +1467.42    982.0 519.85  31.66  [omega_m, h, alpha] = 0.1150, 0.6846, 0.3306   H0 = 68.46
+HDE-past        2   9089.57 +8371.26 +8371.26   1354.6 7529.58  80.05  [omega_m, c] = 0.1553, 0.7068   H0 = 42.31
+tracker         2   8449.86 +7731.55 +7731.55   1351.4 6997.89  97.74  [omega_m, alpha] = 0.1449, 0.0958   H0 = 41.96
+const+tracker   3    718.31    +0.00    +2.00    700.3  14.10   0.24  [omega_m, lam0, alpha] = 0.1409, 0.9707, 0.0000   H0 = 68.15
+
+Early universe and history of the best fits  (limits: |H/Hstd - 1| < 0.025 at BBN, Omega_DE < 0.0087 loose / 0.0036 tight at the CMB epoch, < 0.02 at z < 50)
+rule           Om_L today  w today   Om_L BBN   dS BBN   Om_L CMB  Om_L z<50 max   BBN  CMB tight  z<50
+LCDM                0.697   -1.000   9.79e-31 0.00e+00   1.30e-09       2.28e-03   yes  yes   yes   yes
+CPL                 0.685   -0.822   8.83e-42 0.00e+00   4.85e-13       5.07e-04   yes  yes   yes   yes
+HDE-future          0.698   -1.105   3.77e-15 1.78e-15   7.20e-05       1.87e-02   yes  yes   yes   yes
+Ricci               0.755   -1.564   1.84e-06 9.20e-07   1.24e-01       1.65e-01   yes   NO    NO    NO
+HDE-past            0.132    0.010   1.00e+00      inf   4.58e-01       1.69e-01    NO   NO    NO    NO
+tracker             0.177    0.000   2.68e-01 1.69e-01   2.49e-01       1.79e-01    NO   NO    NO    NO
+const+tracker       0.697   -1.000   1.72e-11 8.58e-12   1.32e-09       2.28e-03   yes  yes   yes   yes
+
+Robustness: omega_m prior dropped (theta_* and BAO only)
+   CPL          dchi2 vs LCDM (same data, no omega_m prior) =   -10.59   parameters 0.1399, 0.6702, -0.8476, -0.3841
+   HDE-future   dchi2 vs LCDM (same data, no omega_m prior) =    +2.41   parameters 0.1301, 0.6619, 0.8645
+   Ricci        dchi2 vs LCDM (same data, no omega_m prior) =    -8.76   parameters 0.0749, 0.5786, 0.5331
+
+How much of Lambda may follow 1/sqrt(V)?  profile of chi2 in alpha for rho_L = (lam0 + alpha/sqrt(V))/3  (omega_m and lam0 refitted at each alpha)
+   alpha  dchi2 (data)   tracker share of rho_L today  Om_tracker BBN  Om_tracker CMB
+  0.0000         -0.00                         0.0000          0.0000          0.0000
+  0.0005          0.95                         0.0007          0.0014          0.0010
+  0.0010          1.97                         0.0013          0.0027          0.0021
+  0.0020          4.24                         0.0027          0.0055          0.0042
+  0.0030          6.81                         0.0040          0.0082          0.0063
+  0.0050         12.87                         0.0068          0.0136          0.0104
+  0.0100         33.35                         0.0136          0.0273          0.0209
+  0.0200         97.27                         0.0277          0.0545          0.0420
+  0.0500        473.47                         0.0722          0.1363          0.1061
+  0.1000       1703.28                         0.1496          0.2725          0.2173
+   (data: dchi2 < 4 is 2 sigma for one parameter; the early limits are 0.0036 to 0.0087 at the CMB epoch and 0.05 at BBN, for the same piece)
+

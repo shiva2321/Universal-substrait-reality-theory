@@ -1,0 +1,53 @@
+
+==============================================================================
+A. Rotating Nambu-Goto string: J versus M^2 (open string, massless ends, tension sigma = 1)
+==============================================================================
+  R = 0.5: E = 1.570796 (pi sigma R = 1.570796),  J = 0.392699 (pi sigma R^2/2 = 0.392699),  J/E^2 = 0.159155   1/(2 pi sigma) = 0.159155
+  R = 1.0: E = 3.141593 (pi sigma R = 3.141593),  J = 1.570796 (pi sigma R^2/2 = 1.570796),  J/E^2 = 0.159155   1/(2 pi sigma) = 0.159155
+  R = 3.0: E = 9.424778 (pi sigma R = 9.424778),  J = 14.137167 (pi sigma R^2/2 = 14.137167),  J/E^2 = 0.159155   1/(2 pi sigma) = 0.159155
+  So J = alpha' M^2 with alpha' = 1/(2 pi sigma) for any length: all rotation speeds fall on one straight line.
+
+==============================================================================
+B. The real rho-a trajectory
+==============================================================================
+  Fit with the PDG mass errors only:   alpha' = 0.8809 +- 0.0011 GeV^-2, alpha_0 = 0.470, chi^2 = 12.6 / 4 dof  (errors tiny for rho and a2, so chi^2 is large)
+  Fit with every mass error floored at 30 MeV (resonance widths): alpha' = 0.8636 +- 0.0215 GeV^-2, alpha_0 = 0.491 +- 0.046, chi^2 = 2.81 / 4 dof
+  Slopes between neighbouring states (GeV^-2): 0.880, 0.898, 0.887, 0.690, 1.743   (the last two pairs involve states known to 1.5-5 %, so they scatter)
+  Residuals J - fit = [-0.01   0.008  0.046  0.072 -0.18   0.325]
+  Implied string tension sigma = 1/(2 pi alpha') = 0.1843 +- 0.0046 GeV^2,  sqrt(sigma) = 0.4293 GeV; energy per length 0.93 GeV/fm
+  Lattice (pure gauge, from the Sommer scale; sigma r0^2 = 1.65 - pi/12 = 1.388):
+    r0 = 0.46 fm -> sqrt(sigma) = 0.5054 GeV   (data/lattice = 0.849)
+    r0 = 0.50 fm -> sqrt(sigma) = 0.4650 GeV   (data/lattice = 0.923)
+    r0 = 0.52 fm -> sqrt(sigma) = 0.4471 GeV   (data/lattice = 0.960)
+  Reading: the slope that hadrons show is the slope a tube of tension sigma has, to within the 5-16 % spread of how
+  lattice people set their length scale (the r0 range is typed in, not computed). This agreement is not new physics: it is why strings entered hadron physics.
+  The intercept (about 0.5) is not the open-string value (1 minus zero-point shifts for massless ends); real quarks are not massless ends.
+
+==============================================================================
+C. Quantum correction to a string between two sources (Luscher term / Arvis)
+==============================================================================
+  E0(R) = sigma R sqrt(1 - pi (D-2)/(12 sigma R^2));  expansion sigma R - pi (D-2)/(24 R).  Breaks down (E0 imaginary) below R_c.
+  D =  3: Luscher coefficient pi(D-2)/24 = 0.1309;  R_c = 1.192 GeV^-1 = 0.24 fm (sigma from part B)
+  D =  4: Luscher coefficient pi(D-2)/24 = 0.2618;  R_c = 1.686 GeV^-1 = 0.33 fm (sigma from part B)
+  D = 26: Luscher coefficient pi(D-2)/24 = 3.1416;  R_c = 5.839 GeV^-1 = 1.15 fm (sigma from part B)
+  For D = 4: R_c = 0.33 fm; lattice data at R > 0.5 fm agree with the Luscher term (Luscher-Weisz 2002; Athenodorou-Teper;
+  arXiv:2411.03435 reports the closed-string ground state agrees 'excellently' with the universal effective-string prediction).
+  Extra state found on lattice flux tubes (arXiv:2411.03435, from the page): a massive pseudoscalar, the 'worldsheet axion',
+  m = 1.85 (+0.02 -0.03) sqrt(sigma) = 0.794 GeV, coupling Q = 0.38 +- 0.04 (integrable-model value sqrt(7/16 pi) = 0.373).
+
+==============================================================================
+D. Is the flux tube just a thin version of the proton bag (E190-E193)?
+==============================================================================
+  Thin tube of radius rho carrying flux Phi inside a region of energy density B above the vacuum:
+  E/L = B pi rho^2 + Phi^2 / (2 pi rho^2).  Minimum: sigma = Phi sqrt(2B), rho^4 = Phi^2/(2 pi^2 B).
+  (a) What flux does the measured sigma need?   Phi = sigma / sqrt(2B).  Quantum of flux in units e = 1: 2 pi = 6.283
+  B^(1/4) [MeV]   B [GeV^4]    Phi needed    tube radius rho for Phi = 2 pi    energy density inside tube / B
+      96        8.493e-05       14.14       2.44 fm                  1 (by construction)
+     125        2.441e-04        8.34       1.88 fm                  1 (by construction)
+     145        4.421e-04        6.20       1.62 fm                  1 (by construction)
+  (b) Lattice tube radius about 0.35 fm (typed in, from memory): energy density needed inside = sigma/(pi rho^2) = 0.0186 GeV^4 = (370 MeV)^4, which is 42 times the proton-bag B for B^(1/4) = 145 MeV
+  Reading: a flux of about 2 pi is what the measured sigma needs for B^(1/4) = 145 MeV (6.0 against 6.28), but the bag-tube would then be
+  about 1.6 fm wide, four times what lattice QCD sees. The tube core is a much denser state than the proton bag's interior.
+  So in this medium the string tension and the bag constant are NOT one number: do not use the proton bag to set the string.
+  (In the BPS tube of r245 the relation sigma = Phi sqrt(2B) holds exactly with B = lambda eta^4/4, but its rms radius is 1.73/(e eta) =
+  1.99 fm for e = 1, sigma from part B, also several times too wide: the QCD vacuum is not a BPS medium.)

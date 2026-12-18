@@ -1,0 +1,27 @@
+r198 / E193 -- dynamics of a pressure-balanced bag in a dynamic medium (1+1 D)
+  Parameters (v = 1): lam = 4.0, g = 3.0, B = 0.2, N = 8.0 quanta; medium mass m_sigma = 1.789, wave mass outside = 3.0
+
+1. The static bag
+   omega = 0.28050;  M = int eps = 4.94074 (minimised energy 4.94111);  bubble width L = 10.90;  wave energy 2.2439 = 45.4 % of M
+   stress integral int T^xx = -1.22e-04 (against M = 4.941): von Laue.  Charge Q = 2 omega int|phi|^2 = 8.00000  (N = 8.0)
+   thin-wall check (1D): E = N pi/L + B L + 2 S with S = 0.2357:  at L = 10.90: 4.9572
+
+2. At rest (T = 200)
+   energy drift 3.8e-10; charge drift 2.4e-15; centroid wander 1.2e-09; |time-average int T^xx| / M = 2.7e-05
+
+3. Weight: release at rest in the lapse N = sqrt(1 + 2 g x), g = 0.0015, T = 150.  Geodesic fall X(T) = -16.592
+   balanced        : E = 4.9407;  fall / geodesic = 0.9999;  X(T) = -16.590;  internal stress (int T^xx - P^2/E) / E: time-average -3.7e-03, instantaneous range -0.011 to -0.000
+   compressed 30 % : E = 5.2132;  fall / geodesic = 0.9985;  X(T) = -16.572;  internal stress (int T^xx - P^2/E) / E: time-average -8.1e-03, instantaneous range -0.283 to +0.293
+   stretched 30 %  : E = 5.0938;  fall / geodesic = 0.9988;  X(T) = -16.566;  internal stress (int T^xx - P^2/E) / E: time-average +6.1e-04, instantaneous range -0.231 to +0.211
+   (balanced and breathing bags fall together with a point mass, to 1.5e-3; the breathing bags' internal stress swings by
+    +-30 % of E each cycle and averages to ~0, the time-average von Laue condition.  The falling bag also carries a
+    momentum-flux term P^2/E, which is subtracted.)
+
+4. Inertia: exact boost, v = 0.6, gamma = 1.2500
+   M (rest energy of the static bag on this grid) = 4.94111
+   E = 6.17495 -> 6.17495 (sponge/edges);  gamma M = 6.17639  ratio E/(gamma M) = 0.99977
+   P = 3.70452;  gamma M v = 3.70584  ratio P/(gamma M v) = 0.99964;  P / E = 0.59993 (v = 0.6)
+   centroid speed from the evolution = 0.59985 (v = 0.6);  inertial mass P/v = 4.93936 (= M 4.94111)
+   after t = 90: max |sigma - boosted static| = 9.171e-03  (bubble contracted to 0.80 of its rest width)
+
+[total time 11 s]

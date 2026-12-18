@@ -1,0 +1,46 @@
+
+==============================================================================
+r341 / E336  Look-elsewhere census for 'derived' coupling constants
+==============================================================================
+family F: x = pi^(a/4) e^(b/2) 2^(c2/4) 3^(c3/4) 5^(c5/4) 7^(c7/4):  15525675 members (log2 = 23.9 bits); values span 2.5e-08 .. 4.0e+07
+
+target                                   value           error (rel)   family members within: 1 error | 1e-3 | 1e-5 | 1e-7     random target (same size) mean: 1e-3, 1e-5, 1e-7     chance hits at the error level
+1/alpha  (CODATA 2022)                   137.035999     1.5e-10             0 |    1576 |    18 |   0        1563.9, 15.576, 0.16425            2.34e-04
+m_p/m_e  (CODATA 2022)                   1836.15267     1.7e-11             0 |     789 |     9 |   0        791.6, 7.969, 0.07800            1.33e-05
+sin^2 theta_W (MS-bar, M_Z)              0.23122        1.7e-04           425 |    2443 |    22 |   0        2437.6, 24.398, 0.23550            4.15e+02
+alpha_s(M_Z)                             0.118          7.6e-03         17799 |    2338 |    22 |   1        2324.6, 23.149, 0.24225            1.74e+04
+1/alpha_G at the grain (r335 near-fit)   52.9           1.9e-02         34956 |    1861 |    17 |   0        1858.8, 18.556, 0.19000            3.44e+04
+
+Reading: 1/alpha has 18 family members within 1e-5 and 1576 within 1e-3; a random target of the same size has 15.576 and 1564.  Matches at 1e-3 are routine,
+and nothing in this 15.5-million-member family reaches the measurement error of 1/alpha (1.5e-10).
+
+closest family members to 1/alpha (relative miss, sigmas, exponents of pi, e, 2, 3, 5, 7):
+   137.036082448   miss +6.08e-07 =     3965 sigma   pi^2.75 e^0 2^4.75 3^-1.75 5^0.25 7^0.00
+   137.036085041   miss +6.27e-07 =     4089 sigma   pi^2.00 e^1 2^-0.25 3^-2.25 5^1.75 7^0.75
+   137.035907445   miss -6.69e-07 =    -4368 sigma   pi^-3.75 e^1 2^4.25 3^2.75 5^2.00 7^-0.50
+   137.036115473   miss +8.49e-07 =     5538 sigma   pi^3.75 e^-1 2^1.50 3^2.00 5^-1.00 7^0.00
+   137.036118066   miss +8.68e-07 =     5661 sigma   pi^3.00 e^0 2^-3.50 3^1.50 5^0.50 7^0.75
+   137.036362284   miss +2.65e-06 =    17291 sigma   pi^2.25 e^1 2^4.25 3^-2.25 5^1.75 7^-1.00
+   137.036395309   miss +2.89e-06 =    18863 sigma   pi^3.25 e^0 2^1.00 3^1.50 5^0.50 7^-1.00
+   137.035355179   miss -4.70e-06 =   -30667 sigma   pi^-1.50 e^-1 2^4.00 3^2.75 5^1.75 7^-0.50
+Wyler (1969): alpha = (9/8pi^4)(pi^5/(2^4 5!))^(1/4) = 1/137.036082, miss +6.1e-07 relative = 3965 sigma of CODATA 2022 (a member of F)
+   (within the 1969 uncertainty of about 1e-6 it looked like a hit; a later measurement removed it.  A formula that survives a 100-fold better
+    measurement is worth a look; one that does not was luck.)
+
+What it costs to believe a formula (rule this project uses from now on):
+  expected chance hits  lambda = (family members per unit ln x near the target) x 2 x (relative error of the match)
+  evidence (bits)       = -log2(lambda) if a member matches at the error level; worth a look above ~ 10 bits, claimed above ~ 25 bits
+  and every OTHER family one could have tried, and every choice made after seeing the number, must be added to the family size.
+  1/alpha  (CODATA 2022)                   lambda = 2.3e-04 -> a hit at the measurement error would be  12.1 bits of evidence
+  m_p/m_e  (CODATA 2022)                   lambda = 1.3e-05 -> a hit at the measurement error would be  16.2 bits of evidence
+  sin^2 theta_W (MS-bar, M_Z)              lambda = 4.1e+02 -> a hit at the measurement error would be  -8.7 bits of evidence  (below 10 bits: noise)
+  alpha_s(M_Z)                             lambda = 1.7e+04 -> a hit at the measurement error would be -14.1 bits of evidence  (below 10 bits: noise)
+  1/alpha_G at the grain (r335 near-fit)   lambda = 3.4e+04 -> a hit at the measurement error would be -15.1 bits of evidence  (below 10 bits: noise)
+
+Applied to this thread's own findings:
+  * the grain couplings (1/alpha about 33-53, g^2 about 0.24) are known to 2-4 percent only: 4-5 bits at best; any p/q fits: no evidence (r335 F).
+  * 'one coupling at the grain with k = 1 gives alpha_em and alpha_s to 1 percent': 4.6 bits of surprise for one parameter, before counting the
+    normalisation and scale choices (r335 H).  A note, not a claim.
+  * 3/8 for sin^2 theta_W is group theory, exact at a scale where the couplings are equal in GUT normalisation; it is not the value at M_Z, and
+    running it down gives 0.18 (grain) or 0.38 (induced), not 0.231 (r335 E2, r337 B).
+  * Only 1/alpha and m_p/m_e are measured precisely enough to carry evidence, and nothing in F reaches them.

@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:23,510
+So the next speaker of today is Maxime Jacquet. He is from the Université Paris-Saubert, I think. Hopefully I didn't butcher that too much pronunciation. And he's going to talk today about quantum vacuum excitation of a quasi-normal mode in an analog model of black hole spacetime. So Maxime, please, the floor is all yours. You can start.
+
+2
+00:00:24,040 --> 00:00:43,070
+Thank you very much. Thank you very much for the introduction and for having me today. It's really nice to talk at RQI, and I really hope that next time we will all meet in person. That would be even much nicer. Okay, so today I want to tell you about a bit of theory that we've done in preparing an experiment that we are running at Laboratoire Castler-Brossel in Paris.
+
+3
+00:00:44,200 --> 00:01:09,020
+And this theory that we did sort of like revealed some surprises in things that we can see in the lab and in what analog models of gravity are able to do. And specifically, we are going to see that with analog models of gravity, we observe a new effect, which was not really expected, I guess, or not in the form in which we are seeing it. Okay, so the...
+
+4
+00:01:09,160 --> 00:01:34,200
+the talk i want to give is something related to analog gravity and considering a schwarzfield black hole with a vacuum or a quantum field in its vacuum state on the schwarzfield black hole and what i'm considering is really the sort of like second period of the schwarzfield black hole when the black hole is isolated from everything basically and just living there in its curved space time so i'm not considering the formation time
+
+5
+00:01:35,170 --> 00:01:47,990
+what we know about the black holes in general is that if they are uh perturbed and say perturb very strongly by very strong or large amplitude if objects then they will release gravitational waves and we have seen the gravitational waves so we have
+
+6
+00:01:48,070 --> 00:02:14,010
+trust in this theory and gravitational waves are quasi normal modes of the gravitational field but in fact there are other fields on the on the spacetime so for example scalar fields massless scalar fields and these also have quasi normal modes and they will also get excited upon perturbation and the talk today is about the fact that these perturbations can come from the vacuum itself very famously
+
+7
+00:02:14,410 --> 00:02:32,410
+the scattering of vacuum fluctuations at the horizon or near the horizon of the schwarz's black hole yields harking radiation and this is what we wanted to observe in the lab and that's that's the type of calculations that we are going to see today all right so um
+
+8
+00:02:32,650 --> 00:02:56,410
+of course we try to do that in the lab so we resort to unruh's famous analogy of a transonic fluid flow with the curvature of space-time and transonic fluid flow creates an analog event horizon or acoustic horizon at the point at which the flow velocity of the fluid equals the speed of sound and this is all very formal
+
+9
+00:02:57,220 --> 00:03:22,910
+and in the paper that i highlight here at the bottom of the screen i show how to do this with my specific fluid very famously as well hawking in 1981 showed that at the acoustic horizon the quantized acoustic field will give us hawking radiation in the form of hawking radiation and its partner wave which will be correlated so correlations in fact are the things that i want to observe in my experience
+
+10
+00:03:23,690 --> 00:03:49,150
+So with my specific fluid, which is called microcavity polaritons, and I'm going to tell you everything about microcavity polaritons in one second, the very simple picture drawn initially by Unruh looks a bit more complicated, so it's on the left. And in the paper that I highlighted at the bottom that was just published, we show why we need such a complicated flow profile in order to get Harkin radiation that would be observable in the laboratory.
+
+11
+00:03:49,670 --> 00:04:16,060
+i'm going to show some numbers later on but so basically what we have is that we have a fluid that flows uh with the orange velocity that's initially subsonic and we see that because its velocity is initially lower than that of the speed of sound which is in blue and at some point they cross there is a sonic horizon there and we have managed to have a very steep horizon which usually gives a relatively steep hawking radiation
+
+12
+00:04:16,200 --> 00:04:43,070
+Okay, so we do this with microcavity polaritons. Microcavity polaritons, you can think of them just as a quantum fluid, and you can just bear that in mind for now, and you can ignore the next three slides if you wish, or you can understand what they are, and now you follow me. So basically, microcavity polaritons are quasiparticles that live inside microcavities. So picture yourself two mirrors that are facing each other.
+
+13
+00:04:43,210 --> 00:05:12,860
+laser light is coupled in between the two mirrors by the back of one of those mirrors, and it bounces back and forth in between the mirrors until it eventually exits. So all the dynamics are happening in the plane of the micro cavity in between the two mirrors. In between those two mirrors, there is another semiconductor that is placed, namely a quantum well, in which the laser photons will excite excitons. So these are electron-all pairs.
+
+14
+00:05:13,890 --> 00:05:38,140
+And in certain conditions, so we need to have a very cold sample around four kelvins, the photons of the laser will also strong couple with the excitons, and this will form two new eigenstates of the system. So if we look at the picture on the right, which shows the dispersion inside the cavity, we have the frequency running upwards as a function of k.
+
+15
+00:05:38,410 --> 00:05:56,380
+the wave number and this is all symmetric around by rotation we have cavity photons that have a massive dispersion in blue and we have quantum wave systems which also have a massive dispersion but they are so messy that here they appear to be flat
+
+16
+00:05:56,680 --> 00:06:26,620
+And when they couple, this creates the two new eigenstates, the lower polariton in green and the upper polariton in green as well. And for thermodynamic reasons, we are only going to work with the lower polaritons. The dynamics of these lower polaritons in the plane of the cavity is described by Gross-Petevsky equation. It's a kind of nonlinear Schrodinger equation, which here also accounts for the fact that we have some losses. As I said earlier, eventually the photons exit the cavity, so they carry with them the properties of the excitons or polaritons, I should say.
+
+17
+00:06:26,760 --> 00:06:56,700
+And we pump with P continuously. So this system is, interestingly, out of thermal equilibrium. And this is very interesting for two reasons. First, there is an experimental reason, which is that we just can look at the light that comes out of the cavity. And by looking at this light, we know everything about the polar atom field that lived inside of the cavity. It's much simpler than, say, an experiment with atomic Bose-Einstein condensates or liquid helium or whatnot. Here, we look at light with a cheap camera.
+
+18
+00:06:57,130 --> 00:07:24,090
+And we see live what's going on inside of the cavity. And the second reason is that we have out of equilibrium physics for free, which is also very, very interesting, as we will see later. So I can send my laser light here on the dispersion diagram. We see it's this red dot. It's a frequency that is very close to the lower power atom range. We call it resonance. And if I drive my...
+
+19
+00:07:24,490 --> 00:07:50,430
+polariton field with a resonant laser field, the density and the phase of my laser field become the density and the velocity of my polariton field. And the photons that come out of the cavity give me, via their intensity, the density of the polariton field, and via their phase, the velocity of the polariton field. So it's really an all optical experiment. I can do everything optically. I just need to cool down my sample and shine a laser upon it.
+
+20
+00:07:51,110 --> 00:08:16,440
+And my sample here looks like what's on the top of the screen. It's basically a very elongated wire that's very thin. So the dynamics are really one dimensional now. And at some point, I patch a little bit along the wire to create a negative potential. And I am going to pump in that wire to create a density of polaritons.
+
+21
+00:08:17,350 --> 00:08:36,510
+so the density of coloritons which i create with my pump which looks like a step-like profile looks like the blue profile on the right hand side so by the square root of the density we recover the speed of sound and numerically we can see that we obtain this complicated flow velocity profile which is again forming an event horizon
+
+22
+00:08:37,800 --> 00:09:03,760
+There is dispersion on either side of the interface, on either side of the horizon. On the left-hand side, it's subsonic. On the right-hand side, it's supersonic. The dispersion looks very much like those atomic Bose-Einstein condensate. In blue, we have the positive norm modes, and in red, we have the negative norm modes. Because we have some negative norm modes that oscillate at positive frequencies in the upstream region, in the supersonic region, sorry,
+
+23
+00:09:03,760 --> 00:09:34,910
+we will have a mixing of annihilation and creation operators so we will have the hawking effect so this is the setup and i've got three minutes to explain to you what's new about it so basically i have a horizon the horizon of a schwarze black hole and as i said earlier if the schwarze black hole is perturbed we know that it releases gravitational waves so what i'm going to do is that i'm going to perturb my black hole or my horizon i'm going to send in a wave packet from the left that's going towards the right
+
+24
+00:09:35,170 --> 00:10:04,920
+And we see here on the spacetime diagram on the right, the wave packet impinges, or the front of the wave packet impinges on the horizon at x equals zero at t equals zero, and it's partially reflected and partially transmitted. That's the Hawking effect. But there is something more that happens. If we look carefully at the picture, we see that at x equals zero, way longer, long after the wave packet has left, the density is still oscillating. Okay, so there seems to be some metastable state here.
+
+25
+00:10:05,220 --> 00:10:34,590
+If I look at this meta-stable state, I just plot here the evolution of the density with time, so it's a cut along the vertical axis of my previous figure. I see that I have the density that decreases and that can be fitted with an exponential or with a complex frequency with an exponential decay. So I've got here the coupling between the density that's localized near the horizon.
+
+26
+00:10:35,400 --> 00:11:01,370
+and modes that propagate in and outwards to de-excite the horizon. So I've got a quasi-normal mode. This was with a very large wave packet, but in fact, I can also do it with a very small wave packet, namely the quantum vacuum. And I will finish on this, basically. Here I have a simulation, a truncated linear approximation, where I just have the quantum vacuum that's impinging on the horizon.
+
+27
+00:11:01,540 --> 00:11:20,860
+And I get the Hawking effect. That's this very long mustache here. And I also get localized oscillations. So basically, we see that we have correlations with x prime equals zero and the entirety of the spacetime. And this, again, is my quasi-normal moment. We find the same frequencies.
+
+28
+00:11:20,900 --> 00:11:50,710
+And this can basically be, oops, something happened. This can basically be explained by this peak that I have in the flow velocity. As I said earlier, this peak is essential to get a very steep horizon. But in fact, it also creates a sort of like local negative potential for modes near the horizon. And these modes create a standing wave of negative norm that basically de-excites the density of the black hole near the horizon.
+
+29
+00:11:50,820 --> 00:12:21,470
+So I have here, with my polar atoms, a mechanism for vacuum fluctuations to come and excite, well, harking radiation, of course, but also quasi-normal modes. And this shows up in the spectrum. In fact, we can see that the spectrum, instead of being semi-plankian, has a peak, which is very surprising. And it's quite interesting because it means that in our experiment, we will be able to see spectral modulation of harking radiation by quasi-normal modes that come from vacuum excitations.
+
+30
+00:12:22,210 --> 00:12:43,710
+uh and this raises many questions which i have no idea about but you guys are experts on it so i need them out here for you but basically this seems to be a very generic effect in the in the paper we show that this is a very generic effect so i would like to know whether it's possible to sort of like do some similar calculation with the actual short silk black hole
+
+31
+00:12:44,200 --> 00:13:16,060
+and whether this grade body factor tells us something. And now I leave you with my concluding slide and all the papers that are related to this talk, and also an exciting prospect, which is that we have some experimental data, which shows a very nice flow profile with a very nice peak. So we should be able to see this effect in the lab very shortly. Thank you, Maxime. So now maybe we have time for a very short question. Albert, please, go ahead.
+
+32
+00:13:16,680 --> 00:13:42,620
+Yes, so there was a lot of interesting things here, but maybe there was a very basic thing that perhaps I missed. I would have expected that before you introduce a non-trivial flow, background flow of velocity and so on, your light, that the spectrum of your quasiparticle, the dispersion relation of your quasiparticles at low k would be linear.
+
+33
+00:13:42,730 --> 00:14:03,710
+Yes, okay. So, in fact, here I am showing a relatively large range of K just to show the full dispersion. But in the say in the upstream, in the downstream region where the flow is supersonic, in fact, we see if we would zoom, we would see that the dispersion is quite linear.
+
+34
+00:14:03,880 --> 00:14:32,350
+in the upstream region this is not the case and this is because of um this is because of out of equilibrium effects in the polarity fluid but for example i guess was in earlier slides the first like when you introduce the dispersion relation that your two sort of uh polarity tone uh yeah yeah yeah yeah so that was presumably for a constant background right yes exactly that's for a constant and then you don't have for low k a linear dispersion relation
+
+35
+00:14:32,770 --> 00:14:59,330
+Okay. I guess this picture is not exactly right that I am showing here. But the region where the dispersion would be very linear in the polar item fluid is rather short. So it's sort of like 0,3, 0,4 k. Or in k, in this k, it's 0,3 to 0,4. And I should perhaps correct this picture. Because I guess I was expecting that this thing here should correspond for low k to massless particles in Minkowski, right?
+
+36
+00:14:59,330 --> 00:15:30,110
+yes so in fact in fact it does but for very low k yeah i see in fact it also doesn't matter that we don't really have this linear dispersion i mean of course it brings us further away from the from the analogy but the effect survives we still get hawking radiation so it seems that the the dispersion is not so important so you get off something that looks like massive particle massive yeah if you want yes there are three particles okay okay thanks
+
+37
+00:15:30,150 --> 00:15:36,090
+Thanks for the question, Albert. And let's thank Maxim again. Thank you for having me.

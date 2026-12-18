@@ -1,0 +1,26 @@
+r307  E302  scale-free causal rules have a fixed share of the energy in each era
+each rule is tuned so that Omega_L(today) = 0.685; shares Omega_L(a) = rho_L / (rho_NL + rho_L) are then read off at the epochs below
+
+   rule                                          coupling BBN freeze-out  BBN deuterium       a = 1e-6 a = 9.1e-4 (CM       a = 0.01        a = 0.1  a = 0.5 (z=1)          today
+   1/sqrt(V), mean field (B without noise)          0.363          0.941          0.964          0.982          0.964          0.857          0.729          0.692          0.685
+   same, delayed to t/2                             0.091          0.945          0.967          0.984          0.970          0.872          0.734          0.692          0.685
+   same, running mean over [t/2, t]                 0.184          0.943          0.965          0.983          0.967          0.860          0.727          0.688          0.685
+   particle-horizon rule  rho = c^2/R_p^2           1.134          0.928          0.967          0.992          0.994          0.975          0.887          0.753          0.685
+
+   limits (E250): nucleosynthesis share < 0.05, CMB epoch < 0.0087 (loose) or 0.0036 (tight), z < 50 < 0.02
+   => every causal rule of this kind carries 0.93 to 0.97 of the energy budget at nucleosynthesis and 0.96 to 0.99 at recombination when it carries 0.685 today (E254: 0.97).
+   Self-similar (fixed-point) share of rule 1 in a power-law era, from the theorem: radiation 2.725 alpha, matter 1.812 alpha (E252).  With the tuned coupling:
+   alpha = 0.363: radiation fixed point 0.988, matter fixed point 0.657; the run approaches them slowly (relaxation is stiff when the share is near 1):
+   1/sqrt(V), mean field (B without noise)      radiation era a = 1e-9, 1e-7, 1e-5: 0.956 0.977 0.985;  matter era a = 3e-3, 1e-2, 3e-2: 0.926 0.857 0.786
+   same, delayed to t/2                         radiation era a = 1e-9, 1e-7, 1e-5: 0.959 0.979 0.987;  matter era a = 3e-3, 1e-2, 3e-2: 0.937 0.872 0.798
+   same, running mean over [t/2, t]             radiation era a = 1e-9, 1e-7, 1e-5: 0.958 0.978 0.986;  matter era a = 3e-3, 1e-2, 3e-2: 0.930 0.860 0.790
+   particle-horizon rule  rho = c^2/R_p^2       radiation era a = 1e-9, 1e-7, 1e-5: 0.953 0.986 0.996;  matter era a = 3e-3, 1e-2, 3e-2: 0.989 0.975 0.947
+
+   What the data allow for any rule of this class (fixed share in the matter era, z ~ 1100 to 1):  <= 0.0087 (CMB).  Today it is 0.685.
+   A fixed-share rule can therefore supply at most about 1 % of the dark energy; the other 99 % needs a second scale.
+
+   Where a second scale can come from (each is a new ingredient, none is in B's counting):
+   (a) the amount of matter (Omega_L tied to rho_m/rho_r: switches the rule on at equality)   -> E253's matter / collapsed-fraction variants, Ricci-type rules
+   (b) the FUTURE (rho_L from the future event horizon) -> r308: its late scale is the de Sitter horizon, so it is quiet early by construction
+   (c) an integration constant (differential rules, unimodular Lambda, a global constraint)  -> r308 / r309: size becomes an input
+   (d) a finite comoving volume of the universe or of the foliation (Vc)  -> r310

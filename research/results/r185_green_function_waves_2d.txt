@@ -1,0 +1,57 @@
+
+==============================================================================
+P0. Exactness of the Green's-function rule
+==============================================================================
+  massless (m = 0): rms error s^2 = 1.085e-29 (zero by construction: K_R = C/2 gives the continuum solution)
+  mass m > 0: error s^2(t) (ensemble of seeds), sample at the last slab:
+    base    : bias test of the seed-averaged error in 53 x-bins: chi2 = 155 for 106 dof (consistent with zero if ~ dof)
+    m=0.06  : bias test of the seed-averaged error in 53 x-bins: chi2 = 301 for 106 dof (consistent with zero if ~ dof)
+    m=0.15  : bias test of the seed-averaged error in 53 x-bins: chi2 = 155 for 106 dof (consistent with zero if ~ dof)
+
+  [proved] E[phi_sprinkled] solves the exact continuum Volterra equation, because phi_j depends only on points in the past of j
+           (Campbell/Palm theorem for a Poisson process).  So the mean is the continuum solution at every m.
+
+  Table of error growth  s2(t) = (error power)/(packet power),  fitted  s2 = A t^p  (point-level / binned):
+  config              m     k0   sig      T seeds      s2(T)      p          A  p_bin overlap(T)
+  base            0.100  0.120    30    800     8  1.943e-01   1.03  1.947e-04   0.74     0.9993
+  m=0.03          0.030  0.120    30    800     8  5.232e-03   1.01  6.639e-06   0.98     0.9999
+  m=0.06          0.060  0.120    30    800     8  4.387e-02   1.04  4.404e-05   0.55     0.9995
+  m=0.15          0.150  0.120    30    800     8  9.195e-01   1.04  8.264e-04   0.54     1.0073
+  m=0.25          0.250  0.120    30    800     8  1.782e+01   1.59  3.167e-04   1.27     1.0214
+  sig=15          0.100  0.120    15    800     8  2.180e-01   1.04  2.053e-04   0.94     1.0011
+  sig=60          0.100  0.120    60    800     6  1.934e-01   0.99  2.703e-04   0.79     0.9994
+  k0=0.02         0.100  0.020    30    800     8  2.020e-01   1.01  2.335e-04   0.86     0.9917
+  k0=0.06         0.100  0.060    30    800     8  2.033e-01   1.06  1.720e-04   0.81     1.0059
+  k0=0.30         0.100  0.300    30    800     8  2.117e-01   1.07  1.777e-04   0.79     1.0013
+  massless        0.000  0.120    30    800     3  1.085e-29   1.82  4.515e-35   1.18     1.0000
+  longT m=0.06    0.060  0.120    30   2400     4  1.426e-01   1.00  6.213e-05   0.64     0.9961
+  m=0.02 T=1600   0.020  0.120    30   1600     5  3.107e-03   1.11  9.901e-07   1.00     1.0004
+  m=0.01 T=2400   0.010  0.120    30   2400     4  5.962e-04   0.93  4.289e-07   0.86     0.9999
+
+  Growth rate  r = s2(T) / T  (the error power per packet power per unit time) at the last slab, against the mass:
+    m=0.01 T=2400  m =  0.01  T =  2400  s2(T) = 5.962e-04  rate = 2.592e-07 +/-  2.2e-08   rate / m^4 =   25.922   rate / m^3 =    0.259
+    m=0.02 T=1600  m =  0.02  T =  1600  s2(T) = 3.107e-03  rate = 2.026e-06 +/-  1.3e-07   rate / m^4 =   12.664   rate / m^3 =    0.253
+    m=0.03         m =  0.03  T =   800  s2(T) = 5.232e-03  rate = 6.885e-06 +/-  3.8e-07   rate / m^4 =    8.500   rate / m^3 =    0.255
+    m=0.06         m =  0.06  T =   800  s2(T) = 4.387e-02  rate = 5.772e-05 +/-  2.4e-06   rate / m^4 =    4.454   rate / m^3 =    0.267
+    longT m=0.06   m =  0.06  T =  2400  s2(T) = 1.426e-01  rate = 6.200e-05 +/-  4.0e-06   rate / m^4 =    4.784   rate / m^3 =    0.287
+    base           m =  0.10  T =   800  s2(T) = 1.943e-01  rate = 2.557e-04 +/-  1.3e-05   rate / m^4 =    2.557   rate / m^3 =    0.256
+    m=0.15         m =  0.15  T =   800  s2(T) = 9.195e-01  rate = 1.210e-03 +/-  7.0e-05   rate / m^4 =    2.390   rate / m^3 =    0.358
+    m=0.25         m =  0.25  T =   800  s2(T) = 1.782e+01  rate = 2.345e-02 +/-  1.8e-03   rate / m^4 =    6.004   rate / m^3 =    1.501
+    power-law fit of the rate over m = 0.01 ... 0.15:  rate = 0.358 m^3.09
+    local slopes d ln(rate)/d ln m:  0.01->0.02: 2.97,  0.02->0.03: 3.02,  0.03->0.06: 3.07,  0.06->0.1: 2.91,  0.1->0.15: 3.83
+
+  Dependence on the packet (m = 0.1, T = 800, error power at the last slab):
+    exponent in sigma (packet width): -0.09   (the guess s2 = c m^4 sigma t would give +1: it fails)
+    exponent in k0 (wavenumber)     :  0.01   (0 = independent of wavenumber, so long waves are NOT spared and short ones not hit harder)
+    time exponent p over all runs with m <= 0.15: 1.03, 1.01, 1.04, 1.04, 1.04, 0.99, 1.01, 1.06, 1.07, 1.00, 1.11, 0.93   (p = 1: s2 grows linearly in time, like a diffusion; an exponential would show p growing with T)
+    Extrapolation to a particle of mass m (units of the Planck mass) at age t (units of the Planck time), using rate = A m^p only inside the tested range:
+      electron           rate = A m^3 (A matched at m = 0.06):  s2(13.8 Gyr = 8.1e60) = 1.6e-07
+      electron           rate = A m^4 (A matched at m = 0.06):  s2(13.8 Gyr = 8.1e60) = 1.1e-28
+      proton             rate = A m^3 (A matched at m = 0.06):  s2(13.8 Gyr = 8.1e60) = 9.9e+02
+      proton             rate = A m^4 (A matched at m = 0.06):  s2(13.8 Gyr = 8.1e60) = 1.3e-15
+      neutrino 0.05 eV   rate = A m^3 (A matched at m = 0.06):  s2(13.8 Gyr = 8.1e60) = 1.5e-25
+      neutrino 0.05 eV   rate = A m^4 (A matched at m = 0.06):  s2(13.8 Gyr = 8.1e60) = 1.0e-52
+
+  P3. Where the error sits in momentum space (base config, last two slabs, point sum):
+    power in |k|<0.5: 77% ; within 0.1 of the packet k0: 18% ; mean k -0.00 (packet k0=0.12)
+    (point-sampled error has a flat UV floor from Poisson sampling of the wave itself, so the |k|<0.5 share is a lower bound on structure)

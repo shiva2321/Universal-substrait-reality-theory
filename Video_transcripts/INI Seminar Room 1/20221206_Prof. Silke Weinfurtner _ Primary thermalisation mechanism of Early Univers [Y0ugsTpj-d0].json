@@ -1,0 +1,824 @@
+{
+  "metadata": {
+    "video_id": "Y0ugsTpj-d0",
+    "url": "https://www.youtube.com/watch?v=Y0ugsTpj-d0",
+    "title": "Prof. Silke Weinfurtner | Primary thermalisation mechanism of Early Universe observed from...",
+    "channel": "INI Seminar Room 1",
+    "channel_id": "UCGc4QqRcj5ApgXYhVkhaRpw",
+    "channel_url": "https://www.youtube.com/channel/UCGc4QqRcj5ApgXYhVkhaRpw",
+    "duration_seconds": 4375,
+    "upload_date": "20221206",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 59.547,
+  "created_at": "2026-12-15T06:27:53.076233+00:00",
+  "text": "I would like to draw parallels between two seemingly very, very different areas of physics. So in particular, I would like to what we are going to investigate in detail, theory and experiment, is to study nonlinear Faraday waves. And these nonlinear Faraday waves, they will occur on liquid-liquid interface. And what I'm going to do in order to mathematically understand what's going on, or also perhaps the motivation for this study, comes from an area very different from fluid dynamics. It comes from field theory in the early universe. And in particular, there is a mechanism that's called preheating. And that's a mechanism that tells us how after inflation, everything, the whole universe, thermalizes. And the idea was that perhaps We can use some of the mass developed within cosmology to understand a bit in more detail what's happened on this liquid-liquid interface. OK. So at first, this might sound quite crazy. So let me first give a bit of a history of how, in general, one would connect cosmology to fluid dynamics and in what way. So the idea goes back to 1980, when Bill Unruh gave a lecture in fluid dynamics. So for the ones who don't know Bill, Bill is an expert in gravity, in quantum theory, quantum theory and gravity. And so he was giving a lecture at the University of British Columbia looking at a lecture in fluid dynamics. And during this lecture, he got an idea. He said, perhaps In the same way as light, for example, or particles behave around black holes, or for that matter, any field around black holes, perhaps sound waves in fluid flow could experience a similar behavior. So what did he mean with that? So Bill imagined a waterfall where upstream the fluid flow was slower than sound waves in the system. So if I excite a little perturbation, sound waves can propagate upstream and downstream alike. And he thought about a hypothetical waterfall where at some point the fluid flow would exceed the sound speed in the system. And so what would happen here is now all the sound waves, they have no choice but being dragged downstream. And they can't propagate against the fluid flow again. They can't propagate upstream. So now let's complete this picture a little bit. Let's think about this a bit more systematically just as a Gedanken experiment and then we look at the mathematics behind that. So suppose I have, I'm carrying this on my waterfall here upstream, the background flow is let's say roughly zero, we can neglect that there is a fluid flow and while you're going to the right this fluid flow is increasing. The flow speed of your background flow is increasing. And let's suppose we can draw in the middle here a line, which is an area in this fluid flow where the normal of the flow velocity is everywhere equal to the sound speed in the system. And let's for now doubt this is our acoustic horizon. So then I have an upstream here where sound waves or can propagate in all direction equally fast. For example, if the flow is zero, roughly zero. But if I go a little bit more to the right, where I have a non-zero background flow, sound waves propagate faster downstream than they propagate upstream. And then here I have this hypothetical acoustic horizon. And if I initiate a small perturbation here, all the sound waves will propagate downstream. And he dubbed this, as already indicated here, as the acoustic horizon. Here I have a supersonic flow. Here I have a subsonic flow. OK, so that's quite neat. But how deep is this analogy really? And so for this, we need to go back to what we know from field theories more generally on curved spacetimes. And to sort of motivate this here in a more accessible way, let's just go through the following path in a very simplified way. So what you see here is a second order partial wave equation that has up to second order time derivatives and up to second order spatial derivatives. This equation occurs in many, many areas of physics. It can describe mechanical waves, sound waves in air, acoustic waves in this sense. It can describe water waves, sound in water, seismic waves. It can also describe light waves. electromagnetic field waves. And what you can do now is you can write this equation in a relativistic way. And you can do this by simply introducing this metric tensor, as we call it, the Minkowski spacetime tensor, which is describing flat spacetime geometry. So these two equations here are identical. Nothing has changed. This is just a fancy or perhaps a compact way of writing it. What you have gained here at that point is if you now wonder what would your light, your electromagnetic waves, how would they look like? If you wanted to see how these light waves propagate on a general curved spacetime background, you can do an ad hoc replacement. And what you can do is you can replace this flat spacetime geometry with a general curved spacetime geometry. And this thing here, this is this metric Rung 2 tensor that can incorporate, for example, a black hole or an expanding universe, depending on the details of what is what the entities are in my rank 2 tensor. OK. So this is an ad hoc replacement, where we're also assuming that the equations are not changing formally, that only these matter fields here only couple to this metric tensor, which we call the minimal coupling. So this, in a nutshell, is how people postulated field theories on curved spacetimes. You may go ahead and quantize these matter fields. in a consistent manner, of course, but this is how we do field theory on curved spacetime. This is, for example, the equation Hawking used to derive his famous black hole evaporation results. OK, so here is how we do field theory on curved spacetime. So what Bill did afterwards, he went back after he gave the lecture, and he linearized. He started with a set of Navier-Stokes equation and derived the small use perturbation theory and then he got perturbation he got a set of coupled equations three coupled equations and then what he realized I can rewrite all of these equations in one single equation which has exactly the same form as field theory on curved spacetime in the analogy here what this psi field is psi field is a perturbation in the velocity potential and here we're assuming an irrotational velocity flow So grad psi is equal to the perturbation in the velocity field. OK. So this was how this works. So starting from some very different physics from the Navier-Stokes equation, you get the same set of mathematics. There's no magic, no trick. It's just a rewriting. It just pops out like that. Now you can go back and ask, what can I describe with that? Well, and it turns out, if for example, if you have a fluid, let's take water, and let's look at sound waves. And if the background flow is equal to zero, and if your sound speed is everywhere homogeneous, what you get, you get this wave equation back on flat spacetime geometry, where the spacetime geometry now is provided by the fluid flow. And if you want to get something a bit more fancy, for example, a black hole, you need to go back and set up supersonic fluid flows where you then get an acoustic horizon. So this is the whole magic. There's nothing learned in this sense. Beyond there is no trick or trickery. It just happens to be that, as I consider it like a gift of nature, that there is this similarity between how we, things like very abstract things, what happens around black holes or in a rapidly expanding universe, that these kind of physics, this set of equations, just appear in fluid flows. Okay, and now there is an elephant in the room. Why is this in any way useful? And this is what this talk is about, is try to push this question and to see how useful this can be. So one may ask the question, what can we learn from analog simulations? We call them analog simulations, and you will see shortly why. Because you can, I should mention that, I cut a few slides. You can now go ahead. now you could either work with fluids at room temperature pressure or you can work with superfluids for example and so then your sound waves are quantized meaning you can set up cold enough temperature so that the thermal noise is below the quantum noise in the system and there you have it now you have quantized excitation a quantum field theory on an effective curved space-time geometry and you can go ahead and set up black hole physics you can reproduce for example Hawking variation in a ultra-cold atoms laboratory for example and why is this useful? So the first thing is we should really understand it's an exploration of the effective field series, and this is what this talk will be about. We want to understand to a very deep level the effective field series that you get on a liquid-liquid interface. And what we want to do, of course, almost in a serial level, you get all these wonderfully bizarre effects that are predicted in field theory in curved spacetime. For example, Hawking radiation, un-radiation, the Penrose effect, name it. you now can look for them in these analog systems. So there is a nice textbook which is called quantum fields in curved spacetime and you can take it as a motivation what you can look for in fluids experiments. And you can turn these ideas, these abstract ideas, because in many cases this is what they are. These are very small effects, they are undetectable, and we can't really see them. We can't make them real. So at this point their ideas is mathematics, and we can make them real. We learn what it means, what it takes to actually observe this effect. Just because you work with an analog doesn't mean it's easy to detect them. And how do you get the information? You need to be certain that you're dealing with a particular effect predicted from quantum field theory or classical field theory in curved spacetime. The thing I'm mostly interested in is this cross-validation of theoretical toolboxes. So some very smart people in cosmology went ahead and came up with some very fancy ways of solving this set of equations. And often there is a leap of faith in there, a lot of approximation in there. And now if I can do this experiment well enough, I can test if these approximations actually hold. And at the same time, you can use techniques developed in cosmology and applied to fluid dynamics. And that's what we're doing. We're calculating higher moments. We want to understand the transition from linear to nonlinear field theory. And we want to do this using thermal field theory method. then last but not least of course there is this hope that well it's not one effect which is predicted to occur around black holes in the early universe it's all of these effects that are shared with fluid dynamics and so perhaps through exploration can we find some new effects that have been missed on the early universe side and then one thing which is this talk is also is about can we actually use these systems as simulators to simulate beyond what we can calculate. So here are a lot of ambitious things and now for this we need to find a situation where perhaps some of these things are addressed. I need to find a difficult, physically difficult situation where perhaps we have to stretch this analogy a bit further. We want to push it to the limit and we want to understand what the limit of my field theory simulator is. And so Let's go back to this gravity simulator program and let's look at the naive regime of validity. So, well, we say there is this effective field theory and curved spacetime, so I'm trusting that I can't test if black holes evaporate because that also would imply that this is not what this program is about, not at all. Also, we don't know when Hawking started to derive the black hole evaporation law, He started with a set of equations, which is exactly the set of equations I showed you earlier on. If this is a valid assumption, it's a different question. It is a very reasonable assumption. It would be almost unreasonable not to start as a starting point. But, for example, there could be more terms correction that could become important when the black hole is very small and this Hawking radiation becomes very large. So the assumption is, well, these effective fields here in curved spacetimes, that is the set of equations, and these happen to be the equations that I get in the fluid system. We're assuming here that it minimally couples to gravity, which is similar to the other thing. What we are also always assuming is, and this is perhaps this boring regime as some people perhaps might think about is not boring at all. We can come back to this at the end. But one of the things we're assuming that every sound wave, every perturbation in my system does not speak to the others. But if I just take fluid at room temperature and pressure, the waves are talking to each other. They can scatter with each other. There will be dumped waves. So this mode-mode interaction is usually neglected. And what this talk is about is let's not neglect it. Let's try to see what you actually get and to what level can you check it and make a mapping between cosmology and my interacting modes in the system we're going to study. Okay. So here was the general motivation for analog gravity and the problem why we choose this particular problem. And now we need to find an interesting physics question. For me, interesting always comes from cosmology. That's a matter of taste. You could just say she wants to study nonlinear Faraday waves in great detail. And that would be fair enough as well. And in fact, we're using help from both theory in cosmology and some fantastic papers in fluid dynamics, theory predictions. OK, so here it is. This time it's not about black holes. It's about cosmology. This is the history of our universe, 13.8 billion years on one slide. So which part of the history of our universe could we actually reproduce in a liquid-liquid interface? Well, the only thing we can do, we're talking about the 10 to the minus 33 seconds. That's what one can hope to reproduce in a fluid system. Why is that? Because after the Big Bang, the general belief is all that there is is quantum fluctuations or small fluctuations. And then you have a rapidly expanding space-time geometry, and that takes a small amplification and it produces everything. And then later on, of course, we are away from these fluids, but this is the interesting regime where there's, I have to apologize, it's really, really hard to read. I will read it out to you. The fonts to pink is not working quite well. So there are three different epochs where each one of them I can tell you an analog gravity system where this is being investigated in. And so the first thing is of course we have the Big Bang but what is before? And so in particle physics, people are considering pre-big bang scenarios. One of them is the false vacuum decay. And it's your colleague here, Soren Hachibabic, who is currently setting up a simulator for the false vacuum decay. And this is a first order relativistic phase transition, which he wants to set up in a multi-component Ultracolz atom system. Then after the Big Bang, we all know there's this rapid phase of expansion. And I just want to put this in numbers because this is such wonderfully crazy physics. In 10 to the minus 33 seconds, the universe expands by the size of 10 to the 26. And all of this happens while the theory stays linear. Pretty cool. There's some really good arguments for it. There are a lot of interesting questions about it. And this is where the analog simulators are coming in. And then you have what happens here. And I just want to talk you through, because it's important to the third part, which we are addressing. So imagine that initially you only have quantum fluctuations. And then you have this rapid expansion, an exponential expansion in the size of your universe, 10 to the minus 33 seconds ongoing. What's happening, this fluctuation that are there, they get amplified and stretched. They get stretched beyond a certain scale, which is called the Hubble scale. And what's happening then, their frequency goes to zero. They stop oscillating. And they get converted to density perturbations. and this is what then is believed to be responsible for the large-scale structure of our universe under the assumption that these modes are free modes and never talking to each other a linear dynamic totally fantastically crazy Then you have all these modes imprinted on your background structure and then what needs to happen now is something needs to unfreeze this mode. Something needs to take these frozen modes and thermalise it. That's the kind of physics we're interested in. There are different stages of this heating process, thermalisation process, and we are interested in the very first of that that's called or referred to as preheating. Reheating, preheating, cosmology has a plunder of things. So in this phase, the creation of all particles through mode-mode interaction, a non-linear process is taking case, and that's what we want to study. OK, so cosmology is fantastic. I could talk hours and hours about it, but I need to be quick. So what's driving inflation? We don't know. There's no particle physics motivation, really. So in cosmology, people introduced a hypothetical field called the inflaton field. And at the end of inflation, this inflaton field rolls down a potential, rolls to this minimum, gets and sort of goes a periodical driving through in this minimum. And what's happening in this reheating phase is inflaton field couples to the matter fields, creates a parametric resonance. And then the matter fields have some nonlinear interactions and how they're then decaying that will thermalize all this energy that the infratum put into certain modes and thermalize it further. Okay. And now we're going to explain this over and over again by looking at fluid systems. So if this wasn't clear, not really meant to be. We're going through it in many details. I should also make a disclaimer. There are many different cosmology models, different variants, like many, many, many. we are going to follow but they all have sort of similar ingredients and this is what we're looking for in particular we have one particular model which we're using a set of calculations predictions in cosmology which we're using to make prediction for our nonlinear Faraday waves so there was one fantastic paper And you will feel like, oh, she's throwing even more things at it. But this comes from ultracold atom systems. Ultracold atom systems give you this Bose-Einstein condensate, which is just ideal fluid. It's a superfluid. So it is an uncomplicated fluid. It's a fluid without any viscosity. OK, so let me talk you through this. And then we will make the jump to classical fluid dynamics. So what they're looking at is a two-component Bose-Einstein condensate. And what they're doing is they have a two-component, and they go to an excited unstable state. There's a two-component, phi 1 and phi 2. And the phi 2 component is metastable, is unstable. So if you occupy it, what you will have, you will have a decay. And the way this decay works, it will populate these k star modes with opposite momentum so that momentum is conserved. These are exponentially growing modes. They have a growth rate to gamma star. Now, this phi 1 system, the superfluid, when amplitude sound waves are large enough in the system, there will be mode-mode interaction, nonlinearities. And when you look at this nonlinearity, they have a certain form which is called a phi to the 4 term. And this phi to the 4 interaction can be calculated with scattering amplitudes in cosmology. And this is what cosmologists love to work with. It's the sensible next term or first term that occurs in mode interaction. And it turns out in this ultra-cold atom system, you also have this kind of phi to the 4 interaction. And what you see is then what the prediction is, well, these primary modes here at k star, k minus star, once the amplitudes get large enough, they will interact with the three times k star modes and they will start occupying, scattering to those and the prediction is using some of the approximation provided by cosmology that the secondary growth rate is with three times the growth rate of the primary instability. Now, that was all the physics you perhaps are not so familiar with. I don't know. They're different people from different areas. But if you come from the fluids community, this is where superfluids cosmology is left behind. And what we're doing now is working with liquid-liquid interfaces. So the experimental system here is a liquid-liquid interface. And I will say much about this. We don't have an inflatron field. But what we do is we parametrically excite the k-star mode. We put the whole fluid cell onto a mass spring system and we parametrically excite these modes. It's the Faraday instability, nothing fancy. So this is just the starting point. And what we then study, we study the subsequent decay. And what we are interested in is the mode scattering, the secondary instabilities, and we want to extract the growth rate, but we also want to understand this field theory in great detail. This is the system, so it's a two-fluid system, and I have a height field here, which I denote with size throughout the rest of the talk. So why liquid-liquid interface? So when I talk about understanding at a deeper level, it's about the level of precision I want. And so if you, for example, this is also a two-fluid system, but it's not liquid-liquid. It's air-liquid. It should be liquid here, really. And there is a problem with this system. The problem is that if you have an open system like that, you will lose layers of atoms per second. You will have an evaporation rate, which is usually at the nanometers per second. So you're losing your fluid. And if you use your fluid, your effective field theory is changing because the propagation speed of this interface wave is changing. So what we want is something different. We want an effective field theory simulator that is tunable, because in our case, I want to reduce surface tension. Surface tension is something that we don't want. So we need something that's tunable. If you have two liquids, you can actually make the surface tension very small. You can have, for example, a refractive index, which is smaller than on helium vapor helium interface. It has to be controllable. Which means is that I am not losing my liquid, so a closed system hence is better. And it has to be high precision measurements. So our revolution is down to micrometers. It's not quite good enough, as you will see. But you want it down to nanometers, really. And I will tell you why. And of course, if you lose your liquid, if the system changes in the nanometer scale, there's no point in putting up precise measurements. And it has to be repeatable to study the ensemble. So by also having it closed, I can study many, many repetitions. Many here is 1,500, to study the statistical properties of these interface fluctuations. So this is an open system, and we don't like open systems. So we take, instead of that, a slightly more complicated system, we take a liquid-liquid interface. So these are two sets of Navier-Stokes equation. They are going to be explicitly time-dependent. And the confinement is that the velocity vanish at the cell boundaries. So we're using von Neumann boundary conditions. If you want to ask me about the meniscus at the end, if I forget it, please remind me to mention something. OK. So here we are. Let's talk through the theory. First, the linear. Let's see what we get in the experiment, and then study the nonlinear effective field theory. OK. So first of all, this interface, so this is the fluid cell, like a donut here inside the fluid. And then here you get the two fluids. There's one on the bottom and one on the top. I'll say more about that. And so this is a dimensional reduction. We have two spatial dimensions, because all I care about is the fluctuations on that interface. So these height fluctuations, and I just have to tell you what are the fields which we are going to investigate in more depth. So the height fluctuation is my height field that depends on r, the radius, theta, the angle, and it changes over time because I'm parametrically exciting. Now, we can make a decomposition of my height field onto the eigenfunctions of the 2D Laplacian with the corresponding eigenvalue minus k squared. mode eigenfunctions, FKM, where M is the anti-mutual number, and K is the wave number, which you get is the eigenvalue of the 2D Laplacian analysis. And this psi K of t, these are my coefficients, and these are my time-dependent coefficients, how they grow in time. The whole time dependence is in this psi field. And because we're in the linear regime, we can also, of course, initially immediately say it's independent for k and m. So for each k m, I get a different set of equations. And then just for completion here, these mode functions here, this is how they look like, where this rm is a combination of first and second order Bessel functions. And this is an e to the i m and the mutual number zeta. So this is due to the symmetries. rotational symmetry in the system. Very good. Okay, so fluid dynamics is not quite enough because you also need to take into account the molecular structure of the fluid. So if you have your fluid addressed and suppose you could set it up in a way that there is no decouples completely from your vibrational excitations in the lab, which is difficult at this frequency band, what you would have, you would have thermal fluctuations in the system. And this sum of fluctuation is given by the Brownian motions of the molecules in the water. OK. But what you have, so you have viscous and molecular contributions. So what you have, you have an effective linear dumping. You will get the damped mature equation for the system. You have the fluctuation dissipation theorem, and it gives you a stochastic noise term. This is the only thing which we are in our model which we're not calculating but is a free parameter and I will talk a lot about that. It's not quite, I will tell you what we know. It's not quite that we're completely making it up but there is a free parameter in there. Okay, so linear theory. Single mode driven linear dynamics. Okay, so the amplitudes are small. When is this system becoming non-linear? Just to give you an idea, when it's about a millimeter then it's in the non-linear regime. But it is linear for, in a micrometer regime, it is linear. So when we start with, we are not excited. So we have the system, as everybody does in the Faraday instability, you start shaking it. And what is sourcing this parametric resonance is the initial stochastic noise on whatever interface you're studying. This is just the physics of that. So this is your material equation for this height field, which were my coefficients in this decomposition, which we used. And this is psi k m. And so this is the dumped material equation. On the right-hand side here, I have my stochastic noise term. I am assuming, sorry, I should talk you through what you see here. This gamma k is the dumping. You have linear dumping. And then you have omega k, which is the frequency of the mode. And the capital omega of t, that f of t is my external driving force. So I have an f of t. And I will tell you about this system which we built to do this. So the assumption is that the fluid is irrotational, which is a good assumption here, as long as you don't develop any turbulences, which we are not. Decoupling of interface and bulk excitations, everyone in fluid dynamics is obviously that's always clear. To me, it's not so clear. There's something that puzzles me about this, but it is a good approximation. I'm certain about this, but still, there needs to be a coupling between interface fluctuations and the sound fluctuations in the fluid. And then we're assuming that we have, and this is a wonderful thing, I learned something, this was one of the questions, a real question which perhaps was completely motivated by my lack of understanding of fluid dynamics, which is an infinitely thin fluid interface. So when you do this modeling, you're assuming I have these two fluids, and the one fluid is penetrating the other one, right? They're not completely, the interface is not infinitely thin. So one question I had, was well if there is a size a thickness of this interface layer could this perhaps mean that this effective field theory I'm dealing with would not be valid at very small scales and this is wrong and the person who explained it to me how to get around that was Bob Wald when he visited my lab a couple of weeks ago and I'm happy to get back to you what I think what's how that how valid how one why it makes sense to consider interface waves of amplitudes that are much smaller than the thickness of that layer we can go back to that at the end and simplify boundary conditions so we are assuming exact for normal boundary conditions but there is a small meniscus and so that one we neglecting but still we see that we get very good agreement with experimental results but that will be one point of improvement So here we are. This is our system. I will show you more. So what we wanted to become interacting on nonlinear. And there's nothing nicer than parametric resonance to, in a controlled way, take a field amplitude in a system, grow them exponentially, and see how a theory changes from linear to nonlinear. So it's wonderful to study exactly this transition. OK. OK. Accelerated fluid interfaces. Oh, sorry. I thought there's a picture coming. So this is our theory, our dumped material equation with stochastic noise term. What the Fouquet analysis predicts is that you get these exponentially growing modes, and you would get that if you drive your mode, for example, with two times omega naught. If this would be the forcing term, two times omega naught, you would get these exponentially growing modes at integers of omega naught. so you would get it of half of the driving frequency and all integers thereof the exponential growth rate for all of these modes would be the same that's a prediction from the dumped material equation now if you take into account the dumping again the dumping we are calculating The linear dumping we're extracting from the system, but this is in very good agreement with methods where one calculates the dumping rates, taking the geometry of the system into account, which gives a significant higher dumping if you have small fluid cells. And so what we have here is because you have this confinement, so first of all, you have the anti-moodle numbers. Of course, you always have to fit full wavelengths in there. They have the anti-moodle mode number m. But also the kr modes, the k modes are discrete because of the confinement. And so what you get is a reduced density of states. So if you have an angular frequency of omega 0 and you have an anti-moodle wave number, you can only fit certain modes into your system. And then you predict here around omega naught and 2 omega naught and 3 and so forth. This is where, for care analysis, predicts these exponentially growing modes. But then you also have to take into account the damping in the system, which is changing with the frequency. So hence, you have these instability bands. These are these instability bands for given driving F naught. This is the amplitude of your driving force. And this here is the amplitude here. We are in this regime. And then you can see which mode should be excited. And so here we can make clear predictions which mode should be excited. And the most dominant one excited is the m equal 4 mode. OK. So now let's, these are the modes that can live in the system. Let's do the experiment. So we wanted a system where we can tune away the surface tension. So what we are using is a biphasic solution. It's ethanol water organic solution in the upper fluid and a potassium carbonate aqua solution in the lower fluid. So it's water with a bit of salt in there. Very similar. As a consequence, surface tension is very small, but also the refractive index is actually smaller than in liquid helium. So it's harder to see this interface than the interface of a liquid helium. And it has a sufficiently long lifetime, so if you create this fluid cell, it has to actually be created under clean room conditions. It's something which I was quite, again, very naive, not really coming from the fluids community, but if you prepare, if you punch your fluids together, and there's a little bit of dust in there, the dust will accumulate on the interface layer, and believe it or not, completely different system. I mean, really different M modes excited. So if you were to repeat it, it wouldn't give you anything different. would it give you something different I still find it amazing how a little bit of dust can spoil a whole experiment and then you need to create it in a certain way so that for our experimentation time is 50 hours that no air bubbles go in once the air bubbles in the fluid cell is done you can't continue So it's a closed system, right, airtight annular container. As I said, it has an inner radius of 20 millimeter and outer radius of 40 millimeter. So this is the difference. Here is 20 millimeter. And it's a cylinder machine from a certain nylon. If you change the fluids, any seal could be. yeah you know whatever your confinement is you have to be mindful what the fluids and this was a bit of a headache until we got it all right and it has a transparent top and bottom window because our observable is this interface wave so then we realized something so when we talk about repeating this experiment and this is a mechanical forcing drive and you would get what people call a shaker platform And the ISO standard for a shaker platform is 10% between vertical and horizontal shaking. So that is not what we want. We want to shake the system like this. So we had to build our own platform. This is a spring mass system. It was driven by a voice coil activator. It is on pneumatic bearing, frictionless. So it sits on these air bearings. and it has a mass spring system, so they can drive it by this simple speaker. It's mounted on a noise isolation platform. It has to be, of course, fantastically leveled, and it's computer operated because it has to be repeated and repeated and repeated for 50 hours. I want to mention something by, after making a bit fuss about this for a long time and getting it right, it wasn't so easy, actually, we realized then in the literature, if we at least look to our knowledge, it's the best. best performing shaker system that there is there is a shaker at MIT who also has vertical versus horizontal displacement which is at 1% ours is operating over 50 hours at 0.5% maximum on average is 0.3% and ours is also the only one which I know of that can operate for so many hours so this is just it's you know obviously it's doable to build this but it's just not commercially available if you need to build a shaker system you're interested please come to me I'm happy to share some insights then we also measure this through high precision accelerometers to make sure that we understand what the motion is temperature is a big thing if you change the temperature the room temperature changes by one degree your ambient damping is changing And you will see that this way we can measure the dumping as a function of temperature. The methods we had to adapt are this adapted Fourier transform profilometry, which we developed. And we're using continuous wavelength analysis because we want to see at the specific frequency band how the field modes grow in time. So you want a time frequency analysis. And this is where the continuous wavelength analysis is best, especially if you have an exponentially growing signal. experimental time scales. So the one run is 35 seconds, a single run, single trajectory. Then we have a dead time from 85 seconds where we let the system rest. Then it starts again and it does so for 50 hours. This is how it looks like. This very bright thing is the LEDs, the LEDs, which we need for our detection method. And this here is the shaker system. You see here's a camera, here's the fluid cell, and this is our... mass spring system. I should mention, I should mention, these mass spring systems are also highly temperature dependent. So am I running out of time? Yeah, yeah. I know, I know. You know, that was the question as well. You will see. We can look at what we get experimentally and then we can come back to this question. No, it's absolutely, it was a very, that was the question. How does this hold, this mixing, would it start mixing, would it diffuse, would this interface dynamics break down? Would you not have an effective field theory that would describe it? Absolutely valid question. So what you're seeing here now is that is not a simulation. What you're seeing here, this is the interface extracted from one of our experimental runs. My student, August, he likes programming a lot. He actually calculated the light reflection on the surface, so it looks very realistic. And so he made this up, so he took this interface here where we get it. We can't quite get it up until the boundaries. We have this window where we can see it. And then... This is what we do. It shakes. And so here this shows you the shaker amplitude, how it's growing and stays constant then. And here this gives you an idea of this black wiggle line. It's not running very smoothly, unfortunately, because of the zoom detail. But then here it shows you how the noise level changes over time. Sorry, it runs smoothly on my computer. It just doesn't run smoothly here. And then what we're doing, we excite this interface. And we want to see if we can find the nonlinear theory to describe the whole lot. OK, so what we do, we take this interface height and we do a Fourier transformation to the M modes. And we use this wavelength transformation to filter in frequency. You need to also always be careful if you introduce something due to the data analysis you're carrying out. It's one thing of having the experiment there, but by accessing it and trying to extract this information, you may also introduce an error. so this is the experiment in a nutshell this is our mass spring system this is this driving force which we measure with this precision accelerometers and what you see is when we started of course this doesn't start with a sudden amplitude it has like a naturally built-in switching function so it it grows probably one minus some exponential haven't actually tested that but i guess it would be like that and so it goes up to some constant temperature if the temperature of the lab would change by one degree. and you haven't carefully driven that mass spring system at its resonance frequency, it would be out of resonance. And what you would get is instead of going up and staying there, it could go up like this, or it wouldn't be this nice thing. So this is an indication to get this. It's also something we had to painfully learn. You really need to test exactly what the resonance is, be spot on the resonance so that you allow for small temperature fluctuations, or you control the temperature in the lab, which perhaps would have been a sensible thing to do. So then you keep on driving it up to some time, and then you switch it off. And again, it just doesn't stop, which is actually great because it would create a horrible mess. So then it just decays down. OK. So this is this fluid cell. Again, this is reconstructed. This is a highly nonlinear phase when big waves are there. And then it is three different times just to give you an idea how this interface looks like. And then here, this is a cross-section in the radial direction, just to show you. And then here, it means this dashed line here is what we're losing. So we can only be in this square and divide. We can't see here because of our detection. And so this is what we get. And this is what we're going to discuss now. What you see is 1,500 repetition. Every single repetition here is a single line on this graph. We made it very faint. And then we pulled two out, which to emphasize what's going on. So let's first look at this. So this is the time scale here, from 0 to 35 seconds, I think it was. And what we are plotting is the instantaneous amplitude of my ansimutal mode number m equal 4, which was right in the instability band, which would be predicted by material equation to grow. There's an m plus 4 and an m minus 4. They're symmetric. I'm only plotting one of them. What are the scales here? This is one nanometer, micrometer, one millimeter. So six orders of magnitude. So the first thing, what we see, there are two curves that seem seemingly different. So we are switching the shaker off. I have to go back. This is not indicated, but it is about 24 seconds. I can't quite remember what it is. So around here, which makes sense. It's around here we switch it off. So 4K analysis predicts that you have an exponentially growing mode, and this is a log plot. And so what you see is that here there is some noise, and I will talk about this, but then we start the shaking at t equals 0. This noise here, let's do it right away, is the detection noise of our method. So our method cannot go beyond one micrometer. That's why I'm saying our detection method is not good enough. Then you have an exponentially growing mode. And then this mode here should actually keep on exponentially growing according to the linear theory, but it saturates. And then, of course, when you stop, it plateaus. And when you stop, it comes down. While this mode here keeps on growing really until the end, what we said. And then it turns around and decays. The reason why this is, initially you have a random initial state. And so whatever is in that initial frequency, that what you will amplify. And it takes a while for wherever if you, this is what we need to, I'm just saying it now, this needs to be investigated much more carefully. If I go and extrapolate this linear line back to the beginning when I started shaking, you will see that this one here, it would have been down to one nanometer. Of course here we have to be careful and it's a very long debate on its own and a discussion and that's something we're analysing now and we've built an optical interferometry technique of axis holography to actually have a detection method of one nanometer which we now have patented or put a patent application in I should say so we know how to resolve this in the future. And then what you see here really is that these different trajectories are really offset because depending what's just randomly there, what's your initial state which is changing, it takes longer to amplify it. So this is what we see. And now let's look at the linear theory. And I really have to speed up. I'm running horribly over time. So the linear theory would predict an exponential growth throughout. And of course, we see what we have here, experiment and theory. experiment here you see this where the theory the only thing we fix is actually the distribution the initial distribution our hope was that this is a nice Gaussian getting there but so this is the theory experiment and as you can see the theory the red here because linear would grow up would grow until the very end and then stop what we're using this for here these final parts here part of this not very close to this we're using this to extract the dumping rates in the system okay so clearly not a very good description the linear theory is okay the dumping rate you know i mean we can predict the dumping very well if we extract the linear we only extract the linear dumping that's the only parameter which we take from the system we extract it and then the only input parameter is what is our initial distribution here everything else is calculated So then what you can do, you can calculate, you can monitor the acceleration on your platform over time, the temperature over time. We have several temperature sensors. You can extract the growth rate for the different time means. Every trajectory is at a different instant of time. And you can extract from these plots. This linear slope here can extract the growth rate. And you can also extract the dumping, because at the end here is a slope again, and you can extract this dumping rate. And then you can find some nice things. You can then plot all of these quantities over temperature. And what you're seeing here is that, for example, gamma, the dumping rate, how it changes linearly, how it decays with the temperature, which is predicted. But if the dumping changes, your initial state also changes, fluctuation dissipation theorem. So everything's changing. And that's why a temperature degree change between 24 and 26, which is 2 degrees over the period of 50 hours, has this effect. So we didn't really repeat it. We just had an equivalence class of effective fuel theory, which were roughly self-similar. So now I have to go a bit quicker because you want to have lunch and a break. So clearly, it's not linear. So what you need to do, you have to follow this wonderful paper by Miles, and it should be written hopefully in one of the slides, who derived the variational ansatz, used the variational ansatz on this interface to derive all the nonlinear terms. And all, of course, we didn't write them down, but we wrote down the cubic and the quartic terms. And what you can show is that all of these coefficients, and I have to speed up now. All of these coefficients here, they are calculated. They are not free parameters. I'd like to state it. The only free parameters is the initial distribution for our fits. And so all of these parameters can be calculated. And it turns out that the cubic terms are vanishing due to constraints onto the mode functions which are not going in. If I say it, then it takes too long. Okay, so then there are two things we want to discuss. So the first thing is, so now you have to say there's one mode which is really, really highly occupied. So there's all this lowly, noisy soup, and there's one field mode that grows exponentially gets really large. And this mode will now start interacting. And in the same way as in cosmology people would argue this, in inflation, they would say, well, there are all these non-linear terms, but surely the ones that maximally involve these exponentially growing modes, these high occupied modes, these are the terms that should dominate. And that's also what Miles predicted in his paper many years ago, where he said, look, I mean, in a way, I don't need to consider all the terms. I need to consider the ones that are... you know through this whole non-linear path the ones which are involving this exponentially highly occupied mode exponentially growing highly occupied mode these terms should be the most relevant and so then what you get for there are two things the self-interaction the mode with itself and then the mode scatters into other modes and so the self-interaction term here what's happening is you get an additional you get a non-linear dumping term so you have linear dumping and you get a non-linear dumping that depends on the amplitude of that mode And then what a system also does, it says, well, look, I cannot grow exponentially forever. So it increases the damping and it helps the mode. It changes the frequency of the mode to move it out of the resonance machine. It's a very sensible thing to do. The stochastic term does not change because nothing is scattering into this. Nothing is sourcing this. All the other fluctuations are small. Okay, and then here if you do this, take these terms into account, the relevant ones, and you do a theory experiment fit, you will see now no free parameter added by going from linear to nonlinear. I just want to stress this once more, you've got a wonderful agreement. Okay, so now I have to say... Yeah. So now you could say, aren't you happy? Well, no. Yes and no. But then sometimes when you have this, you say, well, I have one nonlinear theory that seems to fit. Could some other linear theory could also fit. We should be always cautious. So one thing one would really like to have is a theory agnostic way to know if my field modes are interacting or not. And so there are these wonderful methods developed by... Jörg Schmidmeier and Jürgen Berges. Jörg Schmidmeier is doing ultracold atoms experiments and Jürgen Berges is a cosmologist. Sebastian Erne is a member of our team and was a postdoc in my group for three years. And so what they're doing is they are looking at what the paper is. They want to extract the effective field theory. That's what we're doing. We want to nail down the effective field theory on this liquid interface. and in these papers they adapted methods from field theory in their system quantum field theory in our system thermal field theory how to extract for example to pin down if a field theory is interacting or not and so what you do is you look at higher moments and these higher moments so these are correlation functions and I have to tell you on what but let me first talk you through So what you're saying is if I have a Gaussian state, that in field theory language would mean I have a free field theory. My modes are not interacting. And there is a theorem and that states, well, if I have a Gaussian field theory and I calculate higher moments, higher order correlation functions, I can always decompose them into the disconnected correlation function, into pairs of correlation functions. And in general, any higher full correlation function would have the disconnected parts. If it's Gaussian, this is all there is. But if it's not Gaussian, it also has irreducible terms or connected correlation function, meaning it interacts. And so this is the whole thing in there. And now you can say, let me write down higher moments, higher order correlation functions, and let me check if they actually can be written as this disconnected function, if I can fully express it in terms of disconnected correlation function or if there is an irreducible term. If that's there, then the thing is interacting. That's what we do. We extract this. This is why we did the statistical approach. So now we have a measure that doesn't care about the theory. I'm just using basic statistics and that allows me to see if my modes are interacting or not. We actually extracted up to 12th order, but signal-to-noise ratio is not very meaningful. So what we're plotting is up to six order correlation functions. This is just a two-point correlation function, which can be used in a statistics way to actually extract exponential growth and dumping as well. So forget about this. We can do this in a single trajectory here. It's not a quantum system. And so what we see initially here, this is the statistics, the noise distribution in our system. Initially, it seems Gaussian. But this is because the detection noise is Gaussian. And we know what the Gaussian thing. Actually, what we would require that the connected part is 0 if it's Gaussian. What we see that there is a constant. It's constant. It's not 0. So it means there were some correlation in our initial state. Why that is, we don't know. But we will find out with our interferometer. So there's some initial correlation in our system that may be there because of a finite size. However, in the linear phase, this correlation is not changing because it's a linear dynamics. It doesn't change the correlations in the system. But when it becomes nonlinear, the connected part is changing. And so you get this change in these higher moments exactly when the theory becomes nonlinear. And this is what we're seeing here. Now we can get an exact prediction when you go from linear to nonlinear. Okay, and then we want one more thing. We wanted to study. So this is how we, this is the primary excited bands here. And then we see that there's a scattering into a secondary, which is three times the omega naught. That's also what's predicted from preheating what should be happening. But preheating predicts something else. It predicts that you should not just scatter into three omega naught. it has to then grow with three times of this exponential growth rate. So if this is the slope of the primary, the slope of the secondary, which is three times omega naught, has to grow three times as fast. And so again, we have theory and experiment comparison. Note that there is also, for care analysis predicts that it could also excite the three times omega naught band. but with a different growth rate and this thing here in the experiment this little deviation we explain in the paper in very detail why we have this and where this is coming from so what is happening this mode here starts to become at this point one would say oh the mode here is clearly nonlinear but what's really happening here is that this mode already starts decaying into the secondary so while here seemingly still linear it starts decaying into this secondary bond which secondary bond can be populated again can be calculated through is in agreement with our theoretical prediction Now we needed to check if it's really three times the primary. So if this is the primary log slope, the growth rate, and if you take it times three, then you will see that this is exactly where the secondary lies. and then you can see how you get the spreading initially you have what you get is the m mode stays conserved that can be explained due to symmetries why this has to be and what's happening is you start occupying a higher kr mode because you're going to a different frequency band and so here from the primary how it starts to populate the secondary and slowly then in then the analogy at some point breaks down in cosmology what's believed that this spreading would continue and it would the universe would thermalize and that's that's really it and i'm running so much over time um i just stopped thank you so much thank you silke right questions please Thank you, Silke, for this nice talk. I have a question. I was impressed by your nice result where you study correlation. You see departure from gaussianity due to interaction. You will know that for quantum information, being gaussian or not is really an issue. Could it be that this can bring some... lie to the information loss paradox that this non-linearity could affect the information loss for a black hole. So where is it coming from? In order to answer this question, where is it coming from? That the initial state has some correlations. A thermal state, if it's a quantum vacuum. but if it's a thermal state initially it should be uncorrelated this I don't believe it is being created through the ramp at the beginning I don't think it is being created it needs to be checked as well this is because this is between the different trajectories really where we sample I have a feeling it comes through due to the finite size system and so we have this reduced density of states but also I believe it is the vibrational noise so I think it is just something that is due to the way we conduct experiments in other words would that still be there if you have an infinite system so I don't know I have to say we don't know why if we could go back so the first thing we need to do the very first thing we need to do and this is what we're working on so we developed this new technique which is fantastic actually we want to look what is here first I want to make sure it's not being created maybe because of when the shaker amplitude ramps up that is not something we are accidentally exciting through the dynamics through the linear dynamics because the linear dynamics we are taking this into account we are taking also in the simulation we take this driving force into account we're taking this ramp also into account but is there something else that happens I don't know is it that we are creating it okay so we have to make sure that this is something that's intrinsic to the initial state so all we need to do is take a fluid cell and just mono it without moving it and try to understand the initial state in the system if then this correlation is still there then we need to think of what is creating it I'm a bit in the dark I would imagine that The confinement could maybe cause something. Some misalignment, some tiny thing. I have to be honest, I'm puzzled by it. Some systematic vibrations. We have better noise isolating platforms in the other lab, in the new lab. I don't know. I have to be honest, I just don't know what it is. It's driving me a bit mad, but we don't know what it is. But I think it is fair to say it seems to be... persistent it seems I don't think this is a I also have to say if we put into initial state if we put this correlation in this is how so we create an initial state with some correlation which would fit this linear plateau if we put it as an initial state this correlation and then uses in a simulation all the way it would describe wonderfully what's going on So I think it is there. I just don't know why. And I don't think in around a black hole is necessary that this would also be there. So I don't think this is something you can map onto the gravity domain. That was a wonderful overview. Thank you very much. Nicola asked about foundational studies of quantum mechanics using quantum simulators and how your mathematical insight might help us understand our experiments. I don't know if you've thought about the gravitational extensions of quantum. and how the upcoming experiments that are interfacing quantum with at least classical gravity or even special relativity sort of level gravity, let alone GR, how those might connect to some of your predictions. A lot of what you're doing is sort of assuming, as far as I understand, that quantum mechanics operates in the normal way, is not impacted by gravity at all. But if it is impacted by gravity, are there differences in some of your predictions that would be apparent, for example, in upcoming nanomechanical experiments or multi-component BC experiments when they're much larger? So my five cent answer to this is, so first of all, this is, the easy answer would be no connection. But this thing that's not quite truthful. So what it is, it's about what the analogs are very sensible for is. is to get a very deep understanding of the systems and using tools developed that could be used for a variety of different experimentation where one looks at gravitational effects in combination with superfluids. Not fluids, perhaps, because you're interested in quantum gravity or semi-classical. Do I want to say more? Well, one... I think whenever we work with a system and want to use it as a sensor or as something bigger, we really need to have an extremely deep understanding. And what I feel is like perhaps this general scheme to extract this effective fuel theory to this precision, and even better than we are doing, this is just the beginning, especially in all these ultra-cold atom systems. I think this is needed to really use it as a detector, for example, not just as a simulator. So I think that, in general, people who are working on this interface can bring some value to any other collaboration. So I would say my students are ideal to make connections and learning concepts and toolboxes from two different fields. And this can then be applied to other interesting studies. So yes, I think there's huge potential there. combining different areas, especially the ones you had in mind. It's a fantastic idea. Right. So for example, most of the predictions for quantum influenced by classical gravity are very much on mean field or center of mass or something close to that. But you discussed Schmidmeier's work and his higher order correlation measurements. And so I'm wondering if, you know, curve space time or deviation from curve space time model can be sensitive at higher order correlations to some of those gravitational modifications of quantum. So that's sort of what I had in mind. To be honest, it was through the discussions with Jörg that initially when Jörg started looking at, we are long-term collaborators and we meet once a year for, I don't know, eight years or whatever and we would get together in Vienna in a nice cafe house and I remember six years ago he was telling me about this. methods and he seemed really worried because he said how well do I understand the system and he was in a crisis and that sort of pushed me into a crisis because it made me realize I need to know that as well and so I think it is this it's clearly I was motivated from Jörg but here what is nice in principle I have to deliver nicer results because when I interact with my system I don't destroy it. I can measure it, I mean I do heat it up, I do interfere with it but these effects are so small that it's negligible at the temperatures we are doing this. So I think that there is a stepping change to me how people do also these ultra-cold atoms experiments and they are simply getting better and better in terms of control but also in terms of the theory understanding of those. And having that extra layer of theory understanding in these new methods allow you again to enhance the control. So it's a constant feedback loop between theory and experiment, which I believe analog gravity also is contributing to. Right, I think that we are going terribly out of time. So maybe I'll suggest to ask further question to Silke during the lunch break. And let's thank Silke and Gennady for the session.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.49,
+      "text": "I would like to draw parallels between two seemingly very, very different areas of physics. So in particular, I would like to what we are going to investigate in detail, theory and experiment, is to study nonlinear Faraday waves. And these nonlinear Faraday waves, they will occur on liquid-liquid interface."
+    },
+    {
+      "start": 27.56,
+      "end": 57.75,
+      "text": "And what I'm going to do in order to mathematically understand what's going on, or also perhaps the motivation for this study, comes from an area very different from fluid dynamics. It comes from field theory in the early universe. And in particular, there is a mechanism that's called preheating. And that's a mechanism that tells us how after inflation, everything, the whole universe, thermalizes. And the idea was that perhaps"
+    },
+    {
+      "start": 57.8,
+      "end": 85.4,
+      "text": "We can use some of the mass developed within cosmology to understand a bit in more detail what's happened on this liquid-liquid interface. OK. So at first, this might sound quite crazy. So let me first give a bit of a history of how, in general, one would connect cosmology to fluid dynamics and in what way."
+    },
+    {
+      "start": 86.69,
+      "end": 117.5,
+      "text": "So the idea goes back to 1980, when Bill Unruh gave a lecture in fluid dynamics. So for the ones who don't know Bill, Bill is an expert in gravity, in quantum theory, quantum theory and gravity. And so he was giving a lecture at the University of British Columbia looking at a lecture in fluid dynamics. And during this lecture, he got an idea. He said, perhaps"
+    },
+    {
+      "start": 118.37,
+      "end": 148.28,
+      "text": "In the same way as light, for example, or particles behave around black holes, or for that matter, any field around black holes, perhaps sound waves in fluid flow could experience a similar behavior. So what did he mean with that? So Bill imagined a waterfall where upstream the fluid flow was slower than sound waves in the system."
+    },
+    {
+      "start": 148.71,
+      "end": 179.9,
+      "text": "So if I excite a little perturbation, sound waves can propagate upstream and downstream alike. And he thought about a hypothetical waterfall where at some point the fluid flow would exceed the sound speed in the system. And so what would happen here is now all the sound waves, they have no choice but being dragged downstream. And they can't propagate against the fluid flow again. They can't propagate upstream."
+    },
+    {
+      "start": 180.55,
+      "end": 207.99,
+      "text": "So now let's complete this picture a little bit. Let's think about this a bit more systematically just as a Gedanken experiment and then we look at the mathematics behind that. So suppose I have, I'm carrying this on my waterfall here upstream, the background flow is let's say roughly zero, we can neglect that there is a fluid flow and while you're going to the right this fluid flow is increasing. The flow speed of your background flow is increasing."
+    },
+    {
+      "start": 208.33,
+      "end": 228.03,
+      "text": "And let's suppose we can draw in the middle here a line, which is an area in this fluid flow where the normal of the flow velocity is everywhere equal to the sound speed in the system. And let's for now doubt this is our acoustic horizon. So then I have an upstream here where sound waves"
+    },
+    {
+      "start": 228.07,
+      "end": 244.25,
+      "text": "or can propagate in all direction equally fast. For example, if the flow is zero, roughly zero. But if I go a little bit more to the right, where I have a non-zero background flow, sound waves propagate faster downstream than they propagate upstream."
+    },
+    {
+      "start": 245.19,
+      "end": 269.63,
+      "text": "And then here I have this hypothetical acoustic horizon. And if I initiate a small perturbation here, all the sound waves will propagate downstream. And he dubbed this, as already indicated here, as the acoustic horizon. Here I have a supersonic flow. Here I have a subsonic flow. OK, so that's quite neat. But how deep is this analogy really?"
+    },
+    {
+      "start": 270.69,
+      "end": 289.75,
+      "text": "And so for this, we need to go back to what we know from field theories more generally on curved spacetimes. And to sort of motivate this here in a more accessible way, let's just go through the following path in a very simplified way."
+    },
+    {
+      "start": 290.28,
+      "end": 319.16,
+      "text": "So what you see here is a second order partial wave equation that has up to second order time derivatives and up to second order spatial derivatives. This equation occurs in many, many areas of physics. It can describe mechanical waves, sound waves in air, acoustic waves in this sense. It can describe water waves, sound in water, seismic waves. It can also describe light waves."
+    },
+    {
+      "start": 319.43,
+      "end": 349.47,
+      "text": "electromagnetic field waves. And what you can do now is you can write this equation in a relativistic way. And you can do this by simply introducing this metric tensor, as we call it, the Minkowski spacetime tensor, which is describing flat spacetime geometry. So these two equations here are identical. Nothing has changed. This is just a fancy or perhaps a compact way of writing it."
+    },
+    {
+      "start": 350.12,
+      "end": 360.15,
+      "text": "What you have gained here at that point is if you now wonder what would your light, your electromagnetic waves, how would they look like?"
+    },
+    {
+      "start": 360.29,
+      "end": 388.06,
+      "text": "If you wanted to see how these light waves propagate on a general curved spacetime background, you can do an ad hoc replacement. And what you can do is you can replace this flat spacetime geometry with a general curved spacetime geometry. And this thing here, this is this metric Rung 2 tensor that can incorporate, for example, a black hole or an expanding universe, depending on the details of what is"
+    },
+    {
+      "start": 388.06,
+      "end": 417.72,
+      "text": "what the entities are in my rank 2 tensor. OK. So this is an ad hoc replacement, where we're also assuming that the equations are not changing formally, that only these matter fields here only couple to this metric tensor, which we call the minimal coupling. So this, in a nutshell, is how people postulated field theories on curved spacetimes. You may go ahead and quantize these matter fields."
+    },
+    {
+      "start": 418.09,
+      "end": 448.99,
+      "text": "in a consistent manner, of course, but this is how we do field theory on curved spacetime. This is, for example, the equation Hawking used to derive his famous black hole evaporation results. OK, so here is how we do field theory on curved spacetime. So what Bill did afterwards, he went back after he gave the lecture, and he linearized. He started with a set of Navier-Stokes equation and derived"
+    },
+    {
+      "start": 449.41,
+      "end": 481.15,
+      "text": "the small use perturbation theory and then he got perturbation he got a set of coupled equations three coupled equations and then what he realized I can rewrite all of these equations in one single equation which has exactly the same form as field theory on curved spacetime in the analogy here what this psi field is psi field is a perturbation in the velocity potential and here we're assuming an irrotational velocity flow"
+    },
+    {
+      "start": 481.89,
+      "end": 505.53,
+      "text": "So grad psi is equal to the perturbation in the velocity field. OK. So this was how this works. So starting from some very different physics from the Navier-Stokes equation, you get the same set of mathematics. There's no magic, no trick. It's just a rewriting. It just pops out like that."
+    },
+    {
+      "start": 505.83,
+      "end": 535.9,
+      "text": "Now you can go back and ask, what can I describe with that? Well, and it turns out, if for example, if you have a fluid, let's take water, and let's look at sound waves. And if the background flow is equal to zero, and if your sound speed is everywhere homogeneous, what you get, you get this wave equation back on flat spacetime geometry, where the spacetime geometry now is provided by the fluid flow."
+    },
+    {
+      "start": 536.58,
+      "end": 547.71,
+      "text": "And if you want to get something a bit more fancy, for example, a black hole, you need to go back and set up supersonic fluid flows where you then get an acoustic horizon."
+    },
+    {
+      "start": 549.35,
+      "end": 576.6,
+      "text": "So this is the whole magic. There's nothing learned in this sense. Beyond there is no trick or trickery. It just happens to be that, as I consider it like a gift of nature, that there is this similarity between how we, things like very abstract things, what happens around black holes or in a rapidly expanding universe, that these kind of physics, this set of equations, just appear in fluid flows."
+    },
+    {
+      "start": 578.25,
+      "end": 605.88,
+      "text": "Okay, and now there is an elephant in the room. Why is this in any way useful? And this is what this talk is about, is try to push this question and to see how useful this can be. So one may ask the question, what can we learn from analog simulations? We call them analog simulations, and you will see shortly why. Because you can, I should mention that, I cut a few slides. You can now go ahead."
+    },
+    {
+      "start": 606.47,
+      "end": 616.6,
+      "text": "now you could either work with fluids at room temperature pressure or you can work with superfluids for example and so then your sound waves are quantized"
+    },
+    {
+      "start": 617.25,
+      "end": 646.14,
+      "text": "meaning you can set up cold enough temperature so that the thermal noise is below the quantum noise in the system and there you have it now you have quantized excitation a quantum field theory on an effective curved space-time geometry and you can go ahead and set up black hole physics you can reproduce for example Hawking variation in a ultra-cold atoms laboratory for example and why is this useful?"
+    },
+    {
+      "start": 646.37,
+      "end": 675.29,
+      "text": "So the first thing is we should really understand it's an exploration of the effective field series, and this is what this talk will be about. We want to understand to a very deep level the effective field series that you get on a liquid-liquid interface. And what we want to do, of course, almost in a serial level, you get all these wonderfully bizarre effects that are predicted in field theory in curved spacetime. For example, Hawking radiation, un-radiation, the Penrose effect, name it."
+    },
+    {
+      "start": 675.78,
+      "end": 689.72,
+      "text": "you now can look for them in these analog systems. So there is a nice textbook which is called quantum fields in curved spacetime and you can take it as a motivation what you can look for in fluids experiments."
+    },
+    {
+      "start": 690.28,
+      "end": 706.55,
+      "text": "And you can turn these ideas, these abstract ideas, because in many cases this is what they are. These are very small effects, they are undetectable, and we can't really see them. We can't make them real. So at this point their ideas is mathematics, and we can make them real."
+    },
+    {
+      "start": 707.53,
+      "end": 731.13,
+      "text": "We learn what it means, what it takes to actually observe this effect. Just because you work with an analog doesn't mean it's easy to detect them. And how do you get the information? You need to be certain that you're dealing with a particular effect predicted from quantum field theory or classical field theory in curved spacetime. The thing I'm mostly interested in is this cross-validation of theoretical toolboxes."
+    },
+    {
+      "start": 731.65,
+      "end": 751.35,
+      "text": "So some very smart people in cosmology went ahead and came up with some very fancy ways of solving this set of equations. And often there is a leap of faith in there, a lot of approximation in there. And now if I can do this experiment well enough, I can test if these approximations actually hold."
+    },
+    {
+      "start": 752.17,
+      "end": 769.4,
+      "text": "And at the same time, you can use techniques developed in cosmology and applied to fluid dynamics. And that's what we're doing. We're calculating higher moments. We want to understand the transition from linear to nonlinear field theory. And we want to do this using thermal field theory method."
+    },
+    {
+      "start": 770.05,
+      "end": 798.65,
+      "text": "then last but not least of course there is this hope that well it's not one effect which is predicted to occur around black holes in the early universe it's all of these effects that are shared with fluid dynamics and so perhaps through exploration can we find some new effects that have been missed on the early universe side and then one thing which is this talk is also is about can we actually use these systems as"
+    },
+    {
+      "start": 798.73,
+      "end": 830.59,
+      "text": "simulators to simulate beyond what we can calculate. So here are a lot of ambitious things and now for this we need to find a situation where perhaps some of these things are addressed. I need to find a difficult, physically difficult situation where perhaps we have to stretch this analogy a bit further. We want to push it to the limit and we want to understand what the limit of my field theory simulator is. And so"
+    },
+    {
+      "start": 831.01,
+      "end": 865.27,
+      "text": "Let's go back to this gravity simulator program and let's look at the naive regime of validity. So, well, we say there is this effective field theory and curved spacetime, so I'm trusting that I can't test if black holes evaporate because that also would imply that this is not what this program is about, not at all. Also, we don't know when Hawking started to derive the black hole evaporation law,"
+    },
+    {
+      "start": 865.45,
+      "end": 889.88,
+      "text": "He started with a set of equations, which is exactly the set of equations I showed you earlier on. If this is a valid assumption, it's a different question. It is a very reasonable assumption. It would be almost unreasonable not to start as a starting point. But, for example, there could be more terms correction that could become important when the black hole is very small and this Hawking radiation becomes very large."
+    },
+    {
+      "start": 890.44,
+      "end": 904.83,
+      "text": "So the assumption is, well, these effective fields here in curved spacetimes, that is the set of equations, and these happen to be the equations that I get in the fluid system. We're assuming here that it minimally couples to gravity, which is similar to the other thing."
+    },
+    {
+      "start": 905.16,
+      "end": 930.3,
+      "text": "What we are also always assuming is, and this is perhaps this boring regime as some people perhaps might think about is not boring at all. We can come back to this at the end. But one of the things we're assuming that every sound wave, every perturbation in my system does not speak to the others. But if I just take fluid at room temperature and pressure, the waves are talking to each other. They can scatter with each other. There will be dumped waves."
+    },
+    {
+      "start": 930.6,
+      "end": 961.75,
+      "text": "So this mode-mode interaction is usually neglected. And what this talk is about is let's not neglect it. Let's try to see what you actually get and to what level can you check it and make a mapping between cosmology and my interacting modes in the system we're going to study. Okay. So here was the general motivation for analog gravity and the problem why we choose this particular problem."
+    },
+    {
+      "start": 962.41,
+      "end": 993.31,
+      "text": "And now we need to find an interesting physics question. For me, interesting always comes from cosmology. That's a matter of taste. You could just say she wants to study nonlinear Faraday waves in great detail. And that would be fair enough as well. And in fact, we're using help from both theory in cosmology and some fantastic papers in fluid dynamics, theory predictions. OK, so here it is. This time it's not about black holes. It's about cosmology."
+    },
+    {
+      "start": 994.12,
+      "end": 1024.22,
+      "text": "This is the history of our universe, 13.8 billion years on one slide. So which part of the history of our universe could we actually reproduce in a liquid-liquid interface? Well, the only thing we can do, we're talking about the 10 to the minus 33 seconds. That's what one can hope to reproduce in a fluid system."
+    },
+    {
+      "start": 1024.45,
+      "end": 1056.12,
+      "text": "Why is that? Because after the Big Bang, the general belief is all that there is is quantum fluctuations or small fluctuations. And then you have a rapidly expanding space-time geometry, and that takes a small amplification and it produces everything. And then later on, of course, we are away from these fluids, but this is the interesting regime where there's, I have to apologize, it's really, really hard to read. I will read it out to you."
+    },
+    {
+      "start": 1056.71,
+      "end": 1075.71,
+      "text": "The fonts to pink is not working quite well. So there are three different epochs where each one of them I can tell you an analog gravity system where this is being investigated in. And so the first thing is of course we have the Big Bang but what is before?"
+    },
+    {
+      "start": 1076.1,
+      "end": 1096.38,
+      "text": "And so in particle physics, people are considering pre-big bang scenarios. One of them is the false vacuum decay. And it's your colleague here, Soren Hachibabic, who is currently setting up a simulator for the false vacuum decay. And this is a first order relativistic phase transition, which he wants to set up in a multi-component Ultracolz atom system."
+    },
+    {
+      "start": 1097.64,
+      "end": 1124.41,
+      "text": "Then after the Big Bang, we all know there's this rapid phase of expansion. And I just want to put this in numbers because this is such wonderfully crazy physics. In 10 to the minus 33 seconds, the universe expands by the size of 10 to the 26. And all of this happens while the theory stays linear. Pretty cool."
+    },
+    {
+      "start": 1125.61,
+      "end": 1145.18,
+      "text": "There's some really good arguments for it. There are a lot of interesting questions about it. And this is where the analog simulators are coming in. And then you have what happens here. And I just want to talk you through, because it's important to the third part, which we are addressing. So imagine that initially you only have quantum fluctuations."
+    },
+    {
+      "start": 1146.21,
+      "end": 1173.43,
+      "text": "And then you have this rapid expansion, an exponential expansion in the size of your universe, 10 to the minus 33 seconds ongoing. What's happening, this fluctuation that are there, they get amplified and stretched. They get stretched beyond a certain scale, which is called the Hubble scale. And what's happening then, their frequency goes to zero. They stop oscillating. And they get converted to density perturbations."
+    },
+    {
+      "start": 1173.67,
+      "end": 1192.44,
+      "text": "and this is what then is believed to be responsible for the large-scale structure of our universe under the assumption that these modes are free modes and never talking to each other a linear dynamic totally fantastically crazy"
+    },
+    {
+      "start": 1193.61,
+      "end": 1221.18,
+      "text": "Then you have all these modes imprinted on your background structure and then what needs to happen now is something needs to unfreeze this mode. Something needs to take these frozen modes and thermalise it. That's the kind of physics we're interested in. There are different stages of this heating process, thermalisation process, and we are interested in the very first of that that's called or referred to as preheating. Reheating, preheating, cosmology has a plunder of things."
+    },
+    {
+      "start": 1221.32,
+      "end": 1251.26,
+      "text": "So in this phase, the creation of all particles through mode-mode interaction, a non-linear process is taking case, and that's what we want to study. OK, so cosmology is fantastic. I could talk hours and hours about it, but I need to be quick. So what's driving inflation? We don't know. There's no particle physics motivation, really. So in cosmology, people introduced a hypothetical field called the inflaton field."
+    },
+    {
+      "start": 1252.01,
+      "end": 1272.86,
+      "text": "And at the end of inflation, this inflaton field rolls down a potential, rolls to this minimum, gets and sort of goes a periodical driving through in this minimum. And what's happening in this reheating phase is inflaton field couples to the matter fields, creates a parametric resonance."
+    },
+    {
+      "start": 1273.03,
+      "end": 1302.52,
+      "text": "And then the matter fields have some nonlinear interactions and how they're then decaying that will thermalize all this energy that the infratum put into certain modes and thermalize it further. Okay. And now we're going to explain this over and over again by looking at fluid systems. So if this wasn't clear, not really meant to be. We're going through it in many details. I should also make a disclaimer. There are many different cosmology models, different variants, like many, many, many."
+    },
+    {
+      "start": 1302.57,
+      "end": 1326.04,
+      "text": "we are going to follow but they all have sort of similar ingredients and this is what we're looking for in particular we have one particular model which we're using a set of calculations predictions in cosmology which we're using to make prediction for our nonlinear Faraday waves so there was one fantastic paper"
+    },
+    {
+      "start": 1326.6,
+      "end": 1355.16,
+      "text": "And you will feel like, oh, she's throwing even more things at it. But this comes from ultracold atom systems. Ultracold atom systems give you this Bose-Einstein condensate, which is just ideal fluid. It's a superfluid. So it is an uncomplicated fluid. It's a fluid without any viscosity. OK, so let me talk you through this. And then we will make the jump to classical fluid dynamics."
+    },
+    {
+      "start": 1356.1,
+      "end": 1384.44,
+      "text": "So what they're looking at is a two-component Bose-Einstein condensate. And what they're doing is they have a two-component, and they go to an excited unstable state. There's a two-component, phi 1 and phi 2. And the phi 2 component is metastable, is unstable. So if you occupy it, what you will have, you will have a decay."
+    },
+    {
+      "start": 1385.19,
+      "end": 1416.12,
+      "text": "And the way this decay works, it will populate these k star modes with opposite momentum so that momentum is conserved. These are exponentially growing modes. They have a growth rate to gamma star. Now, this phi 1 system, the superfluid, when amplitude sound waves are large enough in the system, there will be mode-mode interaction, nonlinearities. And when you look at this nonlinearity, they have a certain form which is called a phi to the 4 term."
+    },
+    {
+      "start": 1416.71,
+      "end": 1448.73,
+      "text": "And this phi to the 4 interaction can be calculated with scattering amplitudes in cosmology. And this is what cosmologists love to work with. It's the sensible next term or first term that occurs in mode interaction. And it turns out in this ultra-cold atom system, you also have this kind of phi to the 4 interaction. And what you see is then what the prediction is, well, these primary modes here at k star, k minus star, once the amplitudes get large enough,"
+    },
+    {
+      "start": 1448.84,
+      "end": 1473.02,
+      "text": "they will interact with the three times k star modes and they will start occupying, scattering to those and the prediction is using some of the approximation provided by cosmology that the secondary growth rate is with three times the growth rate of the primary instability."
+    },
+    {
+      "start": 1473.09,
+      "end": 1503.74,
+      "text": "Now, that was all the physics you perhaps are not so familiar with. I don't know. They're different people from different areas. But if you come from the fluids community, this is where superfluids cosmology is left behind. And what we're doing now is working with liquid-liquid interfaces. So the experimental system here is a liquid-liquid interface. And I will say much about this. We don't have an inflatron field. But what we do is we parametrically excite the k-star mode."
+    },
+    {
+      "start": 1505.09,
+      "end": 1531.45,
+      "text": "We put the whole fluid cell onto a mass spring system and we parametrically excite these modes. It's the Faraday instability, nothing fancy. So this is just the starting point. And what we then study, we study the subsequent decay. And what we are interested in is the mode scattering, the secondary instabilities, and we want to extract the growth rate, but we also want to understand this field theory in great detail."
+    },
+    {
+      "start": 1532.9,
+      "end": 1565.05,
+      "text": "This is the system, so it's a two-fluid system, and I have a height field here, which I denote with size throughout the rest of the talk. So why liquid-liquid interface? So when I talk about understanding at a deeper level, it's about the level of precision I want. And so if you, for example, this is also a two-fluid system, but it's not liquid-liquid. It's air-liquid. It should be liquid here, really. And there is a problem with this system."
+    },
+    {
+      "start": 1567.46,
+      "end": 1590.36,
+      "text": "The problem is that if you have an open system like that, you will lose layers of atoms per second. You will have an evaporation rate, which is usually at the nanometers per second. So you're losing your fluid. And if you use your fluid, your effective field theory is changing because the propagation speed of this interface wave is changing."
+    },
+    {
+      "start": 1591.59,
+      "end": 1619.71,
+      "text": "So what we want is something different. We want an effective field theory simulator that is tunable, because in our case, I want to reduce surface tension. Surface tension is something that we don't want. So we need something that's tunable. If you have two liquids, you can actually make the surface tension very small. You can have, for example, a refractive index, which is smaller than on helium vapor helium interface. It has to be controllable."
+    },
+    {
+      "start": 1620.07,
+      "end": 1648.7,
+      "text": "Which means is that I am not losing my liquid, so a closed system hence is better. And it has to be high precision measurements. So our revolution is down to micrometers. It's not quite good enough, as you will see. But you want it down to nanometers, really. And I will tell you why. And of course, if you lose your liquid, if the system changes in the nanometer scale, there's no point in putting up precise measurements."
+    },
+    {
+      "start": 1650.09,
+      "end": 1682.55,
+      "text": "And it has to be repeatable to study the ensemble. So by also having it closed, I can study many, many repetitions. Many here is 1,500, to study the statistical properties of these interface fluctuations. So this is an open system, and we don't like open systems. So we take, instead of that, a slightly more complicated system, we take a liquid-liquid interface. So these are two sets of Navier-Stokes equation. They are going to be explicitly time-dependent."
+    },
+    {
+      "start": 1682.73,
+      "end": 1711.55,
+      "text": "And the confinement is that the velocity vanish at the cell boundaries. So we're using von Neumann boundary conditions. If you want to ask me about the meniscus at the end, if I forget it, please remind me to mention something. OK. So here we are. Let's talk through the theory. First, the linear. Let's see what we get in the experiment, and then study the nonlinear effective field theory."
+    },
+    {
+      "start": 1712.39,
+      "end": 1740.92,
+      "text": "OK. So first of all, this interface, so this is the fluid cell, like a donut here inside the fluid. And then here you get the two fluids. There's one on the bottom and one on the top. I'll say more about that. And so this is a dimensional reduction. We have two spatial dimensions, because all I care about is the fluctuations on that interface. So these height fluctuations, and I just have to tell you what are the fields which we are going to investigate in more depth."
+    },
+    {
+      "start": 1741.35,
+      "end": 1770.36,
+      "text": "So the height fluctuation is my height field that depends on r, the radius, theta, the angle, and it changes over time because I'm parametrically exciting. Now, we can make a decomposition of my height field onto the eigenfunctions of the 2D Laplacian with the corresponding eigenvalue minus k squared."
+    },
+    {
+      "start": 1770.44,
+      "end": 1791.35,
+      "text": "mode eigenfunctions, FKM, where M is the anti-mutual number, and K is the wave number, which you get is the eigenvalue of the 2D Laplacian analysis. And this psi K of t, these are my coefficients, and these are my time-dependent coefficients, how they grow in time. The whole time dependence is in this psi field."
+    },
+    {
+      "start": 1792.1,
+      "end": 1824.31,
+      "text": "And because we're in the linear regime, we can also, of course, initially immediately say it's independent for k and m. So for each k m, I get a different set of equations. And then just for completion here, these mode functions here, this is how they look like, where this rm is a combination of first and second order Bessel functions. And this is an e to the i m and the mutual number zeta. So this is due to the symmetries."
+    },
+    {
+      "start": 1825.35,
+      "end": 1857.43,
+      "text": "rotational symmetry in the system. Very good. Okay, so fluid dynamics is not quite enough because you also need to take into account the molecular structure of the fluid. So if you have your fluid addressed and suppose you could set it up in a way that there is no decouples completely from your vibrational excitations in the lab, which is difficult at this frequency band, what you would have, you would have thermal fluctuations in the system."
+    },
+    {
+      "start": 1858.63,
+      "end": 1884.54,
+      "text": "And this sum of fluctuation is given by the Brownian motions of the molecules in the water. OK. But what you have, so you have viscous and molecular contributions. So what you have, you have an effective linear dumping. You will get the damped mature equation for the system. You have the fluctuation dissipation theorem, and it gives you a stochastic noise term."
+    },
+    {
+      "start": 1884.97,
+      "end": 1917.72,
+      "text": "This is the only thing which we are in our model which we're not calculating but is a free parameter and I will talk a lot about that. It's not quite, I will tell you what we know. It's not quite that we're completely making it up but there is a free parameter in there. Okay, so linear theory. Single mode driven linear dynamics. Okay, so the amplitudes are small. When is this system becoming non-linear? Just to give you an idea, when it's about a millimeter then it's in the non-linear regime."
+    },
+    {
+      "start": 1918.89,
+      "end": 1952.03,
+      "text": "But it is linear for, in a micrometer regime, it is linear. So when we start with, we are not excited. So we have the system, as everybody does in the Faraday instability, you start shaking it. And what is sourcing this parametric resonance is the initial stochastic noise on whatever interface you're studying. This is just the physics of that. So this is your material equation for this height field, which were my coefficients in this decomposition, which we used."
+    },
+    {
+      "start": 1952.2,
+      "end": 1982.3,
+      "text": "And this is psi k m. And so this is the dumped material equation. On the right-hand side here, I have my stochastic noise term. I am assuming, sorry, I should talk you through what you see here. This gamma k is the dumping. You have linear dumping. And then you have omega k, which is the frequency of the mode. And the capital omega of t, that f of t is my external driving force. So I have an f of t. And I will tell you about this system which we built to do this."
+    },
+    {
+      "start": 1982.53,
+      "end": 2012.7,
+      "text": "So the assumption is that the fluid is irrotational, which is a good assumption here, as long as you don't develop any turbulences, which we are not. Decoupling of interface and bulk excitations, everyone in fluid dynamics is obviously that's always clear. To me, it's not so clear. There's something that puzzles me about this, but it is a good approximation. I'm certain about this, but still, there needs to be a coupling between interface fluctuations and the sound fluctuations in the fluid."
+    },
+    {
+      "start": 2013.54,
+      "end": 2043.64,
+      "text": "And then we're assuming that we have, and this is a wonderful thing, I learned something, this was one of the questions, a real question which perhaps was completely motivated by my lack of understanding of fluid dynamics, which is an infinitely thin fluid interface. So when you do this modeling, you're assuming I have these two fluids, and the one fluid is penetrating the other one, right? They're not completely, the interface is not infinitely thin. So one question I had,"
+    },
+    {
+      "start": 2043.75,
+      "end": 2072.54,
+      "text": "was well if there is a size a thickness of this interface layer could this perhaps mean that this effective field theory I'm dealing with would not be valid at very small scales and this is wrong and the person who explained it to me how to get around that was Bob Wald when he visited my lab a couple of weeks ago and I'm happy to get back to you what I think what's how that how valid how one"
+    },
+    {
+      "start": 2073.61,
+      "end": 2104.6,
+      "text": "why it makes sense to consider interface waves of amplitudes that are much smaller than the thickness of that layer we can go back to that at the end and simplify boundary conditions so we are assuming exact for normal boundary conditions but there is a small meniscus and so that one we neglecting but still we see that we get very good agreement with experimental results but that will be one point of improvement"
+    },
+    {
+      "start": 2105.32,
+      "end": 2133.4,
+      "text": "So here we are. This is our system. I will show you more. So what we wanted to become interacting on nonlinear. And there's nothing nicer than parametric resonance to, in a controlled way, take a field amplitude in a system, grow them exponentially, and see how a theory changes from linear to nonlinear. So it's wonderful to study exactly this transition. OK. OK. Accelerated fluid interfaces."
+    },
+    {
+      "start": 2135.53,
+      "end": 2164.86,
+      "text": "Oh, sorry. I thought there's a picture coming. So this is our theory, our dumped material equation with stochastic noise term. What the Fouquet analysis predicts is that you get these exponentially growing modes, and you would get that if you drive your mode, for example, with two times omega naught. If this would be the forcing term, two times omega naught, you would get these exponentially growing modes at integers of omega naught."
+    },
+    {
+      "start": 2165.03,
+      "end": 2182.71,
+      "text": "so you would get it of half of the driving frequency and all integers thereof the exponential growth rate for all of these modes would be the same that's a prediction from the dumped material equation now if you take into account the dumping again the dumping we are calculating"
+    },
+    {
+      "start": 2184.07,
+      "end": 2202.94,
+      "text": "The linear dumping we're extracting from the system, but this is in very good agreement with methods where one calculates the dumping rates, taking the geometry of the system into account, which gives a significant higher dumping if you have small fluid cells."
+    },
+    {
+      "start": 2203.46,
+      "end": 2233.56,
+      "text": "And so what we have here is because you have this confinement, so first of all, you have the anti-moodle numbers. Of course, you always have to fit full wavelengths in there. They have the anti-moodle mode number m. But also the kr modes, the k modes are discrete because of the confinement. And so what you get is a reduced density of states. So if you have an angular frequency of omega 0 and you have an anti-moodle wave number, you can only fit certain modes into your system."
+    },
+    {
+      "start": 2233.99,
+      "end": 2262.01,
+      "text": "And then you predict here around omega naught and 2 omega naught and 3 and so forth. This is where, for care analysis, predicts these exponentially growing modes. But then you also have to take into account the damping in the system, which is changing with the frequency. So hence, you have these instability bands. These are these instability bands for given driving F naught. This is the amplitude of your driving force. And this here is the amplitude here."
+    },
+    {
+      "start": 2262.01,
+      "end": 2287.77,
+      "text": "We are in this regime. And then you can see which mode should be excited. And so here we can make clear predictions which mode should be excited. And the most dominant one excited is the m equal 4 mode. OK. So now let's, these are the modes that can live in the system. Let's do the experiment. So we wanted a system where we can tune away the surface tension."
+    },
+    {
+      "start": 2288.04,
+      "end": 2312.38,
+      "text": "So what we are using is a biphasic solution. It's ethanol water organic solution in the upper fluid and a potassium carbonate aqua solution in the lower fluid. So it's water with a bit of salt in there. Very similar. As a consequence, surface tension is very small, but also the refractive index is actually smaller than in liquid helium. So it's harder to see this interface than the interface of a liquid helium."
+    },
+    {
+      "start": 2313.25,
+      "end": 2342.75,
+      "text": "And it has a sufficiently long lifetime, so if you create this fluid cell, it has to actually be created under clean room conditions. It's something which I was quite, again, very naive, not really coming from the fluids community, but if you prepare, if you punch your fluids together, and there's a little bit of dust in there, the dust will accumulate on the interface layer, and believe it or not, completely different system. I mean, really different M modes excited. So if you were to repeat it, it wouldn't give you anything different."
+    },
+    {
+      "start": 2342.82,
+      "end": 2365.15,
+      "text": "would it give you something different I still find it amazing how a little bit of dust can spoil a whole experiment and then you need to create it in a certain way so that for our experimentation time is 50 hours that no air bubbles go in once the air bubbles in the fluid cell is done you can't continue"
+    },
+    {
+      "start": 2365.7,
+      "end": 2385.02,
+      "text": "So it's a closed system, right, airtight annular container. As I said, it has an inner radius of 20 millimeter and outer radius of 40 millimeter. So this is the difference. Here is 20 millimeter. And it's a cylinder machine from a certain nylon. If you change the fluids, any seal could be."
+    },
+    {
+      "start": 2386.05,
+      "end": 2411.93,
+      "text": "yeah you know whatever your confinement is you have to be mindful what the fluids and this was a bit of a headache until we got it all right and it has a transparent top and bottom window because our observable is this interface wave so then we realized something so when we talk about repeating this experiment and this is a mechanical forcing drive and you would get what people call a shaker platform"
+    },
+    {
+      "start": 2412.07,
+      "end": 2444.09,
+      "text": "And the ISO standard for a shaker platform is 10% between vertical and horizontal shaking. So that is not what we want. We want to shake the system like this. So we had to build our own platform. This is a spring mass system. It was driven by a voice coil activator. It is on pneumatic bearing, frictionless. So it sits on these air bearings."
+    },
+    {
+      "start": 2444.26,
+      "end": 2474.94,
+      "text": "and it has a mass spring system, so they can drive it by this simple speaker. It's mounted on a noise isolation platform. It has to be, of course, fantastically leveled, and it's computer operated because it has to be repeated and repeated and repeated for 50 hours. I want to mention something by, after making a bit fuss about this for a long time and getting it right, it wasn't so easy, actually, we realized then in the literature, if we at least look to our knowledge, it's the best."
+    },
+    {
+      "start": 2475.37,
+      "end": 2501.82,
+      "text": "best performing shaker system that there is there is a shaker at MIT who also has vertical versus horizontal displacement which is at 1% ours is operating over 50 hours at 0.5% maximum on average is 0.3% and ours is also the only one which I know of that can operate for so many hours"
+    },
+    {
+      "start": 2502.76,
+      "end": 2530.84,
+      "text": "so this is just it's you know obviously it's doable to build this but it's just not commercially available if you need to build a shaker system you're interested please come to me I'm happy to share some insights then we also measure this through high precision accelerometers to make sure that we understand what the motion is temperature is a big thing if you change the temperature the room temperature changes by one degree your ambient damping is changing"
+    },
+    {
+      "start": 2530.89,
+      "end": 2557.79,
+      "text": "And you will see that this way we can measure the dumping as a function of temperature. The methods we had to adapt are this adapted Fourier transform profilometry, which we developed. And we're using continuous wavelength analysis because we want to see at the specific frequency band how the field modes grow in time. So you want a time frequency analysis. And this is where the continuous wavelength analysis is best, especially if you have an exponentially growing signal."
+    },
+    {
+      "start": 2558.02,
+      "end": 2587.87,
+      "text": "experimental time scales. So the one run is 35 seconds, a single run, single trajectory. Then we have a dead time from 85 seconds where we let the system rest. Then it starts again and it does so for 50 hours. This is how it looks like. This very bright thing is the LEDs, the LEDs, which we need for our detection method. And this here is the shaker system. You see here's a camera, here's the fluid cell, and this is our..."
+    },
+    {
+      "start": 2588.39,
+      "end": 2621.05,
+      "text": "mass spring system. I should mention, I should mention, these mass spring systems are also highly temperature dependent. So am I running out of time? Yeah, yeah. I know, I know. You know, that was the question as well."
+    },
+    {
+      "start": 2621.13,
+      "end": 2651.58,
+      "text": "You will see. We can look at what we get experimentally and then we can come back to this question. No, it's absolutely, it was a very, that was the question. How does this hold, this mixing, would it start mixing, would it diffuse, would this interface dynamics break down? Would you not have an effective field theory that would describe it? Absolutely valid question. So what you're seeing here now is that is not a simulation. What you're seeing here, this is the interface extracted from one of our experimental runs."
+    },
+    {
+      "start": 2652.1,
+      "end": 2669.02,
+      "text": "My student, August, he likes programming a lot. He actually calculated the light reflection on the surface, so it looks very realistic. And so he made this up, so he took this interface here where we get it. We can't quite get it up until the boundaries. We have this window where we can see it. And then..."
+    },
+    {
+      "start": 2669.57,
+      "end": 2695.03,
+      "text": "This is what we do. It shakes. And so here this shows you the shaker amplitude, how it's growing and stays constant then. And here this gives you an idea of this black wiggle line. It's not running very smoothly, unfortunately, because of the zoom detail. But then here it shows you how the noise level changes over time. Sorry, it runs smoothly on my computer. It just doesn't run smoothly here. And then what we're doing, we excite this interface."
+    },
+    {
+      "start": 2695.49,
+      "end": 2726.07,
+      "text": "And we want to see if we can find the nonlinear theory to describe the whole lot. OK, so what we do, we take this interface height and we do a Fourier transformation to the M modes. And we use this wavelength transformation to filter in frequency. You need to also always be careful if you introduce something due to the data analysis you're carrying out. It's one thing of having the experiment there, but by accessing it and trying to extract this information, you may also introduce an error."
+    },
+    {
+      "start": 2727.11,
+      "end": 2756.89,
+      "text": "so this is the experiment in a nutshell this is our mass spring system this is this driving force which we measure with this precision accelerometers and what you see is when we started of course this doesn't start with a sudden amplitude it has like a naturally built-in switching function so it it grows probably one minus some exponential haven't actually tested that but i guess it would be like that and so it goes up to some constant temperature"
+    },
+    {
+      "start": 2757.13,
+      "end": 2761.53,
+      "text": "if the temperature of the lab would change by one degree."
+    },
+    {
+      "start": 2761.89,
+      "end": 2789.08,
+      "text": "and you haven't carefully driven that mass spring system at its resonance frequency, it would be out of resonance. And what you would get is instead of going up and staying there, it could go up like this, or it wouldn't be this nice thing. So this is an indication to get this. It's also something we had to painfully learn. You really need to test exactly what the resonance is, be spot on the resonance so that you allow for small temperature fluctuations, or you control the temperature in the lab, which perhaps"
+    },
+    {
+      "start": 2789.32,
+      "end": 2819.74,
+      "text": "would have been a sensible thing to do. So then you keep on driving it up to some time, and then you switch it off. And again, it just doesn't stop, which is actually great because it would create a horrible mess. So then it just decays down. OK. So this is this fluid cell. Again, this is reconstructed. This is a highly nonlinear phase when big waves are there. And then it is three different times just to give you an idea how this interface looks like."
+    },
+    {
+      "start": 2820.55,
+      "end": 2855.13,
+      "text": "And then here, this is a cross-section in the radial direction, just to show you. And then here, it means this dashed line here is what we're losing. So we can only be in this square and divide. We can't see here because of our detection. And so this is what we get. And this is what we're going to discuss now. What you see is 1,500 repetition. Every single repetition here is a single line on this graph. We made it very faint. And then we pulled two out, which to emphasize what's going on."
+    },
+    {
+      "start": 2855.59,
+      "end": 2882.43,
+      "text": "So let's first look at this. So this is the time scale here, from 0 to 35 seconds, I think it was. And what we are plotting is the instantaneous amplitude of my ansimutal mode number m equal 4, which was right in the instability band, which would be predicted by material equation to grow. There's an m plus 4 and an m minus 4. They're symmetric. I'm only plotting one of them."
+    },
+    {
+      "start": 2883.81,
+      "end": 2922.52,
+      "text": "What are the scales here? This is one nanometer, micrometer, one millimeter. So six orders of magnitude. So the first thing, what we see, there are two curves that seem seemingly different. So we are switching the shaker off. I have to go back. This is not indicated, but it is about 24 seconds. I can't quite remember what it is. So around here, which makes sense."
+    },
+    {
+      "start": 2922.66,
+      "end": 2950.11,
+      "text": "It's around here we switch it off. So 4K analysis predicts that you have an exponentially growing mode, and this is a log plot. And so what you see is that here there is some noise, and I will talk about this, but then we start the shaking at t equals 0. This noise here, let's do it right away, is the detection noise of our method. So our method cannot go beyond one micrometer. That's why I'm saying our detection method is not good enough."
+    },
+    {
+      "start": 2950.53,
+      "end": 2972.99,
+      "text": "Then you have an exponentially growing mode. And then this mode here should actually keep on exponentially growing according to the linear theory, but it saturates. And then, of course, when you stop, it plateaus. And when you stop, it comes down. While this mode here keeps on growing really until the end, what we said. And then it turns around and decays. The reason why this is, initially you have a random initial state."
+    },
+    {
+      "start": 2973.73,
+      "end": 2995.8,
+      "text": "And so whatever is in that initial frequency, that what you will amplify. And it takes a while for wherever if you, this is what we need to, I'm just saying it now, this needs to be investigated much more carefully. If I go and extrapolate this linear line back to the beginning when I started shaking, you will see that this one here, it would have been down to one nanometer."
+    },
+    {
+      "start": 2995.97,
+      "end": 3019.42,
+      "text": "Of course here we have to be careful and it's a very long debate on its own and a discussion and that's something we're analysing now and we've built an optical interferometry technique of axis holography to actually have a detection method of one nanometer which we now have patented or put a patent application in I should say so we know how to resolve this in the future."
+    },
+    {
+      "start": 3019.97,
+      "end": 3049.43,
+      "text": "And then what you see here really is that these different trajectories are really offset because depending what's just randomly there, what's your initial state which is changing, it takes longer to amplify it. So this is what we see. And now let's look at the linear theory. And I really have to speed up. I'm running horribly over time. So the linear theory would predict an exponential growth throughout. And of course, we see what we have here, experiment and theory."
+    },
+    {
+      "start": 3049.64,
+      "end": 3080.57,
+      "text": "experiment here you see this where the theory the only thing we fix is actually the distribution the initial distribution our hope was that this is a nice Gaussian getting there but so this is the theory experiment and as you can see the theory the red here because linear would grow up would grow until the very end and then stop what we're using this for here these final parts here part of this not very close to this we're using this to extract the dumping rates in the system"
+    },
+    {
+      "start": 3081.64,
+      "end": 3103.23,
+      "text": "okay so clearly not a very good description the linear theory is okay the dumping rate you know i mean we can predict the dumping very well if we extract the linear we only extract the linear dumping that's the only parameter which we take from the system we extract it and then the only input parameter is what is our initial distribution here everything else is calculated"
+    },
+    {
+      "start": 3103.49,
+      "end": 3129.24,
+      "text": "So then what you can do, you can calculate, you can monitor the acceleration on your platform over time, the temperature over time. We have several temperature sensors. You can extract the growth rate for the different time means. Every trajectory is at a different instant of time. And you can extract from these plots."
+    },
+    {
+      "start": 3129.38,
+      "end": 3159.32,
+      "text": "This linear slope here can extract the growth rate. And you can also extract the dumping, because at the end here is a slope again, and you can extract this dumping rate. And then you can find some nice things. You can then plot all of these quantities over temperature. And what you're seeing here is that, for example, gamma, the dumping rate, how it changes linearly, how it decays with the temperature, which is predicted. But if the dumping changes, your initial state also changes, fluctuation dissipation theorem. So everything's changing."
+    },
+    {
+      "start": 3159.69,
+      "end": 3182.36,
+      "text": "And that's why a temperature degree change between 24 and 26, which is 2 degrees over the period of 50 hours, has this effect. So we didn't really repeat it. We just had an equivalence class of effective fuel theory, which were roughly self-similar. So now I have to go a bit quicker because you want to have lunch and a break."
+    },
+    {
+      "start": 3182.95,
+      "end": 3211.74,
+      "text": "So clearly, it's not linear. So what you need to do, you have to follow this wonderful paper by Miles, and it should be written hopefully in one of the slides, who derived the variational ansatz, used the variational ansatz on this interface to derive all the nonlinear terms. And all, of course, we didn't write them down, but we wrote down the cubic and the quartic terms. And what you can show is that all of these coefficients, and I have to speed up now."
+    },
+    {
+      "start": 3211.78,
+      "end": 3241.05,
+      "text": "All of these coefficients here, they are calculated. They are not free parameters. I'd like to state it. The only free parameters is the initial distribution for our fits. And so all of these parameters can be calculated. And it turns out that the cubic terms are vanishing due to constraints onto the mode functions which are not going in. If I say it, then it takes too long."
+    },
+    {
+      "start": 3241.7,
+      "end": 3260.99,
+      "text": "Okay, so then there are two things we want to discuss. So the first thing is, so now you have to say there's one mode which is really, really highly occupied. So there's all this lowly, noisy soup, and there's one field mode that grows exponentially gets really large. And this mode will now start interacting."
+    },
+    {
+      "start": 3261.35,
+      "end": 3285.18,
+      "text": "And in the same way as in cosmology people would argue this, in inflation, they would say, well, there are all these non-linear terms, but surely the ones that maximally involve these exponentially growing modes, these high occupied modes, these are the terms that should dominate. And that's also what Miles predicted in his paper many years ago, where he said, look, I mean, in a way, I don't need to consider all the terms. I need to consider the ones that are..."
+    },
+    {
+      "start": 3285.18,
+      "end": 3316.31,
+      "text": "you know through this whole non-linear path the ones which are involving this exponentially highly occupied mode exponentially growing highly occupied mode these terms should be the most relevant and so then what you get for there are two things the self-interaction the mode with itself and then the mode scatters into other modes and so the self-interaction term here what's happening is you get an additional you get a non-linear dumping term so you have linear dumping and you get a non-linear dumping that depends on the amplitude of that mode"
+    },
+    {
+      "start": 3317.38,
+      "end": 3342.2,
+      "text": "And then what a system also does, it says, well, look, I cannot grow exponentially forever. So it increases the damping and it helps the mode. It changes the frequency of the mode to move it out of the resonance machine. It's a very sensible thing to do. The stochastic term does not change because nothing is scattering into this. Nothing is sourcing this. All the other fluctuations are small."
+    },
+    {
+      "start": 3343.72,
+      "end": 3368.54,
+      "text": "Okay, and then here if you do this, take these terms into account, the relevant ones, and you do a theory experiment fit, you will see now no free parameter added by going from linear to nonlinear. I just want to stress this once more, you've got a wonderful agreement. Okay, so now I have to say..."
+    },
+    {
+      "start": 3368.58,
+      "end": 3395.13,
+      "text": "Yeah. So now you could say, aren't you happy? Well, no. Yes and no. But then sometimes when you have this, you say, well, I have one nonlinear theory that seems to fit. Could some other linear theory could also fit. We should be always cautious. So one thing one would really like to have is a theory agnostic way to know if my field modes are interacting or not. And so there are these wonderful methods developed by..."
+    },
+    {
+      "start": 3395.59,
+      "end": 3426.27,
+      "text": "Jörg Schmidmeier and Jürgen Berges. Jörg Schmidmeier is doing ultracold atoms experiments and Jürgen Berges is a cosmologist. Sebastian Erne is a member of our team and was a postdoc in my group for three years. And so what they're doing is they are looking at what the paper is. They want to extract the effective field theory. That's what we're doing. We want to nail down the effective field theory on this liquid interface."
+    },
+    {
+      "start": 3426.34,
+      "end": 3456.38,
+      "text": "and in these papers they adapted methods from field theory in their system quantum field theory in our system thermal field theory how to extract for example to pin down if a field theory is interacting or not and so what you do is you look at higher moments and these higher moments so these are correlation functions and I have to tell you on what but let me first talk you through"
+    },
+    {
+      "start": 3456.52,
+      "end": 3487.83,
+      "text": "So what you're saying is if I have a Gaussian state, that in field theory language would mean I have a free field theory. My modes are not interacting. And there is a theorem and that states, well, if I have a Gaussian field theory and I calculate higher moments, higher order correlation functions, I can always decompose them into the disconnected correlation function, into pairs of correlation functions."
+    },
+    {
+      "start": 3488.55,
+      "end": 3520.38,
+      "text": "And in general, any higher full correlation function would have the disconnected parts. If it's Gaussian, this is all there is. But if it's not Gaussian, it also has irreducible terms or connected correlation function, meaning it interacts. And so this is the whole thing in there. And now you can say, let me write down higher moments, higher order correlation functions, and let me check if they actually can be written as"
+    },
+    {
+      "start": 3520.45,
+      "end": 3549.56,
+      "text": "this disconnected function, if I can fully express it in terms of disconnected correlation function or if there is an irreducible term. If that's there, then the thing is interacting. That's what we do. We extract this. This is why we did the statistical approach. So now we have a measure that doesn't care about the theory. I'm just using basic statistics and that allows me to see if my modes are interacting or not."
+    },
+    {
+      "start": 3550.02,
+      "end": 3571.74,
+      "text": "We actually extracted up to 12th order, but signal-to-noise ratio is not very meaningful. So what we're plotting is up to six order correlation functions. This is just a two-point correlation function, which can be used in a statistics way to actually extract exponential growth and dumping as well. So forget about this. We can do this in a single trajectory here. It's not a quantum system."
+    },
+    {
+      "start": 3572.2,
+      "end": 3599.71,
+      "text": "And so what we see initially here, this is the statistics, the noise distribution in our system. Initially, it seems Gaussian. But this is because the detection noise is Gaussian. And we know what the Gaussian thing. Actually, what we would require that the connected part is 0 if it's Gaussian. What we see that there is a constant. It's constant. It's not 0. So it means there were some correlation in our initial state. Why that is, we don't know. But we will find out with our interferometer."
+    },
+    {
+      "start": 3600.04,
+      "end": 3629.5,
+      "text": "So there's some initial correlation in our system that may be there because of a finite size. However, in the linear phase, this correlation is not changing because it's a linear dynamics. It doesn't change the correlations in the system. But when it becomes nonlinear, the connected part is changing. And so you get this change in these higher moments exactly when the theory becomes nonlinear. And this is what we're seeing here. Now we can get an exact prediction when you go from linear to nonlinear."
+    },
+    {
+      "start": 3631.88,
+      "end": 3661.21,
+      "text": "Okay, and then we want one more thing. We wanted to study. So this is how we, this is the primary excited bands here. And then we see that there's a scattering into a secondary, which is three times the omega naught. That's also what's predicted from preheating what should be happening. But preheating predicts something else. It predicts that you should not just scatter into three omega naught."
+    },
+    {
+      "start": 3661.32,
+      "end": 3692.44,
+      "text": "it has to then grow with three times of this exponential growth rate. So if this is the slope of the primary, the slope of the secondary, which is three times omega naught, has to grow three times as fast. And so again, we have theory and experiment comparison. Note that there is also, for care analysis predicts that it could also excite the three times omega naught band."
+    },
+    {
+      "start": 3692.52,
+      "end": 3708.51,
+      "text": "but with a different growth rate and this thing here in the experiment this little deviation we explain in the paper in very detail why we have this and where this is coming from so what is happening this mode here"
+    },
+    {
+      "start": 3708.55,
+      "end": 3735.35,
+      "text": "starts to become at this point one would say oh the mode here is clearly nonlinear but what's really happening here is that this mode already starts decaying into the secondary so while here seemingly still linear it starts decaying into this secondary bond which secondary bond can be populated again can be calculated through is in agreement with our theoretical prediction"
+    },
+    {
+      "start": 3735.59,
+      "end": 3749.24,
+      "text": "Now we needed to check if it's really three times the primary. So if this is the primary log slope, the growth rate, and if you take it times three, then you will see that this is exactly where the secondary lies."
+    },
+    {
+      "start": 3750.21,
+      "end": 3774.93,
+      "text": "and then you can see how you get the spreading initially you have what you get is the m mode stays conserved that can be explained due to symmetries why this has to be and what's happening is you start occupying a higher kr mode because you're going to a different frequency band and so here from the primary how it starts to populate the secondary and slowly then in then the analogy at some point breaks down"
+    },
+    {
+      "start": 3774.93,
+      "end": 3795.45,
+      "text": "in cosmology what's believed that this spreading would continue and it would the universe would thermalize and that's that's really it and i'm running so much over time um i just stopped thank you so much thank you silke right questions please"
+    },
+    {
+      "start": 3797.32,
+      "end": 3826.84,
+      "text": "Thank you, Silke, for this nice talk. I have a question. I was impressed by your nice result where you study correlation. You see departure from gaussianity due to interaction. You will know that for quantum information, being gaussian or not is really an issue. Could it be that this can bring some..."
+    },
+    {
+      "start": 3827.05,
+      "end": 3858.68,
+      "text": "lie to the information loss paradox that this non-linearity could affect the information loss for a black hole. So where is it coming from? In order to answer this question, where is it coming from? That the initial state has some correlations. A thermal state, if it's a quantum vacuum."
+    },
+    {
+      "start": 3858.76,
+      "end": 3887.55,
+      "text": "but if it's a thermal state initially it should be uncorrelated this I don't believe it is being created through the ramp at the beginning I don't think it is being created it needs to be checked as well this is because this is between the different trajectories really where we sample I have a feeling it comes through due to the finite size system and"
+    },
+    {
+      "start": 3888.13,
+      "end": 3919.64,
+      "text": "so we have this reduced density of states but also I believe it is the vibrational noise so I think it is just something that is due to the way we conduct experiments in other words would that still be there if you have an infinite system so I don't know I have to say we don't know why if we could go back so the first thing we need to do the very first thing we need to do and this is what we're working on so we developed this new technique"
+    },
+    {
+      "start": 3919.72,
+      "end": 3944.73,
+      "text": "which is fantastic actually we want to look what is here first I want to make sure it's not being created maybe because of when the shaker amplitude ramps up that is not something we are accidentally exciting through the dynamics through the linear dynamics because the linear dynamics we are taking this into account we are taking also in the simulation we take this"
+    },
+    {
+      "start": 3944.84,
+      "end": 3974.33,
+      "text": "driving force into account we're taking this ramp also into account but is there something else that happens I don't know is it that we are creating it okay so we have to make sure that this is something that's intrinsic to the initial state so all we need to do is take a fluid cell and just mono it without moving it and try to understand the initial state in the system if then this correlation is still there then we need to think of what is creating it I'm a bit in the dark I would imagine that"
+    },
+    {
+      "start": 3974.41,
+      "end": 4005.11,
+      "text": "The confinement could maybe cause something. Some misalignment, some tiny thing. I have to be honest, I'm puzzled by it. Some systematic vibrations. We have better noise isolating platforms in the other lab, in the new lab. I don't know. I have to be honest, I just don't know what it is. It's driving me a bit mad, but we don't know what it is. But I think it is fair to say it seems to be..."
+    },
+    {
+      "start": 4005.41,
+      "end": 4030.43,
+      "text": "persistent it seems I don't think this is a I also have to say if we put into initial state if we put this correlation in this is how so we create an initial state with some correlation which would fit this linear plateau if we put it as an initial state this correlation and then uses in a simulation all the way it would describe wonderfully what's going on"
+    },
+    {
+      "start": 4031.21,
+      "end": 4064.3,
+      "text": "So I think it is there. I just don't know why. And I don't think in around a black hole is necessary that this would also be there. So I don't think this is something you can map onto the gravity domain. That was a wonderful overview. Thank you very much. Nicola asked about foundational studies of quantum mechanics using quantum simulators and how your mathematical insight might help us understand our experiments. I don't know if you've thought about the gravitational extensions of quantum."
+    },
+    {
+      "start": 4064.3,
+      "end": 4088.51,
+      "text": "and how the upcoming experiments that are interfacing quantum with at least classical gravity or even special relativity sort of level gravity, let alone GR, how those might connect to some of your predictions. A lot of what you're doing is sort of assuming, as far as I understand, that quantum mechanics operates in the normal way, is not impacted by gravity at all."
+    },
+    {
+      "start": 4088.51,
+      "end": 4119.0,
+      "text": "But if it is impacted by gravity, are there differences in some of your predictions that would be apparent, for example, in upcoming nanomechanical experiments or multi-component BC experiments when they're much larger? So my five cent answer to this is, so first of all, this is, the easy answer would be no connection. But this thing that's not quite truthful. So what it is, it's about what the analogs are very sensible for is."
+    },
+    {
+      "start": 4119.37,
+      "end": 4153.79,
+      "text": "is to get a very deep understanding of the systems and using tools developed that could be used for a variety of different experimentation where one looks at gravitational effects in combination with superfluids. Not fluids, perhaps, because you're interested in quantum gravity or semi-classical. Do I want to say more? Well, one..."
+    },
+    {
+      "start": 4153.86,
+      "end": 4182.01,
+      "text": "I think whenever we work with a system and want to use it as a sensor or as something bigger, we really need to have an extremely deep understanding. And what I feel is like perhaps this general scheme to extract this effective fuel theory to this precision, and even better than we are doing, this is just the beginning, especially in all these ultra-cold atom systems. I think this is needed to really use it as a detector, for example, not just as a simulator."
+    },
+    {
+      "start": 4182.79,
+      "end": 4208.15,
+      "text": "So I think that, in general, people who are working on this interface can bring some value to any other collaboration. So I would say my students are ideal to make connections and learning concepts and toolboxes from two different fields. And this can then be applied to other interesting studies. So yes, I think there's huge potential there."
+    },
+    {
+      "start": 4208.81,
+      "end": 4238.48,
+      "text": "combining different areas, especially the ones you had in mind. It's a fantastic idea. Right. So for example, most of the predictions for quantum influenced by classical gravity are very much on mean field or center of mass or something close to that. But you discussed Schmidmeier's work and his higher order correlation measurements. And so I'm wondering if, you know, curve space time or deviation from curve space time model can be sensitive at higher order correlations to some of those gravitational modifications of quantum. So that's sort of what I had in mind."
+    },
+    {
+      "start": 4238.48,
+      "end": 4258.49,
+      "text": "To be honest, it was through the discussions with Jörg that initially when Jörg started looking at, we are long-term collaborators and we meet once a year for, I don't know, eight years or whatever and we would get together in Vienna in a nice cafe house and I remember six years ago he was telling me about this."
+    },
+    {
+      "start": 4258.63,
+      "end": 4282.97,
+      "text": "methods and he seemed really worried because he said how well do I understand the system and he was in a crisis and that sort of pushed me into a crisis because it made me realize I need to know that as well and so I think it is this it's clearly I was motivated from Jörg but here what is nice in principle I have to deliver nicer results because when I interact with my system I don't destroy it."
+    },
+    {
+      "start": 4283.78,
+      "end": 4308.06,
+      "text": "I can measure it, I mean I do heat it up, I do interfere with it but these effects are so small that it's negligible at the temperatures we are doing this. So I think that there is a stepping change to me how people do also these ultra-cold atoms experiments and they are simply getting better and better in terms of control but also in terms of the theory understanding of those."
+    },
+    {
+      "start": 4308.2,
+      "end": 4340.63,
+      "text": "And having that extra layer of theory understanding in these new methods allow you again to enhance the control. So it's a constant feedback loop between theory and experiment, which I believe analog gravity also is contributing to. Right, I think that we are going terribly out of time. So maybe I'll suggest to ask further question to Silke during the lunch break. And let's thank Silke and Gennady for the session."
+    }
+  ]
+}

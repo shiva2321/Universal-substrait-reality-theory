@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "video_id": "g1nbZ4PctOI",
+    "url": "https://www.youtube.com/watch?v=g1nbZ4PctOI",
+    "title": "Curvature Demonstrated + Comments | Space Time | PBS Digital Studios",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 419,
+    "upload_date": "20150708",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 8.969,
+  "created_at": "2026-12-15T05:13:51.558650+00:00",
+  "text": "Hey, everybody. You guys had a lot of questions and comments regarding last week's episode about straight lines and curved spaces. That material is really important to get down visually before we move on to the rest of the relativity series. So today, I'm going to step back and take some time to address your questions, hopefully in a way that clears things up. The question I saw most from you guys in the comments had to do with exactly what tangency and parallel transportive vectors mean on the sphere. It seems that we weren't entirely clear in the episode. And some of you thought that we were being logically circular about what those definitions mean. So I think a hands-on demo might make the logic here a little more transparent. First, let's clarify what the word tangent means, since there's a couple of different ways you could read that. Suppose I have a vector on the sphere. Clearly, that vector doesn't lie on the surface of the sphere. That's impossible. Instead, it's tangent to the sphere. Every vector we ever dealt with in this episode was tangent to the sphere. But being tangent to the sphere at this point does not mean that you're tangent to this black curve at this point. See that? There's an angle between these guys. If instead I look at a vector that's pointing like this, that is tangent to this curve. Geodesics are curves that take vectors that are tangent to themselves and keep them tangent when those vectors are parallel transported along the curve. We're going to talk about parallel transport now. So on a standard basketball, this curve right here turns out to be a great circle. It's a geodesic. Let's prove it. How do I take this tangent vector and parallel transport him along this curve? OK, here's the point of confusion. This vector right now is drawn super, super long because it'll make it more visible on camera. But I want you to imagine that this vector is actually only very, very, very short, microscopically short, but still tangent to the curve. Now, imagine zooming in on this little patch of the sphere. If you zoom in on that little patch of the sphere, that little patch of the sphere is barely distinguishable from an entire plane that lies tangent to the sphere at that same point, the plane in which this little vector actually lives. So the idea is that in a tiny little patch of the sphere, the ant can pretend that he's instead living on the plane that's tangent to the sphere. And in that plane, he knows exactly what it means to parallel transport a vector. So suppose he parallel transports the vector a tiny, tiny amount and then projects back onto the plane, makes another little patch, and does the same thing. He ends up, and now I'm going to blow up the vector again to make it more visible, sliding and projecting down, sliding and projecting down, sliding and projecting down. Suppose that he breaks up the trajectory from here to here into 1,000 steps and does that process. Then he repeats it, breaking it up into 10,000 steps. then 100,000 steps, then a million steps, every time taking very, very, very small vectors and smaller and smaller and smaller patches, drawing the curve out on the sphere that he generates through this process. In the limit, he will end up producing this great circle. And whatever curve you generate in that limit is what we mean by a geodesic on the sphere. Let's contrast that situation with what happens along this curve on the basketball, which is not an arc of a great circle and thus not a geodesic. This time I want you to pretend the curve is already drawn and the ant is going to take this vector and try to parallel transport it along that curve. If he uses the same rule as before, moves in small patches and pretend that he lives on a plane within each patch and uses a billion small patches as he slides that vector around and follows the same procedure but keeping it in the same direction that it was before, this guy does not stay tangent. Take a look. Here's the larger vector. Starts here. Parallel transporting it would do this, and that is not tangent. Tangent would look like this, but it ends up like this, so therefore that's not a geodesic. In fact, suppose that the ant at this location takes a great circle going through that same point that is tangent to this curve at that point. Even in that little patch, it will be able to tell that the curve deviates away from that tangent geodesic. In other words, even on very small patches, you can tell that this arc is curved and not straight in the same way that you could with a comparable arc living on the plane. Even plane-wise and patch-wise, this is not a straight line. It is not a geodesic. Let me respond to a few more specific comments you guys had. David Shee and Sam B. Skate were both asking how the dimensionality of the ambient space in which the surface of the sphere is embedded, namely the 3D ambient space, affects the discussion of curvature on the sphere. Well, it doesn't. The ambient space is just there as a visual aid for you, but everything we've been discussing is intrinsic to the sphere itself. For instance, the surface of Earth you can tell is curved by following the same procedure the ant does. Patch by patch, lay down a regular XY grid like you do in math class. Try to parallel transport a vector along a curve. Keep sliding your patch along and remaking a grid. If you take a vector and go from New York to Los Angeles and then slide back along some other curve, you'll realize that the vector you get back in New York isn't parallel to the one that you started with. Therefore, you can determine just by living on Earth's surface that Earth's surface is a curved space. There is one point where I did mention the ambient 3D space. but only intrinsically to talk about parallel transport in a 3D space. Neopic Windfire pointed out that we did that at minute seven in our parallel transport video. In that point in the video, the Earth that was shown was supposed to be the physical three-dimensional Earth, and we were taking a vector and moving it along a circle in orbit around the Earth. If you wanted to know if the three-dimensional space around Earth is curved, you would follow the procedure of using Euclidean three-dimensional rules to parallel transport that vector around a circle and see if you end up with the same vector you started with. If you do, then the 3D space around Earth is flat. But if you don't, then the 3D space around Earth is curved. Finally, Akhmat Joshi asked, how can two geodesics actually converge or diverge in a curved space? But clarify the question. The real question is whether two parallel geodesics or initially parallel geodesics can converge or diverge. If they do, you know your space is curved. Here's a demonstration. Take two lines that are at the equator of Earth and both pointing north, two line segments. Those are both going to lie along a line of longitude. They're initially parallel. Now follow those two lines of longitude, and eventually you'll see that they converge at the North Pole, even though neither person on those trajectories turned. They were both geodesics. The fact that they do converge eventually is another indication that the surface of a sphere is curved. I hope this explains away some of the confusion you guys were having regarding geodesics and curved spaces. I wanted to make sure this was on better footing before we moved on to flat spacetime geometry in the next episode. Remember, after that, we'll be putting the notions of curvature and flat spacetime together to discuss what curved spacetime is, what the curves and vectors in that space mean, and how it helps explain away Newtonian gravity. All that will be coming up in the forthcoming episodes of Spacetime.",
+  "segments": [
+    {
+      "start": 2.47,
+      "end": 29.3,
+      "text": "Hey, everybody. You guys had a lot of questions and comments regarding last week's episode about straight lines and curved spaces. That material is really important to get down visually before we move on to the rest of the relativity series. So today, I'm going to step back and take some time to address your questions, hopefully in a way that clears things up. The question I saw most from you guys in the comments had to do with exactly what tangency and parallel transportive vectors mean on the sphere. It seems that we weren't entirely clear in the episode."
+    },
+    {
+      "start": 29.3,
+      "end": 58.14,
+      "text": "And some of you thought that we were being logically circular about what those definitions mean. So I think a hands-on demo might make the logic here a little more transparent. First, let's clarify what the word tangent means, since there's a couple of different ways you could read that. Suppose I have a vector on the sphere. Clearly, that vector doesn't lie on the surface of the sphere. That's impossible. Instead, it's tangent to the sphere. Every vector we ever dealt with in this episode was tangent to the sphere. But being tangent to the sphere at this point does not mean that you're tangent to"
+    },
+    {
+      "start": 58.14,
+      "end": 77.43,
+      "text": "this black curve at this point. See that? There's an angle between these guys. If instead I look at a vector that's pointing like this, that is tangent to this curve. Geodesics are curves that take vectors that are tangent to themselves and keep them tangent when those vectors are parallel transported along the curve. We're going to talk about parallel transport now."
+    },
+    {
+      "start": 77.96,
+      "end": 104.13,
+      "text": "So on a standard basketball, this curve right here turns out to be a great circle. It's a geodesic. Let's prove it. How do I take this tangent vector and parallel transport him along this curve? OK, here's the point of confusion. This vector right now is drawn super, super long because it'll make it more visible on camera. But I want you to imagine that this vector is actually only very, very, very short, microscopically short, but still tangent to the curve."
+    },
+    {
+      "start": 104.13,
+      "end": 131.71,
+      "text": "Now, imagine zooming in on this little patch of the sphere. If you zoom in on that little patch of the sphere, that little patch of the sphere is barely distinguishable from an entire plane that lies tangent to the sphere at that same point, the plane in which this little vector actually lives. So the idea is that in a tiny little patch of the sphere, the ant can pretend that he's instead living on the plane that's tangent to the sphere."
+    },
+    {
+      "start": 131.71,
+      "end": 160.51,
+      "text": "And in that plane, he knows exactly what it means to parallel transport a vector. So suppose he parallel transports the vector a tiny, tiny amount and then projects back onto the plane, makes another little patch, and does the same thing. He ends up, and now I'm going to blow up the vector again to make it more visible, sliding and projecting down, sliding and projecting down, sliding and projecting down. Suppose that he breaks up the trajectory from here to here into 1,000 steps and does that process. Then he repeats it, breaking it up into 10,000 steps."
+    },
+    {
+      "start": 160.51,
+      "end": 187.97,
+      "text": "then 100,000 steps, then a million steps, every time taking very, very, very small vectors and smaller and smaller and smaller patches, drawing the curve out on the sphere that he generates through this process. In the limit, he will end up producing this great circle. And whatever curve you generate in that limit is what we mean by a geodesic on the sphere. Let's contrast that situation with what happens along this curve on the basketball, which is not an arc of a great circle and thus not a geodesic."
+    },
+    {
+      "start": 187.97,
+      "end": 214.72,
+      "text": "This time I want you to pretend the curve is already drawn and the ant is going to take this vector and try to parallel transport it along that curve. If he uses the same rule as before, moves in small patches and pretend that he lives on a plane within each patch and uses a billion small patches as he slides that vector around and follows the same procedure but keeping it in the same direction that it was before, this guy does not stay tangent. Take a look. Here's the larger vector. Starts here."
+    },
+    {
+      "start": 214.72,
+      "end": 233.47,
+      "text": "Parallel transporting it would do this, and that is not tangent. Tangent would look like this, but it ends up like this, so therefore that's not a geodesic. In fact, suppose that the ant at this location takes a great circle going through that same point that is tangent to this curve at that point."
+    },
+    {
+      "start": 233.51,
+      "end": 259.49,
+      "text": "Even in that little patch, it will be able to tell that the curve deviates away from that tangent geodesic. In other words, even on very small patches, you can tell that this arc is curved and not straight in the same way that you could with a comparable arc living on the plane. Even plane-wise and patch-wise, this is not a straight line. It is not a geodesic. Let me respond to a few more specific comments you guys had."
+    },
+    {
+      "start": 259.49,
+      "end": 288.26,
+      "text": "David Shee and Sam B. Skate were both asking how the dimensionality of the ambient space in which the surface of the sphere is embedded, namely the 3D ambient space, affects the discussion of curvature on the sphere. Well, it doesn't. The ambient space is just there as a visual aid for you, but everything we've been discussing is intrinsic to the sphere itself. For instance, the surface of Earth you can tell is curved by following the same procedure the ant does. Patch by patch, lay down a regular XY grid like you do in math class. Try to parallel transport a vector along a curve."
+    },
+    {
+      "start": 288.26,
+      "end": 309.12,
+      "text": "Keep sliding your patch along and remaking a grid. If you take a vector and go from New York to Los Angeles and then slide back along some other curve, you'll realize that the vector you get back in New York isn't parallel to the one that you started with. Therefore, you can determine just by living on Earth's surface that Earth's surface is a curved space. There is one point where I did mention the ambient 3D space."
+    },
+    {
+      "start": 309.12,
+      "end": 332.58,
+      "text": "but only intrinsically to talk about parallel transport in a 3D space. Neopic Windfire pointed out that we did that at minute seven in our parallel transport video. In that point in the video, the Earth that was shown was supposed to be the physical three-dimensional Earth, and we were taking a vector and moving it along a circle in orbit around the Earth. If you wanted to know if the three-dimensional space around Earth is curved, you would follow the procedure of"
+    },
+    {
+      "start": 332.58,
+      "end": 354.06,
+      "text": "using Euclidean three-dimensional rules to parallel transport that vector around a circle and see if you end up with the same vector you started with. If you do, then the 3D space around Earth is flat. But if you don't, then the 3D space around Earth is curved. Finally, Akhmat Joshi asked, how can two geodesics actually converge or diverge in a curved space? But clarify the question. The real question is whether two"
+    },
+    {
+      "start": 354.06,
+      "end": 383.54,
+      "text": "parallel geodesics or initially parallel geodesics can converge or diverge. If they do, you know your space is curved. Here's a demonstration. Take two lines that are at the equator of Earth and both pointing north, two line segments. Those are both going to lie along a line of longitude. They're initially parallel. Now follow those two lines of longitude, and eventually you'll see that they converge at the North Pole, even though neither person on those trajectories turned. They were both geodesics. The fact that they do converge eventually is another indication that the surface of a sphere"
+    },
+    {
+      "start": 383.54,
+      "end": 409.66,
+      "text": "is curved. I hope this explains away some of the confusion you guys were having regarding geodesics and curved spaces. I wanted to make sure this was on better footing before we moved on to flat spacetime geometry in the next episode. Remember, after that, we'll be putting the notions of curvature and flat spacetime together to discuss what curved spacetime is, what the curves and vectors in that space mean, and how it helps explain away Newtonian gravity. All that will be coming up in the forthcoming episodes of Spacetime."
+    }
+  ]
+}

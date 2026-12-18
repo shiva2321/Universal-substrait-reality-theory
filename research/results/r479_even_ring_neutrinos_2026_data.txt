@@ -1,0 +1,57 @@
+
+==============================================================================
+A. The test, and a control: the charged leptons
+==============================================================================
+  charged leptons, p = 1: u = 1.9894  (ring needs u <= 1; Koide needs u = sqrt 2 = 1.4142 for x = m^0.5)
+  charged leptons, p = 2: u = 1.8334  (ring needs u <= 1; Koide needs u = sqrt 2 = 1.4142 for x = m^0.5)
+  charged leptons, x = sqrt(m)  (Koide form): u = 1.41421, phi = 2.31662 rad  -> u^2 = 1.99999
+  So a ring (u <= 1) cannot give the charged leptons for any p; this is E173's result in a Fourier test.
+
+==============================================================================
+B. Neutrinos: scan of the lightest mass m0 for the ring condition u <= 1
+==============================================================================
+  NO, x = m^2 (mass = s)  : u(m0 -> 0) = 1.9148, u(0.4 eV) = 0.0102, roots of u = 1 at m0 = 0.02806 eV;  ring allowed for 15 % of the log-scan
+  NO, x = m  (mass = s^2): u(m0 -> 0) = 1.5811, u(0.4 eV) = 0.0051, roots of u = 1 at m0 = 0.01145 eV;  ring allowed for 20 % of the log-scan
+  IO, x = m^2 (mass = s)  : u(m0 -> 0) = 1.0003, u(0.4 eV) = 0.0101, roots of u = 1 at m0 = 0.000747 eV;  ring allowed for 36 % of the log-scan
+  IO, x = m  (mass = s^2): u(m0 -> 0) = 1.0001, u(0.4 eV) = 0.0051, roots of u = 1 at m0 = 2.822e-06 eV;  ring allowed for 68 % of the log-scan
+
+==============================================================================
+C. The even-ring points (u = 1 exactly: t_a = t_b, equal spacing) and their predictions
+==============================================================================
+  NO, p = 1: lightest = 2.806e-02 eV, masses = (2.8065e-02, 2.9352e-02, 5.7416e-02) eV, sum = 0.1148 eV, m_beta = 0.0294 eV, m_bb = 0.0091-0.0291 eV, phi = 2.1203 rad
+      vs cosmology: sum / 0.052 (LCDM) = 2.21;  sum / 0.111 (w0wa) = 1.03;  m_beta / KATRIN = 0.065
+  NO, p = 2: lightest = 1.145e-02 eV, masses = (1.1452e-02, 1.4319e-02, 5.1382e-02) eV, sum = 0.0772 eV, m_beta = 0.0144 eV, m_bb = 0.0024-0.0132 eV, phi = 2.1588 rad
+      vs cosmology: sum / 0.052 (LCDM) = 1.48;  sum / 0.111 (w0wa) = 0.70;  m_beta / KATRIN = 0.032
+  IO, p = 1: lightest = 7.470e-04 eV, masses = (4.9078e-02, 4.9825e-02, 7.4699e-04) eV, sum = 0.0997 eV, m_beta = 0.0488 eV, m_bb = 0.0186-0.0482 eV, phi = 5.2098 rad
+      vs cosmology: sum / 0.052 (LCDM) = 1.92;  sum / 0.111 (w0wa) = 0.90;  m_beta / KATRIN = 0.108
+  IO, p = 2: lightest = 2.822e-06 eV, masses = (4.9073e-02, 4.9820e-02, 2.8219e-06) eV, sum = 0.0989 eV, m_beta = 0.0488 eV, m_bb = 0.0186-0.0482 eV, phi = 5.2229 rad
+      vs cosmology: sum / 0.052 (LCDM) = 1.90;  sum / 0.111 (w0wa) = 0.89;  m_beta / KATRIN = 0.108
+
+  Why IO is special: the ring's flux can make one mode massless, leaving the pair (1, 1) equal: x = A(0, 3/2, 3/2).
+  Measured IO has m1 ~ m2 and m3 small, i.e. the same pattern.  Small flux offset eps from phi = pi:
+    p = 2:  x_light = A eps^2/2,  x_1 - x_2 = sqrt(3) A sin(eps)
+    IO at m_light = 0: masses = (0.04907, 0.04982, 0) eV, u = 1.00009, sum = 0.09889 eV
+
+==============================================================================
+D. Monte Carlo over oscillation-parameter errors (20000 draws, Gaussian 1 sigma)
+==============================================================================
+  NO, p = 1: root exists in 100 % of draws; lightest = 2.791e-02 / 2.806e-02 / 2.822e-02 eV (16/50/84 %); sum = 0.1142 / 0.1148 / 0.1154 eV
+  NO, p = 2: root exists in 100 % of draws; lightest = 1.138e-02 / 1.145e-02 / 1.153e-02 eV (16/50/84 %); sum = 0.0768 / 0.0772 / 0.0776 eV
+  IO, p = 1: root exists in 100 % of draws; lightest = 7.382e-04 / 7.472e-04 / 7.561e-04 eV (16/50/84 %); sum = 0.0991 / 0.0996 / 0.1002 eV
+  IO, p = 2: root exists in 100 % of draws; lightest = 2.751e-06 / 2.822e-06 / 2.899e-06 eV (16/50/84 %); sum = 0.0984 / 0.0989 / 0.0994 eV
+
+==============================================================================
+E. What this means (plain)
+==============================================================================
+  1. The ring bound that killed the charged leptons is a bound on hierarchy.  Neutrinos only need u <= 1.
+  2. Inverted ordering: the ring's natural pattern (0, 1, 1) is the inverted pattern (u = sqrt(1 + 3 d^2) with d = 0.0077,
+     an automatic consequence of m1 ~ m2).  The ring is allowed for ANY lightest mass above ~3 micro-eV (p = 2) or
+     ~0.8 meV (p = 1); the even ring (u = 1) sits exactly at that edge, so it is a bound, not a sharp prediction.
+  3. Normal ordering: needs a quasi-degenerate spectrum: lightest >= 0.011 eV (p = 2) or 0.028 eV (p = 1),
+     i.e. sum >= 0.077 or 0.115 eV (the oscillation minimum for NO is 0.059 eV).
+  4. Every ring-allowed case has a sum of masses of 0.077 eV or more.  DESI + CMB in LCDM allows < 0.064 eV, so the
+     ring-for-neutrinos is disfavoured unless dark energy evolves (w0wa limit 0.16 eV).  That ties it to B's
+     evolving dark energy, and to JUNO (mass ordering) and CMB-S4 (sum).
+  5. Limits of the test: a Z3 circulant has FIXED eigenvectors (Fourier modes), so it cannot make the PMNS mixing;
+     the mixing must come from a separate input.  Three ring parameters fit three masses, so only the even-ring
+     case (u = 1, two parameters) predicts anything (the lightest mass).

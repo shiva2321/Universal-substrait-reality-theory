@@ -1,0 +1,229 @@
+{
+  "metadata": {
+    "video_id": "hYc97J2MZIo",
+    "url": "https://www.youtube.com/watch?v=hYc97J2MZIo",
+    "title": "Will Constructor Theory REWRITE Physics?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 979,
+    "upload_date": "20211020",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 17.043,
+  "created_at": "2026-12-15T02:29:32.184805+00:00",
+  "text": "The people behind the greatest leaps in physics, like Einstein, Newton, Heisenberg, all had the uncanny ability to see the fundamentals, to see the deepest underlying facts about the world, and from simple statements about reality they built up their incredible theories. Well, what if we had a recipe book for doing exactly this? One might be just around the corner. Pretty much all of physics can be boiled down to the following. Step 1. Describe some aspect of the universe with numbers, like the temperature, pressure, etc. of gas, or the position, velocity, etc. of a particle. Step 2. Come up with a set of equations that predict how those numbers change over time, e.g. the laws of thermodynamics or Newton's laws of motion. Step 3. Based on some initial state, a starting set of these numbers predict how the system will evolve at future times. Step 4. Profit by building heat engines, airplanes, skyscrapers, and our entire modern world. In short, physics works by applying dynamical laws to some input state in order to predict an output state. We consider those laws to be true when these predictions match reality. This mechanistic approach to describing the world has been wildly successful. In fact it's hard to imagine another way to do physics. Except that, in many ways, the mechanistic approach may have reached its limit. It's nice to have a set of equations for each separate aspect of the world. But if these theories are really true, then they should ultimately come together into some master theory. And they do to an extent. You can derive all of thermodynamics and newtonian mechanics and electromagnetism and so on from two master theories, quantum mechanics and Einstein's general relativity. But the master theory that unifies those last two has so far eluded us. For nearly a century, our greatest minds have been trying to come up with dynamical laws that describe all of nature, a mechanistic theory of everything. And they have failed. Some are starting to wonder if we need to rethink how we do physics at the fundamental level. One such approach is constructor theory, developed by David Deutsch and Chiara Marletto at Oxford University since 2012. In the mechanistic approach, the fundamentals are the mathematical descriptions of how a process occurs. In constructor theory, the fundamentals are simpler. They are binary facts about whether or not a particular process is possible. It uses theories like general relativity and quantum mechanics, along with more fundamental conservation laws or principles, to rule out impossible output states given an input state of a system. The transformations between the input and output states are dubbed tasks, and if a task is possible, then there exists a system known as a constructor which can perform a task. Constructor theory is inspired by information theory and the theory of quantum computation. As David Deutsch says, if a quantum computer can in principle simulate any process in physics, then all of physics can be expressed in terms of the theory of quantum computation. This hails back to the work of John von Neumann, who came up with the concept of the universal constructor. Basically a generalization of a universal computer. It's a system that can perform any computation or physical task, including creating a copy of itself. This notion could be used as a way to describe how nature works. We can break up reality in terms of constructors that can cause changes in the world via tasks, transformations that for a given constructor are either possible or impossible. Ultimately constructor theory is about something called the counterfactual, which in constructor theory is a sort of meta-fact. It's the fact of whether or not a given task is possible or impossible for a given constructor. And in fact, the counterfactuals are more important than the constructors. As Marletto puts it, this is the science of can and can't, which is also the title of her PopSci book on the subject. The power of constructor theory is that it allows us to explore physics without having to solve the detailed equations of motion. On the one hand, that allows us to make far more general statements about how a system can behave. I'll come back to an example of that, but it also potentially allows us to understand aspects of nature where we don't even know the dynamical laws, for example understanding the union of quantum mechanics and general relativity. Before we see how constructor theory is going to explain everything, let's look at a simple example to define some of these concepts. The mechanistic philosophy that dominates physics really started with Isaac Newton, so it's appropriate to start with the falling apple that apocryphally inspired a lot of this. In Newton's picture, the apple has a current state, stationary, up in the tree. We use that state as the input, apply the laws of gravity and motion, and we find the output state that the apple fell to the ground. In the constructor theory view, we ask what tasks are possible or impossible for the apple given its input state. Is it possible for the apple to stay where it is, hovering in the air? No, it's not. The laws of general relativity forbid this task. As a free-falling body, the apple must follow a geodesic through spacetime, which results in it falling towards the earth. What about the task of the apple transmuting into gold? Once again, this task is impossible since it's ruled out by the laws of quantum mechanics and the principle of conservation of energy. In fact, the only possible task available to our apple is the one which results in its outward state that we calculated earlier. This just serves to give an idea of the perspective shift in constructor theory. But let's look at a case where this is actually useful. David Deutsch gives the example of a perpetual motion machine of the first kind, a device from which infinite energy can be extracted. For example, a wheel powered by falling water that also pumps the same water back to the top while at the same time driving an electric generator. We can rule out the possibility of this with a mechanistic explanation, talking about the torque induced by the generator to slow the wheel, which stops it pumping water fast enough to maintain the same power. But that's not very general. We need a separate mechanistic approach to rule out every different type of perpetual motion machine. Or we could take a shortcut. The law of conservation of energy says that it's impossible to create energy from nothing And the second law of thermodynamics tells us that it's impossible for a non-isolated system to keep running forever. By applying general rules about what is possible or impossible, by applying counterfactual statements, we can rule out a much larger space of impossible processes than in the mechanistic approach. You'd be justified in thinking that there is nothing new here. We already use counterfactuals regularly in physics. There's a whole family of rules and laws and theorems. That say what can and can't be. We cobble them together into chains of deductive reasoning to carve out our physical laws. They are the sculpture that's left after we carve off all of the can'ts from the marble block of all possible mathematics. But there's something a little ad hoc about the way these rules are applied. An aim of constructor theory is to formalize our statements about what is possible and impossible into a sort of algebra of possibility at its heart. Constructor theory is based on information theory and uses related tools like set theory in its formalism. It focuses on what can and can't be done with information. This means that constructor theory can be applied even when we don't know the dynamical laws of a system when we don't have a full mechanistic theory. For example, Chiara Malato has used constructor theory to describe a scenario for testing whether gravity is quantum in nature. And we certainly don't have a mechanistic theory for quantum gravity. This approach relies on defining systems of information, called information media, and how systems of quantum information or superinformation media must differ from regular information media, which would be purely classical. For example, for systems of quantum information there's a particular task that is possible that would be impossible for classical systems. That task is entanglement between information elements, the qubits in the quantum case. The thought experiment goes as follows. You have two qubits. One could in principle be entangled with the other. That means their states could be correlated in a way that allows them to have an apparently non-local effect on each other. That entanglement has to be initially induced by a local interaction. The qubits must come into contact. Or it could be induced by a chain of contact, one qubit to another to another to our final qubit. From the definitions of what an information medium is, Marletto argues that this chain of quantum elements is equivalent to a quantum field, and she argues that only a superinformation medium, aka a quantum field, could mediate the entanglement of two spatially separated qubits. Therefore, if we could design an experiment that showed that gravity could induce entanglement between separated qubits, then gravity has to have quantum properties. This is cool because it gives us an experimental test of quantum gravity that has absolutely no dependence on a particular theory of quantum gravity. It doesn't need the dynamical laws of such a theory, or even of quantum mechanics or general relativity as they currently stand. At the very least it pairs down the facts that we need to assume about the mechanistic theory in order to make the argument, in this case just the way informational elements interact, say by entanglement. David Deutsch has said that constructor theory may be the most fundamental way to describe reality, in which case the rest of physics can be derived from constructor theory once it's properly developed. That is a lofty claim. But consider how previous great theories emerged. They came from deductive reasoning, the application of crystal clear logic to the most stripped down facts about the world. Einstein's general theory of relativity came from asking what were the inevitable implications of simple statements like the equivalence principle and the invariance of the speed of light. Werner Heisenberg came up with the first version of quantum mechanics by stripping away all but the bare facts about the nature of electron energy levels, including abandoning any pre-existing dynamical laws. Deutsch has called such efforts antecedents of constructor theory, which sounds presumptuous, but it gets to the spirit of the effort, to formalize the process of applying logical deduction from the barest facts, or counterfactuals, of what is possible And what is impossible within this physical space-time. Before we get to comments, I want to tell you about a new documentary series on PBS Voices, American Veteran, Keep It Close. Each episode tells a story of a US military veteran and a special object that they have from their time in service. A vial of lip gloss, a small stone, even a microphone. And how these mementos help to keep them grounded through extreme circumstances. Check it out, link in our description, and let them know that spacetime sent you. As always, if you've joined us on Patreon, I can't emphasize enough how helpful your support is in keeping this show going. But today I want to give a huge shout out to our Big Bang supporter Ari Paul. Ari, without your support, the task of spacetime would be impossible, which in the language of constructor theory makes you a counterfactual. We are humbled and grateful that as one of the deciders of what is and isn't possible in this universe, you've decided that the laws of physics should permit the existence of spacetime. Last time we talked about the latest ideas on the weird world of quantum tunneling. Let's see what you had to say. Jeff Page has a great question. Could a particle tunnel through nothing? As in, could it quantum tunnel even through empty space? In fact, do particles travel at all, or do their wave functions just randomly tunnel every which way so that their apparent path is just the averaging out of all this motion? There's a lot to unpack here. First, on the question of whether tunneling can happen through empty space. A particle moving in free space does have a range of possible positions defined by the spread of its position wave function. So if you want to define tunneling as the particle not being exactly what you thought it would be, then the answer is sort of yes. A particle can appear some distance from its most likely position. But that's not the technical definition of tunneling. The presence of a barrier changes the potential energy in that barrier region. If that potential barrier is too high for the particle to cross by virtue of its own energy, its wave function drops away exponentially. Tunneling is explicitly defined as motion across this exponential decay to the other side of the barrier. As for whether we can think of all motion as tunneling, well not by technical definition, it's probably better to think of all motion as not motion, but rather as the evolution of the wave function until some event causes a choice of position to be made. At that time, the position is chosen from all possible positions, including the low chance of some unexpected jumps. Farfa asks a related question. Can the travel during a tunneling event be considered travel at all? Does it just start existing on the other side of the barrier without crossing the intervening space? Well, this is a tough one. It's not clear that the particle itself is ever inside the barrier, but its wave function certainly is inside the barrier, and its wave function does seem to take time to traverse that barrier. It's very very difficult to define a reasonable concept of time to measure how long this takes, as we discussed in that episode, but various efforts since the 1980s using various definitions of crossing time have shown that it's not instantaneous. In some cases it's pretty quick, quicker than light would make the same journey sands the barrier. Dragwrath once says, and I quote, Interesting if this does indeed get confirmed to be unable to violate causality. This may be able to greatly strengthen the case for distance being an emergent consequence of causality. If every particle's wave function is really spread over all space, can anything really move at all except in relation to something, say, a causal update propagating through a network? To that I only have Daniel Jensen's comment to quote in reply. That feel when causality is only highly statistically likely. You know guys, these comments are telling me that you lot are really starting to get a sense of how far our perception of reality is from baseline reality. For example, we could be a simulation. TB Atlas says that the universe saves CPU space by not fully rendering particles that aren't being viewed by the player. This leads to entities sometimes glitching through walls. Seriously though, imagine you built a video game and one day you noticed the mobs were tapping on the walls and measuring frame rates. Be quiet everyone, back to your assigned paths, the devs will notice.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 31.99,
+      "text": "The people behind the greatest leaps in physics, like Einstein, Newton, Heisenberg, all had the uncanny ability to see the fundamentals, to see the deepest underlying facts about the world, and from simple statements about reality they built up their incredible theories. Well, what if we had a recipe book for doing exactly this? One might be just around the corner. Pretty much all of physics can be boiled down to the following."
+    },
+    {
+      "start": 32.13,
+      "end": 49.85,
+      "text": "Step 1. Describe some aspect of the universe with numbers, like the temperature, pressure, etc. of gas, or the position, velocity, etc. of a particle. Step 2. Come up with a set of equations that predict how those numbers change over time, e.g. the laws of thermodynamics or Newton's laws of motion."
+    },
+    {
+      "start": 49.99,
+      "end": 76.73,
+      "text": "Step 3. Based on some initial state, a starting set of these numbers predict how the system will evolve at future times. Step 4. Profit by building heat engines, airplanes, skyscrapers, and our entire modern world. In short, physics works by applying dynamical laws to some input state in order to predict an output state. We consider those laws to be true when these predictions match reality."
+    },
+    {
+      "start": 76.77,
+      "end": 95.32,
+      "text": "This mechanistic approach to describing the world has been wildly successful. In fact it's hard to imagine another way to do physics. Except that, in many ways, the mechanistic approach may have reached its limit. It's nice to have a set of equations for each separate aspect of the world."
+    },
+    {
+      "start": 95.49,
+      "end": 118.59,
+      "text": "But if these theories are really true, then they should ultimately come together into some master theory. And they do to an extent. You can derive all of thermodynamics and newtonian mechanics and electromagnetism and so on from two master theories, quantum mechanics and Einstein's general relativity. But the master theory that unifies those last two has so far eluded us."
+    },
+    {
+      "start": 118.82,
+      "end": 135.39,
+      "text": "For nearly a century, our greatest minds have been trying to come up with dynamical laws that describe all of nature, a mechanistic theory of everything. And they have failed. Some are starting to wonder if we need to rethink how we do physics at the fundamental level."
+    },
+    {
+      "start": 135.65,
+      "end": 155.26,
+      "text": "One such approach is constructor theory, developed by David Deutsch and Chiara Marletto at Oxford University since 2012. In the mechanistic approach, the fundamentals are the mathematical descriptions of how a process occurs. In constructor theory, the fundamentals are simpler."
+    },
+    {
+      "start": 155.3,
+      "end": 172.99,
+      "text": "They are binary facts about whether or not a particular process is possible. It uses theories like general relativity and quantum mechanics, along with more fundamental conservation laws or principles, to rule out impossible output states given an input state of a system."
+    },
+    {
+      "start": 173.41,
+      "end": 190.78,
+      "text": "The transformations between the input and output states are dubbed tasks, and if a task is possible, then there exists a system known as a constructor which can perform a task. Constructor theory is inspired by information theory and the theory of quantum computation."
+    },
+    {
+      "start": 190.98,
+      "end": 219.62,
+      "text": "As David Deutsch says, if a quantum computer can in principle simulate any process in physics, then all of physics can be expressed in terms of the theory of quantum computation. This hails back to the work of John von Neumann, who came up with the concept of the universal constructor. Basically a generalization of a universal computer. It's a system that can perform any computation or physical task, including creating a copy of itself."
+    },
+    {
+      "start": 219.62,
+      "end": 248.63,
+      "text": "This notion could be used as a way to describe how nature works. We can break up reality in terms of constructors that can cause changes in the world via tasks, transformations that for a given constructor are either possible or impossible. Ultimately constructor theory is about something called the counterfactual, which in constructor theory is a sort of meta-fact. It's the fact of whether or not a given task is possible or impossible for a given constructor."
+    },
+    {
+      "start": 248.84,
+      "end": 268.67,
+      "text": "And in fact, the counterfactuals are more important than the constructors. As Marletto puts it, this is the science of can and can't, which is also the title of her PopSci book on the subject. The power of constructor theory is that it allows us to explore physics without having to solve the detailed equations of motion."
+    },
+    {
+      "start": 268.87,
+      "end": 295.61,
+      "text": "On the one hand, that allows us to make far more general statements about how a system can behave. I'll come back to an example of that, but it also potentially allows us to understand aspects of nature where we don't even know the dynamical laws, for example understanding the union of quantum mechanics and general relativity. Before we see how constructor theory is going to explain everything, let's look at a simple example to define some of these concepts."
+    },
+    {
+      "start": 295.65,
+      "end": 325.5,
+      "text": "The mechanistic philosophy that dominates physics really started with Isaac Newton, so it's appropriate to start with the falling apple that apocryphally inspired a lot of this. In Newton's picture, the apple has a current state, stationary, up in the tree. We use that state as the input, apply the laws of gravity and motion, and we find the output state that the apple fell to the ground. In the constructor theory view, we ask what tasks are possible or impossible for the apple given its input state."
+    },
+    {
+      "start": 325.64,
+      "end": 350.78,
+      "text": "Is it possible for the apple to stay where it is, hovering in the air? No, it's not. The laws of general relativity forbid this task. As a free-falling body, the apple must follow a geodesic through spacetime, which results in it falling towards the earth. What about the task of the apple transmuting into gold? Once again, this task is impossible since it's ruled out by the laws of quantum mechanics and the principle of conservation of energy."
+    },
+    {
+      "start": 351.01,
+      "end": 366.04,
+      "text": "In fact, the only possible task available to our apple is the one which results in its outward state that we calculated earlier. This just serves to give an idea of the perspective shift in constructor theory. But let's look at a case where this is actually useful."
+    },
+    {
+      "start": 366.47,
+      "end": 394.52,
+      "text": "David Deutsch gives the example of a perpetual motion machine of the first kind, a device from which infinite energy can be extracted. For example, a wheel powered by falling water that also pumps the same water back to the top while at the same time driving an electric generator. We can rule out the possibility of this with a mechanistic explanation, talking about the torque induced by the generator to slow the wheel, which stops it pumping water fast enough to maintain the same power."
+    },
+    {
+      "start": 394.82,
+      "end": 409.43,
+      "text": "But that's not very general. We need a separate mechanistic approach to rule out every different type of perpetual motion machine. Or we could take a shortcut. The law of conservation of energy says that it's impossible to create energy from nothing"
+    },
+    {
+      "start": 409.61,
+      "end": 438.74,
+      "text": "And the second law of thermodynamics tells us that it's impossible for a non-isolated system to keep running forever. By applying general rules about what is possible or impossible, by applying counterfactual statements, we can rule out a much larger space of impossible processes than in the mechanistic approach. You'd be justified in thinking that there is nothing new here. We already use counterfactuals regularly in physics. There's a whole family of rules and laws and theorems."
+    },
+    {
+      "start": 438.74,
+      "end": 458.33,
+      "text": "That say what can and can't be. We cobble them together into chains of deductive reasoning to carve out our physical laws. They are the sculpture that's left after we carve off all of the can'ts from the marble block of all possible mathematics. But there's something a little ad hoc about the way these rules are applied."
+    },
+    {
+      "start": 458.53,
+      "end": 487.29,
+      "text": "An aim of constructor theory is to formalize our statements about what is possible and impossible into a sort of algebra of possibility at its heart. Constructor theory is based on information theory and uses related tools like set theory in its formalism. It focuses on what can and can't be done with information. This means that constructor theory can be applied even when we don't know the dynamical laws of a system when we don't have a full mechanistic theory."
+    },
+    {
+      "start": 487.53,
+      "end": 514.65,
+      "text": "For example, Chiara Malato has used constructor theory to describe a scenario for testing whether gravity is quantum in nature. And we certainly don't have a mechanistic theory for quantum gravity. This approach relies on defining systems of information, called information media, and how systems of quantum information or superinformation media must differ from regular information media, which would be purely classical."
+    },
+    {
+      "start": 514.82,
+      "end": 530.04,
+      "text": "For example, for systems of quantum information there's a particular task that is possible that would be impossible for classical systems. That task is entanglement between information elements, the qubits in the quantum case."
+    },
+    {
+      "start": 530.6,
+      "end": 557.24,
+      "text": "The thought experiment goes as follows. You have two qubits. One could in principle be entangled with the other. That means their states could be correlated in a way that allows them to have an apparently non-local effect on each other. That entanglement has to be initially induced by a local interaction. The qubits must come into contact. Or it could be induced by a chain of contact, one qubit to another to another to our final qubit."
+    },
+    {
+      "start": 557.51,
+      "end": 587.39,
+      "text": "From the definitions of what an information medium is, Marletto argues that this chain of quantum elements is equivalent to a quantum field, and she argues that only a superinformation medium, aka a quantum field, could mediate the entanglement of two spatially separated qubits. Therefore, if we could design an experiment that showed that gravity could induce entanglement between separated qubits, then gravity has to have quantum properties."
+    },
+    {
+      "start": 587.56,
+      "end": 602.65,
+      "text": "This is cool because it gives us an experimental test of quantum gravity that has absolutely no dependence on a particular theory of quantum gravity. It doesn't need the dynamical laws of such a theory, or even of quantum mechanics or general relativity as they currently stand."
+    },
+    {
+      "start": 602.73,
+      "end": 630.17,
+      "text": "At the very least it pairs down the facts that we need to assume about the mechanistic theory in order to make the argument, in this case just the way informational elements interact, say by entanglement. David Deutsch has said that constructor theory may be the most fundamental way to describe reality, in which case the rest of physics can be derived from constructor theory once it's properly developed. That is a lofty claim."
+    },
+    {
+      "start": 630.34,
+      "end": 651.45,
+      "text": "But consider how previous great theories emerged. They came from deductive reasoning, the application of crystal clear logic to the most stripped down facts about the world. Einstein's general theory of relativity came from asking what were the inevitable implications of simple statements like the equivalence principle and the invariance of the speed of light."
+    },
+    {
+      "start": 651.65,
+      "end": 681.25,
+      "text": "Werner Heisenberg came up with the first version of quantum mechanics by stripping away all but the bare facts about the nature of electron energy levels, including abandoning any pre-existing dynamical laws. Deutsch has called such efforts antecedents of constructor theory, which sounds presumptuous, but it gets to the spirit of the effort, to formalize the process of applying logical deduction from the barest facts, or counterfactuals, of what is possible"
+    },
+    {
+      "start": 681.25,
+      "end": 703.71,
+      "text": "And what is impossible within this physical space-time. Before we get to comments, I want to tell you about a new documentary series on PBS Voices, American Veteran, Keep It Close. Each episode tells a story of a US military veteran and a special object that they have from their time in service. A vial of lip gloss, a small stone, even a microphone."
+    },
+    {
+      "start": 703.78,
+      "end": 731.71,
+      "text": "And how these mementos help to keep them grounded through extreme circumstances. Check it out, link in our description, and let them know that spacetime sent you. As always, if you've joined us on Patreon, I can't emphasize enough how helpful your support is in keeping this show going. But today I want to give a huge shout out to our Big Bang supporter Ari Paul. Ari, without your support, the task of spacetime would be impossible, which in the language of constructor theory makes you a counterfactual."
+    },
+    {
+      "start": 731.91,
+      "end": 760.09,
+      "text": "We are humbled and grateful that as one of the deciders of what is and isn't possible in this universe, you've decided that the laws of physics should permit the existence of spacetime. Last time we talked about the latest ideas on the weird world of quantum tunneling. Let's see what you had to say. Jeff Page has a great question. Could a particle tunnel through nothing? As in, could it quantum tunnel even through empty space?"
+    },
+    {
+      "start": 760.39,
+      "end": 778.04,
+      "text": "In fact, do particles travel at all, or do their wave functions just randomly tunnel every which way so that their apparent path is just the averaging out of all this motion? There's a lot to unpack here. First, on the question of whether tunneling can happen through empty space."
+    },
+    {
+      "start": 778.18,
+      "end": 799.23,
+      "text": "A particle moving in free space does have a range of possible positions defined by the spread of its position wave function. So if you want to define tunneling as the particle not being exactly what you thought it would be, then the answer is sort of yes. A particle can appear some distance from its most likely position. But that's not the technical definition of tunneling."
+    },
+    {
+      "start": 799.3,
+      "end": 817.75,
+      "text": "The presence of a barrier changes the potential energy in that barrier region. If that potential barrier is too high for the particle to cross by virtue of its own energy, its wave function drops away exponentially. Tunneling is explicitly defined as motion across this exponential decay to the other side of the barrier."
+    },
+    {
+      "start": 818.28,
+      "end": 842.84,
+      "text": "As for whether we can think of all motion as tunneling, well not by technical definition, it's probably better to think of all motion as not motion, but rather as the evolution of the wave function until some event causes a choice of position to be made. At that time, the position is chosen from all possible positions, including the low chance of some unexpected jumps. Farfa asks a related question."
+    },
+    {
+      "start": 842.95,
+      "end": 868.03,
+      "text": "Can the travel during a tunneling event be considered travel at all? Does it just start existing on the other side of the barrier without crossing the intervening space? Well, this is a tough one. It's not clear that the particle itself is ever inside the barrier, but its wave function certainly is inside the barrier, and its wave function does seem to take time to traverse that barrier."
+    },
+    {
+      "start": 868.26,
+      "end": 896.28,
+      "text": "It's very very difficult to define a reasonable concept of time to measure how long this takes, as we discussed in that episode, but various efforts since the 1980s using various definitions of crossing time have shown that it's not instantaneous. In some cases it's pretty quick, quicker than light would make the same journey sands the barrier. Dragwrath once says, and I quote, Interesting if this does indeed get confirmed to be unable to violate causality."
+    },
+    {
+      "start": 896.39,
+      "end": 923.26,
+      "text": "This may be able to greatly strengthen the case for distance being an emergent consequence of causality. If every particle's wave function is really spread over all space, can anything really move at all except in relation to something, say, a causal update propagating through a network? To that I only have Daniel Jensen's comment to quote in reply. That feel when causality is only highly statistically likely."
+    },
+    {
+      "start": 923.81,
+      "end": 949.08,
+      "text": "You know guys, these comments are telling me that you lot are really starting to get a sense of how far our perception of reality is from baseline reality. For example, we could be a simulation. TB Atlas says that the universe saves CPU space by not fully rendering particles that aren't being viewed by the player. This leads to entities sometimes glitching through walls."
+    },
+    {
+      "start": 949.41,
+      "end": 962.75,
+      "text": "Seriously though, imagine you built a video game and one day you noticed the mobs were tapping on the walls and measuring frame rates. Be quiet everyone, back to your assigned paths, the devs will notice."
+    }
+  ]
+}

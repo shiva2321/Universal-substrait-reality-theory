@@ -1,0 +1,42 @@
+r270 / E265 -- tolerances of 'mass = (Z3 circulant)^2' and the profile dictionary
+  exact structure: eigenvalues of A = [0.04035 0.58021 2.37944]; masses = squares [1.62812e-03 3.36646e-01 5.66173e+00];  Q = 0.6666666667
+
+==============================================================================
+A. How exact must the symmetric structure be?  Q after breaking it by a relative amount xi
+==============================================================================
+  required: |Q - 2/3| below the measured precision 5.1e-06.  rms |delta Q| at relative breaking xi:
+    xi:   1.0e-06   3.2e-06   1.0e-05   3.2e-05   1.0e-04   3.2e-04   1.0e-03   3.2e-03   1.0e-02   3.2e-02   1.0e-01
+    heavy-partner masses not equal (M_F splitting)         1.3e-07   4.2e-07   1.3e-06   4.3e-06   1.3e-05   4.4e-05   1.3e-04   4.3e-04   1.4e-03   4.3e-03   1.4e-02
+    hop asymmetry |c(+)| != |c(-)| (non-Hermitian circul   3.3e-07   1.1e-06   3.3e-06   1.1e-05   3.3e-05   1.1e-04   3.3e-04   1.0e-03   3.2e-03   8.3e-03   5.9e-03
+    left-right mismatch (random breaking of m_R = m_L^da   1.6e-07   4.7e-07   1.6e-06   5.1e-06   1.7e-05   4.8e-05   1.6e-04   5.0e-04   1.6e-03   5.0e-03   1.3e-02
+    Z3 breaking inside the circulant (random Hermitian t   4.6e-07   1.4e-06   4.5e-06   1.4e-05   4.3e-05   1.4e-04   4.6e-04   1.4e-03   4.4e-03   1.3e-02   3.3e-02
+  largest xi that keeps rms |delta Q| < 5.1e-6:
+    heavy-partner masses not equal (M_F splitting)              : xi < 3.8e-05
+    hop asymmetry |c(+)| != |c(-)| (non-Hermitian circulant)    : xi < 1.5e-05
+    left-right mismatch (random breaking of m_R = m_L^dagger)   : xi < 3.2e-05
+    Z3 breaking inside the circulant (random Hermitian term)    : xi < 1.1e-05
+  => partner masses must be degenerate to ~4e-5, and the circulant's symmetry exact to a few 1e-5 to 1e-4.  Exact discrete
+     symmetries (an unbroken Z3 acting on the three sites, with M_F carried by one heavy mode) give that for free; any
+     approximate or radiatively broken symmetry does not.
+
+==============================================================================
+B. Profile dictionary: what profile on the three sites gives u = sqrt 2?
+==============================================================================
+  wrapped Gaussian (heat-kernel) profile, standard deviation w on a circle of circumference 2 pi:
+     without aliasing (only n = 0, +-1):  u = 2 exp(-w^2/2) = sqrt 2  ->  w^2 = ln 2, w = 0.8326 rad = 47.7 deg
+     with all aliased harmonics:           w = 1.0193 rad = 58.4 deg  = 0.487 of the site spacing; w^2 = 1.0389
+  ring Green's function (Yukawa, mass mu in units of 1/radius):  mu = 1.0613, mu^2 = 1.1264  (no aliasing: mu^2 = 1 + sqrt2 = 2.4142)
+  von Mises (circular Gaussian) profile exp(kappa cos x):  kappa = 1.4062  (equivalent std 0.843 rad = 48.3 deg)
+  and the profile centre sits 12.73 deg = 0.106 of a spacing from the heaviest site (delta = 2/9 rad).
+  profile heights at the three sites (tau, e, mu; this sign of delta puts the electron at k = 1): [1.     0.017  0.2438]; masses ~ height^2.
+  None of w^2 = ln 2, mu^2 = 1 + sqrt 2, kappa = 1.41, or the 12.7 deg displacement is a number the medium has been shown
+  to supply.  The dictionary re-expresses u = sqrt 2 as one shape parameter of one profile; it adds no prediction.
+
+==============================================================================
+C. Scales if the square is a universal seesaw
+==============================================================================
+  m_tau = y_tau^2 v^2 / M_F with v = 174 GeV:   M_F = y^2 * 17.0 TeV;  y = 1 -> 17 TeV,  y = 0.1 -> 0.17 TeV.
+  Direct searches for vector-like leptons exclude partners below roughly 1 TeV (typed from memory), so y_tau >~ 0.24
+  would be needed; partners at 1-20 TeV are what this reading predicts (a prediction of the reading, not of the medium).
+  In the ring picture of E70/E71 the natural heavy partner is the first excited (massive) mode of the same zero-mode
+  profile, which has one mass M for all three sites by the Z3 symmetry: universality of M_F is then not extra tuning.

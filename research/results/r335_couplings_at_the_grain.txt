@@ -1,0 +1,82 @@
+
+==============================================================================
+r335 / E330  The three couplings of the Standard Model at the grain scale
+==============================================================================
+inputs at M_Z = 91.1876 GeV: 1/alpha = 127.951, sin^2 theta_W = 0.23122, alpha_s = 0.1180, y_t = 0.95
+  GUT-normalised 1/alpha_i(M_Z): 1/alpha_1 = 59.020, 1/alpha_2 = 29.585, 1/alpha_3 = 8.475
+
+A. values at the Planck mass M_Pl = 1.221e+19 GeV (ln(M_Pl/M_Z) = 39.44)
+   1/alpha_i at M_Pl, one loop : 33.29  49.46  52.41
+   1/alpha_i at M_Pl, two loops: 33.05  49.15  52.90   (y_t at M_Pl = 0.391)
+   two loops without the top Yukawa: 33.03  49.13  52.87   (so the top term moves 1/alpha by 0.02, 0.02, 0.03)
+   Monte Carlo over input errors (1500 draws): 1/alpha_i(M_Pl) = 33.05 +- 0.01, 49.15 +- 0.01, 52.90 +- 0.06
+   (alpha_3 dominates the error: alpha_s(M_Z) is known to 0.8 percent)
+   g_i^2 at M_Pl (g_1 GUT-normalised): 0.380  0.256  0.238 ;  with the standard g'^2 = (3/5) g_1^2: g'^2 = 0.228
+   Threshold check: moving the start to mu = m_t and ignoring top/Higgs matching changes 1/alpha_i(M_Pl) by about
+   0.07 for SU(3) (one Dirac flavour: (2/3)/(2 pi) ln(m_t/M_Z)); smaller for the others. Negligible next to what follows.
+
+B. where do pairs of couplings cross? (two loops, central inputs)
+   1/alpha_1 = 1/alpha_2 at mu = 1.09e+13 GeV, where 1/alpha = 42.20
+   1/alpha_2 = 1/alpha_3 at mu = 2.89e+16 GeV, where 1/alpha = 46.13
+   1/alpha_1 = 1/alpha_3 at mu = 1.72e+14 GeV, where 1/alpha = 40.39
+   the three crossing scales spread over 7.9 e-folds (they would coincide for a single unified point)
+
+C. best single scale at which the three couplings are closest (GUT-normalised Y, SU(5) factor 5/3)
+   smallest spread (max - min of 1/alpha_i) = 3.19 at mu = 1.72e+14 GeV; couplings there: 40.39  43.57  40.39
+   experimental errors on 1/alpha_i there: 0.005  0.006  0.061
+   chi^2 for 'all three equal' at that scale, common value free: 144043 for 2 degrees of freedom
+   the three must be moved by 1.53, -1.66, 1.52 in 1/alpha to meet (threshold corrections of this size would be needed)
+   at the Planck mass itself (GUT-normalised): spread 19.8 in 1/alpha (about 44 % of the value)
+
+D. the hypercharge normalisation is a convention; how close are the three at M_Pl for each choice?
+   1/alpha_2 = 49.15, 1/alpha_3 = 52.90 at M_Pl (these are not conventional)
+   normalisation k with 1/alpha_Y' = (1/k)(1/alpha_Y):  k = 1 means Q = T3 + Y with Y(L) = -1/2 (the standard g')
+   standard 1/alpha_Y(M_Pl) = (5/3)(1/alpha_1) = 55.08
+   k = 1  (standard g', Y(L) = -1/2)    1/alpha:   55.08   49.15   52.90   spread  11.3 % of mean
+   k = 5/3 (SU(5) embedding)            1/alpha:   33.05   49.15   52.90   spread  44.1 % of mean
+   k = 4  (Y -> 2Y)                     1/alpha:   13.77   49.15   52.90   spread 101.4 % of mean
+   k = 1/4                              1/alpha:  220.33   49.15   52.90   spread 159.3 % of mean
+   k = 36 (Y -> 6Y)                     1/alpha:    1.53   49.15   52.90   spread 148.8 % of mean
+   -> only the standard normalisation (k = 1) and the SU(5) one (k = 5/3) are 'natural'; k = 1 puts the three within about 11 % (max-min),
+      but that is a coincidence of a convention (Y -> 2Y would put one at 4 times the others). It is not evidence.
+
+E1. the textbook unification test: take alpha_1 = alpha_2 at some scale, run down, predict alpha_s(M_Z)
+   alpha_1 = alpha_2 at 1.09e+13 GeV (1/alpha = 42.20). Starting alpha_3 equal there and running down predicts
+   1/alpha_3(M_Z) = 13.48, i.e. alpha_s(M_Z) = 0.0742  against measured 0.1180 +- 0.0009  (49 sigma off)
+   (this is the standard result: the Standard Model alone does not unify; with the 3/8 start at a common scale the
+    alpha_s it implies is too small)
+
+E2. all three EQUAL at the Planck mass, run DOWN: what do they give at M_Z?  (two loops)
+   obs: 1/alpha_em = 127.951, sin^2 theta_W = 0.23122, alpha_s = 0.1180
+   k = 5/3 (SU(5): 'three equal in GUT normalisation')
+     best common 1/alpha_G = 52.60:  1/alpha_em(M_Z) = 164.0 (28 % off),  sin^2 theta_W = 0.2015 (-13 % off),  alpha_s = 0.1226 (4 % off)
+     (one number at the grain, three numbers out; the usual 2-loop and threshold effects are ~1 in 1/alpha_G)
+   k = 1  (standard g' as the third coupling)
+     best common 1/alpha_G = 52.80:  1/alpha_em(M_Z) = 129.3 (1 % off),  sin^2 theta_W = 0.2570 (11 % off),  alpha_s = 0.1195 (1 % off)
+     (one number at the grain, three numbers out; the usual 2-loop and threshold effects are ~1 in 1/alpha_G)
+   (for k = 5/3 the three would have to be equal in GUT normalisation, but alpha_1 and alpha_2 really meet at 1e13 GeV, not at the
+    Planck mass, so the 5/3 version gives the wrong sin^2 theta_W and a strong coupling that blows up above M_Z)
+
+F. look-elsewhere on the remark 'g^2 is about 1/4 at the Planck mass' (4 pi / 52 = 0.24)
+   g'^2, g_2^2, g_3^2 at M_Pl = 0.228  0.256  0.238 ; mean 0.240 ; 1/4 is 3.8 % from the mean
+   a random number in (0.1, 0.5) lies within 4 % of some p/q with q <= 8 in 52 % of cases (10 fractions)
+   -> a match to 1/4 at this accuracy is what chance gives about every second try; it is not a derivation.
+      (and 1/alpha at the grain is uncertain by the unmodelled threshold corrections, about +-1 to +-3 in 1/alpha.)
+
+H. look-elsewhere: how often do RANDOM couplings of the observed size come out this equal at some natural scale?
+   scales any   : observed best relative spread (max-min)/mean = 0.089 ; chance that random couplings do as well: 0.227 (2.1 bits)
+   scales planck: observed best relative spread (max-min)/mean = 0.115 ; chance that random couplings do as well: 0.040 (4.6 bits)
+   (null = each 1/alpha_i(M_Z) drawn log-uniform within a factor 2 of its measured value; one loop; k in {1, 5/3};
+    'any' = best of all scales from M_Z to M_Pl, 'planck' = the grain scale only.  The null is my choice, so read the bits as a rough guide.)
+   -> near-equality at some scale between M_Z and the Planck mass is not rare; near-equality AT the Planck mass is rarer but
+      depends on the k = 1 convention, and costs a few bits once normalisation and scale choices are counted.
+
+SUMMARY (computed here)
+   * The three couplings at the grain are all weak (1/alpha about 33 to 53, i.e. g^2 about 0.24 to 0.38) and within a
+     factor 1.6 of each other; with the standard hypercharge normalisation (k = 1) within 11 % (max-min).
+   * They do not meet at one point (best scale 1.7e14 GeV, closest approach 1.5 units of 1/alpha; formal chi^2 ~ 1e5 because
+     alpha_em and sin^2 theta_W are known so well). alpha_1 = alpha_2 at 1e13 GeV, alpha_2 = alpha_3 at 3e16 GeV.
+   * Equal couplings at the Planck mass, with the standard hypercharge normalisation, give 1/alpha_em(M_Z) and alpha_s to about 1 %
+     but sin^2 theta_W 11 % too high (0.257 vs 0.231): a one-parameter near-fit, 4 % chance for random couplings (4.6 bits) once the
+     normalisation choice is counted, and the normalisation (k = 1) is a convention. Treat it as a hint, not a derivation.
+   * With the SU(5) normalisation (3/8 at the grain) the match fails (1/alpha_em 28 % off, sin^2 theta_W 13 % off).

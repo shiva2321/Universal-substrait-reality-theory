@@ -1,0 +1,44 @@
+galaxies loaded: 175
+after Q<3, inc>=30: 153
+galaxies/points kept: 147 2696  (McGaugh+2016: 153 / 2693)
+
+=== T1: flow rule alone = Newton from visible matter ===
+fixed Y (0.5 disk, 0.7 bulge): rms(log gobs - log gbar) = 0.281 dex; median ratio gobs/gbar = 2.71
+  g_bar in [1e-13.0,1e-11.5): N= 155  median gobs/gbar =   7.84
+  g_bar in [1e-11.5,1e-11.0): N= 684  median gobs/gbar =   4.74
+  g_bar in [1e-11.0,1e-10.5): N= 612  median gobs/gbar =   3.11
+  g_bar in [1e-10.5,1e-10.0): N= 549  median gobs/gbar =   2.01
+  g_bar in [1e-10.0,1e-9.0): N= 616  median gobs/gbar =   1.36
+per-galaxy best-fit Newton, Y_disk free up to 3 (no halo): chi2/N median = 17.1; galaxies with chi2/N<2: 16 of 153; median Y_best = 1.85; fraction with Y_best>0.8: 0.83
+GR weak-field size: (v/c)^2 up to 1.6e-06; the flow-shear part is the same order. Needed enhancement is 2-10x at the edge.
+
+=== T2: radial acceleration relation (RAR) ===
+one-parameter fit (McGaugh form): g_dagger = 1.06e-10 m/s^2, scatter 0.133 dex (observational errors alone ~0.039 dex)
+  galaxy-bootstrap 68%: 9.12e-11 .. 1.32e-10  (distance, inclination and Y_disk systematics add ~20%, McGaugh+2016)
+  c*H0/2pi at H0=67.4 (Planck) = 1.04e-10 ; c*H0/6 = 1.09e-10 ; fitted g_dagger / (cH0/2pi) = 1.02
+  c*H0/2pi at H0=73.0 (SH0ES) = 1.13e-10 ; c*H0/6 = 1.18e-10 ; fitted g_dagger / (cH0/2pi) = 0.94
+
+=== T3: formulas with NO fitted number (a0 typed in from theory) ===
+  Newton / flow rule alone                             mean offset +0.431 dex   scatter 0.281 dex
+  McGaugh RAR, a0=cH0/2pi, H0=67.4                     mean offset +0.018 dex   scatter 0.133 dex
+  McGaugh RAR, a0=cH0/2pi, H0=73.0                     mean offset +0.006 dex   scatter 0.133 dex
+  Verlinde-like g_b+sqrt(cH0 g_b/6), H0=67.4           mean offset -0.061 dex   scatter 0.135 dex
+  Verlinde-like, H0=73.0                               mean offset -0.072 dex   scatter 0.134 dex
+  McGaugh RAR, a0 = fitted g_dagger (1 free number)    mean offset +0.015 dex   scatter 0.133 dex
+
+look-elsewhere: data want a0/(cH0) = 0.155 (+-20%, H0=70.2). Simple coefficients of the form (1/n)pi^m, 1/(2n)pi^m, n<=12, m in -1..1 (108 candidates) inside +-20%: 12  -> ['(1/(2*1))*pi^-1', '(1/(2*10))*pi^1', '(1/(2*11))*pi^1', '(1/(2*12))*pi^1', '(1/(2*3))*pi^0', '(1/(2*9))*pi^1', '(1/2)*pi^-1, power 0.5', '(1/2)*pi^-1, power 1.0', '(1/6)*pi^0, power 0.5', '(1/6)*pi^0, power 1.0', '(1/7)*pi^0, power 0.5', '(1/7)*pi^0, power 1.0']
+  so landing on 1/2pi or 1/6 is NOT a precision match: about 13% of such coefficients would do equally well
+
+=== T4: does the extra pull depend on radius (a fixed-length medium effect) or on acceleration? ===
+held-out scatter of log(gobs/gbar) after removing the best function of radius alone: 0.274 dex; best function of g_bar alone: 0.142 dex (no correction: 0.281)
+
+=== T5: NGC1052-DF2 (flow rule alone should work here) ===
+Newtonian sigma from stars only (M*=2e8, r1/2=2.9 kpc): 6.1 km/s ; observed ~8-14 km/s depending on the globular-cluster sample (literature) ; MOND isolated ~20, with external field 13.4 (+4.8/-3.7) (Famaey+2018)
+deep-MOND isolated sigma_iso = (4/81 G M a0)^(1/4)*... -> 19.9 km/s (check of the 20 km/s quoted)
+typical SPARC dwarf of similar baryon mass: what Newton gives vs. observed at the edge:
+  low-acceleration outer points (g_bar<3e-11): N=143, median Vobs/Vnewton = 2.11, 10th-90th percentile 1.65 - 2.83
+
+=== T6: can the cosmic expansion/Lambda itself push a galaxy edge? (B's grain effects, any Lambda) ===
+  r= 10 kpc: Lambda acceleration c^2*Lambda*r/3 = 1.0e-15 m/s^2 = 8.5e-06 of a0
+  r= 30 kpc: Lambda acceleration c^2*Lambda*r/3 = 3.0e-15 m/s^2 = 2.5e-05 of a0
+  r=100 kpc: Lambda acceleration c^2*Lambda*r/3 = 1.0e-14 m/s^2 = 8.5e-05 of a0

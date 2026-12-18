@@ -1,0 +1,87 @@
+
+==============================================================================
+P1  The medium's own clock: how long the infall takes, and what a simple reversal would give
+==============================================================================
+River: u^2 = (2M/r)(1 - (r_b/r)^3) (E64).  Painleve-Gullstrand time = proper time of rain observers = distant clock at
+large r.  Time for the river to carry matter from the horizon r = 2M down to the bounce radius r_b:
+  dt = (4M/3)[1 - (r_b/2M)^(3/2)] (no floor)  ->  4GM/(3c^3) to all intents (floor changes it by ~(r_b/M)^(3/2)).
+  check (M = 1, r_b = 2e-4): numerical with floor 1.333333 vs analytic no-floor 1.333332; relative difference 1.0e-06
+
+  hole           infall (horizon -> r_b)   round trip if the river simply reversed (2 x infall)
+  1 Msun                          6.57e-06 s                1.31e-05 s  = 4.16e-13 yr
+  10 Msun                         6.57e-05 s                0.000131 s  = 4.16e-12 yr
+  GW250114 remnant, 63 Msun       0.000414 s                0.000827 s  = 2.62e-11 yr
+  Sgr A*                              28.2 s                    56.4 s  = 1.79e-06 yr
+  M87*                            4.27e+04 s                8.54e+04 s  = 0.00271 yr
+  If reversal followed the bounce at once (nothing holding the matter back), every black hole would turn white within
+  ~131 microseconds (10 Msun) to days (M87*) of forming.  Observed holes are black for >= 1e8 - 1e10 yr:
+  ruled out by ~19 orders of magnitude at 10 Msun.  [computed; this is the 'fast' bounce]
+
+==============================================================================
+P2  Where can a re-expanding shell go?  The sub-light zone of the river
+==============================================================================
+u^2 = 1 - f(r) (E64), so u = c exactly at the two horizons r_-, r_+.  Matter can move outward relative to the river only
+where u < c, i.e. between the bounce radius r_b and the inner horizon r_-.  Beyond r_- the river runs inward faster than
+light up to r_+ (the usual trapped zone).
+  1 Msun: r_b = 6.082e-23 m;  r_- = r_b (1 + 6.86e-27);  r_+ = 2GM/c^2 = 2953 m
+  Sub-light zone: 4.2e-49 m thick, i.e. a fraction 6.9e-27 of r_b.  Everything between r_- and r_+ is dragged
+  inward at more than c.  (Same statement as: no outgoing signal crosses r_+ in the exterior geometry.)
+  Consequence [reasoned from the E64 geometry]: a re-expanding shell can reach r_-, but it cannot leave through r_+ into OUR
+  space.  In the extended geometry it would pass into an anti-trapped region and emerge into a SECOND exterior; to emerge
+  into ours the geometry must change near the horizon (a quantum transition, or the horizon evaporating).
+  The river's speed is fixed by the enclosed mass (constraint), |u| > 0 for all r > r_b, so it cannot flip sign smoothly
+  at r_b < r < r_+: reversal needs a front where the Schwarzschild exterior fails.  [reasoned; the front is the missing physics]
+
+==============================================================================
+P3  Delay laws, and what 'still black today' allows
+==============================================================================
+Published estimates of the exterior delay tau(M) (Planck units, tau = c1 M^n):
+  fast             ~ M            Barcelo, Carballo-Rubio & Garay 2016 (bounce ~ twice the light-crossing time)
+  Haggard-Rovelli  ~ 4 k M^2      dimensional estimate of the tunnelling time (k ~ 0.05); quoted form: delay = -(4 r_s/c) ln V0, V0 = e^(-M/2m_P)
+  Hawking first    ~ M^3          evaporate, then bounce at Planck size; the white-hole remnant then lives ~ M^5 (2025 estimate)
+  larger           ~ M e^M, M e^(xi M^2) (Frolov-Vilkovisky; Christodoulou-D'Ambrosio spinfoam)
+  Barcelo et al. 2016: 'transitions with long time scales are pathologically unstable' (Eardley accretion), so: fast, or none.
+
+Observed holes are still black.  Minimum ages below are conservative assumptions, not measurements.
+  Mass at which T_H = T_CMB: 4.5e+22 kg.  Heavier holes absorb more CMB than they emit; evaporation starts only when the
+  CMB has cooled below the hole's temperature (cooling with the late-time Hubble rate 1.81e-18/s).
+
+  hole                   assumed min age   fast        HR M^2 (k=.05)   Hawking-first     verdict
+  a 10 Msun stellar hole   1.0e+08 yr    4.16e-12 yr      2.85e+26 yr      2.10e+70 yr   fast RULED OUT, HR ok, Hawking ok
+  Sgr A* (4.3e6 Msun)      1.0e+09 yr    1.79e-06 yr      5.27e+37 yr      1.66e+87 yr   fast RULED OUT, HR ok, Hawking ok
+  M87* (6.5e9 Msun)        1.0e+09 yr    2.71e-03 yr      1.20e+44 yr      5.75e+96 yr   fast RULED OUT, HR ok, Hawking ok
+
+  Smallest allowed exponent for a power law tau = 4 k M^n t_P with k = 0.05: n >= 1.53 (1.53, 1.36, 1.27).
+    k = 0.005: n >= 1.55
+    k = 0.500: n >= 1.50
+    k = 5.000: n >= 1.47
+  -> any delay that grows slower than M^1.5 or so is excluded, whatever its coefficient.  The 'fast' bounce of P1 (n = 1)
+     is excluded by ~19 orders of magnitude; M^2 and M^3 pass trivially (stellar holes bounce after ~1e24 yr / never).
+
+==============================================================================
+P4  Haggard-Rovelli delay: primordial holes that bounce today, burst rate, and the dark-matter fraction allowed
+==============================================================================
+Mass bouncing today M_b = m_P sqrt(t_H / (4 k t_P)); energy E = M_b c^2.  Rate density (all PBHs of that mass are dark matter, f = 1,
+mass function about one e-fold wide so that bounces are spread over about a Hubble time): R ~ f n_b / (2 t_H), n_b = rho_DM / M_b.
+Observed volumetric FRB rate: 7.3 (+8.8/-3.8) x 10^4 Gpc^-3 yr^-1 above 1e39 erg at z = 0 (Shin et al. 2023, CHIME/FRB catalog 1).
+
+   k      M_b [kg]    radius [cm]   E [erg]     n_b(f=1) [Gpc^-3]   R(f=1) [Gpc^-3 yr^-1]   f_max (R <= FRB rate)
+  0.005   4.37e+23      0.0649    3.93e+47       1.51e+26            5.49e+15            1.3e-11
+  0.050   1.38e+23      0.0205    1.24e+47       4.79e+26            1.74e+16            4.2e-12
+  0.500   4.37e+22     0.00649    3.93e+46       1.51e+27            5.49e+16            1.3e-12
+  Each such burst releases ~1e47 erg, 1e5 - 1e9 times a typical FRB (1e38 - 1e42 erg), so counting them against the FRB rate is a
+  generous limit: f must be below about 1e-11 for k = 0.05.  [computed from the stated assumptions; the rate formula is an
+  order-of-magnitude estimate, the mass function width is assumed]
+  A few bounces per Hubble volume is fine; a dark-matter-sized population of 1e23 kg holes is not.  A bounce signal therefore
+  needs a very small primordial-hole population at that mass.
+
+==============================================================================
+P5  Hawking evaporation waits for the CMB to cool
+==============================================================================
+  1e11 kg                     : T_H = 1.23e+12 K, start of net evaporation after 0 yr, evaporation 2.67e+09 yr
+  1.38e23 kg (HR bounce today): T_H = 0.889 K, start of net evaporation after 1.96e+10 yr, evaporation 7e+45 yr
+  1 Msun                      : T_H = 6.17e-08 K, start of net evaporation after 3.09e+11 yr, evaporation 2.1e+67 yr
+  Sgr A*                      : T_H = 1.44e-14 K, start of net evaporation after 5.76e+11 yr, evaporation 1.66e+87 yr
+  Holes above 4.5e+22 kg gain mass from the CMB today (T_H < 2.7255 K).  A 1.4e23 kg primordial hole is such a hole.
+
+[runtime] 0.8 s

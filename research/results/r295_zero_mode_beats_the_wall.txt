@@ -1,0 +1,69 @@
+
+==============================================================================
+A. One wall: confined energy of a scalar against the chiral zero mode (same condensate W = M0 tanh(M0 y))
+==============================================================================
+  scalar field in the same wall: lowest w^2 = 0.618034 M0^2  -> w = 0.7862 M0   (Poschl-Teller l(l+1)=1: 0.7862)
+  chiral zero mode psi = sech(M0 y):  <p^2> = 0.3333, <W^2> = 0.3333, <-W'> (spin term) = -0.6667  (units M0^2)
+  sum = -1.56e-07: the confinement energy is cancelled exactly by the spin-1/2 term; lam = 0.
+  rms width of the mode = 0.907 / M0;  E_confinement alone would be ~ M0 sqrt(<p^2>+<W^2>) = 0.816 M0
+  The next (continuum) states start at M0, so the heavy partners sit at the wall scale.  The scalar has no such protection.
+  => the Compton wall M c^2 R >= ~2 hbar c is for energy that is confined; a chiral zero mode has none to pay (E = 0 exactly).
+
+==============================================================================
+B. Protection: smooth wiggles of the condensate do not lift the zero modes; no sign change means no zero modes
+==============================================================================
+  ring of length 36/M0, two walls + random smooth wiggles (24 samples with exactly two sign changes):
+    ln lam_min against -int|W| over the short arc: slope 1.000, offset -0.694, rms residual 0.028
+    ln lam_min ranged -13.6 .. -7.9 (the wiggles move the exponent by up to 5.7 e-folds; the zero modes stay)
+  control, W never changes sign (W = 1 + wiggles, min W > 0.3): lam_min = 0.872 .. 0.984 M0  (no light mode: gap of order M0)
+  So the light fermion needs a sign change of the condensate, and not a particular profile: any wiggle on top leaves it, only its overlap exponent moves.
+
+==============================================================================
+C. Two walls (L at the kink, R at the antikink): the mass is the overlap, exact for square walls
+==============================================================================
+  square walls, Mi=Mo=M0, d =   1.0/M0:  m/M0 =       0.399891   ln(m/M0) =    -0.917   minus M0 d =    -1.000   (difference +0.0834)
+  square walls, Mi=Mo=M0, d =   2.0/M0:  m/M0 =       0.137948   ln(m/M0) =    -1.981   minus M0 d =    -2.000   (difference +0.0191)
+  square walls, Mi=Mo=M0, d =   4.0/M0:  m/M0 =      0.0183279   ln(m/M0) =    -3.999   minus M0 d =    -4.000   (difference +0.0007)
+  square walls, Mi=Mo=M0, d =   8.0/M0:  m/M0 =    0.000335463   ln(m/M0) =    -8.000   minus M0 d =    -8.000   (difference +0.0000)
+  square walls, Mi=Mo=M0, d =  12.0/M0:  m/M0 =     6.14421e-6   ln(m/M0) =   -12.000   minus M0 d =   -12.000   (difference +0.0000)
+  square walls, Mi=Mo=M0, d =  16.0/M0:  m/M0 =     1.12535e-7   ln(m/M0) =   -16.000   minus M0 d =   -16.000   (difference +0.0000)
+  square walls, Mi=Mo=M0, d =  24.0/M0:  m/M0 =    3.77513e-11   ln(m/M0) =   -24.000   minus M0 d =   -24.000   (difference +0.0000)
+  square walls, Mi=Mo=M0, d =  32.0/M0:  m/M0 =    1.26642e-14   ln(m/M0) =   -32.000   minus M0 d =   -32.000   (difference +0.0000)
+  square walls, Mi=Mo=M0, d =  40.0/M0:  m/M0 =    4.24835e-18   ln(m/M0) =   -40.000   minus M0 d =   -40.000   (difference +0.0000)
+  square walls, Mi=Mo=M0, d =  51.5/M0:  m/M0 =    4.30362e-23   ln(m/M0) =   -51.500   minus M0 d =   -51.500   (difference +0.0000)
+  square walls, Mi=Mo=M0, d =  60.0/M0:  m/M0 =    8.75651e-27   ln(m/M0) =   -60.000   minus M0 d =   -60.000   (difference +0.0000)
+  fit over d = 1..60:  ln(m/M0) = -1.0005 M0 d + +0.0214   ->  m = 1.022 M0 exp(1.0005 M0 d)  (exponent 1: m = M0 e^-M0 d)
+  tanh walls (width 1/M0), d =    2/M0:  m/M0 = 1.8404e-01   ln =   -1.693
+  tanh walls (width 1/M0), d =    4/M0:  m/M0 = 3.6178e-02   ln =   -3.319
+  tanh walls (width 1/M0), d =    8/M0:  m/M0 = 6.7089e-04   ln =   -7.307
+  tanh walls (width 1/M0), d =   12/M0:  m/M0 = 1.2287e-05   ln =  -11.307
+  tanh walls (width 1/M0), d =   16/M0:  m/M0 = 2.2505e-07   ln =  -15.307
+  tanh walls (width 1/M0), d =   24/M0:  m/M0 = 7.5489e-11   ln =  -23.307
+  tanh walls (width 1/M0), d =   32/M0:  m/M0 = 2.5322e-14   ln =  -31.307
+  asymptotically m e^(M0 d) / M0 = 1.9998, 1.9996, 1.9995 for d = 16, 24, 32 (smooth tanh walls: m = 2 M0 e^-M0 d; square walls: m = M0 e^-M0 d)
+
+==============================================================================
+D. The exponent is set by the condensate between the walls: d ln m / d M_between = -d
+==============================================================================
+  M0 d =  14.4:  d ln m / d M_inside =  -13.900 (expect -(d - 1/2) = -13.9);  d ln m / d M_outside =   0.500
+  M0 d =  30.0:  d ln m / d M_inside =  -29.500 (expect -(d - 1/2) = -29.5);  d ln m / d M_outside =   0.500
+  M0 d =  51.5:  d ln m / d M_inside =  -51.000 (expect -(d - 1/2) = -51.0);  d ln m / d M_outside =   0.500
+  So d ln m / d M_inside = -(M0 d - 1/2) and d ln m / d M_outside = +1/2 (the prefactor sqrt(Mi Mo)).
+  A 1 % shift of the condensate between the walls moves the mass by about (M0 d) %: 14 % to 51 % for the three cases above.
+  (This is the amplification used in E293: any environment that shifts the condensate shifts ln m by M0 d times as much.)
+
+==============================================================================
+E. How many e-folds M0 d = ln(M0/m) each lepton needs, for a wall scale from 0.1 TeV to the Planck mass
+==============================================================================
+  wall scale M0                                            e      mu     tau   spread e-tau   hidden length d_e
+  0.1 TeV (LEP excited-lepton limit, typed)            12.18    6.85    4.03     8.15       2.40e-17 m
+  0.7 TeV (point-size limit 2.8e-19 m: hbar c / R)     14.13    8.80    5.98     8.15       3.98e-18 m
+  1 TeV (LHC vector-like leptons ~1 TeV, typed)        14.49    9.16    6.33     8.15       2.86e-18 m
+  10 TeV                                               16.79   11.46    8.64     8.15       3.31e-19 m
+  100 TeV                                              19.09   13.76   10.94     8.15       3.77e-20 m
+  1e16 GeV (GUT)                                       51.33   46.00   43.17     8.15       1.01e-33 m
+  Planck mass (E70/E71)                                51.53   46.20   43.37     8.15       8.33e-34 m
+
+  The lepton ratios do not depend on M0: x_mu - x_e = -ln(206.768) = -5.332, x_tau - x_mu = -ln(16.817) = -2.822 (E269).
+  Only the overall number of e-folds does: 51.5 at the Planck mass, 14.4 at 1 TeV.  The wall scale M0 must itself be explained.
+  Heavy partners sit at M0 (the first continuum state, section A): M0 < ~0.1 to 1 TeV is excluded [typed], so e^-14 is the least.

@@ -1,0 +1,92 @@
+
+==============================================================================
+A. Cloud mass of a point orientation defect: what stiffness does the electron need?
+==============================================================================
+Model: orientation (director-type) field, hedgehog n = r_hat.  Energy density = K/r^2 (one-constant, K = energy/length),
+so the energy inside radius r is 4 pi K r.  The cloud has to stop at a screening length l_s, so E = 4 pi K l_s.
+A quantum state that is only l_s wide has at least E >= hbar c / l_s  (uncertainty, factor 1/2 ignored).
+Together:  E^2 >= 4 pi K hbar c  ->  mass floor  M_floor c^2 = sqrt(4 pi K hbar c).  (Classical size l_s = E/(4 pi K).)
+
+  hbar c                         = 1.9733e-07 eV m
+  electron reduced Compton length = 3.862e-13 m
+  Planck length                   = 1.616e-35 m
+  gravity's stiffness c^4/G       = 7.554e+62 eV/m  = 1.210e+44 J/m  (= hbar c / l_P^2)
+
+  mass floor for K = c^4/G        = 4.328e+28 eV = 3.54 Planck energies = 8.47e+22 electron masses
+  K for which the floor equals m_e = 1.053e+17 eV/m = 1.687e-02 J/m
+  ratio to gravity's stiffness     = 1.39e-46   (-45.9 orders)
+  decay constant f = sqrt(K hbar c)= 0.144 MeV  (an orientation sector at the electron mass)
+  the same sector's own 'Planck length' hbar c/f = 1.37e-12 m  (3.5 Compton lengths)
+
+  with gravity-scale stiffness and the smallest allowed cloud (a = 3.2 l_P): E = 4 pi K a = 4.91e+29 eV = 9.6e+23 m_e  (40 Planck energies)
+  -> the electron is 1.0e-24 of that.  (m_e/m_Planck is 4.2e-23; the defect picture does not remove the hierarchy.)
+
+Reading: a point defect whose mass is a stressed cloud is Planck-heavy if the orientation stiffness is the one gravity needs.
+For the electron the orientation sector must have its own stiffness ~46 orders lower, i.e. a separate sector with decay
+constant ~0.14 MeV.  That is the hierarchy m_e/m_P moved into K, not explained.  (Same number as E71: e^(-ML) with ML = 51.)
+
+==============================================================================
+B. Where does the mass sit, and which orientation fields allow the object at all?
+==============================================================================
+  hedgehog with l_s = Compton length: mass inside the size limit 2.8e-19 m = 7.3e-07 of the total
+  -> point-like at the probes' resolution; nearly all the energy is in the far cloud (a plus for 'different kind of trap').
+  bag (E190): all the mass inside R, needs M R >= 2 hbar c -> R >= 7.72e-13 m, 2.8e+06 x the limit  (the E190/E193 result).
+
+  Which order-parameter spaces carry which defects (standard homotopy facts, not computed here):
+     vector/director n in S^2     pi_2 = Z      point hedgehog (integer charge, no spin 1/2 by itself)
+     nematic RP^2                 pi_2 = Z, pi_1 = Z2
+     full frame SO(3) (grain axes) pi_1 = Z2    disclination LINE (Z2), pi_2 = 0: no stable point defect
+     SU(2) = S^3                  pi_3 = Z      point texture (skyrmion, needs a gradient-stabilising term)
+  So 'a point disclination of the grain frame' does not exist as a stable point: the Z2 object with spin-1/2 flavour is a
+  line, and a closed loop of it is the E240-E248 lepton loop (1e3-1e7 too big).  The point-like option is the hedgehog of a
+  vector field, for which spin 1/2 has to be added by hand (Finkelstein-Rubinstein-type constraint; not derived here).
+
+==============================================================================
+C. 'One defect vibrating at different levels'
+==============================================================================
+C1. How many levels sit below the muon if the cloud vibrates?  Weyl count for a scalar wave in a sphere whose lowest
+    level is the electron (x = omega R / c = pi, N(x) ~ 2 x^3 / (9 pi) - leading term), and for a 1-D string-like cloud.
+    muon: x =     649.6   levels below it: 3-D cavity ~ 1.94e+07   1-D string ~ 207   observed: 1 (e) + 0 other
+    tau : x =   10924.5   levels below it: 3-D cavity ~ 9.22e+10   1-D string ~ 3477   observed: 1 (e) + 0 other
+
+    first few exact modes of the 3-D spherical cavity (zeros of j_l), relative to the lowest:
+    1.00(l=0)  1.43(l=1)  1.83(l=2)  2.00(l=0)  2.22(l=3)  2.46(l=1)  2.90(l=2)  3.00(l=0)
+    -> the first excitation is at ~1.4 m_e, the next at ~1.8, 2.0, 2.3, ...: a forest, not 207 and 3477 with nothing between.
+    (E70/E71 found the same: partner at 3 m_e for a gapped trap; generations as overtones ruled out.)
+
+C2. An excited lepton decays by photon emission.  Naive electromagnetic width Gamma ~ alpha * Delta E (E1/M1, size ~ 1/E):
+    mu -> e gamma    DeltaE =   105.1 MeV   Gamma_total(weak) = 3.00e-16 MeV   naive Gamma_gamma = 7.67e-01 MeV   limit BR < 4.2e-13 -> Gamma_gamma < 1.3e-28 MeV  -> suppression 1.6e-28
+    tau -> mu gamma  DeltaE =  1671.3 MeV   Gamma_total(weak) = 2.27e-09 MeV   naive Gamma_gamma = 1.22e+01 MeV   limit BR < 4.2e-08 -> Gamma_gamma < 9.5e-17 MeV  -> suppression 7.8e-18
+    (BR limits MEG / B-factories typed from memory.)  So a vibration level would need a 1e-17..1e-28 suppression of its
+    decay to the lower level: that is an exact conserved flavour label, not a vibration.
+C3. 'Giving the electron energy' (photons, beams, pressure, magnetic fields): the energy goes into motion, E^2 = p^2c^2 + m^2c^4,
+    rest mass unchanged (LEP electrons at 104 GeV are still electrons).  An internal excitation would be a resonance e*; searches
+    for e* -> e gamma find none (limits in the TeV range, from memory).  If the medium's local state changed the rest mass,
+    E262 applies: |k_e - k_nucleon| < 2e-10 (MICROSCOPE), clocks < 2.5e-5.
+
+C4. Evenly spaced ladder m_n = n m_1 (harmonic oscillator, n integer):
+    m_mu/m_e  = 206.7683 +- 0.0000  nearest integer 207  miss 0.232 = 5.1e+04 sigma
+    m_tau/m_e = 3477.37 +- 0.18   nearest integer 3477  miss 0.37 = 2.1 sigma  (a random number is at least this close to an integer 73% of the time at this precision: no information)
+    -> a plain ladder misses the muon by 5e4 sigma, and still needs 3474 unseen rungs.
+
+==============================================================================
+D. 'A hard cutoff after mode three': bound-state counting and the best lepton fit
+==============================================================================
+  targets (e-folds): ln(m_mu/m_tau) = -2.8224, ln(m_e/m_tau) = -8.1540
+  3-D spherical well (s-waves)
+      exactly 3 bound states for 8.0% of a log-flat prior on the strength (0.3..40) = 3.6 bits
+      exactly-3 case, masses = binding energies: best max miss = 2.28 e-folds (factor 9.8) at strength 7.860; achieved ln(mu/tau), ln(e/tau) = -0.54, -10.24
+      any number of levels (top three): best max miss = 2.28 e-folds at strength 7.86 (N_bound = 3)
+  1-D finite well
+      exactly 3 bound states for 8.3% of a log-flat prior on the strength (0.3..40) = 3.6 bits
+      exactly-3 case, masses = binding energies: best max miss = 2.20 e-folds (factor 9.0) at strength 3.147; achieved ln(mu/tau), ln(e/tau) = -0.63, -10.33
+      any number of levels (top three): best max miss = 2.20 e-folds at strength 3.15 (N_bound = 3)
+  Poschl-Teller (levels kappa_n = lambda-n)
+      exactly 3 bound states for 9.3% of a log-flat prior on the strength (0.3..40) = 3.4 bits
+      exactly-3 case, masses = binding energies: best max miss = 1.45 e-folds (factor 4.3) at strength 2.017; achieved ln(mu/tau), ln(e/tau) = -1.37, -9.59
+      any number of levels (top three): best max miss = 1.45 e-folds at strength 2.02 (N_bound = 3)
+
+  Reading: with m proportional to binding energy, one level can be made light by sitting at threshold, but the other two are
+  then O(1) apart (E_b2/E_b1 ~ 0.4-0.7, not 0.06), so one strength parameter cannot give both 207 and 17.  With m proportional to
+  level energy above the bottom the ratios are 1 : 4 : 9 -like.  'Exactly three' is a window in the well strength worth the
+  bits printed above unless the strength itself is predicted; it does not fix the masses.

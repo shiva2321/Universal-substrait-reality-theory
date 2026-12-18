@@ -1,0 +1,44 @@
+
+==============================================================================
+A. Scale-free no-go [proved + computed]
+==============================================================================
+  Lambda/(3 H^2) = alpha N / (3 n^2 sqrt(c_n)) in an era a ~ t^n (V = c_n t^4, H = n/t); N is a unit OU process in u = ln V, rate 1/2.
+  amplitude per unit alpha: radiation (n = 1/2) 2.725, matter (n = 2/3) 1.812  (the numerical profile of the standard background below agrees)
+  numerical sigma(a) per unit alpha: a = 1.0e-09: 2.776, a = 1.0e-07: 2.776, a = 1.0e-05: 2.750, a = 9.1e-04: 2.112, a = 3.4e-03: 1.935, a = 1.0e-02: 1.873, a = 1.0e-01: 1.841, a = 5.0e-01: 1.838
+  So the share of dark energy changes by a factor 0.66 between the radiation and the matter era and by nothing inside either.
+  Noise off => Lambda = alpha S/V falls as 1/V.  rho_L(z)/rho_L(0) = V(0)/V(z): z = 0.25: 3.8, z = 0.5: 11.5, z = 1.0: 64.5, z = 1.5: 244.9  (steady would be 1).
+  OU correlation of Omega_L between today and redshift z, exp(-du/2): z = 0.25: 0.51, z = 0.5: 0.29, z = 1.0: 0.12, z = 1.5: 0.06  (coherence about one Hubble time).
+  [proved] therefore: (i) no rule that uses only V can make the share small early and large late; (ii) a steady Lambda needs S to grow like V, i.e. a drift (a mean Lambda_0), which the zero-mean noise does not have.
+
+==============================================================================
+B. The corridor: what the data allow against what the model gives, at alpha = 0.2 (typical rms of Omega_L = sigma alpha)
+==============================================================================
+  BBN (a = 3e-10 .. 3e-9)   : model rms 0.56; limit 0.05 (2 sigma, instantaneous), 0.025 on the average of H/H_std
+  CMB z = 1e5 .. 1100       : model rms 0.55; limit 0.0087 (loose) / 0.0036 (tight), constant fraction, on the sound-horizon average
+  z = 50 .. 9               : model rms 0.37; limit 0.02
+  today                     : model rms 0.37; limit Omega_L = 0.65 .. 0.72 and steady to 30 % over z < 1.5
+  So the model's own amplitude is 10 to 100 times the allowed fraction at the BBN and CMB epochs, and about equal to it today.
+
+==============================================================================
+C. Late-universe DATA test (SN + BAO shape), histories with Omega_L today in 0.65-0.72
+==============================================================================
+  reference: best flat LCDM on the same data has Omega_m = 0.307, chi^2 = 711.2 (699.4 SN [1580 SNe, diagonal], 11.8 BAO [13 numbers]).
+  For orientation: the best CPL (w0, wa) on the same data gains Delta chi^2 = -8.4 (two more parameters).
+  Simple model (E182), fresh states at a = 0.01:
+     alpha  histories   P(today)    hits  median dchi2      min     P(dchi2<4)           <9          <25
+      0.20    3.0e+07   2.18e-03   65400           772     11.9    0.0e+00(0)   0.0e+00(0)   8.7e-07(26)
+      0.25    3.0e+07   8.62e-03  258493          1036     10.3    0.0e+00(0)   0.0e+00(0)   1.3e-06(39)
+  ZAS Model 2 process (late part only; early part in r256):
+     alpha_t      mu  histories   P(today)    hits  median dchi2     P(dchi2<4)           <9
+      0.3000   3.000    3.0e+07   3.63e-03  108898           603    5.7e-06(172)   1.1e-05(342)
+      0.3000   1.000    3.0e+07   3.65e-03  109620           814    1.5e-06(45)   2.6e-06(79)
+      0.5000   3.000    3.0e+07   2.57e-02  772296          1044    2.3e-05(676)   4.2e-05(1247)
+      0.8824   0.980    3.0e+07   3.80e-02 1140126          1395    1.2e-04(3616)   1.9e-04(5648)
+      0.5000  10.000    3.0e+07   2.58e-02  774137          1787    1.3e-06(38)   2.6e-06(77)
+      0.3000  10.000    3.0e+07   3.65e-03  109645           776    1.3e-06(38)   2.4e-06(71)
+  Constant Lambda_0 + noise (Lambda_0 chosen for Omega_L = 0.685 without noise):
+     alpha  histories   P(today)     P(dchi2<4)
+     0.003    4.0e+06   1.00e+00    9.5e-01(3808007)
+     0.010    4.0e+06   1.00e+00    6.2e-01(2477069)
+     0.030    4.0e+06   1.00e+00    2.5e-01(1009384)
+     0.100    4.0e+06   7.55e-01    2.7e-03(10869)

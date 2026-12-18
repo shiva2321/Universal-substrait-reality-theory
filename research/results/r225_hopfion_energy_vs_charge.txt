@@ -1,0 +1,66 @@
+r225 / E220 -- energy of knotted solitons (hopfions, Faddeev-Skyrme model) versus their knot number Q
+Units: E = (1/32pi^2) Int[(dn)^2 + 1/2 F^2]; Sutcliffe's E_1 = 1.204 in 1/(32pi^2 sqrt2) units = 1.703 here.
+
+==============================================================================
+A. Grid check on Q = 1 (m=n=1)
+==============================================================================
+  h =  0.12: E = 1.7372  (E2=0.8561, E4=0.8811)  rms radius = 1.857  Hopf-degree of N = 0.9815  [0 s]
+  h =  0.09: E = 1.7387  (E2=0.8601, E4=0.8787)  rms radius = 1.867  Hopf-degree of N = 0.9897  [0 s]
+  h =  0.07: E = 1.7390  (E2=0.8614, E4=0.8776)  rms radius = 1.871  Hopf-degree of N = 0.9938  [0 s]
+  extrapolated (error ~ h^2): E_1 = 1.7394   published 1.204*sqrt2 = 1.7027
+  difference from the published value: +2.2 %
+
+==============================================================================
+B. Energy and size for axially symmetric knots (m,n), Q = m*n
+==============================================================================
+   (m,n)   Q     E        E2/E4   Hopf-degree  rms radius   E/Q^(3/4)   iterations
+   (1,1)    1    1.7387   0.979     0.9897     1.867      1.739       776  [0 s]
+   (2,1)    2    2.8252   0.986     0.9919     2.150      1.680       828  [0 s]
+   (1,2)    2    3.2201   0.979     1.9777     2.260      1.915       921  [0 s]
+   (3,1)    3    3.9836   0.990     0.9924     2.553      1.748       902  [0 s]
+   (1,3)    3    4.7278   0.986     2.9663     2.777      2.074      3085  [0 s]
+   (2,2)    4    4.9766   0.996     1.9814     2.397      1.760      1630  [0 s]
+   (4,1)    4    5.1812   0.991     0.9925     3.038      1.832      1385  [0 s]
+   (3,2)    6    6.7979   1.000     1.9824     2.634      1.773      1721  [0 s]
+   (2,3)    6    7.2524   1.003     2.9699     2.713      1.892      1425  [0 s]
+   (3,3)    9    9.8061   1.010     2.9700     2.836      1.887       941  [0 s]
+   (4,3)   12   12.4129   1.014     2.9700     3.050      1.925      1213  [0 s]
+   (4,4)   16   16.2539   1.023     3.9572     3.255      2.032      1264  [0 s]
+
+  best energy per Q (an upper bound on the true minimum): Q = [1, 2, 3, 4, 6, 9, 12, 16]
+  fit E = a Q^p over these: p = 0.809, a = 1.655  (theory: p = 3/4 exactly in the large-Q limit)
+  fit rms radius = b Q^s: s = 0.190, b = 1.902  (scaling expectation s = 1/4)
+  energy ratios E(Q)/E(1): Q=1: 1.00, Q=2: 1.62, Q=3: 2.29, Q=4: 2.86, Q=6: 3.91, Q=9: 5.64, Q=12: 7.14, Q=16: 9.35
+
+==============================================================================
+C. What the muon and tau would need
+==============================================================================
+  If m ~ Q^p (electron Q = 1 for the ratio), the knot-number ratios needed are ratio^(1/p):
+      p            mu/e = 206.77     tau/e = 3477.2     tau/mu = 16.82
+   1 (BPS-like)               207            3477         16.8
+   0.809 (fit, Q<=16)         727           23788         32.7
+   3/4 (large Q)             1223           52680         43.1
+  Inside the computed range (Q <= 16) the largest energy ratio is E(16)/E(1) = 9.3;
+  Q = 2 and 3 give 1.6 and 2.3 times the electron's mass, nothing like 207.
+
+==============================================================================
+D. Size times mass (a measure of how classical the knot is)
+==============================================================================
+  In any model with a dimensionless coupling b multiplying the quartic term, M*R/(hbar c) = 32 pi^2 b * E_hat * r_hat.
+  That product is also the soliton's action in units of hbar: a soliton is semiclassical only if it is >> 1.
+  here (E_hat * r_hat) for Q = 1 : 3.246;  for Q = 16: 52.91
+  M*R grows like Q^1.00 (theory: Q^1).
+  limit used: lepton radius < 2.8e-19 m (E191, LEP Bhabha scattering; same value assumed for mu, tau)
+  electron: M*R/(hbar c) <= 7.25e-07
+  muon    : M*R/(hbar c) <= 1.50e-04
+  tau     : M*R/(hbar c) <= 2.52e-03
+  Q=1 hopfion: M*R/(hbar c) = 1025 * b   (b = dimensionless coefficient of the quartic term; b = 1/(2 e^2) if
+  that term is written (1/4e^2) F_ij F_ij). For comparison the proton has M*R_rms = 4.0 hbar c (E191), a bag has >= 1.99.
+     b =  1.00: Q=1 hopfion M*R/(hbar c) =   1025.0
+     b =  0.10: Q=1 hopfion M*R/(hbar c) =    102.5
+     b =  0.01: Q=1 hopfion M*R/(hbar c) =     10.3
+     to reach the electron's limit b would have to be <= 7.1e-10
+     to reach the muon's limit b would have to be <= 1.5e-07
+     to reach the tau's limit b would have to be <= 2.5e-06
+  A semiclassical knot has b >~ 0.01 (the nucleon's strongly coupled regime); b ~ 1e-9 .. 1e-6 would make the action
+  of the knot a millionth of hbar, so there would be no classical knot to speak of.

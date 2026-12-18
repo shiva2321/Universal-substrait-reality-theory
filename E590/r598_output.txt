@@ -1,0 +1,16 @@
+(a) random grains in D dims, kNN graph (k chosen so mean degree ~6; N=4000)
+D=2, k=3 union-kNN                 meandeg= 3.70 d_H= 1.76 (rmax 120)  d_S local slopes t=1..128: 1.31 1.43 1.19 1.04 1.06 1.10 1.09
+D=3, k=3 union-kNN                 meandeg= 3.79 d_H= 2.39 (rmax 45)  d_S local slopes t=1..128: 1.31 1.47 1.39 1.44 1.56 1.70 1.95
+D=4, k=3 union-kNN                 meandeg= 3.84 d_H= 2.83 (rmax 27)  d_S local slopes t=1..128: 1.33 1.56 1.55 1.67 2.06 2.64 3.09
+D=5, k=3 union-kNN                 meandeg= 3.89 d_H= 3.04 (rmax 23)  d_S local slopes t=1..128: 1.33 1.63 1.74 1.89 2.24 2.84 3.59
+D=2, k=6 union-kNN                 meandeg= 7.08 d_H= 1.86 (rmax 68)  d_S local slopes t=1..128: 1.61 2.15 1.94 1.55 1.56 1.77 1.89
+D=3, k=6 union-kNN                 meandeg= 7.18 d_H= 2.52 (rmax 28)  d_S local slopes t=1..128: 1.62 2.24 2.28 2.10 2.20 2.33 2.31
+D=4, k=6 union-kNN                 meandeg= 7.33 d_H= 2.99 (rmax 18)  d_S local slopes t=1..128: 1.63 2.30 2.45 2.40 2.60 2.91 2.97
+D=5, k=6 union-kNN                 meandeg= 7.45 d_H= 3.42 (rmax 14)  d_S local slopes t=1..128: 1.63 2.36 2.68 2.74 3.01 3.29 3.24
+(c) control: cubic lattice 16^3 (z=6)
+cubic lattice periodic             meandeg= 6.00 d_H= 2.61 (rmax 24)  d_S local slopes t=1..128: 1.56 2.35 3.01 3.18 3.07 3.02 2.96
+(b) 4D spring net, z~6 bonds (3-NN union), grow-relax: 20 relax cycles with neighbour re-pick; flatness by PCA
+  cycle  0: meandeg=3.87 PCA eigenvalues(global)=[3.9 3.8 3.7 3.6]
+  cycle 10: meandeg=3.74 PCA eigenvalues(global)=[3.9 3.9 3.8 3.7]
+  cycle 20: meandeg=3.67 PCA eigenvalues(global)=[3.9 3.9 3.8 3.7]
+4D relaxed net (final)             meandeg= 3.66 d_H= 2.99 (rmax 18)  d_S local slopes t=1..128: 1.29 1.63 1.94 2.31 2.67 2.97 3.06

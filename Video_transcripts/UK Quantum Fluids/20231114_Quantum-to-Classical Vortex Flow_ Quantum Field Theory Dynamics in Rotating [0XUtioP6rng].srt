@@ -1,0 +1,531 @@
+1
+00:00:00,000 --> 00:00:30,360
+Good afternoon, or good morning, depending where in the world you are. So the UK Quantum Fluids Network webinars are back. We've had quite a big summer break, and it's now nearing Christmas time. And we're back with a speaker from Nottingham University, Patrick Schwanchara, and he's going to speak about...
+
+2
+00:00:30,980 --> 00:00:44,380
+simulations of black holes in subfluid helium. So over to you, Patrick. Thank you, Dima. And thank you for the opportunity to speak at the webinar series.
+
+3
+00:00:44,550 --> 00:01:14,110
+So this work is actually done in collaboration with our students Pietro, Leonardo, Oster James, and our PI Silke from the University of Nottingham, and our colleagues from King's College, St. Patrick and Rose Gregory, and Carlo Berenghi from Newcastle University. And what I'm going to speak about is actually our exploration of quantum field theory dynamics in rotating curved spacetimes.
+
+4
+00:01:15,400 --> 00:01:34,230
+I'm trying to switch slides perfectly. So first question, how can we make actually a curved spacetime in a laboratory? Naturally, it would be a bit dangerous to make an actual black hole or something that is actually generating a curved spacetime in an experiment in a laboratory.
+
+5
+00:01:34,370 --> 00:01:51,510
+on the earth but we are lucky because there is a whole class of systems called gravity simulators where fluctuations can be described by an effective field theory that lives in a curved spacetime and mathematically speaking
+
+6
+00:01:51,620 --> 00:02:20,690
+Our job is actually to take any wave equation that is describing the dynamics of these fluctuations and rewrite it under some assumptions to what is called the Klein-Gordon equation that describes the dynamics of a massless scalar field in a curved spacetime. And the curvature of the spacetime is given by this term GAB, which is called also the acoustic metric. And this metric depends on C, which is the propagation speed of our fluctuations in V.
+
+7
+00:02:20,690 --> 00:02:23,930
+which is the velocity field of the background medium.
+
+8
+00:02:24,330 --> 00:02:53,820
+And speaking about the wave equation, well, there are lots of systems where this mapping from fluid dynamics to gravity can be actually achieved. So first one is just using sound waves, so Navier-Stokes equations. We can also take a pair of coupled Navier-Stokes equations and we can actually treat the interface between, for example, a liquid and a vapor above it.
+
+9
+00:02:53,820 --> 00:03:15,160
+as this gravity simulator. We can go to the quantum world. We can treat a Bose-Eystein condensate, so the Gross-Pitaesky equation, as an effective Klein-Gordon equation. And finally, and which will be the focus of this talk, is actually this dynamics applied to superfluid helium fall. So experimentally.
+
+10
+00:03:15,460 --> 00:03:33,150
+over the past, say, 20 years, there was actually a boom of different actual experimental realization of some concrete curve-spacetime scenarios on tabletop experiments. So let me start with the first idea, that is 40 years old, expressed by Bilunru in 1981.
+
+11
+00:03:33,220 --> 00:04:02,540
+who considered supersonic waterfalls. So imagine that there is a flow of a fluid. I hope you can see the animation. So there is a flow of fluid that is speeding up. And at some point, this fluid becomes supersonic. So if you have an observer standing at the top of this waterfall and is trying to probe what is happening to this emitter that is sitting in the supersonic region, he can't actually reach any information from the region.
+
+12
+00:04:02,540 --> 00:04:15,000
+because this emitter sits behind an effective black hole horizon. But naturally, realizing supersonic flows in water might be a bit of a challenge.
+
+13
+00:04:15,170 --> 00:04:34,490
+But a second suggestion actually came very handy because the same kind of mathematical apparatus can be built for surface or gravity waves on fluid interfaces where the propagation speed is actually decreased by many others of magnitude.
+
+14
+00:04:35,240 --> 00:05:00,890
+Besides classical systems, we have actually a plethora of quantum systems where some analog gravity scenarios were successfully realized, such as Bose-Esten condensate, exciton polaritan systems, superfluid helium-3, and some nonlinear optical media where the superfluid or where the quantum fluid is the quantum fluid of light.
+
+15
+00:05:02,150 --> 00:05:26,010
+In our case, I'm going to focus specifically on rotating curved spacetimes. So these, because of the rotation, require two spatial and one time dimensions, and they have actually real-world applications because these rotating curved spacetimes can, for example, simulate rotating or curved black holes, which are the most common black holes in our universe. And we're actually quite lucky.
+
+16
+00:05:26,050 --> 00:05:56,090
+because these black holes, or the space-time metric that is describing these black holes, can be simulated by a rather simple flow that is actually realized all around the globe every day, because it is a simple draining or bathtub vortex. So here is a snapshot of such a vortex, basically created by filling up a tank with a fluid, and then you open a drain somewhere.
+
+17
+00:05:56,130 --> 00:06:14,750
+and you let the water drain out. And if you consider the interface, you have two velocity components. You can have a radial velocity component, and if your radial velocity increases the propagation speed of surface waves, you create an effective black hole horizon in the system.
+
+18
+00:06:15,490 --> 00:06:39,770
+But if your total velocity, so the sum of radial and azimuthal components exceed the propagation speed, you can also create an effective ergoregion to actually give the full analogy between this flow and rotating black holes. There are some restrictions though. So the mapping requires that the velocity field is irrotational, so the curl is zero.
+
+19
+00:06:39,940 --> 00:07:07,670
+everywhere where you want to use the analogy. So ideally we want both velocity components to scale as one over radius. And practically speaking this means that we need to take all the rotational components and stack them somewhere close to the drain in what we call a vortex quo. And when we do all of that we can start probing some predictions of general relativity.
+
+20
+00:07:08,200 --> 00:07:35,930
+So, for example, these systems help to measure directly, for example, superradiant amplification or black hole ringdown, which is a process where a perturbed black hole radiates its energy getting to equilibrium. And this is actually something very relevant to recent observations of gravitational wave signals, because these ringdown modes can be directly read from these gravitational waves.
+
+21
+00:07:37,860 --> 00:08:07,550
+So before I started my postdoc two years ago in Nottingham, actually all these systems, all these measurements have been realized in this quite impressive experiment that was built in Nottingham for more than 10 years, which is basically a big tank filled with dyed water, with some exchangeable central drains, and with some recirculation circuit that leads the system towards a steady state.
+
+22
+00:08:07,620 --> 00:08:28,760
+My job here in Nottingham was actually to transition the system, the simulator, from classical to quantum fluids, and our quantum fluid is superfluid helium-4 or helium-2. The reasons are several. One of them is that superfluid helium offers much lower viscous dissipation than water, for example.
+
+23
+00:08:28,930 --> 00:08:50,070
+And due to the quantization of circulation, it offers a potential flow around individual quantized vortices. So a requirement of irrotational flow to provide the mapping for analog gravity could be somehow simpler. We just need to create a big vortex in superfluid helium, which will be potential.
+
+24
+00:08:50,440 --> 00:09:18,680
+Unfortunately, multiply quantized or giant vortices are famously unstable. They break into individual quantized vortices. And an alternative would be actually to work with a cluster of singly one vortices. But again, how can we confine them? These clusters of singly one vortices have the tendencies to actually go apart from each other.
+
+25
+00:09:18,820 --> 00:09:48,250
+So there are several questions that we need to actually address before we can do experiments. So we actually had a look into available literature, and we found that actually there is quite an extensive literature on how to stabilize dense vortex clusters or multiply quantized vortices in quantum fluids. And there are some ingredients that we can be somehow guided. So for example, reducing density in the vortex core helps.
+
+26
+00:09:48,360 --> 00:10:16,890
+Adding a draining velocity component into your fluid flow helps. And also working at a defined temperature in the two fluid regime where we have a substantial amount of normal component helps because the back action of the normal components helps to stabilize coherent and large vortex clusters in superfluid helium. Here is an example how these things can be combined. So this is actually a two-dimensional.
+
+27
+00:10:17,000 --> 00:10:45,080
+simulations of a simulation of a two-dimensional superfluid with a central region of decreased density. And as you can see, actually in the simulation, they started with several individually singly quantized vortices around the vortex. And these vortices were dragged into this density depleted regions, fused with this region and eventually formed.
+
+28
+00:10:45,320 --> 00:11:02,140
+a giant multiply quantized vortex and we want to use a similar approach so what we want to do is actually we want to work in superfluid helium with free surface and at finite temperature and what happens was already studied before
+
+29
+00:11:02,340 --> 00:11:30,810
+by the Osaka group, and the idea is that as you start forming a draining vortex in a container of helium-2, you'll start getting the central depression at the interface, and this depression will start attracting quantized vortices, and moreover, quantized vortices can actually merge with the depression, rendering it as a multiply quantized object.
+
+30
+00:11:32,360 --> 00:12:02,750
+So let's jump into the experiments. So our vortex generator is actually inspired by a series of successful experiments from Osaka, where they realized what is called a suction vortex. So the key component is a rotating propeller that acts as a centrifugal pump that is going to create one direction of flow of helium in the crown stat. The rotation is actually provided by magnetic coupling with the rule temperature drive.
+
+31
+00:12:03,010 --> 00:12:28,760
+And the novelty is actually this use of a bespoke 3D printed flow conditioner, which has two roles. So one role is actually to stop or to decrease the amount of solid body rotation that is induced by the rotating propeller as we recirculate superfluid helium from the vicinity of the propeller to the upper region, what we call our experimental zone, where...
+
+32
+00:12:28,810 --> 00:12:48,030
+the draining opening is located at the top of our flow conditioner and this experimental zone or the experimental area is where all the interesting stuff is taking place and when everything works correctly a draining vortex form in this in this region
+
+33
+00:12:50,310 --> 00:13:11,740
+Partly because we wanted to have a good optical access to the system so that we can actually control how a vortex is forming, and partly because we needed to implement our magnetic drive of the propeller, we enclosed our experiment into a pair of fully transparent glass dewers.
+
+34
+00:13:12,170 --> 00:13:41,150
+So far, we conducted experiments in 1.95 Kelvin, which is a temperature where we can very comfortably get to and stabilize with fluctuations of less than 1 mK. And we can tune the propeller speed with a smooth operation somewhere between 0.5 and 3.5 Hertz. And actually, this tunability is around to be quite crucial in our experiment, because if we choose a small propeller speed, say 0.5 Hertz,
+
+35
+00:13:41,250 --> 00:14:08,700
+what we observe is actually a small surface depression. So I'm trying to play a video, I hope you can see it, but here when I'm trying to point with my laser pointer, here is just a small dimple at the surface of the superfluid, and much of the vortex core is actually filled with a superfluid helium, and with what we believe are individually quantized vortices, and we call this regime a solid core. But if we increase the propeller speed,
+
+36
+00:14:08,770 --> 00:14:28,250
+What happens is that the depression actually extends all the way down to the drain in our system, and actually a fully developed hollow core is created in our system.
+
+37
+00:14:28,390 --> 00:14:55,310
+Naturally, this is actually a new experiment, and we would like to understand what is the detailed structure of the vortex core, how quantized vortices are arranged near to the depression, whether this flow, and most importantly, whether this flow is irrotational elsewhere outside of the vortex core, because this is one of the key requirements to use this system as.
+
+38
+00:14:55,310 --> 00:15:18,970
+a simulator of a curved spacetime. And for this, we need a good enough spatial resolution in our system so we can probe the vertex angle as a function of the radius, for example. What we introduced to reach this goal is a minimally invasive method, which is just based on the dynamics of interface waves.
+
+39
+00:15:19,010 --> 00:15:48,500
+So our interface waves are following a dispersion relation with this dispersion function that is a function of gravitational acceleration, surface tension, density, and the depth of the superfluid. But because of some flow at the interface, these frequencies of our interface waves are frequency shifted because of this velocity-dependent term. And I'm going to show you how we can actually use these shifts in the frequencies to determine what is...
+
+40
+00:15:48,500 --> 00:16:15,740
+the velocity field in our setup. But before we can do that, we need to detect these waves. And for the interface detection, we need a method that is going to provide us high resolution and high sensitivity to discern these small waves that are generated on the superfluid interface and high resolution both in space and time. This is why
+
+41
+00:16:15,780 --> 00:16:41,980
+Although our experiment is, you know, made of glass and it's fully transparent, we also have optical access from the top of the craft stat. And we can actually observe the training vortex here represented by this small dot in the middle from the top with a high-speed camera. And we actually observe the superfluid interface against this periodic checkerboard pattern.
+
+42
+00:16:42,730 --> 00:17:08,410
+And here you can see the checkerboard pattern to be nice and regular and smooth, simply because the superfluid interface above it is very flat. But as soon as we perturb the superfluid interface, as we did here just by abruptly changing the pumping speed of the superfluid, you can see that any waves that are generated on the interface are going to imprint themselves on the pattern.
+
+43
+00:17:09,250 --> 00:17:29,590
+And we can actually use the recordings of these different patterns. And we can use a method called Fourier transform profilometry to reconstruct the free interface as a function of space and time. So what can we tell about the waves from these reconstructions? So first...
+
+44
+00:17:29,860 --> 00:17:55,960
+If we look at a snapshot of my height fluctuations at the superfluid interface, we can see that actually the amplitude of the waves is rather tiny. It's a few tens of micrometers, and the structure of these waves is rather complicated because we have some dynamics in the radial and in the azimuth direction. So first, we use the discrete Fourier transform.
+
+45
+00:17:56,040 --> 00:18:25,310
+to decompose these waves, these height fluctuations, into individual modes that are characterized by different values of m, which is the azimuthal number, and that's a number that actually counts the periodicity of the wave in the azimuthal direction. So here you can see a wave that has four crests or four throughs as you go around the central vortex. Here you have a wave with, say, the periodicity equal to 12.
+
+46
+00:18:26,280 --> 00:18:57,370
+There is still some structure that is left uncovered, so we do another Fourier transform, this time in time. And now I'm going to show you a two-dimensional spectra, which are a function of the azimuth number on the horizontal axis and frequency on the vertical axis. You can see that there is actually some structure. These are actually two plots for two different radii, which are marked by this yellow and red lines on the left-hand side figure.
+
+47
+00:18:57,510 --> 00:19:26,490
+And you can see that the structure is radial dependent. The spectrum of excitations gets somehow broader and flatter as you go towards larger radii. And most importantly, you can actually see that there is a region, for example, here and here, here and here, where the excitations just simply don't exist. So naturally, we started to think how these excitations, how this can be explained.
+
+48
+00:19:26,820 --> 00:19:47,640
+And we started to think that there must be some sort of minimum propagating frequency beyond which no excitations can be created. So we teamed up with our other theorists within the collaboration and we started to calculate what is the minimum propagating frequency.
+
+49
+00:19:47,910 --> 00:20:09,180
+So we start by assuming an arbitrary background flow. So we have these two unknown velocity components. We consider the dispersion function where the wave number is actually two components. So there is a radial component p and the azimuthal component, which is actually fixed by the chosen value of the azimuthal number m.
+
+50
+00:20:10,150 --> 00:20:35,960
+And we are looking for some propagating solutions retrieved from the dispersion relation, which are in this form, where there are these two terms that are these frequency shifts due to the flow. Mainly, there is this dependence on the radial momentum here, and another dependence on the radial momentum is hidden in the dispersion function. So now, when I pick a frequency...
+
+51
+00:20:36,070 --> 00:20:55,030
+This equation usually gives me two real valued solutions for this P, for the radial wave number. That gives me, you know, two solutions. One of them is radially incoming and the other one is radially outgoing in the radial direction. But...
+
+52
+00:20:55,080 --> 00:21:24,990
+As I decrease the frequency at which I'm looking for solutions, these two solutions come closer together and eventually merge into one. And if I decrease the frequency further, these solutions, well, I get again two solutions, but they will be both complex, which means that my solutions will have complex valued wave numbers. Therefore, the waves become evanescent.
+
+53
+00:21:25,130 --> 00:21:53,790
+And the turning point, where actually these real-valued solutions turned into complex-valued, is our minimum propagating frequency, and it can be found simply by looking for extrema of this omega d. We can solve this numerically, and we can calculate the minimum frequency simply as the minimum of this found minimum for the given radius and for the given azimuth number.
+
+54
+00:21:54,150 --> 00:22:21,690
+However, there are two unknowns which are the velocity components, right? So what we did is actually that we compared these theoretical predictions with experimental data and we actually browsed the parameter space given by these two velocity components and we calculated different dependencies of the minimum propagating frequency as a function of the asymptote number and we chose the one that
+
+55
+00:22:21,960 --> 00:22:52,920
+resulted in the best overlap with experimental data, so with the lowest excited frequencies that we see in the experiment. And by that, we are able to actually assign for each radius the values of vr and v theta that correspond to our experimental observation. We can repeat this procedure for all radii, eventually reconstructing the velocity distribution in our setup. So, how are the velocities?
+
+56
+00:22:53,160 --> 00:23:11,350
+So what we found is that across multiple instances, across multiple experimental realizations that were distinct by different frequencies of the propeller, of our drive, we found that the radial velocity at the interface was basically equal to zero, which is actually not really surprising.
+
+57
+00:23:11,560 --> 00:23:37,820
+Because there are other experiments, for example, there is this very nice paper on the anatomy of a Baftar vortex, where in the steady state, actually, the draining is realized in this intricate Ekman layers, which simply we don't see in our experiment. However, the azimuth of Erosite has a distinct radial dependence, and you can see it in the panel A on this figure.
+
+58
+00:23:37,990 --> 00:24:05,400
+And we can actually fit our experimental data with a function, which has two terms. So the first one, the C over R term, is what we are looking for. So this is a circulating velocity profile, which is irrotational because it scales as one over R. But there is also this additional term, omega R, that stands for a solid body rotation that we also see in our experimental zone.
+
+59
+00:24:06,630 --> 00:24:33,180
+So the first one, from the first term, we can actually determine the number of circulation quanta that are actually formed inside the vortex core. This is plotted in panel B, and I would like to drag your attention to the order at which we are plotting this. So what we found is actually that in our draining vortex experiment, we managed...
+
+60
+00:24:33,410 --> 00:24:45,690
+to confine as much as 34,000 circulation quanta in a rather tiny vortex core, which is quite impressive.
+
+61
+00:24:46,690 --> 00:25:16,260
+The small additional rotation in the second term can be actually studied by plotting this ratio between the angular frequency of the solid body rotation that we see on the surface, on the interface of the superfluid, and the frequency of the propeller or the frequency of the drive. And we see in panel C that actually it is rather small. It maxes at something like 2.3.
+
+62
+00:25:16,260 --> 00:25:43,070
+percent of the drive frequency. So overall, this means that we are able to actually generate this very extensive quantum vortex flows in helium to where the irrotational part of the velocity field dominates over the rotational component. And in other words, we have a vortex where all quantile circulation is actually confined within the vortex code.
+
+63
+00:25:44,040 --> 00:26:13,690
+And I would like to mention that actually we managed to achieve this thanks to actually leveraging all the favoring properties of helium-2, which is the finite temperature, where we have a flow of the normal component that we believe is actually stabilizing this kind of vortex configuration. Thanks to the interface and thanks to the emergence of this hollow core, we are actually able to drive the density of our superfluid in the vortex core directly to zero.
+
+64
+00:26:13,990 --> 00:26:31,290
+And we have also some draining flow, unfortunately not on the surface, but at least in the bulb. Because, you know, we have an opening and we are actually recirculating helium. So, with this information...
+
+65
+00:26:31,430 --> 00:26:54,620
+we can start looking into the signatures of analog gravity, right? Because we proved that we have indeed a strongly circulating vortex, which is suitable for looking for signatures of some curved space diametrics. So we now redirect our attention to the waves in the radial direction.
+
+66
+00:26:55,170 --> 00:27:22,970
+So here is a rather busy figure, so let me guide you through that. So let's have a look on panel A, where I'm plotting one of the experimental realizations, and what I'm plotting here are actually waves that were selected by choosing m equals plus eight, which means these are co-rotating waves with the vortex, which have eight crests as you go around the vortex.
+
+67
+00:27:23,270 --> 00:27:51,990
+And for this azimuth mode, I can calculate, again, the minimum propagating frequency, which I'm plotting here by the red line as a function of the radius now. And this minimum propagating frequency can be here understood as some sort of effective potential because any wave that is trying to actually breach the minimum propagating frequency, as I told you, becomes evanescent. On top of this, we can actually analytically...
+
+68
+00:27:52,260 --> 00:28:16,950
+extend or extrapolate this effective potential by assuming rather simplified, purely circulating vortex flow with the circulation found experimentally. And as you can see, I mean, these two effective potentials very nicely overlap, at least within our field of view, which is basically limited by the radial extent of our checkerboard pattern.
+
+69
+00:28:18,440 --> 00:28:42,520
+The data that I'm plotting here, it is actually this rather intriguing stripy pattern that is formed in our setup. And this is nothing else than standing waves, a whole family of standing waves at different frequencies, which are bound between the effective potential at smaller radii.
+
+70
+00:28:42,570 --> 00:29:08,060
+and the rigid wall so the the circular container uh of that is you know encapsulating our experimental zone roughly at 37 millimeters radius and uh what i'm plotting here on the right side of panel a are actually some uh zoomed in parts on the amplitude of these bound states so let's have a look on on on bound state one
+
+71
+00:29:08,390 --> 00:29:38,620
+So this bound state is actually crossing the effective potential somewhere within the field of view. It's marked here by the yellow point. And above this crossing point, we see that the state is propagating. We see this periodic modulation of the wave amplitude. But as soon as the wave crosses the effective potential, we see this nice exponentially decaying tail of the wave.
+
+72
+00:29:39,330 --> 00:29:54,590
+If you look at bound states at higher frequencies, the crossing point is moving towards smaller and smaller radii, for example, in this state B, in this state 2. And as we increase the frequency further, actually this crossing point...
+
+73
+00:29:54,630 --> 00:30:10,710
+escapes our field of view so for example here the crossing point will be somewhere near five millimeters which is beyond our experimental uh experimentally accessible uh range and we only see uh the propagating part of the way but
+
+74
+00:30:10,760 --> 00:30:39,710
+What we can do is that we can detect where the frequencies of the bound states are in the experiment, and we can compare them against theoretic predictions of bound states that were given by this yellow idealized effective potential. And this is actually marked in panel C, where we see a very nice overlap between experiments marked by red points and theory marked by...
+
+75
+00:30:39,850 --> 00:30:57,790
+black circles. What I'm plotting on panel B is the same situation, the same occurrence of balance states, but the difference between panel A and panel B is the intensity of the drive, so whereas here this nicely resolved
+
+76
+00:30:57,860 --> 00:31:20,570
+nicely resolved pattern is for a regime where we only observe a solid core, so a finite depression at the superfluid interface in the panel B. We see these bound states also in the region or in the regime where the superfluid vortex forms a fully developed hollow core.
+
+77
+00:31:22,120 --> 00:31:40,760
+Now, I'm going to change the sign of the azimuth number, so I'm going to focus on n equals minus 8, which is the same periodicity of the wave, but I'm going to consider now counter-rotating waves, the waves that are counter-rotating with the vortex flow. And in panel A,
+
+78
+00:31:40,810 --> 00:32:09,690
+where I'm considering the solid core regime, I can again plot the effective potential. I can plot the analytic extension of this potential now for counter-rotating cases, which does not diverge as I approach zero radius, but it rather forms a maximum and then it drops to zero. And in this case, as you can see, the potential is still forming some sort of a potential well.
+
+79
+00:32:09,930 --> 00:32:39,290
+if you will. And it allows for the existence of bound states between this part of the potential and the rigid wall still at 37 millimeters. So these are the stripe patterns that you can see in here. But the situation is dramatically different for the hollow core regime, where this potential can be actually modeled as a very, very shallow peak with a broad maximum and with a rather
+
+80
+00:32:39,460 --> 00:33:04,790
+early decay towards zero and because of the nature of this bound of this effective potential we don't really observe any bound states anywhere above it because all the waves are actually allowed to propagate all the way to zero radius which is in our case they can propagate all the way along the curved interface of the superfluid down to the to the to the to the vortex core
+
+81
+00:33:05,800 --> 00:33:36,220
+The excitations that we actually see instead are some rather broad excitations that are living and lingering near this shallow maximum. They are actually zoomed in in panel C here, so you can see all these excitations. And it was already identified before that these excitations are actually modes that correspond to the analog ring down modes of our black hole.
+
+82
+00:33:36,390 --> 00:33:47,830
+And we believe that we are actually observing some first signatures of this ringdown process taking place in a quantum fluid. Moreover...
+
+83
+00:33:47,880 --> 00:34:13,630
+at the crossing point between the effective potential and the zero frequency level is the analog region. And as you can see, we are a bit of unlucky because in PAN B, this is actually a data set for obtain at the fastest propeller speed that we were brave enough to set up in our setup.
+
+84
+00:34:14,150 --> 00:34:33,530
+And the crossing point, so the analog ergo region, sits only a few millimeters away from our field of view. So hopefully by increasing the speed of the propeller, the speed of the drive, we can actually increase the azimuth velocity to...
+
+85
+00:34:33,640 --> 00:35:02,010
+such an extent that this crossing point will actually appear in our field of view, and we can directly probe the interaction between surface waves and this analog region. So I would like to give a sort of an outlook for this experiment. So when I started in Nottingham two years ago,
+
+86
+00:35:02,050 --> 00:35:28,890
+The experiment was really in its infancy, and we actually spent quite some time just, you know, building the hardware. And finally now, we started to collect some systematic data, and the data that I just presented to you, we believe can be set as they are a proof-of-principle experiment for this new class of gravity simulators in not quantum fluids, but rather quantum liquids.
+
+87
+00:35:28,970 --> 00:35:58,940
+And we believe that the use of superfluid helium as a working liquid can be seen as complementary to other well-established systems, for example bose-is and condensates, which are used for analog gravity simulations for a couple of years already. Moreover, use of the well-defined interface of superfluid helium, or of a quantum liquid interface in more general, brings some specific advantages.
+
+88
+00:35:59,210 --> 00:36:11,930
+And one of them is actually the possibility for this high precision simultaneous readout of our excitations, of our interface waves in time and in space.
+
+89
+00:36:12,130 --> 00:36:41,040
+And as I already discussed, we believe that very soon with our experiment, which is actually shown in its glory here on the left-hand side picture, we'll soon be able to capture directly the black hole ringing, so the ring down modes, and perhaps some direct signatures of black hole super radians, where we need to actually get the effective ergo region to the irrotational part.
+
+90
+00:36:41,040 --> 00:37:03,710
+of the velocity field uh looking you know in the long term future of this kind of experiments we actually feel that there is much more to explore in future for example the use of superfluid helium as a finite temperature superfluid
+
+91
+00:37:04,010 --> 00:37:28,730
+can actually help us to understand the role of dissipation in superfluids and, most importantly, in its link to generic holographic theories, which predict that you can actually map a dissipative superfluid to some higher dimensional gravitational theories. Moreover, we can use
+
+92
+00:37:29,130 --> 00:37:56,220
+superfluid helium and the interface fluctuations as some sort of simulator of quantum vacuum, provided that we can actually reach temperatures that are low enough to decrease thermal fluctuations beyond quantum fluctuations. And we actually have an experimental proposal how we can probe quantum fluctuations of third sound as an analog quantum vacuum for accelerating observers.
+
+93
+00:37:57,450 --> 00:38:21,400
+And finally, because we can directly probe time evolution of surface waves in our system, we can start exploring some explicitly time-dependent scenarios. For example, for the use of simulating fundamental non-equilibrium processes, such as...
+
+94
+00:38:21,540 --> 00:38:51,000
+inflation in early universe and the dynamical processes preceding or following inflation, and perhaps driving the system in a nonlinear regime where we can actually study the onset and development of wave turbulence. And I was actually quite fast, but before I conclude, I would like to mention that actually this is a part of a slightly bigger picture.
+
+95
+00:38:51,140 --> 00:39:16,130
+And our laboratory or our project is actually part of a bigger collaboration called Quantum Simulators for Fundamental Physics, which is actually a consortium that's been established a couple of years ago and funded by the UK National Quantum Technologies Program. And we are actually a team of seven UK universities, which have four...
+
+96
+00:39:16,130 --> 00:39:37,820
+dedicated quantum simulators, one for the early universe and three for quantum black holes in Cambridge, Royal Holloway, Nottingham and St. Andrews. And we are heavily supported and would like to acknowledge, you know, very fruitful collaboration with our theorists at Newcastle King's College and University College London.
+
+97
+00:39:38,090 --> 00:40:02,070
+So in sort of a summary, I would like to just, you know, give you four take-home messages. So first one is that the classical and quantum fluids can simulate rotating curve spacetime scenarios. Second is that we actually have established a giant draining vortex flow in helium-2, in superfluid helium, to directly use it for the simulations.
+
+98
+00:40:02,340 --> 00:40:19,900
+we have access to interface waves both in space and time, and by studying their propagation dynamics, we're able to actually link it to an occurrence of tightly confined vortex structures that contain tens of thousands of circulation quanta.
+
+99
+00:40:20,520 --> 00:40:44,280
+And finally, I wanted to show you that this system can be readily used as a simulator of a curved spacetime, because we already, in the first data that we collected, basically, we started seeing these non-trivial signatures of bound states and the black hole ring down processes in two spatial and one temporal dimensions.
+
+100
+00:40:44,580 --> 00:40:58,390
+So if you'd like to actually read a bit more about the research in, say, a more coherent way, there is an archive preprint, which we, I think, are going to update very soon. So stay tuned.
+
+101
+00:40:58,730 --> 00:41:31,510
+feel free to drop me an email, visit our group website. You can follow us on Instagram. We have a PhD student, Leonardo, who is taking magnificent pictures, not only of our setup, but also other experiments that we do here in Nottingham. And thank you for your attention, and I'm happy to answer to your questions. Yeah, thanks a lot, Patrick. So, any questions? Raise your hands.
+
+102
+00:41:35,780 --> 00:42:16,890
+or maybe just unmute yourself and ask a question right so maybe i just start thanks a lot patrick for the nice talk could i come back to this ring down mode so this is different from the other modes as it only happens at a single frequency and you explained this by this orange curve and there's apparently not so many
+
+103
+00:42:17,090 --> 00:42:38,710
+kind of radius uh oscillations anymore of these modes can can you maybe say again a bit more why you expect this to be at a single uh energy i didn't uh fully yeah sure sure so far so so so so
+
+104
+00:42:39,460 --> 00:43:01,560
+Basically, the ringdown modes are some sort of characteristic frequencies at which a perturbed black hole radiates its energy, right? And theoretically, these frequencies can be attributed to different azimuth modes, so different values of M. And for each azimuth mode, the corresponding ringdown mode is...
+
+105
+00:43:01,770 --> 00:43:18,750
+or the frequency of the Rindam mode is the frequency at which the mode can actually propagate fully from zero radius, so from our analog black hole towards infinity. So the Rindam mode will always sit at the maximum of our effective potential.
+
+106
+00:43:19,240 --> 00:43:46,230
+And what we see here are actually not a single ring down mode, unfortunately, but a couple of them, or a couple of excitations. And this might be partly due to, you know, the fact that, you know, our effective potential is not as smooth as we would wish to be. So these fluctuations are actually given by the detection method, the fitting of our radial and asymmetrical velocities to the excitation spectra.
+
+107
+00:43:46,950 --> 00:44:04,950
+But this is still actually an ongoing research, an ongoing initiative in our group. We are trying to actually rerun the experiment to shed more light onto this and hopefully capture this reading down modes in a more clear way.
+
+108
+00:44:05,540 --> 00:44:25,590
+Yeah, so there is actually an experimental observation from our previous experiment, so from the water tank, where these ringdown modes were actually quite clearly observed. And one of their signatures is actually that their amplitude is actually quite constant. They're not really radially dependent.
+
+109
+00:44:26,340 --> 00:44:56,830
+so the fact that we actually see these stripe patterns it is actually clear indication that these are these are actually not ring down modes this is something else and they are actually perfectly consistent with the standing waves that you know are creating some nodes at specific radii okay thank you so there's a question in the chat how do you stabilize the temperature
+
+110
+00:44:57,890 --> 00:45:25,780
+oh yeah uh so this is actually a pumped uh helium kraustat so we can just stabilize the pressure and we have a pid loop that is stabilizing the pressure and uh you know uh it's a it's a it's a rather rather rather simple stuff uh naturally having a having a having the system actually enclosed in directly from kraustat has its drawbacks one of them is or you know the the biggest one is that you know helium evaporates
+
+111
+00:45:25,780 --> 00:45:41,630
+So during the course of our cooldown, the level of helium in the experimental zone drops. And this limits our experimental time. We can collect our data for maybe two hours per cooldown.
+
+112
+00:45:41,960 --> 00:46:15,710
+So we actually are trying now to transition into more controlled setups where we just use a closed cell filled with liquid helium that is going to be immersed in some externally cooled, that will be cooled externally. So either by a helium bath or by some dry system. Okay, thanks. So I have a follow-up question. So if you...
+
+113
+00:46:15,750 --> 00:46:45,850
+What changes with temperature in helium physics, which affects your measurements? Well, probably the most important factor is dissipation, right? And the amount of normal component. Damping of Kelvin waves might be also a factor. At lower temperatures, I would expect that Kelvin waves are less damped, so more pronounced.
+
+114
+00:46:45,890 --> 00:47:15,770
+Question is what this is going to do with the stability of that dense vortex cluster in the center. And so one way of how we are actually looking into this is that, you know, by decreasing the dissipation, by decreasing this, you know, linear term or by this linear dissipation terms in the wave equation, we actually give rise to some perhaps nonlinear effects that would not be visible, for example, in.
+
+115
+00:47:15,940 --> 00:47:50,680
+much highly dumped systems such as water. Patio, may I ask a question? Could you please control the amplitude of these surface waves? And if you can, I mean, what happens if you increase the amplitude that the system becomes nonlinear? Yeah, that's a very good question. Thank you, Ladik. So at the moment, we actually... So at the moment, the way how all these waves appear in our system...
+
+116
+00:47:50,850 --> 00:48:20,670
+is simply due to some mechanical noise, because we are spinning the propeller in the cryostat, which is inducing some broadband mechanical noise. And basically, this mechanical noise feeds the eigenmode. So this is why we can actually see very clearly the bound states, when the bound states are supposed to be or are predicted to be stabilized in the system. And when we see the ringdown modes, when the ringdown mode is actually the one that should be dominating the system.
+
+117
+00:48:21,350 --> 00:48:46,300
+In terms of control of this amplitude, we would probably have to transition to some different systems. And for example, you can start thinking of changing the way how you are feeding the superfluid into your experimental zone, for example, using a fountain effect pump. But yeah, that's actually something that can be...
+
+118
+00:48:46,920 --> 00:49:21,660
+We are considering it, right? But it will be probably on our agenda in the future. Maybe if you change the temperature, then because there will be a lot less of a normal component, I mean, the waves will be much more sharp and you can see some kind of interesting nonlinear effects. That might be also a possibility, yes. Thank you. Okay, thank you. Very nice work. Congratulations. Thanks. Thanks, Ladik. Any more questions?
+
+119
+00:49:25,640 --> 00:50:02,230
+And there is a question by Davide. Yeah. How do the results... Yeah, I can't see the question, but Davide has a question. So I can read Davide's question. Dima's question related to mine. How do these results change when the experiment is performed at temperatures higher than the lambda point? Well, if you go above lambda point, you transition from superfluid to normal helium, and...
+
+120
+00:50:02,410 --> 00:50:29,020
+Helium, well, you start, so because we are operating, you know, in a glass crust that we can't really pressurize the system. So helium starts to boil and actually appearance of the bubbles basically disables the detection method that we use. Because what we need to see is some sort of smooth variation in the smooth deformation of the checkerboard pattern that we place underneath the superfluid interface.
+
+121
+00:50:29,220 --> 00:50:59,390
+So any appearance of bubbles would actually render our detection method non-working. Yeah, well, sort of a follow-up question again. Right, so how long does it take you to make a measurement? Well, because you can have some sort of metastable helium where it doesn't boil.
+
+122
+00:50:59,850 --> 00:51:25,880
+and well when it's the temperature is below four kelvins but above lambda transition and say the gas pressure is one bar then the heating won't boil so but it won't last long this state but you can still so it doesn't take you long to make one step shot spectrum
+
+123
+00:51:26,090 --> 00:51:53,630
+So actually, you know, what we need to do is that we need to actually drive the system. So all the data that I show where we check that this is actually a steady state and the usual experimental protocol, if I remember correctly, was actually to start the propeller, onset the vortex, drive it for 60 seconds, and they then take a video or recording of the of the interface, which usually is I think we are collecting.
+
+124
+00:51:53,830 --> 00:52:12,860
+20 second long videos at 200 fps so that we have you know good enough resolution for both high and low frequencies so i could imagine that you know trying to reproduce this in helium one would require actually to have you know
+
+125
+00:52:13,770 --> 00:52:40,670
+healing one without boiling for for for at least 80 seconds which might be a bit complicated also because you know as soon as you start the propeller you are actually you start to uh you start to generate uh dissipate some heat in the system i mean what happens between the propeller and our flow conditioner must be a very turbulent right because we are actually stirring the flow uh mechanically and uh
+
+126
+00:52:40,770 --> 00:53:15,900
+i could imagine that you know this would actually induce some boiling bubbles in helium one but i mean if we need to to to run measurements in a in a classical fluid we can still you know get to say back to back to our water water experiment uh where we okay we we get large dissipation but we we can also probe uh larger wavelengths which are less dumped by by viscosity all right yeah thanks any more questions
+
+127
+00:53:21,380 --> 00:53:50,110
+there is one more question in the chat if i can see from from andre do you think it is feasible to somehow simulate spacetime surrounding the more general charge rotating black holes using superfluids as well that's a very good question and i'm not sure if i actually can answer it so i can't imagine what can we do to
+
+128
+00:53:51,210 --> 00:54:25,500
+our hydrodynamic you know uh setup to actually modify the the superfluid flow the flow at the interface so that it actually can actually you know simulate a charged black hole but uh it's definitely a good suggestion for for maybe for future so at the moment we are actually trying to uh get closer to the to the to the hexagonal log with that with the curved black hole and when we get there we can probably then you know
+
+129
+00:54:25,730 --> 00:55:22,110
+think of some future enhancements. Okay, maybe you have time for another question. I have a generic question. So you said that BECs are now quite well-established simulators of curved gravity space. So are there any advantages of liquid helium? Well, one of the advantages is that we are probing, or well,
+
+130
+00:55:22,250 --> 00:55:47,100
+What we wanted to actually prove also by this experiment is that, you know, superfluid helium can work in a slightly different regime. It can probe a slightly different parameter space because we are operating at a finite temperature, for example. So we actually have some, although low, but some dissipation in place, which is, you know, different from boseis and condensates.
+
+131
+00:55:47,270 --> 00:56:15,770
+we can generate much larger systems than denvosa-estem condensates. So this helps us, for example, in terms of, you know, studying future studies of turbulence, we can actually probe larger spans of length scales in these systems. And the fact that we have the interface gives us a very good...
+
+132
+00:56:16,170 --> 00:56:46,460
+uh way how to simulate or how to probe uh time dependent uh scenarios right if you have a boseystein colonization the way to probe some time dependence is actually to repeat the experiment over and over and imagining it at different times here we can actually directly directly you know observe the superfluid as it evolves in time okay so it's real time observation okay so any more questions
+
+133
+00:56:48,040 --> 00:57:08,760
+close to the hour now well if if not so thanks a lot patrick and thanks a lot everyone our next webinar is in two weeks time so we're hoping to see you there again thank you

@@ -1,0 +1,16 @@
+====================================================================================
+E680 / r685: High-N Scaling (Weyl & Spin-1 EM) + Higgs/SU(2) on 3+1D Causal Sets (GPU=cuda)
+====================================================================================
+
+--- PART A. Continuum Density Scaling (N = 2048 -> 4096 -> 8192 -> 12288, 8 seeds/N) ---
+  N= 2048 (L_shr=0.773): Weyl_fix(hel=-0.8310, s2=0.705)  Weyl_shr(hel=-0.8325, s2=0.869)  EM_A_s2=0.820  EM_EB_s2=0.605
+  N= 4096 (L_shr=0.650): Weyl_fix(hel=-0.9047, s2=0.580)  Weyl_shr(hel=-0.9047, s2=0.580)  EM_A_s2=0.648  EM_EB_s2=0.420
+  N= 8192 (L_shr=0.547): Weyl_fix(hel=-0.9427, s2=0.571)  Weyl_shr(hel=-0.9383, s2=0.464)  EM_A_s2=0.587  EM_EB_s2=0.448
+  N=12288 (L_shr=0.494): Weyl_fix(hel=-0.9676, s2=0.486)  Weyl_shr(hel=-0.9569, s2=0.360)  EM_A_s2=0.527  EM_EB_s2=0.341
+  Scaling s^2 ~ N^alpha: Weyl_fix alpha=-0.18, Weyl_shr alpha=-0.47, EM_A alpha=-0.24, EM_EB alpha=-0.27
+
+--- PART B. Higgs Condensate (m = y v) & SU(2) Gauge Links (20 seeds, N=3072) ---
+  Neumann series vs linalg.solve control err : 2.89e-16
+  Exact SU(2) pure-gauge covariance max err  : 3.74e-16
+  Non-Abelian SU(2) flux isospin phase split : 0.2175 rad
+  Higgs-dressed m=yv variance (0.05..0.50)   : [6.41e-05, 5.11e-03, 7.76e-02, 5.29e-01]  slope p=3.93

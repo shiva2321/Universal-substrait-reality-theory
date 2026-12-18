@@ -1,0 +1,68 @@
+
+==============================================================================
+P1. Candidate local laws for the loss rate Gamma, on r60's exact family (ratio Gamma_required / candidate)
+==============================================================================
+    N = lapse = sqrt(Om) c_s;  N K = (1/Om^1.5) div(Om^1.5 v) is the rate at which a small volume carried by observers at
+    rest in the slices shrinks.  A law is 'exact' if the ratio is 1 at every radius (2.2 M < R < 1e5 M).
+    kappa     div v              N K               K                 div v / c_s        div v * c_s
+      0.001   1.000-1.037       1.000-6.133       1.000-2.907       0.249-1.000       1.000-4.285    
+      0.010   1.000-1.029       1.000-4.554       1.000-2.283       0.275-1.001       0.999-3.803    
+      0.100   1.000-1.022       0.998-2.921       1.000-1.677       0.363-1.008       0.994-2.842    
+      1.000   1.000-1.034       0.983-1.840       0.996-1.320       0.628-1.081       0.948-1.692    
+     10.000   1.001-1.103       0.900-1.218       0.978-1.149       1.008-1.649       0.708-0.993    
+    100.000   1.002-1.255       0.741-0.989       0.944-1.077       1.026-4.791       0.329-0.979    
+    No candidate is exact for any kappa (every row spans more than 1 %).  The best, Gamma = rho div v, is exact only in weak
+    fields.  More important: Bernoulli makes  Gamma/rho = div v - v.grad(v^2/2)/c_s^2  an IDENTITY on every member, and
+    every kappa > 0 is an exact Schwarzschild.  So a static, spherical mass cannot tell vanishing laws apart: any law that
+    picks a kappa passes.  The law can only be tested where the geometry is NOT spherical: moving masses and waves (P2-P4).
+
+==============================================================================
+P2. Gravitational waves from a density-and-flow medium: linearised curvature
+==============================================================================
+    Acoustic metric to first order: h_00 = -(omega + 2 gamma), h_0i = -v_i, h_ij = omega delta_ij, all general functions of
+    (t, x, y, z): any equation of state, any vorticity, any loss law Gamma.  For a wave along z the two GR polarisations are
+    read from the tidal (electric) curvature E_ij = R_0i0j:  plus = (E_xx - E_yy)/2,  cross = E_xy.  General case below:
+      plus  = Derivative(gamma(t, x, y, z), (x, 2))/2 - Derivative(gamma(t, x, y, z), (y, 2))/2 + Derivative(omega(t, x, y, z), (x, 2))/4 - Derivative(omega(t, x, y, z), (y, 2))/4 - Derivative(v_x(t, x, y, z), t, x)/2 + Derivative(v_y(t, x, y, z), t, y)/2
+      cross = Derivative(gamma(t, x, y, z), x, y) + Derivative(omega(t, x, y, z), x, y)/2 - Derivative(v_x(t, x, y, z), t, y)/2 - Derivative(v_y(t, x, y, z), t, x)/2
+    For a wave travelling along z (fields depend on t and z only):  plus = 0 ,  cross = 0
+    So the medium's curvature has NO tensor polarisation, for any wave direction (the ansatz is rotation-covariant).
+    What it can carry: breathing (scalar) E_xx + E_yy, and E_xz, E_yz (vector) components.  Check them on the same wave:
+      breathing = -Derivative(omega_w(t, z), (t, 2))/2 ;  vector E_xz = -Derivative(v_x_w(t, z), t, z)/2
+    Control: a GR wave h_xx = -h_yy = A(t - z) gives plus = -Subs(Derivative(A(_xi_1), (_xi_1, 2)), _xi_1, t - z)/2 (nonzero), so the test can see a real wave.
+    General reason (computed above, and standard scalar-vector-tensor bookkeeping): the transverse-traceless part of h_ij is
+    unchanged by any coordinate change, and omega delta_ij has none.  No vanishing law Gamma can add it.
+
+==============================================================================
+P3. A medium with one preferred direction l (uniaxial texture, helium-3 A-like): g_ij = c_par^2 l l + c_perp^2 (1 - l l)
+==============================================================================
+    Perturbations: the two speeds (l l and identity) and a tilt of l (l dl + dl l, dl perpendicular to l).
+    angle between wave and l     polarisations available    strengths (singular values)
+        0 deg                       0                          0.000, 0.000
+       15 deg                       2                          0.357, 0.366
+       45 deg                       2                          0.791, 1.000
+       90 deg                       2                          0.707, 1.414
+    Two polarisations except along l, where there are none; both vanish along l and grow with the angle to it.
+    A uniaxial substrate would show direction-dependent gravitational waves; a single texture direction is excluded by
+    waves arriving from many sky directions with tensor polarisation (P5) [the size of the bound is not computed here].
+
+==============================================================================
+P4. An elastic solid whose metric comes from its displacement: h_ij = 2 u_ij = d_i u_j + d_j u_i
+==============================================================================
+    2000 random plane waves (any direction, longitudinal or shear): largest TT component = 3.7e-15 (zero to rounding).
+    Shear waves of a solid are transverse but not transverse-TRACELESS-in-the-metric sense: strain from a displacement is
+    'compatible' (Saint-Venant), its curvature has scalar or vector-type tides at most, never the + and x polarisations.
+    Curvature of a crystal needs INCOMPATIBLE strain, i.e. a density of defects (Kroener 1981; Kleinert's world crystal, E20).
+
+==============================================================================
+P5. What has been measured
+==============================================================================
+    LIGO-Virgo polarisation tests, ln Bayes factor for pure tensor over pure scalar / pure vector:
+      GW170814: 3.00 / 2.30 (original);  GW170817: 23.09 / 20.81 (original), 44.5 / 21.1 (reanalysis with host location)
+      [Takeda et al., PRD 103, 064037 (2021), quoting LIGO-Virgo].  ln B = 23 means odds of about 10^10 to 1.
+    Hulse-Taylor pulsar: orbital decay / GR quadrupole (tensor) prediction = 0.998 +- 0.002 (Weisberg & Huang 2016).
+    GW170817: wave speed = light speed to 1e-15.
+    VERDICT: a substrate described only by density and velocity (P2), or by one direction field (P3), or by elastic
+    displacements (P4) cannot produce the observed waves.  No vanishing law fixes this.  The substrate needs an independent
+    symmetric-tensor degree of freedom with two transverse polarisations moving at c.
+
+Runtime 6.4 s

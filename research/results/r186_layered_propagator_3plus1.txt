@@ -1,0 +1,81 @@
+
+==============================================================================
+P0/P1/P2. Mean and fluctuation of the layered propagator in 3+1 D (rho = 1)
+==============================================================================
+  phi_cs = A_N * sum_{y: n(y,x_o) <= N_s} J(y);  exact retarded field phi = G J (quadrature).  N_s = 0 is Johnston's link propagator.
+   sig    D om*sig  N_s      A_N  phi_exact       mean      bias     +/-  std/phi    pred   N_eff pred N_eff
+     3   30    0.0    0  0.06497    0.79669    0.79807      0.2%    1.8%    0.217   0.170    21.3       34.6
+     3   30    0.0    3  0.02970    0.79669    0.80871      1.5%    1.3%    0.157   0.115    41.7       75.8
+     3   30    0.0   15  0.01451    0.79669    0.79738      0.1%    0.9%    0.108   0.080    86.5      155.1
+     3   30    0.0   60  0.00739    0.79669    0.79268     -0.5%    0.6%    0.076   0.057   169.8      304.7
+     3   60    0.0    0  0.06497    0.39835    0.37984     -4.6%    2.3%    0.287   0.240    11.1       17.3
+     3   60    0.0    3  0.02970    0.39835    0.39011     -2.1%    1.5%    0.185   0.162    28.1       37.9
+     3   60    0.0   15  0.01451    0.39835    0.39440     -1.0%    1.0%    0.125   0.114    62.9       77.6
+     3   60    0.0   60  0.00739    0.39835    0.39489     -0.9%    0.7%    0.086   0.081   131.8      152.3
+     5   30    0.0    0  0.06497    3.68834    3.61754     -1.9%    1.2%    0.121   0.079    66.2      160.4
+     5   30    0.0    3  0.02970    3.68834    3.64897     -1.1%    0.8%    0.080   0.053   153.8      350.8
+     5   30    0.0   15  0.01451    3.68834    3.67299     -0.4%    0.5%    0.054   0.037   335.8      718.2
+     5   30    0.0   60  0.00739    3.68834    3.66160     -0.7%    0.3%    0.031   0.027   995.0     1410.5
+     3   30    1.0    0  0.06497    0.62114    0.60735     -2.2%    1.9%    0.234   0.195    17.5       26.2
+     3   30    1.0    3  0.02970    0.62114    0.61497     -1.0%    1.2%    0.152   0.132    42.4       57.3
+     3   30    1.0   15  0.01451    0.62114    0.61667     -0.7%    0.9%    0.108   0.092    83.9      117.4
+     3   30    1.0   60  0.00739    0.62114    0.61920     -0.3%    0.6%    0.076   0.066   173.0      230.5
+
+  [proved] E[sum J over layers] = (1/A_N) G J up to O(s_max) corrections (coarea + Gamma integral); N_s = 0 reproduces Johnston's a = sqrt(rho)/(2 pi sqrt 6) (his K carries an extra factor rho).
+  [computed] the table: the mean agrees with the exact retarded field within a few % (bias -4.6 % to +1.5 %, mostly within 2 standard errors) and the fluctuation follows 1/sqrt(N_eff) with the measured N_eff 1.2 to 2.4 times BELOW my Poisson prediction (the std is 1.1 to 1.6 times larger than predicted); N_eff scales as 1/D (ratio 1.9 for D 30 -> 60), as sqrt(N_s) (8.0 against 8.8 for N_s 0 -> 60) and as sigma^2.2 (not sigma^3) at sigma/D = 0.1 to 0.17.
+
+==============================================================================
+P3. Real-world reading: how much smearing keeps a source of size sigma visible at distance D?
+==============================================================================
+  N_eff = C * g_N * sigma^3 / (D * l^2) :  analytic C = 43.5 (static Gaussian), measured (mean of 12 cells) = 26.6 +/- 1.8
+  NOTE: the table below uses the analytic C = 43.5; the simulation gives 26.6, so every required l_k below should be multiplied by about 1.28 (and the sigma^3 scaling is only checked at sigma/D = 0.05 to 0.17).
+  Planck length l = 1.616e-35 m.  Smearing length l_k = l * N_s^(1/4);  g_N ~ sqrt(N_s)  =>  N_eff ~ C (l_k/l)^2 sigma^3/(D l^2)
+  Required l_k for N_eff = 100 (10 % fluctuation), as a function of the source size sigma and the distance D:
+  D                                     1 m               atom 1e-10 m            nucleus 1e-15 m              1e-19 m (TeV) 1e-22 m (electron size bound)                    1e-25 m
+  1 kpc                            1.62e-35                   1.62e-35                   1.62e-35                   6.96e-32                   2.20e-27                   6.96e-23
+  Hubble radius                    1.62e-35                   1.62e-35                   1.43e-34                   1.43e-28                   4.51e-24                   1.43e-19
+  (l_k floors at the Planck length; entries in metres.  Collider tests of locality reach about 2e-19 m; E82's local-operator route needed 4e-15 m.)
+
+  Unsmeared links (l_k = l): N_eff = 1 at sigma = (D l^2 / C)^(1/3) :  D = Hubble radius -> 9.21e-16 m;  Sorkin's (l^2 R)^(1/3) = 3.24e-15 m;  E82 needed l_k = 4.3e-15 m.
+  So for plain links the same femtometre scale appears (sources smaller than ~1e-15 m are not carried across the Universe), but with a few
+  smeared layers the threshold collapses:  sigma_min(l_k) = (D l^4 / (C l_k^2))^(1/3)
+     l_k (m)    sigma_min at D=Hubble (m)
+     1.6e-35                     4.27e-15
+     1.0e-33                     2.73e-16
+     1.0e-30                     2.73e-18
+     1.0e-27                     2.73e-20
+     1.0e-24                     2.73e-22
+     1.0e-21                     2.73e-24
+     1.0e-19                     1.27e-25
+  (N_eff = 100.)  With l_k = 1e-19 m (the collider reach) any source larger than ~1e-31 m is carried across the Hubble radius with <10 % fluctuation.
+
+==============================================================================
+P4. Mass insertion in the propagator formalism: relative noise of a massive packet tube (first order in m^2)
+==============================================================================
+  phi = G (J - m^2 phi):  the noise of the sampled sum  m^2 A_N sum phi(y)  has variance  m^4 A_N G[|phi|^2].
+  For a packet of unit amplitude in a tube of transverse radius s_perp and length L: G[|phi|^2] = (s_perp^2 / 4) ln(L/s_perp)  [angular size of the tube seen from the cone]
+  electron (0.511 MeV)   s_perp = atomic 1e-10 m : relative noise delta = 4.19e-21
+  electron (0.511 MeV)   s_perp = 1 m            : relative noise delta = 4.19e-11
+  electron (0.511 MeV)   s_perp = 1 km           : relative noise delta = 4.19e-08
+  neutrino 0.05 eV       s_perp = atomic 1e-10 m : relative noise delta = 4.01e-35
+  neutrino 0.05 eV       s_perp = 1 m            : relative noise delta = 4.01e-25
+  neutrino 0.05 eV       s_perp = 1 km           : relative noise delta = 4.01e-22
+  neutrino 0.01 eV       s_perp = atomic 1e-10 m : relative noise delta = 1.61e-36
+  neutrino 0.01 eV       s_perp = 1 m            : relative noise delta = 1.61e-26
+  neutrino 0.01 eV       s_perp = 1 km           : relative noise delta = 1.61e-23
+  Accumulated over the age of the Universe, if the error of each cone-crossing time s_perp/c adds incoherently (as it does in 2D, E180: s2 proportional to t):
+     s2 = delta^2 * (c t / s_perp) = 0.016 ln(L/s_perp) (m l)^2 (m s_perp) (m c t)          [first order, 3+1 D, scalar; GUESS: see the warning below]
+  electron (0.511 MeV)   packet radius atomic 1e-10 m : s2(13.8 Gyr) = 2.3e-05
+  electron (0.511 MeV)   packet radius 1 micrometre   : s2(13.8 Gyr) = 2.3e-01
+  electron (0.511 MeV)   packet radius 1 m            : s2(13.8 Gyr) = 2.3e+05
+  neutrino 0.05 eV       packet radius atomic 1e-10 m : s2(13.8 Gyr) = 2.1e-33
+  neutrino 0.05 eV       packet radius 1 micrometre   : s2(13.8 Gyr) = 2.1e-29
+  neutrino 0.05 eV       packet radius 1 m            : s2(13.8 Gyr) = 2.1e-23
+  WARNING: in 2D the same first-order reasoning predicted s2 proportional to m^4 * sigma * t; the measurement (E180) is m^3 * t with NO dependence on the packet width.
+  So the packet-size factor (m s_perp) above is probably wrong in 3+1 D too, and the safe reading is the 2D law s2 = 0.26 (m l)^2 (m c t) = 1.6e-7 for the electron (and 1.5e-25 for a 0.05 eV neutrino).
+  Conversion to a swerve diffusion constant k (Kaloper-Mattingly limit k < 1e-61 GeV^3) is ambiguous by ~24 orders: the scattered momentum is either ~ m (hard) or ~ hbar/s_perp (soft).
+  neutrino 0.01 eV   packet 1 mm : k_hard ~ 5.1e-93 GeV^3,  k_soft ~ 2.0e-96 GeV^3   (limit 1e-61)
+  neutrino 0.01 eV   packet 1 m  : k_hard ~ 5.1e-90 GeV^3,  k_soft ~ 2.0e-99 GeV^3   (limit 1e-61)
+  electron           packet 1 mm : k_hard ~ 9.1e-47 GeV^3,  k_soft ~ 1.4e-65 GeV^3   (limit 1e-61)
+  electron           packet 1 m  : k_hard ~ 9.1e-44 GeV^3,  k_soft ~ 1.4e-68 GeV^3   (limit 1e-61)
+  [guess] First-order noise of a scalar propagator in 3+1 D, with an unverified packet-size scaling; it is NOT a derivation of the swerve coefficient and no pass/fail is claimed from it.

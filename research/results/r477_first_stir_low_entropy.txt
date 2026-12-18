@@ -1,0 +1,28 @@
+==============================================================================
+FPUT-beta chain, N = 32, beta = 1.0; all energy in mode 1 at t = 0; spectral entropy S / ln N
+==============================================================================
+ 1/2. Entropy rise from a one-mode start (no friction, exactly reversible dynamics):
+   eps (energy/particle) | S/Smax at t=0 | first time S>0.5 Smax | first time S>0.8 Smax | S/Smax at end (T)
+     0.300               |  0.000        |          150          |          950          |  0.87  (T = 2.00e+05)
+     0.100               |  0.000        |          500          |         3000          |  0.88  (T = 1.00e+06)
+     0.030               |  0.000        |         9750          |        19500          |  0.89  (T = 3.00e+06)
+     0.010               |  0.000        |          nan          |          nan          |  0.21  (T = 5.00e+06)
+   fit  tau(S>0.8) ~ eps^-1.32   (from 3 points; the published FPUT law is steeper at small eps, roughly eps^-2 to eps^-3)
+
+ 3. Time reversal (eps = 0.3): run to t_turn, flip all velocities, run the same time again.  S/Smax at 2*t_turn
+    (0 = full return to the one-mode start).  Exact arithmetic would return to 0 at every t_turn; roundoff does not:
+    t_turn   S/Smax at turn   S/Smax at 2 t_turn
+        100        0.369           0.000
+        300        0.521           0.000
+       1000        0.858           0.704
+       3000        0.901           0.906
+      10000        0.928           0.855
+
+ 4. Bit accounting for the stir (typed inputs, orders of magnitude):
+   modes available up to the grain scale, ~ (R_H/l_P)^3 = 1.0e+183;  S_max ~ N ln2 ~ 1e183
+   one coherent mode holds S ~ 0 (a few bits); a matched-filter count for a smooth initial state: Penrose's own
+   estimate of the smooth-start volume is 1 / 10^(10^123)  -- a medium whose relaxed state is flat and whose first
+   stir is a long-wavelength push makes 'smooth' the START, not a guess; the stir's existence is the input.
+   Entropy of the Universe now 3e104 k_B against a maximum ~2.6e122 (Egan & Lineweaver 2010): ratio 1e-18 -- the
+   claim to explain is S_start/S_max ~ 1e-18 or less, not exactly zero.
+runtime 5 s

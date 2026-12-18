@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "video_id": "prvXCuEA1lw",
+    "url": "https://www.youtube.com/watch?v=prvXCuEA1lw",
+    "title": "Are there Undiscovered Elements Beyond The Periodic Table?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1256,
+    "upload_date": "20221116",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 19.749,
+  "created_at": "2026-12-14T20:15:25.051756+00:00",
+  "text": "We love the idea of fictional elements with miraculous properties that science has yet to discover. But is it really possible that new elements exist beyond the periodic table? Science fiction often imagines artificial or yet to be discovered elements whose incredible properties will propel us to our star-faring future. But for anyone who's studied a bit of chemistry this may seem far-fetched. The elements of the periodic table are defined by the number of protons in the atomic nucleus, the atomic number. So how can there be gaps for new elements? Sure, we could keep adding protons at the top end of the periodic table, but those seem to be hopelessly unstable and so hardly useful for building warp drives. But the fact is, gaps in the periodic table did exist. Atomic numbers that did not seem to appear naturally. And it may be that the current upper end of the periodic table is just another such gap, beyond which there may exist an island of stability containing useful elements never before encountered. To understand the possibility of new artificial elements, let's start with the story of the first artificial element. We begin all the way back when Mendeleev figured out the periodic table. He arranged the known elements according to their atomic weight and noticed periodic recurrences of chemical properties as atomic weight increased. We now know that chemical properties depend on the number of outer shell or valence electrons, which increases by one every time you add a proton to the nucleus, until the shell fills up and you start over, filling the next shell up. Although he didn't know about protons, Mendeleev did notice gaps in his periodic table. He correctly interpreted these as four elements that had yet to be discovered. He was even able to predict many of their properties. Over time, three of these elements were discovered and the gaps were filled with scandium, gallium and germanium. But there remained a missing element, right between molybdenum and ruthenium, which we figured out had to correspond to a nucleus with 43 protons. For seven decades, chemists searched for element 43, but it was nowhere to be found in nature. It was eventually discovered, but not in nature. In 1937, Italian physicist Emilio Segre got hold of some molybdenum foil that had been part of Ernest Lawrence's newly invented cyclotron particle accelerator. The foil had been rendered radioactive in the accelerator, and Segre and his colleague Carlo Perrier were able to show that some of the molybdenum had gained a proton, transmuting it into element 43. They named the new element technetium after the Greek word for art or craft, so in a sense its name means crafted element. It's a silvery grey metal with chemical properties somewhere between manganese and rhenium, the elements above and below it on the periodic table as predicted by Mendeleev. So why did we have to produce technetium artificially when all the other elements can be found in nature? Well, actually, technetium is produced in nature, just like other heavy elements in the core of massive stars. Those elements eventually find their way into planets which form from the guts of those stars after they explode as supernovae. But technetium is so unstable that by the time the Earth pulled itself together from the detritus of dead stars, all the technetium was long gone. You're probably familiar with the idea that elements can be unstable. A more common term is radioactive, which we tend to associate with very heavy elements like uranium and plutonium. For those, the instability sort of makes sense. Their nuclei are enormous, so you might expect they'd have trouble holding themselves together. But actually any element on the periodic table can be unstable. Or more accurately, every element on the periodic table has unstable isotopes. Isotope is the word for different versions of the same element but with different numbers of neutrons. For example, a carbon atom has six protons in the nucleus. The isotope of carbon that also has 6 neutrons is called carbon-12 for its 12 total nucleons, and it's perfectly stable. Now an atom with 6 protons and 8 neutrons is still carbon, carbon-14, but it's not stable. It has a tendency for one of its excess neutrons to transform into a proton after ejecting an electron and a neutrino, which transmutes it into nitrogen. The half-life of carbon-14 is around 5700 years, although we do encounter it in nature because it's created when cosmic rays hit nitrogen nuclei in the atmosphere. We say carbon-14 is an unstable isotope of carbon. Every element has unstable isotopes. Some elements only have unstable isotopes. For example, any with more than 83 protons. But also weird exceptions like technetium as well as element 61, promethium. And there are different shades of instability. For example, technetium 97 has a half-life of 4.2 million years, while technetium 96 has a half-life of 51 minutes. Larger atomic nuclei tend to yield fewer stable isotopes and have shorter half-lives. Elements with more than 118 protons decay so quickly that we've never been able to detect one in the lab. Ultimately, stability depends on the balance between protons and neutrons in the nucleus. You might think that after a century and a half of thinking about nuclear physics, we'd have all this figured out. But actually, the dynamics of the atomic nucleus are so complicated that it takes sophisticated computer modeling to understand any but the lightest elements, and many mysteries still remain. But we're getting there. So let's see if we can at least lay out the competing influences at work. An atomic nucleus is a place of extreme forces in delicate balance. On the one hand, we have the electromagnetic force trying to force apart all those positively charged protons and the strength of that force is great due to the proximity of the protons. On the other hand, we have the even stronger strong nuclear force holding the nucleons together. We talked about how the strong force holds protons and neutrons together. The story though of how it binds entire nuclei is even more complicated. It involves sending virtual quark packets between the nucleons. The details deserve their own episode, but the important thing to know is that it's a short-range effect. If a nucleus gets too big, the strong force can't keep things together and various types of nuclear decay become inevitable. Although the strong force vanishes quickly, its strength doesn't change much over the short distance where it actually works. However, electromagnetism just keeps getting stronger the closer the two electric charges get. That means electromagnetism can overwhelm the strong force if protons are too close together, which is another way to destabilize the nucleus. That's why neutrons are so useful. They help separate protons so that the strong nuclear force stays stronger than electromagnetism. For smaller nuclei, up to atomic number 20, an even split of protons and neutrons is usually the most stable. But for heavier elements, more and more neutrons are needed to provide that buffer, reaching a neutron to proton ratio of 1.5 or more. But this is only part of the picture. It doesn't explain why the differences of a single neutron can mean a huge difference in stability. It also doesn't explain why there's no stable isotope of technetium. To understand that, we have to move beyond the common representation of the nucleus as a muddled blob of protons and neutrons. We have to think of these nucleons as having energy levels, just like electrons do. You may remember the octet rule from your chemistry classes. If an electron shell has 8 electrons, it's stable. That's the reason the noble gases don't interact with anything, because their electron shells are already complete. Something similar happens in the case of the nucleus. There are magic numbers which complete nuclear shells. They are 2820 2850 82 126 for neutrons and 2820 2850 82 114 for protons. The closer a nucleus is to those numbers, the more stable it'll be. The magic numbers, as you might have noticed, are all even. And that's because these nucleons pair up according to their quantum spin, just like electrons in their shells. One spin up and one spin down results in a net zero spin. This sort of spin coupling means that even if there aren't a magic number of protons or neutrons, nuclei still prefer to have an even number of protons or an even number of neutrons or an even number of protons plus neutrons. Pairs of up-down nucleons form these stable little spin-zero partnerships in so-called nuclear pairing interactions. Having a rogue proton or neutron with its uncancelled spin seems to be bad for stability. Let's see if we can understand the instability of technetium using some of what we've just learned. Sure, we can see that 43 is not a magic number of protons, nor is it an even number of protons like its more stable neighbors, molybdenum and ruthenium. But the nearby odd-numbered elements like the 47 proton silver still have perfectly stable isotopes. Even giving technetium a magic number of 50 neutrons doesn't help, nor does giving it a total even number of nucleons. Why, for example, does technetium-97 survive for 4 million years, but technetium-96 decays in under an hour? It seems there are more mysterious forces at work besides neutron padding, nuclear shell filling, and spin coupling. It turns out there is no simple set of principles to determine nuclear stability. There are so many factors at play that the only way to figure this out is to simulate the nucleus. And we've had some remarkable success doing this using computational techniques like density functional theory, which we explained in a previous episode. These models are still not perfect, but they make many predictions that we've verified and some predictions that we haven't verified. For example, the island of stability. When we combine our experimental data with our simulations, we can make graphs like this one. Here we can see the magic numbers. Elements with a magic number of protons have more stable isotopes, and there tend to be more isotopes with a number of neutrons close to the neutron magic numbers. Patterns emerge, but not so as to give us a clean set of rules for what is needed to yield a stable nucleus. As for the unstable ones like technetium, well they have unlucky spots in terms of not having magic or even even numbers of protons and then for whatever complex reasons there is no configurations of neutrons that can stabilize that unhappy nucleus. So are there elements not on the periodic table that humans can or have invented? Well there are many. Nature can make these, but unless that production process is ongoing on Earth, like with carbon-14, short-lived unstable elements are extremely rare in nature, only appearing briefly in the decay chain of other longer-lived unstable elements. The first was technetium, but now we've synthesized 24 artificial elements, filling in Mendeleev's gaps and also extending the periodic table all the way to 118, Oganesen, with its half-life of 0.69 milliseconds. There are elements beyond that, but we haven't made one last long enough to unambiguously detect them. But this isn't the end. I've hinted at this island of stability. Our calculations show that there may be more magic numbers for large numbers of protons and neutrons beyond the current periodic table, and our computer simulations agree. We aren't sure what these magic numbers are exactly, but apparently they are in the neighborhood of 184 for neutrons and 126 for protons, and they could have half-lives of millions of years. These stable-ish elements would appear here on the graph I showed from before, a small island of stability in an ocean of hopelessly unstable isotopes. But we've not been able to reach that island with the same techniques we use to craft the other artificial elements. If we want to get there, our conventional nuclear reactors and particle accelerators will not be enough. We will have to come up with something new. But why should we even try to get to the island of stability? I mean, it's nice to get to name a new element, but other than that, would such a discovery have any impact on the world? Well, probably. And possibly a large one. The eras of humanity are named after the materials we had mastered at the time – Stone Age, Bronze Age, Iron Age, into the current Silicon Age. And new artificial elements have proved invaluable. For instance, technetium is used all the time in medical imaging as a contrast agent, and in this case its short half-life is actually an asset. By using an isotope with a half-life of only six hours, we can greatly reduce the amount of radiation that the patient is exposed to while also being able to get useful images. Plutonium is another example. No stable isotopes, but we can breed it from uranium in nuclear reactors, where it becomes a critical part of the fission process in certain reactor types. Millions of people rely on it for their electricity. And then there's americium, created by bombarding that plutonium in a cyclotron to kick it one up on the periodic table before a complex chemical extraction process. Americium is critical for smoke detectors, so it's an artificial element that has saved many lives. The elements that we will discover in the island of stability will be very heavy, initially hard to synthesize, and somewhat radioactive. But some will surely have unexpected and perhaps powerful applications. We discover hints of these islands of possibility just beyond the bounds of the known. What can we do but hold our breaths and leap towards them, hoping to gain new ground in humanity's journey to further and future horizons of spacetime? As always, a huge thanks to everyone who supports us on Patreon. We seriously would not be here without you. Now today's special shoutout goes to Glenn Sugden, who's supporting us at the quasar level. Glenn, as thanks for your generous support, we're naming element 267 after you. Sugdenium is great. It's mildly radioactive, extremely useful in medical imaging, and is the critical catalyst for low temperature fusion. On top of all of that, it glows a lovely shade of violet. Glenn, thanks for your support. We'll ship you a gram of Sagdenium as soon as it's invented. In our last episode we talked about grabby aliens. That's the hypothesis that says that the future emergence of new civilizations has to be cut off at some point, or else humanity is too surprisingly early to the universe. And the cutoff is when the universe gets fully colonized by, yeah, grabby aliens. To argue that we can't be especially early in the universe. To paraphrase, even if there's a very low chance of any given civilization being one of the first, someone has to be first. So there's always going to be one civilization that ends up being confused about why it's so early. So here you get to one of the most contentious aspects of anthropic reasoning. If I argue that I should find myself in the most typical circumstances consistent with my existence, what circumstances did that preclude? Nick Bostrom's self-sampling assumption tries to clear this up. It says that all other things being equal, an observer should reason as if they are randomly selected from the set of all actually existent observers in their reference class. So the trick then is figuring out what your reference class is. For example, if I define my reference class as a biological being then I don't have to be surprised that I don't find myself somewhere uninhabitable. But that permits the 4 billion years of habitability on the Earth prior to my birth. So then why am I in the least brutal of those 4 billion years? Just lucky? But if I define my reference class as those who are able to formulate anthropic arguments then it's less surprising that I live in a modern civilization. But then why can't I define my reference class as those who observe an empty universe? After all, I am my mental experience, and the mental experience of seeing an empty universe is what got me asking these questions in the first place. Being a member of an early species is one of the few circumstances consistent with what I am. You could say this is too restrictive a way to define your reference class, but the fact is there is no clearly correct way to do it. All of this anthropic stuff is quite muddy. Tristan Cleveland points out that life may have had the potential to arise many times on the early Earth. Except for the fact that once one incidence of life gets started and makes progress, it would be very difficult for life to happen a second time. That second incidence would surely be eaten by the now more evolved first incidence. Indeed, we see that the DNA of all life clearly came from a single common ancestor. So if this dynamic happened on Earth, it makes sense it could happen across the universe. And that's exactly what the study that we discussed is suggesting, that the emergence of new civilizations is eventually precluded. It may not get eaten, but they can't emerge naturally in a fully colonized universe. Several of you were pleased by the idea that we might be thought of as the ancients by the civilizations that follow. For example, Medic likes that we might one day be referred to as the Old Ones, with our ancient tech and ruins scattered across the universe. So let's just make sure that we are the all-wise, benevolent type of Old Ones, rather than the tentacly Lovecraftian type. Because you know, that's another solution to the Fermi Paradox, that the first civilization or civilizations become cosmic horrors obliterating anything that comes after, just like life on the Earth probably did. If all of this is inevitable, then I guess it's lucky that we're early. Better us than them, right? Or should we just hide? Of course, it's exactly this thinking that gets you the dark forest solution to the Fermi paradox. Damn it.",
+  "segments": [
+    {
+      "start": 0.26,
+      "end": 33.72,
+      "text": "We love the idea of fictional elements with miraculous properties that science has yet to discover. But is it really possible that new elements exist beyond the periodic table? Science fiction often imagines artificial or yet to be discovered elements whose incredible properties will propel us to our star-faring future."
+    },
+    {
+      "start": 33.89,
+      "end": 45.66,
+      "text": "But for anyone who's studied a bit of chemistry this may seem far-fetched. The elements of the periodic table are defined by the number of protons in the atomic nucleus, the atomic number."
+    },
+    {
+      "start": 45.73,
+      "end": 65.08,
+      "text": "So how can there be gaps for new elements? Sure, we could keep adding protons at the top end of the periodic table, but those seem to be hopelessly unstable and so hardly useful for building warp drives. But the fact is, gaps in the periodic table did exist. Atomic numbers that did not seem to appear naturally."
+    },
+    {
+      "start": 65.32,
+      "end": 89.59,
+      "text": "And it may be that the current upper end of the periodic table is just another such gap, beyond which there may exist an island of stability containing useful elements never before encountered. To understand the possibility of new artificial elements, let's start with the story of the first artificial element. We begin all the way back when Mendeleev figured out the periodic table."
+    },
+    {
+      "start": 89.67,
+      "end": 98.17,
+      "text": "He arranged the known elements according to their atomic weight and noticed periodic recurrences of chemical properties as atomic weight increased."
+    },
+    {
+      "start": 98.25,
+      "end": 123.71,
+      "text": "We now know that chemical properties depend on the number of outer shell or valence electrons, which increases by one every time you add a proton to the nucleus, until the shell fills up and you start over, filling the next shell up. Although he didn't know about protons, Mendeleev did notice gaps in his periodic table. He correctly interpreted these as four elements that had yet to be discovered."
+    },
+    {
+      "start": 123.78,
+      "end": 152.7,
+      "text": "He was even able to predict many of their properties. Over time, three of these elements were discovered and the gaps were filled with scandium, gallium and germanium. But there remained a missing element, right between molybdenum and ruthenium, which we figured out had to correspond to a nucleus with 43 protons. For seven decades, chemists searched for element 43, but it was nowhere to be found in nature."
+    },
+    {
+      "start": 152.77,
+      "end": 182.33,
+      "text": "It was eventually discovered, but not in nature. In 1937, Italian physicist Emilio Segre got hold of some molybdenum foil that had been part of Ernest Lawrence's newly invented cyclotron particle accelerator. The foil had been rendered radioactive in the accelerator, and Segre and his colleague Carlo Perrier were able to show that some of the molybdenum had gained a proton, transmuting it into element 43."
+    },
+    {
+      "start": 182.63,
+      "end": 208.57,
+      "text": "They named the new element technetium after the Greek word for art or craft, so in a sense its name means crafted element. It's a silvery grey metal with chemical properties somewhere between manganese and rhenium, the elements above and below it on the periodic table as predicted by Mendeleev. So why did we have to produce technetium artificially when all the other elements can be found in nature?"
+    },
+    {
+      "start": 208.74,
+      "end": 223.26,
+      "text": "Well, actually, technetium is produced in nature, just like other heavy elements in the core of massive stars. Those elements eventually find their way into planets which form from the guts of those stars after they explode as supernovae."
+    },
+    {
+      "start": 223.33,
+      "end": 252.63,
+      "text": "But technetium is so unstable that by the time the Earth pulled itself together from the detritus of dead stars, all the technetium was long gone. You're probably familiar with the idea that elements can be unstable. A more common term is radioactive, which we tend to associate with very heavy elements like uranium and plutonium. For those, the instability sort of makes sense. Their nuclei are enormous, so you might expect they'd have trouble holding themselves together."
+    },
+    {
+      "start": 252.81,
+      "end": 274.11,
+      "text": "But actually any element on the periodic table can be unstable. Or more accurately, every element on the periodic table has unstable isotopes. Isotope is the word for different versions of the same element but with different numbers of neutrons. For example, a carbon atom has six protons in the nucleus."
+    },
+    {
+      "start": 274.15,
+      "end": 300.6,
+      "text": "The isotope of carbon that also has 6 neutrons is called carbon-12 for its 12 total nucleons, and it's perfectly stable. Now an atom with 6 protons and 8 neutrons is still carbon, carbon-14, but it's not stable. It has a tendency for one of its excess neutrons to transform into a proton after ejecting an electron and a neutrino, which transmutes it into nitrogen."
+    },
+    {
+      "start": 300.9,
+      "end": 327.67,
+      "text": "The half-life of carbon-14 is around 5700 years, although we do encounter it in nature because it's created when cosmic rays hit nitrogen nuclei in the atmosphere. We say carbon-14 is an unstable isotope of carbon. Every element has unstable isotopes. Some elements only have unstable isotopes. For example, any with more than 83 protons."
+    },
+    {
+      "start": 327.75,
+      "end": 354.39,
+      "text": "But also weird exceptions like technetium as well as element 61, promethium. And there are different shades of instability. For example, technetium 97 has a half-life of 4.2 million years, while technetium 96 has a half-life of 51 minutes. Larger atomic nuclei tend to yield fewer stable isotopes and have shorter half-lives."
+    },
+    {
+      "start": 354.5,
+      "end": 373.24,
+      "text": "Elements with more than 118 protons decay so quickly that we've never been able to detect one in the lab. Ultimately, stability depends on the balance between protons and neutrons in the nucleus. You might think that after a century and a half of thinking about nuclear physics, we'd have all this figured out."
+    },
+    {
+      "start": 373.67,
+      "end": 394.07,
+      "text": "But actually, the dynamics of the atomic nucleus are so complicated that it takes sophisticated computer modeling to understand any but the lightest elements, and many mysteries still remain. But we're getting there. So let's see if we can at least lay out the competing influences at work."
+    },
+    {
+      "start": 394.12,
+      "end": 418.46,
+      "text": "An atomic nucleus is a place of extreme forces in delicate balance. On the one hand, we have the electromagnetic force trying to force apart all those positively charged protons and the strength of that force is great due to the proximity of the protons. On the other hand, we have the even stronger strong nuclear force holding the nucleons together."
+    },
+    {
+      "start": 418.76,
+      "end": 449.18,
+      "text": "We talked about how the strong force holds protons and neutrons together. The story though of how it binds entire nuclei is even more complicated. It involves sending virtual quark packets between the nucleons. The details deserve their own episode, but the important thing to know is that it's a short-range effect. If a nucleus gets too big, the strong force can't keep things together and various types of nuclear decay become inevitable."
+    },
+    {
+      "start": 449.22,
+      "end": 462.2,
+      "text": "Although the strong force vanishes quickly, its strength doesn't change much over the short distance where it actually works. However, electromagnetism just keeps getting stronger the closer the two electric charges get."
+    },
+    {
+      "start": 462.25,
+      "end": 488.25,
+      "text": "That means electromagnetism can overwhelm the strong force if protons are too close together, which is another way to destabilize the nucleus. That's why neutrons are so useful. They help separate protons so that the strong nuclear force stays stronger than electromagnetism. For smaller nuclei, up to atomic number 20, an even split of protons and neutrons is usually the most stable."
+    },
+    {
+      "start": 488.29,
+      "end": 511.0,
+      "text": "But for heavier elements, more and more neutrons are needed to provide that buffer, reaching a neutron to proton ratio of 1.5 or more. But this is only part of the picture. It doesn't explain why the differences of a single neutron can mean a huge difference in stability. It also doesn't explain why there's no stable isotope of technetium."
+    },
+    {
+      "start": 511.3,
+      "end": 532.47,
+      "text": "To understand that, we have to move beyond the common representation of the nucleus as a muddled blob of protons and neutrons. We have to think of these nucleons as having energy levels, just like electrons do. You may remember the octet rule from your chemistry classes. If an electron shell has 8 electrons, it's stable."
+    },
+    {
+      "start": 532.68,
+      "end": 558.39,
+      "text": "That's the reason the noble gases don't interact with anything, because their electron shells are already complete. Something similar happens in the case of the nucleus. There are magic numbers which complete nuclear shells. They are 2820 2850 82 126 for neutrons and 2820 2850 82 114 for protons."
+    },
+    {
+      "start": 558.73,
+      "end": 577.47,
+      "text": "The closer a nucleus is to those numbers, the more stable it'll be. The magic numbers, as you might have noticed, are all even. And that's because these nucleons pair up according to their quantum spin, just like electrons in their shells. One spin up and one spin down results in a net zero spin."
+    },
+    {
+      "start": 577.57,
+      "end": 593.24,
+      "text": "This sort of spin coupling means that even if there aren't a magic number of protons or neutrons, nuclei still prefer to have an even number of protons or an even number of neutrons or an even number of protons plus neutrons."
+    },
+    {
+      "start": 593.7,
+      "end": 623.19,
+      "text": "Pairs of up-down nucleons form these stable little spin-zero partnerships in so-called nuclear pairing interactions. Having a rogue proton or neutron with its uncancelled spin seems to be bad for stability. Let's see if we can understand the instability of technetium using some of what we've just learned. Sure, we can see that 43 is not a magic number of protons, nor is it an even number of protons like its more stable neighbors, molybdenum and ruthenium."
+    },
+    {
+      "start": 623.59,
+      "end": 649.31,
+      "text": "But the nearby odd-numbered elements like the 47 proton silver still have perfectly stable isotopes. Even giving technetium a magic number of 50 neutrons doesn't help, nor does giving it a total even number of nucleons. Why, for example, does technetium-97 survive for 4 million years, but technetium-96 decays in under an hour?"
+    },
+    {
+      "start": 649.51,
+      "end": 678.07,
+      "text": "It seems there are more mysterious forces at work besides neutron padding, nuclear shell filling, and spin coupling. It turns out there is no simple set of principles to determine nuclear stability. There are so many factors at play that the only way to figure this out is to simulate the nucleus. And we've had some remarkable success doing this using computational techniques like density functional theory, which we explained in a previous episode."
+    },
+    {
+      "start": 678.41,
+      "end": 702.17,
+      "text": "These models are still not perfect, but they make many predictions that we've verified and some predictions that we haven't verified. For example, the island of stability. When we combine our experimental data with our simulations, we can make graphs like this one. Here we can see the magic numbers."
+    },
+    {
+      "start": 702.21,
+      "end": 721.98,
+      "text": "Elements with a magic number of protons have more stable isotopes, and there tend to be more isotopes with a number of neutrons close to the neutron magic numbers. Patterns emerge, but not so as to give us a clean set of rules for what is needed to yield a stable nucleus."
+    },
+    {
+      "start": 722.34,
+      "end": 747.77,
+      "text": "As for the unstable ones like technetium, well they have unlucky spots in terms of not having magic or even even numbers of protons and then for whatever complex reasons there is no configurations of neutrons that can stabilize that unhappy nucleus. So are there elements not on the periodic table that humans can or have invented? Well there are many."
+    },
+    {
+      "start": 747.85,
+      "end": 765.15,
+      "text": "Nature can make these, but unless that production process is ongoing on Earth, like with carbon-14, short-lived unstable elements are extremely rare in nature, only appearing briefly in the decay chain of other longer-lived unstable elements."
+    },
+    {
+      "start": 765.54,
+      "end": 784.79,
+      "text": "The first was technetium, but now we've synthesized 24 artificial elements, filling in Mendeleev's gaps and also extending the periodic table all the way to 118, Oganesen, with its half-life of 0.69 milliseconds."
+    },
+    {
+      "start": 785.0,
+      "end": 805.15,
+      "text": "There are elements beyond that, but we haven't made one last long enough to unambiguously detect them. But this isn't the end. I've hinted at this island of stability. Our calculations show that there may be more magic numbers for large numbers of protons and neutrons beyond the current periodic table, and our computer simulations agree."
+    },
+    {
+      "start": 805.19,
+      "end": 829.24,
+      "text": "We aren't sure what these magic numbers are exactly, but apparently they are in the neighborhood of 184 for neutrons and 126 for protons, and they could have half-lives of millions of years. These stable-ish elements would appear here on the graph I showed from before, a small island of stability in an ocean of hopelessly unstable isotopes."
+    },
+    {
+      "start": 829.61,
+      "end": 859.0,
+      "text": "But we've not been able to reach that island with the same techniques we use to craft the other artificial elements. If we want to get there, our conventional nuclear reactors and particle accelerators will not be enough. We will have to come up with something new. But why should we even try to get to the island of stability? I mean, it's nice to get to name a new element, but other than that, would such a discovery have any impact on the world? Well, probably. And possibly a large one."
+    },
+    {
+      "start": 859.3,
+      "end": 882.87,
+      "text": "The eras of humanity are named after the materials we had mastered at the time – Stone Age, Bronze Age, Iron Age, into the current Silicon Age. And new artificial elements have proved invaluable. For instance, technetium is used all the time in medical imaging as a contrast agent, and in this case its short half-life is actually an asset."
+    },
+    {
+      "start": 883.27,
+      "end": 907.58,
+      "text": "By using an isotope with a half-life of only six hours, we can greatly reduce the amount of radiation that the patient is exposed to while also being able to get useful images. Plutonium is another example. No stable isotopes, but we can breed it from uranium in nuclear reactors, where it becomes a critical part of the fission process in certain reactor types. Millions of people rely on it for their electricity."
+    },
+    {
+      "start": 907.91,
+      "end": 933.98,
+      "text": "And then there's americium, created by bombarding that plutonium in a cyclotron to kick it one up on the periodic table before a complex chemical extraction process. Americium is critical for smoke detectors, so it's an artificial element that has saved many lives. The elements that we will discover in the island of stability will be very heavy, initially hard to synthesize, and somewhat radioactive."
+    },
+    {
+      "start": 934.05,
+      "end": 963.67,
+      "text": "But some will surely have unexpected and perhaps powerful applications. We discover hints of these islands of possibility just beyond the bounds of the known. What can we do but hold our breaths and leap towards them, hoping to gain new ground in humanity's journey to further and future horizons of spacetime? As always, a huge thanks to everyone who supports us on Patreon. We seriously would not be here without you."
+    },
+    {
+      "start": 963.78,
+      "end": 988.95,
+      "text": "Now today's special shoutout goes to Glenn Sugden, who's supporting us at the quasar level. Glenn, as thanks for your generous support, we're naming element 267 after you. Sugdenium is great. It's mildly radioactive, extremely useful in medical imaging, and is the critical catalyst for low temperature fusion. On top of all of that, it glows a lovely shade of violet."
+    },
+    {
+      "start": 989.0,
+      "end": 1018.32,
+      "text": "Glenn, thanks for your support. We'll ship you a gram of Sagdenium as soon as it's invented. In our last episode we talked about grabby aliens. That's the hypothesis that says that the future emergence of new civilizations has to be cut off at some point, or else humanity is too surprisingly early to the universe. And the cutoff is when the universe gets fully colonized by, yeah, grabby aliens."
+    },
+    {
+      "start": 1018.32,
+      "end": 1040.67,
+      "text": "To argue that we can't be especially early in the universe. To paraphrase, even if there's a very low chance of any given civilization being one of the first, someone has to be first. So there's always going to be one civilization that ends up being confused about why it's so early. So here you get to one of the most contentious aspects of anthropic reasoning."
+    },
+    {
+      "start": 1041.13,
+      "end": 1069.63,
+      "text": "If I argue that I should find myself in the most typical circumstances consistent with my existence, what circumstances did that preclude? Nick Bostrom's self-sampling assumption tries to clear this up. It says that all other things being equal, an observer should reason as if they are randomly selected from the set of all actually existent observers in their reference class."
+    },
+    {
+      "start": 1070.09,
+      "end": 1093.18,
+      "text": "So the trick then is figuring out what your reference class is. For example, if I define my reference class as a biological being then I don't have to be surprised that I don't find myself somewhere uninhabitable. But that permits the 4 billion years of habitability on the Earth prior to my birth. So then why am I in the least brutal of those 4 billion years? Just lucky?"
+    },
+    {
+      "start": 1093.67,
+      "end": 1120.15,
+      "text": "But if I define my reference class as those who are able to formulate anthropic arguments then it's less surprising that I live in a modern civilization. But then why can't I define my reference class as those who observe an empty universe? After all, I am my mental experience, and the mental experience of seeing an empty universe is what got me asking these questions in the first place."
+    },
+    {
+      "start": 1120.29,
+      "end": 1144.25,
+      "text": "Being a member of an early species is one of the few circumstances consistent with what I am. You could say this is too restrictive a way to define your reference class, but the fact is there is no clearly correct way to do it. All of this anthropic stuff is quite muddy. Tristan Cleveland points out that life may have had the potential to arise many times on the early Earth."
+    },
+    {
+      "start": 1144.39,
+      "end": 1166.04,
+      "text": "Except for the fact that once one incidence of life gets started and makes progress, it would be very difficult for life to happen a second time. That second incidence would surely be eaten by the now more evolved first incidence. Indeed, we see that the DNA of all life clearly came from a single common ancestor."
+    },
+    {
+      "start": 1166.57,
+      "end": 1192.86,
+      "text": "So if this dynamic happened on Earth, it makes sense it could happen across the universe. And that's exactly what the study that we discussed is suggesting, that the emergence of new civilizations is eventually precluded. It may not get eaten, but they can't emerge naturally in a fully colonized universe. Several of you were pleased by the idea that we might be thought of as the ancients by the civilizations that follow."
+    },
+    {
+      "start": 1193.06,
+      "end": 1224.35,
+      "text": "For example, Medic likes that we might one day be referred to as the Old Ones, with our ancient tech and ruins scattered across the universe. So let's just make sure that we are the all-wise, benevolent type of Old Ones, rather than the tentacly Lovecraftian type. Because you know, that's another solution to the Fermi Paradox, that the first civilization or civilizations become cosmic horrors obliterating anything that comes after, just like life on the Earth probably did."
+    },
+    {
+      "start": 1224.45,
+      "end": 1239.87,
+      "text": "If all of this is inevitable, then I guess it's lucky that we're early. Better us than them, right? Or should we just hide? Of course, it's exactly this thinking that gets you the dark forest solution to the Fermi paradox. Damn it."
+    }
+  ]
+}

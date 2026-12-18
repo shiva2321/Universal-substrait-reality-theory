@@ -1,0 +1,32 @@
+
+==============================================================================
+1. Tongue widths of the sine circle map (rotation number 1/q), edges from the q-fold map
+==============================================================================
+K           1/2         1/3         1/4         1/5         1/6         1/7         1/8
+0.1   7.951e-04   0.000e+00   0.000e+00   0.000e+00   0.000e+00   0.000e+00   0.000e+00
+0.2   3.173e-03   2.792e-04   3.350e-05   0.000e+00   0.000e+00   0.000e+00   0.000e+00
+0.3   7.109e-03   9.357e-04   1.667e-04   3.711e-05   0.000e+00   0.000e+00   0.000e+00
+0.5   1.950e-02   4.236e-03   1.221e-03   4.292e-04   1.760e-04   8.177e-05   4.208e-05
+0.8   4.850e-02   1.644e-02   7.137e-03   3.608e-03   2.032e-03   1.241e-03   8.084e-04
+1.0   7.397e-02   3.056e-02   1.585e-02   9.321e-03   5.946e-03   1.445e-04   0.000e+00
+successive width ratios w(1/q)/w(1/(q+1)) at K=0.5:  4.6, 3.5, 2.8, 2.4, 2.2, 1.9
+-> a geometric ladder: each step in q divides the width by a roughly constant factor of order 1/K.
+
+==============================================================================
+2. Can three tongues be 1 : 207 : 3477?  mass = width^s, K and s free, Koide as the only check
+==============================================================================
+Real leptons: Q = 0.666658 (2/3 = 0.666667)
+4902 (ordered triple, K) trials; 1 reproduce the muon ratio (by choosing s) AND the tau ratio within 5 %.
+   of these, Koide Q within 1e-3 of 2/3: 0   (1e-3 window; the real value is within 1.5e-5)
+   example ((1, 6), (1, 5), (1, 2)) K=0.47 s=0.71 tau-ratio=3514 Q=0.6677
+   Q range among fits: 0.668 .. 0.668
+(s is free, so each triple fits two numbers with two parameters: the picture predicts nothing from the muon and tau ratios; only Koide tests it.)
+
+==============================================================================
+3. Null: random log-width triples, same two-step test
+==============================================================================
+random log-width triples: tau within 5 % after the muon fit: 1740/200000; also Koide within 1e-3: 224
+
+ln-width steps per unit q at K=0.5: 1.53, 1.24, 1.05, 0.89, 0.77, 0.66  (roughly equal, slowly SHRINKING with q)
+Order tongues by width (heaviest = widest). The ladder step between the two HEAVIER tongues (1/2->1/3) is 1.53, between the two LIGHTER (1/3->1/4) 1.24: heavy-pair step / light-pair step = 1.2.
+The leptons need ln(tau/mu)=2.82 (heavy pair) and ln(mu/e)=5.33 (light pair): heavy/light = 0.53. The ladder has the OPPOSITE sign of curvature, so no consecutive tongues work; only a skip-ladder like (1/6, 1/5, 1/2) fits, by hand-picking.

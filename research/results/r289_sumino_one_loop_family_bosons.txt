@@ -1,0 +1,93 @@
+
+==============================================================================
+A. Group theory: U(3) generators, boson masses, propagator factor
+==============================================================================
+  tr(T^a T^b) = (1/2) delta_ab: max deviation 1.1e-16
+  Fierz sum_a T^a_ij T^a_kl = (1/2) delta_il delta_jk: max deviation 1.1e-16  -> every boson couples with weight g^2/2
+  boson masses^2 from M^2_ab = 2 g^2 tr(Phi^dag T^a T^b Phi) (9x9, eigenvalues): [0.09 0.65 0.65 1.21 3.69 3.69 4.25 4.25 7.29]
+  expected: g^2 v_a^2 (3 diagonal bosons) and g^2 (v_a^2 + v_b^2)/2 twice for each pair a<b: [0.09 0.65 0.65 1.21 3.69 3.69 4.25 4.25 7.29]
+  match: True  ->  M_ab^2 = g_F^2 (v_a^2 + v_b^2)/2 for every pair (a = b gives M_aa^2 = g_F^2 v_a^2); the diagonal bosons do not mix
+
+==============================================================================
+B. One-loop self-energy of a lepton from a vector boson (MS-bar, any p^2, m', M); Feynman and Landau gauge
+==============================================================================
+  1/eps_bar coefficients, Feynman gauge: p-slash part -1, mass-flip part 4   (QED: Sigma = (alpha/4pi)(1/eps)(-p-slash + 4 m): ok)
+  longitudinal (Landau) additions, leading in M >> p, m': p-slash part (mb2 + 3*mp2/2)/mb2, mass-flip part (-mb2 - mp2)/mb2
+    -> Landau total: p-slash 0, mass-flip 3 (= 4 - 1):  the textbook 'Landau gauge has no wave-function pole'.
+  check QED limit (M -> 0, Feynman gauge): A_V + A_m = 13.656634, expected 3 L + 4 = 13.656627  (L = ln(mu^2/m^2) = 3.2189)
+  chiral coupling gL = -gR: pole shift = (g^2 m/16pi^2) [ A_V - A_m ]  (gL^2 = gR^2 = g^2, gL gR = -g^2), as a function of M, mu = 1e4 m_boson-free scale:
+      M/m       gauge     A_V         A_m        shift = A_V - A_m      shift + 3 ln(mu^2/M^2)   shift + 5 ln(mu^2/M^2)   A_V + 0 ln(mu^2/M^2)
+      1e+02   feynman   -31.73612 +130.94128     -162.67741           -65.96883              -1.49645             -31.73612
+      1e+02   landau     +1.50344  +97.70172      -96.19828            +0.51030             +64.98268              +1.50344
+      1e+03   feynman   -27.13102 +112.52403     -139.65505           -56.76199              -1.49995             -27.13102
+      1e+03   landau     +1.50003  +83.89298      -82.39295            +0.50011             +55.76215              +1.50003
+      1e+04   feynman   -22.52585  +94.10340     -116.62925           -47.55170              -1.50000             -22.52585
+      1e+04   landau     +1.50000  +70.07755      -68.57755            +0.50000             +46.55170              +1.50000
+      1e+05   feynman   -17.92068  +75.68272      -93.60340           -38.34136              -1.50000             -17.92068
+      1e+05   landau     +1.50000  +56.26204      -54.76204            +0.50000             +37.34136              +1.50000
+      1e+06   feynman   -13.31551  +57.26204      -70.57755           -29.13102              -1.50000             -13.31551
+      1e+06   landau     +1.50000  +42.44653      -40.94653            +0.50000             +28.13102              +1.50000
+  Reading: in Landau gauge A_V (the wave-function part) tends to a constant (no ln M) and the mass flip gives -3 L: shift + 3 ln(mu^2/M^2) -> const.
+  In Feynman gauge the ln M coefficient of the shift is 5 (= 4 + 1) and A_V carries -ln: the gauge dependence the paper warns about.
+  Landau, M >> m:   A_m = +42.446532 = 3 L_M + (+1.000000)   (L_M = ln(mu^2/M^2));   A_V = +1.500000 (M-independent constant)
+
+==============================================================================
+C. Sum over bosons for each lepton (all nine, exact masses), Landau gauge, g_F^2/2 weight each
+==============================================================================
+  alpha_F = 4 alpha = 0.02919, g_F^2 = 0.3668, M_33 = g_F v_3 = 200 TeV, common scale mu = 1.00e+03 TeV
+  boson masses (TeV): M_11 =    3.392  M_12 =   34.568  M_13 =  141.442  M_22 =   48.769  M_23 =  145.565  M_33 =  200.000
+  landau : delta m_i / m_i  wave-function (all k) = [0.005226 0.005226 0.005226];  mass-flip (k = i) = [-0.040787 -0.022211 -0.012377]
+  feynman: delta m_i / m_i  wave-function (all k) = [-0.023825 -0.017567 -0.011016];  mass-flip (k = i) = [-0.055157 -0.030389 -0.017277]
+  Landau gauge, contribution of each boson (i,k) to delta m_i/m_i (wave function z, mass flip lr):
+     lepton e: (e) z=+0.00174 lr=-0.04079  (mu) z=+0.00174  (tau) z=+0.00174
+     lepton mu: (e) z=+0.00174  (mu) z=+0.00174 lr=-0.02221  (tau) z=+0.00174
+     lepton tau: (e) z=+0.00174  (mu) z=+0.00174  (tau) z=+0.00174 lr=-0.01238
+  spread of the Landau wave-function sum between leptons: max-min = 2.12e-12  (compare QED dressing spread 2.8e-2 and the window 1.3e-4)
+  Feynman gauge for comparison: wave-function sum spread = 1.28e-02  (the split is gauge dependent, as the paper says)
+
+==============================================================================
+D. Koide Q after QED + family bosons, as a function of alpha_F / alpha
+==============================================================================
+  bare masses fixed so that alpha_F = 4 alpha reproduces the observed pole masses; Q(bare) = 0.6666645, Q(pole) = 0.6666645
+  scan of alpha_F/alpha with the SAME bare masses (what the pole Q would be):
+      alpha_F/alpha =  0.00:  Q(pole) = 0.6655135   Q - 2/3 = -1.15e-03  =   -227.0 sigma
+      alpha_F/alpha =  1.50:  Q(pole) = 0.6659454   Q - 2/3 = -7.21e-04  =   -142.0 sigma
+      alpha_F/alpha =  3.00:  Q(pole) = 0.6663770   Q - 2/3 = -2.90e-04  =    -57.0 sigma
+      alpha_F/alpha =  3.90:  Q(pole) = 0.6666357   Q - 2/3 = -3.09e-05  =     -6.1 sigma
+      alpha_F/alpha =  3.98:  Q(pole) = 0.6666587   Q - 2/3 = -7.95e-06  =     -1.6 sigma
+      alpha_F/alpha =  3.99:  Q(pole) = 0.6666616   Q - 2/3 = -5.08e-06  =     -1.0 sigma
+      alpha_F/alpha =  4.00:  Q(pole) = 0.6666645   Q - 2/3 = -2.20e-06  =     -0.4 sigma
+      alpha_F/alpha =  4.01:  Q(pole) = 0.6666673   Q - 2/3 = +6.71e-07  =     +0.1 sigma
+      alpha_F/alpha =  4.02:  Q(pole) = 0.6666702   Q - 2/3 = +3.55e-06  =     +0.7 sigma
+      alpha_F/alpha =  4.10:  Q(pole) = 0.6666932   Q - 2/3 = +2.65e-05  =     +5.2 sigma
+      alpha_F/alpha =  5.00:  Q(pole) = 0.6669518   Q - 2/3 = +2.85e-04  =    +56.1 sigma
+  slope dQ/d(alpha_F/alpha) near 4: 2.874e-04;  one measurement sigma (5.1e-06) = 0.44 % of alpha_F
+  -> the cancellation window is 0.4 % of alpha_F around alpha_F = 4 alpha, reproducing the E261/E273 tolerance with an explicit calculation.
+
+==============================================================================
+E. The repository's script, line by line
+==============================================================================
+  koide_anomaly/rg_flow/sumino_mechanism.py:
+    docstring item 3: 'delta m_i^family / m_i = + (g_F^2 / (8 pi^2)) ln(m_i / Lambda)' = +(alpha_F / 2 pi) ln m_i
+    docstring item 4: cancellation requires g_F^2 = (3/2)(4 pi alpha) = 6 pi alpha, i.e. alpha_F = 1.5 alpha
+    comment inside compute_sumino_cancellation_algebra: 'g_F^2/(4 pi^2) = 3 alpha/(2 pi)  =>  g_F^2 = 6 pi alpha'  (a third coefficient)
+    * With the docstring's own coefficient alpha_F/(2 pi) = 3 alpha/(2 pi) the cancelling value would be alpha_F = 3 alpha, not 1.5 alpha (g_F^2 = 12 pi alpha).
+    * With the computed coefficient (3 alpha_F / 8 pi) x d ln v_i^2/d ln m_i = 1/2 -> (3 alpha_F/16 pi) per ln m_i^2: alpha_F = 4 alpha (g_F^2 = 16 pi alpha).
+    * The script's 'shielded Q' adds the exact opposite of the QED shift by construction (its shift_fam is literally -shift_qed), so its 'Q invariant'
+      output does not test any coupling; only its FCNC mass bounds depend on g_F, and those use g_F^2 = 6 pi alpha.
+    * Correct coupling: g_F^2 = 16 pi alpha = 0.3668 (script: 0.1376); g_F is larger by sqrt(8/3) = 1.633.  Tree-level FCNC bounds
+      scale like g_F/M so the script's bounds on M should be raised by 1.63 (not changing the conclusion that 55-90 TeV is the crude scale).
+    * Q(pole) with the script's alpha_F = 1.5 alpha in the explicit calculation above: 0.6659454 (delta Q = -7.21e-04, -142 sigma)
+
+==============================================================================
+F. What this does and does not settle
+==============================================================================
+  Settled (computed here): (i) the U(3) group theory (boson masses (v_a^2+v_b^2)/2, weight g^2/2 for every boson); (ii) in Landau gauge the only
+  flavour-dependent log is the mass-flip from the diagonal boson A_ii (mass^2 = g_F^2 v_i^2 ~ m_i), coefficient 3 with the weight alpha_F/8 pi:
+  delta m_i/m_i = -(3 alpha_F/8 pi) ln(mu^2/M_ii^2) + const, confirming the paper's Eq. (15); (iii) the wave-function parts from all nine bosons are
+  flavour independent constants in Landau gauge (spread 2e-12, from the m^2/M^2 terms) and flavour dependent in Feynman gauge (spread 1.3e-2); (iv) cancellation at alpha_F = 4 alpha, window 0.4 %;
+  (v) the repository's alpha_F = 1.5 alpha is an error (its own docstring would give 3, the computation gives 4), harmless to its circular 'shielded Q' output.
+  NOT settled: (a) gauge independence of the whole statement: the VEVs v_i are Lagrangian parameters, and the physical boson masses and pole masses
+  differ from them by O(alpha_F/4pi) = 2.4e-3 flavour-dependent terms from the scalar sector that are NOT in this calculation (the same size as what is cancelled);
+  (b) the relation of v_i^2 to the lepton mass operator at the 1e-5 level (higher-dimension operators shift m_tau by 5e-5, Q by 3e-6, paper Sec. 2);
+  (c) the running of the couplings between the lepton and boson scales: see E285.

@@ -1,0 +1,59 @@
+E600 / r605: Multi-background UHECR + Bethe-Heitler + EM-Cascade Transport
+==========================================================================
+
+--- PART A: BASELINES & NULL CONTROLS ---
+[Control 1] Zero-background adiabatic only: I_p(>10 EeV)=2.0600e-20, I_g(>10 EeV)=0.00e+00
+[Control 2a] GR photon attenuation at 2.2 PeV (CMB): 7.06 kpc (benchmark: ~8-10 kpc)
+  GR lambda_gamma(1e+19 eV): CMB-only=2.49 Mpc, CMB+EBL+URB=2.10 Mpc
+  GR lambda_gamma(2e+19 eV): CMB-only=4.60 Mpc, CMB+EBL+URB=2.94 Mpc
+  GR lambda_gamma(5e+19 eV): CMB-only=10.44 Mpc, CMB+EBL+URB=3.20 Mpc
+  GR proton Ep=3e+18 eV: L_BH=3096 Mpc, L_pi=242728.6 Mpc, L_tot=3057.1 Mpc
+  GR proton Ep=1e+19 eV: L_BH=1357 Mpc, L_pi=29618.3 Mpc, L_tot=1297.9 Mpc
+  GR proton Ep=2e+19 eV: L_BH=1191 Mpc, L_pi=9333.9 Mpc, L_tot=1056.4 Mpc
+  GR proton Ep=5e+19 eV: L_BH=1254 Mpc, L_pi=2048.3 Mpc, L_tot=777.8 Mpc
+  GR proton Ep=1e+20 eV: L_BH=1465 Mpc, L_pi=145.7 Mpc, L_tot=132.5 Mpc
+  GR proton Ep=2e+20 eV: L_BH=1838 Mpc, L_pi=31.0 Mpc, L_tot=30.5 Mpc
+[Control 2b] GR pure-proton phi_1(>10 EeV): baseline(std URB)=5.8229e-05, min URB=7.9292e-05, SFR(1+z)^3=4.9851e-05 (Gelmini+07 benchmark: 1e-4 .. few e-2)
+[Control 3] Photon-only LIV (kappa=0): CMB-only B(10 EeV) = 430.5, Full(CMB+EBL+URB+BH+cascade) B_full(10 EeV) = 618.8, phi_A(>10 EeV) = 0.0360
+
+--- PART B: CANDIDATE A HEADLINE SWEEP OVER HADRONIC SHARE kappa ---
+
+    kappa | B_cmb_only | B_full(10)  phi_A(10)  phi_A(20)  phi_A(40) | S_GZK(60)
+----------------------------------------------------------------------------------
+  0.0e+00 |  4.305e+02 |  6.188e+02  3.603e-02  2.675e-02  2.599e-02 |      1.00
+  1.0e-07 |  4.300e+02 |  6.175e+02  3.595e-02  2.547e-02  2.321e-02 |      1.01
+  1.0e-06 |  3.540e+02 |  5.089e+02  2.961e-02  1.869e-02  1.420e-02 |      1.04
+  1.0e-05 |  4.208e+01 |  2.526e+02  1.459e-02  1.116e-02  7.578e-03 |      1.47
+  1.0e-04 |  4.105e-03 |  1.379e+02  7.872e-03  3.784e-03  1.412e-03 |      1.84
+  1.0e-03 |  7.686e-15 |  2.808e+01  1.565e-03  8.882e-04  4.670e-04 |      2.02
+  1.0e-02 |  0.000e+00 |  1.404e+01  7.337e-04  6.427e-04  5.771e-04 |      2.35
+  3.0e-02 |  0.000e+00 |  1.297e+01  6.378e-04  7.385e-04  4.840e-04 |      2.96
+  1.0e-01 |  0.000e+00 |  1.629e+01  7.068e-04  6.430e-04  2.346e-04 |      4.75
+  3.0e-01 |  0.000e+00 |  2.006e+01  7.068e-04  3.527e-04  6.349e-05 |      7.36
+
+--- CHANNEL ISOLATION AT NATURAL kappa (0.03, 0.10) ---
+kappa=0.03: Full B=1.297e+01 (phi_10=6.378e-04) | no-BH (EBL pi only) B=4.830e+01 | no-EBL (BH+CMB only) B=1.134e-09
+kappa=0.10: Full B=1.629e+01 (phi_10=7.068e-04) | no-BH (EBL pi only) B=4.011e+01 | no-EBL (BH+CMB only) B=5.555e-10
+
+--- SENSITIVITY BRACKETS (B_full(10 EeV) and phi_A(>10 EeV)) ---
+  Baseline (EBL 1x, std URB, r=1, B=0, m=0, a=2.2):
+    k=0e+00: B=6.19e+02 (phi=3.60e-02) | k=1e-05: B=2.53e+02 (phi=1.46e-02) | k=1e-04: B=1.38e+02 (phi=7.87e-03) | k=1e-02: B=1.40e+01 (phi=7.34e-04) | k=3e-02: B=1.30e+01 (phi=6.38e-04) | k=1e-01: B=1.63e+01 (phi=7.07e-04)
+  High EBL (2x):
+    k=0e+00: B=6.18e+02 (phi=3.84e-02) | k=1e-05: B=3.70e+02 (phi=2.28e-02) | k=1e-04: B=2.43e+02 (phi=1.48e-02) | k=1e-02: B=2.78e+01 (phi=1.48e-03) | k=3e-02: B=2.56e+01 (phi=1.28e-03) | k=1e-01: B=3.21e+01 (phi=1.41e-03)
+  Minimal URB (0.1x):
+    k=0e+00: B=4.54e+02 (phi=3.60e-02) | k=1e-05: B=1.86e+02 (phi=1.46e-02) | k=1e-04: B=1.01e+02 (phi=7.87e-03) | k=1e-02: B=1.03e+01 (phi=7.34e-04) | k=3e-02: B=9.53e+00 (phi=6.38e-04) | k=1e-01: B=1.20e+01 (phi=7.07e-04)
+  Electron r_e=0 (no e LIV):
+    k=0e+00: B=6.19e+02 (phi=3.60e-02) | k=1e-05: B=2.52e+02 (phi=1.45e-02) | k=1e-04: B=1.38e+02 (phi=7.87e-03) | k=1e-02: B=1.40e+01 (phi=7.34e-04) | k=3e-02: B=1.30e+01 (phi=6.38e-04) | k=1e-01: B=1.63e+01 (phi=7.07e-04)
+  Electron r_e=2:
+    k=0e+00: B=6.19e+02 (phi=3.60e-02) | k=1e-05: B=2.53e+02 (phi=1.46e-02) | k=1e-04: B=1.38e+02 (phi=7.87e-03) | k=1e-02: B=1.40e+01 (phi=7.34e-04) | k=3e-02: B=1.30e+01 (phi=6.38e-04) | k=1e-01: B=1.63e+01 (phi=7.07e-04)
+  IGMF B=1.0 nG (synch cool):
+    k=0e+00: B=6.19e+02 (phi=3.60e-02) | k=1e-05: B=2.53e+02 (phi=1.46e-02) | k=1e-04: B=1.38e+02 (phi=7.87e-03) | k=1e-02: B=1.40e+01 (phi=7.34e-04) | k=3e-02: B=1.30e+01 (phi=6.38e-04) | k=1e-01: B=1.63e+01 (phi=7.07e-04)
+  SFR evolution m=3.0:
+    k=0e+00: B=2.11e+03 (phi=1.05e-01) | k=1e-05: B=1.23e+03 (phi=6.06e-02) | k=1e-04: B=8.07e+02 (phi=3.89e-02) | k=1e-02: B=7.49e+01 (phi=3.20e-03) | k=3e-02: B=7.37e+01 (phi=2.89e-03) | k=1e-01: B=1.07e+02 (phi=3.48e-03)
+  Steep alpha=2.5, Emax=1e20:
+    k=0e+00: B=5.50e+02 (phi=5.99e-03) | k=1e-05: B=3.02e+02 (phi=3.28e-03) | k=1e-04: B=2.02e+02 (phi=2.17e-03) | k=1e-02: B=2.67e+01 (phi=2.65e-04) | k=3e-02: B=2.43e+01 (phi=2.28e-04) | k=1e-01: B=3.17e+01 (phi=2.64e-04)
+
+--- CRITICAL THRESHOLDS ---
+  B_full never crosses 1.0
+  0.31*phi_A < 1.6% everywhere
+  0.10*phi_A < 1.6% everywhere

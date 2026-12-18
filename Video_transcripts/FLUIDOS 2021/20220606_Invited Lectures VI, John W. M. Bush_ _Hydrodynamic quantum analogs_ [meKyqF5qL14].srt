@@ -1,0 +1,687 @@
+1
+00:00:00,650 --> 00:00:29,790
+Okay, good morning everybody here in Argentina. Welcome to the third day in this beautiful conference on fluids. So it's a great pleasure for me to have here John Bush, which is now the head of the Applied Mathematics Lab.
+
+2
+00:00:29,890 --> 00:00:57,560
+the MIT and after his BS in physics at the University of Toronto he went out to Harvard that's right for his PhD in geophysics then to Cambridge University at the MTP and John you joined MIT in 98
+
+3
+00:00:57,960 --> 00:01:24,150
+and I think you start your research in geophysics and then he's interested in surface tension phenomena and their applications in biology and for a few years he's been working on the quantum hydrodynamic analogy in fluid mechanics so he's going to tell us about it
+
+4
+00:01:24,550 --> 00:01:40,830
+Thanks again, John, for being here. And so please, whenever you're ready. Very good. Thank you. Thank you for the introduction, Irene. I'm happy to be back in Argentina, if only virtually.
+
+5
+00:01:41,640 --> 00:01:59,950
+I've been to Argentina for a couple of Fluidos meetings. There's one in Tunuyán and one in Tandil, as I recall. Can you see my screen? Yes, that's me. Perfect. Very good. And I apologize, I've not been able to attend more of the meeting, but I'm in the throes of both. I had a grant due today and I've been teaching it.
+
+6
+00:01:59,950 --> 00:02:29,310
+well but i'll try and tune in a little more in the coming days so i'd like to share the work that i've been doing for about the last 10 years actually on these hydrodynamic quantum analogs um and i should start by thanking those responsible so eve couder who unfortunately passed away two years ago got the this whole project started um and i've uh since beginning on it i i've had a number of graduate students who have gone on to great things um collaborators postdocs
+
+7
+00:02:29,730 --> 00:02:50,650
+and instructors at MIT who I've worked with on this project. And I should also thank the National Science Foundation for their unwavering support. Okay, so when we think of quantum mechanics, we think of a theory that describes the statistics of microscopic particles, while it doesn't describe their trajectories.
+
+8
+00:02:50,950 --> 00:03:20,160
+So the totality of their description of a free particle has an associated energy, H bar omega, and an associated momentum, H bar k. So this is basically associating a particle with a wave, but as any undergraduate will naturally ask, where is the particle and why does it move? And these are questions that they have failed to address. And those who sort of insist that their description
+
+9
+00:03:20,160 --> 00:03:38,750
+complete have prompted uh all sorts of difficulties which have been lingering for now for almost a century so we have the proliferation of quantum interpretations many worlds and so forth um and abundance of paradoxes in public language and so
+
+10
+00:03:38,790 --> 00:03:58,360
+Any attempt to describe the particle trajectories, these are called hidden variable theories, which makes them sound somewhat mysterious, but they're not in the least bit mysterious. They're simply the theory that would describe how these microscopic particles move. And these all, it turns out, all the...
+
+11
+00:03:58,660 --> 00:04:21,530
+hidden variable theories deposited to date involve a particle entering with a background wave and so in terms of the history so this the first such attempt before the very notion of hidden variable theories was around was proposed in the 20s by louis devray so he proposed a particle moves in resonance with a guiding wave so a particle has an internal vibration excites a wave
+
+12
+00:04:21,730 --> 00:04:49,410
+and then moves in response to it. This was his original physical picture from which actually Klein-Gordon equation, Schrodinger's equation, those were derived to describe his guiding wave. Subsequently, they've been adopted to describe the statistics of the system. Now, sometime later, David Bohm basically inverted, as we'll see, the Schrodinger's equation in order to get a dynamics for particles, and his
+
+13
+00:04:49,410 --> 00:05:10,170
+physical is much simpler than that of the blade involved only a single wave this wave being the wave function of standard quantum mechanics there's always some attempts so nelson proposed to classic dynamics and can basically explain uh or understand the motion of particles as being a sort of a structured random walk
+
+14
+00:05:10,630 --> 00:05:23,640
+And the most developed hidden variable theory is that of Delepenny and Cetto. So they basically also, it's a pilot wave theory in which particles interact the electromagnetic quantum vacuum.
+
+15
+00:05:23,850 --> 00:05:50,140
+okay so that's the sort of background again all hidden variables all attempts to describe particle trajectories involve particle interacting with the its own wave field okay and so enter so what does this have to do with uh fluid dynamics well in 2005 Yves Kuder and Emmanuel Ford discovered a hydrodynamic pilot wave system again which involves the particle moving in resonance with its guiding wave so this is really it's
+
+16
+00:05:50,140 --> 00:06:05,250
+uh strong is there's a strong similarity to the this sort of double solution pilot wave dynamics proposed by louis de breu in the 1920s and lo and behold exhibit several features of quantum systems that were thought to be exclusive to the microscopic realm
+
+17
+00:06:05,250 --> 00:06:34,720
+So it's only logical that one asks the following questions. So what are the key dynamical features responsible for the quantum-like behavior? We have now answered that question. What are the potential and limitations of this hydrodynamic system as a quantum analog? This is a question that we're still exploring. So we're basically continuing to extend its range as a quantum analog and see what its limitations are. And can it guide us towards a rational theory for quantum dynamics, as I say, the motion of microscopic particles?
+
+18
+00:06:34,720 --> 00:07:04,300
+okay so the system is familiar to many if you take a vibing a bath and with a vibrational amplitude prescribed by um so the amplitude times the frequency squared defines a vibrational acceleration and when this exceeds a critical value which is around four times g you excite these standing faraday waves so this is something one can see if you just put your cup on a say a motor or something which is vibrating you'll see these faraday waves excited so
+
+19
+00:07:04,300 --> 00:07:25,400
+at the Faraday threshold, all of the experiments to be described today operate below the Faraday threshold, but they have a drop in them and the drop excites the wave. So in Kuderia's system, they basically said, okay, let's put a drop on the surface. You can just create one with a toothpick.
+
+20
+00:07:25,700 --> 00:07:44,350
+and again vibrate the bath below the threshold so that there would be no wave in the absence of the drop. It turns out that these drops are on the scale of one millimeter. They can be supported on the surface by virtue of the sustenance of the lubrication layer between the drop and the bath during impact.
+
+21
+00:07:45,130 --> 00:08:10,860
+and so these we have a millimetric drop bouncing on a vibrating bath a bath about 50 hertz and we're using silicon oils between 20 and 50 times the viscosity of water okay and so the remarkable thing so it's been known since the 70s that you can levitate drops by vibration what you've discovered is that these drops are sometimes unstable so at a critical uh vibrational amplitude these drops
+
+22
+00:08:10,860 --> 00:08:24,700
+become unstable and start moving in response to their own wave field here we see this drop slowly moving from left to right and it's moving because it's landing on the slope of its wave field so of course it's creating as it bounces it creates
+
+23
+00:08:24,970 --> 00:08:48,640
+a symmetric wave field, but it becomes unstable at a certain amplitude and so then it will basically land on the side and you get this periodic so-called walking state. And so the key thing to realize is this instability from a bouncer to a walker happens after, so these Faraday waves are sub-harmonic, that is to say they have twice the period.
+
+24
+00:08:48,640 --> 00:09:18,020
+half the frequency of the driving of the band and so you you need to have a period doubling in the bouncing of the drop so once you've got a period doubling so when you first when it first bounces it bounces with the frequency of the driving but then as you increase the driving the period of the bouncing increases until it matches that of the most unstable faraday wave then you have a resonance between the drop and the part and the wave and then it goes unstable to this walking state and so the key feature here is in order to calculate
+
+25
+00:09:18,020 --> 00:09:21,270
+the propulsive wave force on the drop.
+
+26
+00:09:21,540 --> 00:09:50,110
+you need to calculate its slope and its slope is of course uh in order to calculate the slope you have to integrate backwards in time to take into account the impacts of all previous uh sorry previous impacts along its path okay and so this is this so in order to get that force you have to integrate backwards in time along the path of the particle so this defines the system as non-markovian as to say the drop dynamics depends on its history okay and so that's the whole key so we call this feature
+
+27
+00:09:50,110 --> 00:10:10,430
+uh memories uh couder's um nomenclature the system has this memory built into it by virtue and the memory is basically stored on the wave field um and it's by virtue of this memory this um temporally non-local dynamics that all of the quantum features arise
+
+28
+00:10:10,630 --> 00:10:31,070
+Okay, so you can see the memory arising in the trajectory equation. So we have mass times acceleration of the drop. This is a drag which depends on the drag induced during impact and also the flight through the air. The interesting term is this wave force. So it's proportional to the gradient of fluid depth.
+
+29
+00:10:31,140 --> 00:10:58,200
+And one can calculate that fluid depth by integrating, by summing up all of the waveforms generated by successive impacts. So it's basically we have a discrete sum over, it basically generates a Bessel function with some spatiotemporal damping and the magnitude of the spatiotemporal damping is prescribed by this memory parameter. So this is literally, that's the time scale of
+
+30
+00:10:58,600 --> 00:11:09,910
+of decay of waves associated with viscosity during the impact of the Faraday period.
+
+31
+00:11:10,150 --> 00:11:38,270
+And this is the vibrational acceleration gamma. So as the vibrational acceleration approaches gamma F, the Faraday threshold, then the memory blows up and you have to integrate over a very long time to adequately account for the system's past. Okay, and so there are other parameters that we have to do. But this is the key thing. So you see this memory parameter perceives the rate of decay of...
+
+32
+00:11:41,030 --> 00:12:01,890
+of the guiding. Instead of describing the full dynamics, let's just strobe it and describe the horizontal dynamics. So if you grab one frame per bounce cycle, then you just see the particle being propelled along by its guiding wave. And notice it's dressed in this quasi monochromatic wave field whose wavelength.
+
+33
+00:12:01,890 --> 00:12:18,940
+is the faraday wavelength so that's the most unstable mode of the cavity and this is a very important physical picture also when we start thinking about what's happening in quantum mechanics basically in the physical picture was the same but with the instead of the faraday wavelength you have the deploy wavelength
+
+34
+00:12:19,370 --> 00:12:45,910
+So we have this stroboscopic model now and so again with the full model we had that rather unappealing infinite sum but if we imagine the description in this frame where the particle is simply gliding along the surface we average out the vertical dynamics to describe the horizontal dynamics we can consider the particle as a continuous source of waves.
+
+35
+00:12:46,500 --> 00:13:16,060
+And so that infinite sum then becomes an integral. So we then have a differential equation, which is amenable to analysis. We can assess the stability of various dynamic states, bouncing, walking, orbital states, and more complicated things, all of which we've looked at. So here's an example. We've looked at the stability of lattices of bouncing drops, so pairs, we've seen triplets. And basically, you get these static bound states, which are quantized by virtue of the
+
+36
+00:13:16,170 --> 00:13:27,800
+wave field they wanted to sit in the nodes of their neighboring wave okay and so here we have free rings on the left and the bottom on the right we have
+
+37
+00:13:27,880 --> 00:13:56,270
+ring bound within a channel and as you increase the vibrational acceleration these rings of drops will go unstable to a number of different forms which we can rationalize with this theory so here we see this sort of ratcheting a top left here is the bottom we see the ring circular ring go into a pentagon and a square and here with a combined ring you see solitary waves propagating
+
+38
+00:13:56,270 --> 00:14:10,460
+around the ring. So it's a very rich hydrodynamic system which can keep one busy for life. I am most interested in its implications for quantum mechanics.
+
+39
+00:14:10,600 --> 00:14:36,150
+Okay, and so we also have dynamic bound states. So drops, this is shown very early by Kuderia, drops can lock into orbit one another or they can execute these promenading modes where they move, walk in the same direction side by side. We've looked at the stability of those. But again, I'm most interested in this system as a quantum analog.
+
+40
+00:14:36,260 --> 00:15:02,270
+So this got started with Kuder's experiment in 2005. He looked at drops passing through. So no sooner had he discovered them than he said, oh, well, this is reminiscent of de Breu's mechanics. Let's see what it does with the slit experiment. So here we see a walking droplet going towards a slit. So the slit is basically, there's a submerged barrier across which...
+
+41
+00:15:02,310 --> 00:15:31,250
+it cannot cross but it can pass between the slit so as it passes through in any given instance it's deflected by an angle alpha and over on the right we have the distribution of alphas so they mostly go down the middle and then there are these two wings on the side you see this diffraction pattern coming out and it's because of the action of the pilot wave with the slit geometry and of course this is much ballyhooed in quantum mechanics as being a phenomenon
+
+42
+00:15:31,250 --> 00:15:58,910
+which is impossible to understand but in these experiments and subsequent ones it has been shown how coherent wave-like statistics emerge from chaotic pilot wave dynamics okay so here's the double slit experiment you also get a sort of robust diffraction pattern and so you know these were done very early on by eve and so before perhaps they realized how sensitive the system is to
+
+43
+00:15:59,170 --> 00:16:18,300
+drop vibrational acceleration so they didn't in this very early paper they didn't even report those things and turns out the system is exquisitely sensitive to these parameters to learn to control them so I had a wonderful grad student Dan Harris who built a very precise rig and drop generator
+
+44
+00:16:18,630 --> 00:16:39,190
+so we can do really bring precision to the required to the problem so in particular you've got all of his this data from a single drop so basically a one experiment running continuously and if you're gonna and given that it depends on drop size you really need to unless you're going to do all your experience with a single drop you need to have reproducible
+
+45
+00:16:39,330 --> 00:17:07,550
+drop this so that's what we did so here's we went back and revisited this problem we found something similar in certain parameter regimes of course it was impossible to identify what parameter regime they were in but nevertheless in a sort of broad range of parameters that we considered one gets something very similar to what they have you have a central peak and then two ways you have this diffraction pattern and there's in fact been even more refined experiments done recently in Denmark
+
+46
+00:17:07,850 --> 00:17:33,240
+and their results are consistent with ours and consistent with Eve's so there is a robust diffraction pattern and in terms of the double slit so the important thing here this is the the great mystery in quantum mechanics the diffraction pattern changes so if you if you have a second slit here so despite the fact that the drops that the particles don't pass through that slit
+
+47
+00:17:33,240 --> 00:18:03,020
+It's very presence changes the behavior. Okay. And so here we look at the diffraction pattern going through a single set identical set, but we have a. A second slide there, and you can see that the symbols, the influence of the second slit again, by virtue of the fact that the particle is dressed by this wave, this way you feels. Both slits and so there's this sort of it appears to be a non local influence of the second slit on the particle path. Okay. And.
+
+48
+00:18:03,020 --> 00:18:05,820
+um there were some you know
+
+49
+00:18:06,020 --> 00:18:34,750
+some people will object saying oh well it's not the Fraunhofer diffraction pattern and there's very little reason in my view why the diffraction pattern should be exactly the same you know you do have diffraction here by virtue of the particle being dressed by a wave in the the one the sort of standard textbook pattern to which they compare these diffraction patterns is the one that one should use because the in that particular limit
+
+50
+00:18:34,750 --> 00:19:01,690
+the slick a thousand times the deploy wavelength here it's order one so this should be like a sort of a near field we should be comparing it to a near field rather than a far field uh approximation of the quantum problem and we'll see so one expects there to be different pilot of course there's gonna be a different pilot wave in quantum mechanics and different boundary conditions so we don't know what those are but nevertheless you see these sort of how chaotic dynamics can lead to um
+
+51
+00:19:01,930 --> 00:19:31,480
+apparently non-local effects. Okay, and so this is another example of non-locality here with the walker. So this is a walker approaching a submerged pillar. And these are actually Schlieren experiments. So we reveal the, we measure the full free surface so you can see the drop sweeping around. And we were just looking at scattering, thinking, oh, it's going to scatter. How do we deserve that? And it turns out it locks onto this logarithmic spiral.
+
+52
+00:19:31,970 --> 00:19:56,930
+And so you, which is rather odd. And so you can ask the question. So we know that the reason it's being deflected from a straight line. Walker is always going to straight line unless they encounter some force or a wave perturbation. The only reason this is being deflected from a straight line is by virtue of the interaction between the pillar and its guiding wave.
+
+53
+00:19:56,930 --> 00:20:25,860
+okay and so it's basically distorting its guiding wave in such a way that the particle follows a logarithmic spiral which is quite remarkable we weren't expecting that um and so you can then play the game and say okay let's pretend let's deny that there's a pilot wave let's just assume that um this there's a force being applied to the presence of the pillar right so what force would be necessary to get to this trajectory it turns out that it's a lift force so it's a proportional to the
+
+54
+00:20:25,860 --> 00:20:32,310
+velocity of the walking droplet times its angular velocity around the post.
+
+55
+00:20:32,550 --> 00:21:00,850
+And if we exploit this analogy between the Coriolis force acting on a mass M in a uniformly room frame and the Lorentz force acting on a charge Q in a uniform magnetic field, you can see that this looks like the path is what you would expect if there was a charge moving in response to its own magnetic field. All right, so you consider them the charge moving along its path as being a current.
+
+56
+00:21:00,850 --> 00:21:29,950
+magnetic field associated with that current and then look at the Lorentz force acting on the particle okay and so in any case regardless so it's very strange it sort of looks like hydrodynamic self-induction which is a peculiarity which I would like to better understand but most importantly you see that this wave mediated force is giving rise to something that looks non-local so it looks like action at a distance it looks like you can describe this again if you deny that there's a pilot wave it looks like this pillar
+
+57
+00:21:29,950 --> 00:21:38,360
+is applying a force at a distance on this drop but in fact in reality of course we know that it's wave mediated so it's not non-local.
+
+58
+00:21:39,050 --> 00:22:06,550
+Okay, so another example of scattering we looked at is a particle. So these are so-called Fidel oscillations from quantum mechanics. So if you have a sea of electrons on a liquid, sorry, on a metal surface, they basically drift around. And if you have an impurity, they will scatter off it. And you'll see these concentric rings of waves. And these have the De Bruyne wavelength.
+
+59
+00:22:06,950 --> 00:22:31,870
+and to solve this they just solve Schrodinger's equation scattering potential and there's no notion of trajectories or anything like this they just again you solve this with Schrodinger equation and you're satisfied that you get the right answer but there's no notion of trajectory so we can do we look at a walker interacting with a submerged pillar and this is now drawn in along an Archimedean spiral
+
+60
+00:22:32,520 --> 00:22:41,690
+And then as it exits, it executes these inline oscillations. And so these are experiments and we color code the trajectory according to speed.
+
+61
+00:22:42,500 --> 00:23:10,670
+uh and so we see that as the thing as the drop exit whether these inline oscillations and so in the fullness of time you'll see that there's a correlation between speed and radial position and this ultimately gives rise to a statistical signature which looks very much like that in fridel oscillations right so these are the speed oscillations which you can see those translate to a probability distribution which looks
+
+62
+00:23:10,670 --> 00:23:36,440
+very much like that in Friedel oscillations. And of course, we can rationalize these on the basis of the particle dynamics. In particular, there are inline oscillations with the wavelength of the guy wave, which are responsible. So we can, you know, the weakest possible conclusion you can make is that Friedel-like oscillations are not inconsistent with the notion of particle trajectories.
+
+63
+00:23:36,930 --> 00:23:56,350
+Okay, so another of the early analogs was started by Kuder. So they looked at a walker in a rotating frame. So now you have a vibrating bath also rotating. So if you have a particle moving at uniform speed V in a rotating frame, you expect it to lock onto an inertial orbit.
+
+64
+00:23:56,490 --> 00:24:23,000
+where you have a balance between the inertial outwards force and the inwards Coriolis force. So you expect the radius to go as the speed of the particle divided by the rotation rate. And so as the rotation rate increases, you see the orbital radius decreasing. And so that's what happens in the low memory limit in the Walker system. But at high memory, as you imagine from looking at this figure here,
+
+65
+00:24:23,370 --> 00:24:50,720
+The particle starts feeling its own wake. So it starts moving on a corrugated potential of its own. And it's only stable at certain radii. And these stable radii are quantized from the meridae wavelength. So it's basically stable in the troughs of this wave field. So if you plot then at a high memory radius versus omega, you see this quantization emerging. So this is pointed out.
+
+66
+00:24:50,720 --> 00:25:16,510
+by Emmanuel Four and Yves Couder in their early work and we went back and revisited the problem they also identified this very nice analogy again which we mentioned between the Coriolis force and the Lorentz force on the basis of which you can identify these quantized inertial orbits as I think they're actually called Landau levels in quantum mechanics again and this is true in all of the analogs the Faraday wavelength plays the role of the Debray wavelength
+
+67
+00:25:17,030 --> 00:25:44,790
+Okay, so we went back and we revisited this system both experimentally and theoretically. So theoretically, we can just take our trajectory, throw in a Coriolis force, and we can look for orbital solutions. That is a motion with fixed radius velocity. And when you do so, if you express the balance of the two components of the force balance, you get a...
+
+68
+00:25:44,970 --> 00:25:51,320
+system of equations in radius and frequency that one can solve numerically.
+
+69
+00:25:51,750 --> 00:26:20,590
+and so these are the solutions this is again this is the radius of the orbit versus rotation right so as in the mid memory limit you see that the solution branch blue has stable and unstable branches it will be indicated in red and these are our experiments and you can see that the the theory does a very good job of rationalizing the experiments and the
+
+70
+00:26:20,590 --> 00:26:46,690
+And so you can actually see that the quantization emerges because basically these orbital solutions lose their stability. And at high memory, one also has this sort of wobbling state. So this is basically when the most unstable eigenvalue has an imaginary component. So now as they go unstable, they wobble and they fly off to infinity. And it turns out that you can where the linear theory says they're unstable.
+
+71
+00:26:46,690 --> 00:26:55,640
+you can actually get nonlinear effects which stabilize. But in any case it's very robust quantization of the orbits.
+
+72
+00:26:55,720 --> 00:27:21,340
+owing to the again sculpting of the interface by the by the okay so what happens at high memory so this was not considered by by eve's group so they we basically to see what happens when these orbits go unstable and so here's a circular orbit we increase the memory a little bit again that means increasing the vibrational acceleration then this goes unstable to this
+
+73
+00:27:21,340 --> 00:27:33,110
+chaotic trajectory and this chaotic trajectory it's not completely random you can see it's sort of jumping from circular orbit to circular orbit so it's basically bouncing between these unstable
+
+74
+00:27:33,220 --> 00:27:58,490
+weakly unstable quantized orbits right so if you plot it's the orbital radius as a function of time you see these toes which is indicating a preference for certain states and so you get these sort of multimodal quantum-like statistics so these are you can think of as the sort of peaks of the wave function corresponding to different quant state and again you see here how
+
+75
+00:27:58,730 --> 00:28:24,930
+coherent wave-like statistics can emerge from chaotic pilot wave dynamics. And another interesting feature of this examination was that we saw that the solution curves at high memory actually touched down on the vertical axis. So what is this vertical axis? It's the omega axis, so the rotation rate. So that means that you have the possibility of drops zipping around in its own wave field.
+
+76
+00:28:24,930 --> 00:28:52,250
+even in the absence of a Coriolis force, which is normally a confining force. But if the wave amplitude is large enough, then the wave force can actually balance the outwards centripetal force. And so you can have these, what we refer to as hydrodynamic spin states. And if you have one of these spin states, then as you increase the rotation rate, you get a splitting of these solutions, which is analogous to Zeeman splitting in quantum mechanics.
+
+77
+00:28:52,610 --> 00:29:13,080
+Okay, and so it turns out these are unstable in the lab. So here's the lab trajectory. We try and get it out to one of these orbits, and it just drifts off. But you don't have to stretch your imagination too much to imagine a physical system in which a particle can be confined to move with angular momentum by its own wave field.
+
+78
+00:29:13,160 --> 00:29:36,210
+And so we're going to come back to that, to the spin states. And the other sort of old classic was the Couders group's examination of the walker motion, the presence of a central spring force. So the part, the drop wants to walk at uniform speed, but it's confined by the simple harmonic potential. And so it basically loops back.
+
+79
+00:29:36,210 --> 00:30:00,350
+and what they discovered was that you get this double quantization of orbits so you get this sort of family of orbits so they're quantized in mean radius of the orbit which is effectively the energy because of potential applied potential and mean angular momentum so along this lz equals zero axis you get the lemniscates
+
+80
+00:30:00,680 --> 00:30:20,950
+And along this line here, you have the circular orbits. So this is basically as the radius, and as the radius gets bigger, you get these more complex orbits. But they're basically, you have this emergent double quantity coming again from the sculpting of the free surface by the moving particle.
+
+81
+00:30:21,640 --> 00:30:46,390
+And again, as in the rotating case, there we just had a single quantization in orbital radius, and you saw the chaotic regime characterized by flipping between these unstable periodic orbits. The same thing happens here. Basically, when you get into a chaotic regime, it'll bounce between some number of these unstable orbits, and as a result, you get a quantum light.
+
+82
+00:30:47,210 --> 00:31:12,340
+This is the problem that I first looked at. So this is having been away from modern physics for some time. This is the only problem I could remember how to solve, which was a particle in a box. So this is, but when I went back and so I started getting interested in this problem, I went back and was reading my old quantum textbooks. And but I discovered that they've actually done the experiments now. So this is.
+
+83
+00:31:12,340 --> 00:31:41,710
+um again particle in a box the box is circular so it's a corral but these are electrons zipping along on the surface metal uh in and they're confined by this corral which you can see has diameter of 75 angstroms um and this wavelength that you see here is the deploy wavelength so what they do is they basically they have a scanning electron microscope um and which allows them to measure the voltage on the near the surface which is a proxy for
+
+84
+00:31:41,710 --> 00:32:00,060
+the probability of presence of the electrons okay so they can basically calculate they're basically measuring the wave function which is rather nice and so you can see how it emerges and then you can also see how good their theory is so how they actually match the theory but in any case so there's a circular corral there's a
+
+85
+00:32:00,490 --> 00:32:22,640
+stadium-shaped corral and I thought ah let's see if this works for walking droplets. So here we have a drop which is a millimeter in size walking in a corral which is several centimeters and this is why our experiments are as good as they they are is because Dan Harris this is what he cut his teeth on in order to get this to where they're really
+
+86
+00:32:22,640 --> 00:32:48,220
+work on the refinement of his experiment and he did a marvelous job so again so the trajectory here is color coded according to speed it's very complex he's saying nothing's going to happen but sure in the fullness of time there's a correlation between position and speed and so you get a pdf which looks for all the world like what they see in the quantum system so you see once again coherent wave-like statistics emerging from chaotic pilot wave dynamics
+
+87
+00:32:48,810 --> 00:33:17,740
+Okay. And so the physical picture that comes out of this really is that there are three timescales. There's the timescale of particle vibration here, the bouncing, which is around, again, the frequency is 50 hertz. Then you have this times, this sort of convective timescale. So how long it takes this drop to cross the domain, which is several seconds. And then you have the timescale of statistical convergence. And this miraculously is around an hour.
+
+88
+00:33:17,740 --> 00:33:44,140
+right so you can actually all of these these three time scales are all accessible within the lab which is what makes this system so special you know for if you consider the difference in scales you know going from angst to centimeters you might think that this time scale statistical convergence for example could be 10 years but it's an hour so one can actually do these experiments and we went back looked at the elliptical crown it's a very robust
+
+89
+00:33:44,140 --> 00:34:12,760
+result, you again get these bands of high and low speed which give rise to the statistical signature. We show that they now basically control which statistical mode arises using topography, so to do something analogous to the quantum mirage. And the reason I wanted to mention this later study of corrals is we discovered something interesting, which is that, so if you look at the wave at any given instant,
+
+90
+00:34:13,060 --> 00:34:40,830
+It's a mess, right? So top left, the instantaneous wave is basically sent on the drop. But then if you do a time average of that wave field, you get the thing in the middle. And that thing in the middle looks very much the particle histogram. Both of these are basically a superposition of two modes. OK, so but the fact that the average wave and the particle histogram are so similar is quite interesting.
+
+91
+00:34:41,090 --> 00:35:07,320
+And so subsequently Matt Dury proved this. He says, okay, so if we can actually predict the, if we know the PDF, so if we know the statistics and we know the wave field of a bouncer, we can predict the mean wave field in the cavity. Okay, and this is, you can express it as the convolution of the wave field of a stationary bouncer. So that's the wave field you would get if the drop bounced in place.
+
+92
+00:35:07,400 --> 00:35:27,100
+forever. If you convolve that with the histogram, this u of y, then you get the mean wave field. And so this is kind of useful because in some sense the mean wave field is an interesting object because
+
+93
+00:35:27,620 --> 00:35:48,060
+in some mean sense that is the topography that the drop sees so that's the sort of background pilot wave potential and we'll see that this links very closely to Bohmian mechanics okay so if you have a so this is best illustrated this notion of the mean pilot wave field if you have a walker moving along
+
+94
+00:35:48,060 --> 00:36:17,630
+a straight line so we just do this numerically time is advancing in this direction but the particles is moving left to right and this is the red dots are the particle path and the blue curves are its associated wave field so at sort of moderate memory the you can see the wave field sloshes around and follows the particle and at any given instance so the mean what wave field is indicated here in black the instantaneous wave field is different from the mean but at very high memory the
+
+95
+00:36:17,700 --> 00:36:39,030
+instantaneous wave field converges to the mean okay and so basically the particle is then exploring its mean pilot wave potential okay and this is and it's a funny is this mean pilot wave is prescribed by the statistics of the system so again it's it's non-local in the quantum sense
+
+96
+00:36:39,330 --> 00:37:04,060
+Okay, so we've seen now there are basically three paradigms for macroscopic quantum behavior. So they depend on the key thing, resonance between the drop and the wave, okay? Because that is the quasi-monochromatic wave field, which imposes... And so we have this sort of picture of a drop navigating this non-local potential that is its pilot wave.
+
+97
+00:37:04,200 --> 00:37:23,030
+example the pilot wave so in the orbital pilot wave dynamics we see that the orbs emerge by virtue of the imposition the dynamic constraint imposed on the droplet by its guiding wave and then when it becomes chaotic you get the switching between weakly unstable periodic orbits
+
+98
+00:37:23,330 --> 00:37:36,790
+And then we also saw on the Fridell oscillations, these inline oscillations, I think these are also important in the corral, give rise to a statistical signature with the guiding wavelength. And then we'll see in a...
+
+99
+00:37:36,840 --> 00:38:00,370
+in some numerical simulations, and one can also certain lab regimes, an effective random walk. So the drops are basically moving at some speed, and they reverse direction with a characteristic length given by the pilot wave field. And this is evocative of Nelson's stochastic dynamics, it turns out. So it really touches on all of the...
+
+100
+00:38:00,370 --> 00:38:26,750
+prior model hidden variable theories which involve particles interacting with waves i think it's interesting that it has connected to these sort of heretical heretical model models of quantum dynamics and so now we have this growing list of uh growing grocery list of hydrodynamic quantum analogs um and so every time i give this talk i update this we have some new things with super radiant tunneling and emission um and
+
+101
+00:38:26,750 --> 00:38:50,660
+it goes on and on and it's not just saying oh now we've done that um you know you actually understand uh these you you understand how to understand these systems from a classical perspective when we have the hydrodynamic analog okay so but there there are some things which are more difficult um some things which perhaps we won't be able to do
+
+102
+00:38:50,660 --> 00:39:09,310
+um and it's clear what the limitations of the hydrodynamic system are in particular the viscous damping of the wave okay so the very follow these images emerge at the high memory limit indicate that this wave field this lingers responsible for the quantum-like wave field sort of quantum-like behavior
+
+103
+00:39:09,610 --> 00:39:21,310
+And also we've seen that there are certain cases where the drop inertia can dominate the wave force. We really want to go to a small inertia limit. So, for example, the spins are stable.
+
+104
+00:39:21,410 --> 00:39:41,050
+unstable because of part inertia so we want to go to a small inertia high memory limit okay so what we can do now is we can say okay let's soften the focus a little bit we know that quantum that electrons are not electron sorry silicon drops but we think that there is a some common dynamics
+
+105
+00:39:41,410 --> 00:40:06,130
+and so let's retain the key features of the walker system in particular memory resonance in this quasi monochromatic wave field and go beyond the hydrodynamic system so we want we want to sort of explore this generalized pilot wave framework with a view to connecting and informing quantum pilot wave theory so here's a parametric generalization so we just have we have three uh terms
+
+106
+00:40:06,130 --> 00:40:22,490
+inertia drag in the wave force and so we have two dimensionalist groups which prescribes the relative magnitudes of the forces so this is basically the dimensionalist inertia kappa naught and this gamma prescribes the memory of the system so basically
+
+107
+00:40:22,730 --> 00:40:51,660
+how long lived the waves are. So this is zero at the walking threshold and one at the Faraday threshold. So this just goes between zero and one. Kappa naught can take any valley. So again, that says how important inertia is. And in the lab, it's strongly constrained to lie because these drops, walking drops only exist in a tiny corner of parameter space. This is constrained to lie between 0.6 and 1.8 and 1.6. But what happens if it's 10 to the 16? What happens is 10 to the minus 14? What quantum features can we get?
+
+108
+00:40:51,660 --> 00:41:17,080
+uh can we get then when are these hydrodynamic spin states stable when is the walking state unstable to inline oscillation so we can now just scan look at this generalized pilot wave framework and map out the behavior of the system as a function of these two uh dimensional parameters so in particular we find that spin states are stable um in the small inertia
+
+109
+00:41:17,130 --> 00:41:45,170
+high memory limit okay and so in that limit so again these are this is sort of what where you are in the lab but in this generalized framework we can go to this limit where the spin states are stable so again the drops so the the particles are then trapped within their own wave field okay so that this is the spin region up here we can zoom in and they're actually more there are these wobbling and processing spin states as well and
+
+110
+00:41:45,170 --> 00:42:11,710
+uh but by and large most of the prem regime you have these inline oscillations so if you perturb a system the drop overdamped oscillations mean it just goes back to its free walking speed these um under damp means that oscillate back and forth and then you have this regime up at the very high memory limit where the thing is basically moving on the sort of uh random walk with uh diffusivity prescribed by the product of the mean speed and the
+
+111
+00:42:11,780 --> 00:42:21,630
+Faraday wavelength okay and so this is basically you see that by exploring this generalized framework you get more rich dynamics
+
+112
+00:42:21,960 --> 00:42:45,970
+in including spin and so you can imagine further generalization so this is just you know a parametric generalization you can look at it for alternative waveforms different forms of damping and we can also expand extend pilot waves so we can start looking we're looking now at pilot wave dynamics in 3d so the physical picture there is that a particle is this
+
+113
+00:42:45,970 --> 00:43:14,340
+you know a source a pulsating source of spherically symmetric waves and when perturbed it will go unstable and start moving and sure enough such is the case and so now we've actually found 3D spin states actually translating spin states they sort of follow helical paths and then you could imagine introducing a stochastic background field which I would prefer to avoid but it might be necessary and again this really allows us to connect with the
+
+114
+00:43:14,340 --> 00:43:43,640
+quantum pilot wave theories and their modern extension so so let's go there now in the time remaining so um the the schrodinger equation here we have it um you can transform it into a hydrodynamic form i was very happy when i saw this um this is the so-called madelon transformation so it's just a polar transformation of the wave function but it turns schrodinger equation into a pair of equations which are quite uh familiar to fluid mechanicians
+
+115
+00:43:44,010 --> 00:44:11,260
+um in particular so rho here is the probability density s is the action and u is the quantum velocity of probability okay and so you have this uh when you do this transformation h bar to begin with you get i out of the equation second of all h bar is confined to a single term which is the so-called quantum potential and that quantum potential if you identify rho with the fluid depth in a shallow layer then um
+
+116
+00:44:11,750 --> 00:44:40,160
+This is a curvature term, so it's basically acting to flatten out gradients in rho, which is what surface tension does, of course, to the depth in a water layer. So you can see h-bar sort of playing a role similar to surface tension in fluid mechanics. And so what Bohm was trying to, this is basically his attempt to reinstate trajectories into quantum mechanics. He said, okay, well, let's say that the particle velocity is equal to this quantum velocity of probability.
+
+117
+00:44:40,160 --> 00:45:09,950
+and if you do that then you get the following uh trajectory equation and you have the it's non-local by virtue of the fact that this quantum it involves this quantum but you basically understand it as the particle moving in response to both quantum and classical potentials and this is non-local by virtue of this potential and it has other difficulties which were raised and motivated him to appeal to a sub-quantum realm so now he throws
+
+118
+00:45:10,150 --> 00:45:37,580
+then he threw in this uh stochastic forcing which was from we would now say the from the quantum vacuum okay but so two problems one is it's non-local by virtue of q and again why is it non-local q involves uh the wave function so what you do is you solve shorting's equation you function then you compute q and then you have the particle moving in response it's the particle moving in response to a potential
+
+119
+00:45:37,580 --> 00:45:54,940
+uh which is derived from its statistical behavior hopefully that will sound familiar on the basis of what i just said about the bouncing droplets okay and so bohmi mechanics um uh if we compare bohmi mechanics and walkers so again the de bruy wavelength that plays the role of the faraday wavelength
+
+120
+00:45:55,110 --> 00:46:24,660
+Our dynamics is, of course, completely local. His is non-local and has ad hoc stochastic forcing. But if we identify the totality of the non-local potential forcing with the wave forcing in our system, then we can see how one might make Bohmian mechanics local. So in particular, if we decompose our local
+
+121
+00:46:24,660 --> 00:46:45,150
+wave forcing with a mean term so this is again the mean pilot wave potential which we've seen is non-local and this perturbation field then we can align draw the following analogy so but so what's worth keeping in mind is that they identified this
+
+122
+00:46:45,450 --> 00:47:10,170
+mean pilot wave potential, this non-local wave potential from Schrodinger's equation. But you should really think, in my view, you should think of Bohmian mechanics as a mean dynamics. And there's probably, my feeling is, as Debray suggested, there's a second wave which is centered on the particle. But we can see how this sort of non-locality appearing in Bohmian mechanics.
+
+123
+00:47:10,530 --> 00:47:25,910
+We might make a similar mis-inference if we were describing only the mean dynamics. And the main problem with Bohmian mechanics is there's no mechanism for wave generation. Again, you have this quantum potential imposed on the system by...
+
+124
+00:47:26,600 --> 00:47:53,240
+by the quantum potential which you get from the equation okay and in ours the particle is generating its wave so we have a source of wave i'm sorry john um we have just a few minutes because we have 15 okay let me let me wrap up here yeah okay yeah so so the so the other the other um sort of point of comparison
+
+125
+00:47:53,570 --> 00:48:21,080
+is de Breu's mechanics where he said the particle is a source of waves that there's this option at the Compton frequency and so his mechanics looks very much like ours he imagined a particle having internal oscillation generating a pilot wave and then giving rise to the statistical wave so there are two waves there's a real guiding wave and the statistical wave okay so you can then draw the the map between our system and his system okay
+
+126
+00:48:21,290 --> 00:48:36,050
+And so we can see some of the shortcomings in these quantum pilot wave systems. And so we actually motivated an attempt to complete.
+
+127
+00:48:36,050 --> 00:48:55,450
+uh de breu's mechanics so by embracing this notion of the particle of the source of its own wave field so we've done some simulations there and that's really this is sort of the frontiers which we're developing of course it has to be consistent with relativity as well as quantum mechanics but we're getting some there's some very whole results so just to conclude
+
+128
+00:48:55,940 --> 00:49:08,380
+We have this sort of vehicle for exploring the boundaries between classical and quantum mechanics. It certainly extended the range of classical mechanics to include quantum features. And we can see how...
+
+129
+00:49:08,840 --> 00:49:38,050
+quantum non-locality could be misinferred from a pilot wave dynamics, right? So these are all systems, which I've mentioned, in which there's apparent non-locality, but we can rationalize this non-locality in terms of the underlying dynamics. And we've seen that this system is strongly reminiscent of de Broglie's pilot wave theory. It suggests some of the shortcomings of the quantum pilot wave theories, and it's sort of motivating now. It's not just our group, but others are trying to develop
+
+130
+00:49:38,050 --> 00:49:53,340
+models of quantum dynamics inspired and informed by this hydrodynamic system. So graphically, you used to, you know, prior to this venture, there was classical mechanics, there was quantum mechanics. Now we have pilot wave hydrodynamics making inroads.
+
+131
+00:49:53,350 --> 00:50:17,560
+into quantum mechanics through hydrodynamic quantum analogs. We have this generalized pilot wave framework, which gives us a broader class of pilot wave systems to explore. And now we have this what we call hydrodynamic quantum field, which is the attempts to complete a model of quantum dynamics with hydrodynamically informed systems. So that's it. Sorry for running over.
+
+132
+00:50:17,640 --> 00:50:33,950
+i'm gonna fill up the full hour but there there we have it so the um right and uh i'll just uh leave it at that and uh welcome any questions that you might have thank you very much
+
+133
+00:50:34,180 --> 00:50:58,010
+John, for this very interesting and informative presentation that led me to remember concepts of quantum mechanics. That's very, very nice. We are open for questions, but I want to ask you.
+
+134
+00:50:58,180 --> 00:51:25,630
+remembering some concepts and thinking on your conclusion and your framework, I was thinking in your walk-in droplet analog, if it is possible to describe something like a wave function with the face and modulus, I'm thinking on Schrodinger equation.
+
+135
+00:51:25,730 --> 00:51:33,080
+Do you think that it's possible with this framework to write? Right, so we're actually doing some work right now.
+
+136
+00:51:33,130 --> 00:51:59,940
+Because it's clear that, so for example, in the Corral experiment, the statistical waveform we get is a salute. So basically it's the wave modes of the cavity. So if you have a statistically steady state, then the system status, so then the steady Schrodinger equation basically just becomes Helmholtz equation. So you're just looking at the modes of the cavity. So that's true in both the hydrodynamic system and the quantum Corral.
+
+137
+00:51:59,940 --> 00:52:23,930
+so the steady Schrodinger equation is basically the same and so we're looking now at relaxation to the steady state and that should allow us to get the time depend the analog of the time dependent Schrodinger equation and we're actually using some stuff with machine learning now with Nathan Kutz which is very interesting so looking at trying to infer what the
+
+138
+00:52:24,200 --> 00:52:56,570
+PDE is for describing the statistics from this pilot wave model. And we're seeing then how, for example, impaired measurement can come into it. So if we impose, say, uncertainty relations, we can think about how that is going to affect our inferences. Okay.
+
+139
+00:52:57,730 --> 00:53:26,170
+let me know with that um please uh i saw a hand hello john hello hello nice to see nice to hear your global mind talk uh really i mean it's uh really kept me so interested in this new field that you have been attacking this last year so i'm very happy
+
+140
+00:53:26,410 --> 00:53:42,110
+to see your results to to see your research and your success in this this feed so uh i was thinking a lot about uh while you i was i was watching this
+
+141
+00:53:42,150 --> 00:54:09,950
+Nice talk. It looks like quantum mechanics concepts were already in the nature, I mean, at hand for the man before, in the classical mechanics. So, because the most interesting thing that you have done here in this work, I think, is just put the quantum mechanics concepts that we all thought that they were only in the micro world.
+
+142
+00:54:09,950 --> 00:54:33,340
+inaccessible to the naked eye but you put it in hands in the lab as you said and it's possible to do experiments so in the scale of centimeters of millimeters and in time scale of an hour or so so that's very
+
+143
+00:54:33,380 --> 00:54:54,680
+very striking for me. So do you think there are some other non-hydrodynamical dynamical systems in mechanics or other fields of physics that can embrace these concepts of quantum mechanics?
+
+144
+00:54:54,820 --> 00:55:24,280
+you are just dominating, mastering this way of doing walkers, which is not very easy, I think. I saw the experimental setup and it looks very sensitive, the machine there, the setup that you have there. But there are, I mean, if you thought of some other, the physical system, macroscopic physical system that can embrace or include this,
+
+145
+00:55:24,650 --> 00:55:28,700
+quantum mechanics ID's or concepts.
+
+146
+00:55:28,770 --> 00:55:56,780
+Yeah, it's a good question. And a number of people have been thinking a lot about this. I, of course, love the bouncing drop system because, as you know, I'm a surface tension person. So I said, OK, I'm on this. And also the sort of links between h-bar and surface tension, the mathematical links is very strong. And so it's kind of one has that, you know, if no one would ever tell me what h-bar was in quantum mechanics. So if I can think of it as a sort of a surface tension, I'm quite happy. But back to your question.
+
+147
+00:55:56,780 --> 00:56:03,640
+so people have looked at you know can you get walkers for example on an elastic so can you have a solid
+
+148
+00:56:03,720 --> 00:56:27,950
+bouncing ball on an elastic substrate. So that's theoretically possible. I know someone is in another hydronomic setting looking at acoustically forced bubbles, because you can imagine a bubble, acoustically forced a bubble. The key is that it spawned primarily to its own wave field. I mean, that's the secret to the bouncing drop, right? Yeah, I see. It's only to its own wave field.
+
+149
+00:56:27,950 --> 00:56:54,460
+And so that's the sort of chick, he's been trying to do this with bubbles, but right now they've found only a sort of chaotic regime where the bubble floats around randomly. It would be nice to get a sort of self-propelling state. And that hasn't been achieved yet. But I think there are others. I mean, there are various features of quantum mechanics which come up in pendulums and so forth. But in terms of...
+
+150
+00:56:54,570 --> 00:57:08,120
+this system has gone pretty far in terms of pushing the envelope and developing new analogs. And I wanted to say, you know, one other comment. I hurried it over the end. I mean, my view is that
+
+151
+00:57:08,360 --> 00:57:38,330
+You know, because of the critical comments that I've heard over the last decade, one is saying, well, these quantum paradoxes have been around for 150 years, sorry, for almost a century, right? So since the 1930s, what makes you think that they're going to be resolved? And I remind them that the fluid mechanical paradox, the Columbia Paradox, was 1750 to 1900, so that was 150 years.
+
+152
+00:57:38,410 --> 00:58:01,040
+And basically at that time, the schism between experimentalists and theorists, which I see in modern physics today, and it was only when, you know, the resolution of the viscous boundary, like Prantal, around 1900, then modern fluid dynamics was born. Then we actually got rid of all of the paradoxes.
+
+153
+00:58:01,040 --> 00:58:26,840
+paradox and various and these basically are rooted in the fact that there was an unreal there's a dynamics on an unresolved scale and that's my strong feeling about quantum mechanics now is that there's a dynamics on the compton scale as the very suggested which is unresolved when we resolve that all of the quantum paradox okay okay so so there is still a lot to do in this field uh
+
+154
+00:58:27,050 --> 00:58:43,550
+And we have time. Exactly, exactly. Nobody can complain. Everything takes a lot of time. Okay. Thank you very much, John. No, but then I think also like the encouraging thing is that...
+
+155
+00:58:43,690 --> 00:59:12,380
+You know, it's a progressive approach, right? So one day we just understand, and then we understand. As we get new analogs, we understand more and more. So, you know, for me, it defines clearly. It allows you to draw the line between what you cannot understand about quantum mechanics from a classical perspective. And importantly, it's a progressive approach. The line is moving, and it's moving in the direction of understanding more. Okay. Thank you.
+
+156
+00:59:12,840 --> 00:59:34,300
+So we have Juan Gomba. Juan, could you ask John? Okay. Well, thank you for the talk and the nice video. It was very interesting. I would like to make a short question. I would like to know if you have tried to reproduce some...
+
+157
+00:59:34,630 --> 00:59:55,550
+entanglement of particle states for example yes yes so we're doing exactly that now and our conclusion is you can well we're refining things but in in print systems we sort of achieved super radiance which is a kind of step towards
+
+158
+00:59:55,590 --> 01:00:19,480
+entanglement but we're looking at particle correlation so for example just imagine a 1d corral so you have so you have particles confined to wells but these wells are communicating through a mutual wave field and you're looking at correlations between them and so Andre Nashpin has been doing a great deal of work on this and what's becoming clear is
+
+159
+01:00:19,780 --> 01:00:33,050
+I think we will be able to violate Bell's inequality and you can violate it by virtue of the wave field. So you basically have correlations which are very mysterious if you don't know.
+
+160
+01:00:33,220 --> 01:01:00,220
+what the pilot wave is doing, but if you can see what the pilot wave is doing, it's no longer a mystery, right? And so the idea is, you know, in entanglement, you start with two particles together, you move them outside the light cone, they say, right? And then they find that they're correlated. What is the light cone if a system has memory? So the notion here is that the two particles start together, they have memory of their initial...
+
+161
+01:01:00,220 --> 01:01:24,670
+initial arrangement they and synchronization and the idea is they get synchronized by virtue of this pilot wave dynamics on the compton scale so if they're identical particles they have the same frequency so talk another and you separate them um and the notion of light cone goes out the window when you're talking with systems with memory so the idea is they have memory of their initial conditions or are correlated so that i think i would predict
+
+162
+01:01:24,770 --> 01:01:53,560
+I can't say with certainty, but I will predict that we will violate Bell's inequality with the bouncing drops, and then people will say, oh, but there's a wave. There's no wave in quantum mechanics. And of course, our inference would be, well, there is a wave in quantum mechanics. You just don't know what it is. Those results are close to be published? Yes. Yeah. We're very happy to see that. Yeah, it's exciting. And, you know, it's sort of consistent. So the people, these people, so Anna Maria Cetto's
+
+163
+01:01:53,670 --> 01:02:22,360
+Marvelous physicist in Mexico, and she has the same view of me on the subject. It goes, Bell's inequality has no bearing on pilot wave systems, on systems in which particles can interact through a field. And, you know, if you read, I mean, I did my senior thesis on Bell's inequality. The premise, he says, consider two particles moving freely, right? That's what he said. And they say, well,
+
+164
+01:02:22,600 --> 01:02:50,520
+these particles aren't moving freely if they're interacting through a common wave field. So in my view, stop reading there, right? Don't worry what he derived, don't worry to what extent his inequalities were violated in quantum mechanically, because if there is a field, then it's irrelevant. Okay, thank you. Thank you. It's a very good question though, because that's the holy grail in quantum.
+
+165
+01:02:50,570 --> 01:03:18,710
+mechanics right so i i actually met alan aspe who did the marvelous experiment the entanglement experiments in quantum mechanics and very interesting but i don't think you'll ever do entanglement so you know this is the way it's gone yeah any other question um
+
+166
+01:03:19,240 --> 01:03:28,470
+I have just a little one, just thinking on your work droplets.
+
+167
+01:03:28,550 --> 01:03:55,130
+I think there is no dependence on the liquids. I think that you use silicon oil, but if you put something less viscose, the idea is not having a coalescence or something like that. Because I was thinking about if it is possible to have the same thing with a solid ball, for example, a solid sphere.
+
+168
+01:03:55,620 --> 01:04:21,750
+We tried to get the solid ball to walk with little success. So to begin with, in terms of fluids, you can actually do it with water. The problem is the water becomes contaminated. So if you get surfactant, or like a piece of dust hits the surface, then when the drop walks over it, it will coalesce. So surfactants are sort of notoriously ineffective on silicon oils, which is why we use. In terms of the solid,
+
+169
+01:04:21,830 --> 01:04:49,270
+sphere one should be able to do it in principle but we were using so we were using hydra so the the key thing is the maintenance of the air layer between the drop and bath and so drops and interferes are of course smooth on a molecular level and and if you have some roughness on the scale of the hundred nanometer
+
+170
+01:04:49,510 --> 01:05:17,240
+lubrication layer then you'll prompt coalescence so especially so for example if you have a hydrophobic sphere it'll have some roughness elements and those roughness elements will generally penetrate the air then prompt a wetting so so the key the nice thing about the drops is they're very smooth and then they deform right so they as they hit the surface they deform a little bit which means you increase the lubrication layer and the and the force which sustains them
+
+171
+01:05:17,450 --> 01:05:33,430
+Okay, okay. Thank you very much. So, any other question? I cannot see. So, thanks again, John, for this very nice lecture.
+
+172
+01:05:33,640 --> 01:05:59,030
+And I hope next Fluidos to see you here. It will be live. That's right. Yeah. Yeah. Okay. Yeah. Okay. Very soon. Thank you very much. Thank you. I'll be hanging around for a while. Yeah. Thank you.

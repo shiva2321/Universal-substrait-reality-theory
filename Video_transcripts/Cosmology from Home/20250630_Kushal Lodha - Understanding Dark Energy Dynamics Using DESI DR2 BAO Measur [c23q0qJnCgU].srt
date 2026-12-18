@@ -1,0 +1,111 @@
+1
+00:00:01,320 --> 00:00:30,460
+Hello everyone, I'm Kushal Lodha, a PhD student at Korea Astronomy and Space Science Institute. First, I'd like to thank organizers for giving me an opportunity to present today. I will be sharing our latest results from DAISY-DR2 Dark Energy Supporting Paper, carried out as a part of the DAISY-DR2 release. This work is a result of collaborative effort with Roderico Calderon, William Mathewson, Armand Shafilou, and many other DAISY colleagues. Let's begin with a simple question.
+
+2
+00:00:30,600 --> 00:01:04,030
+What is dark energy? Dark energy is a mysterious component introduced to explain the late time acceleration of the universe. The concept of the dark energy dates back to Einstein, who introduced a constant representing a vacuum energy to counterbalance the gravity. This constant became a key part of the standard model, lambda CDM, after the discovery of the accelerating universe using type 1 supernovae back in 1998. So why lambda does not work? Although the lambda CDM model has been largely successful,
+
+3
+00:01:04,200 --> 00:01:35,030
+Combining the recent observational data from different cosmic epochs such as the CMB, BAO, and the supernovae reveals the discrepancy in the amount of the dark energy needed to explain them. On the right, you can see the supernovae prefers a lower value of omega lambda, BAO much higher, and CMB somewhere in between these two. This suggests that dark energy may not be constant but evolving over time. We quantify this evolution using equation of state, which is ratio of pressure to the density.
+
+4
+00:01:35,270 --> 00:02:05,980
+In standard lambda CDM model, this quantity is fixed at minus 1. To explore the redshift evolution, we use W0WA parameterization that help us test whether dark energy is truly constant or evolving over time. Before we dive into the results for the evolving dark energy, it's important to keep in mind that we do not directly observe dark energy equation of state. What we measure is a quantity like Hubble parameter h or the distances that depend on the integrals of h .
+
+5
+00:02:06,210 --> 00:02:34,270
+Since H itself depends on the integral law over W , any variation in the dark energy equation of states gets smoothened out. For example, type 1 supernovae gives us the measurement of luminosity distance, while barion acoustic oscillations provide Hubble parameter and angular diameter distance as a function of redshift. The latest RACI data, when combined with CMB and supernovae, provide the tightest constraint on the dynamics of the dark energy.
+
+6
+00:02:34,730 --> 00:03:05,750
+As can be seen on the right, the blue point indicates a lambda CDM and depending upon which supernova dataset we use, the significance of the deviation from cosmological constant ranges from 2.8 to 4.2 sigma. These results are fairly robust even when the Planck CMBR isotropies are replaced by Actia 6 or a combination of both. We find that the deviations get a bit smaller but there is still a noticeable departure for a simple cosmological constant.
+
+7
+00:03:06,090 --> 00:03:38,360
+Here we show daisy plus Planck in blue, daisy plus Act in orange and daisy plus P Act in the green dotted line. So we show daisy plus CMB, daisy plus CMB plus three different supernova combinations and you can see the results are fairly similar. To better understand this constraint, we convert these contours to a redshift evolution as shown on the left figure. Here I chose the blue contour with union 3 combination and convert them in as a function of redshift.
+
+8
+00:03:38,440 --> 00:04:05,180
+On the top we have equation of state W which goes from greater than minus 1 at lower edge shift to less than minus 1 at higher edge shift. This evolution is also reflected in the dark energy density FDE as a bump shown in the bottom plot. The peak of the density is around z equals to 0.1 that is marked with a solid gray line where W crosses minus 1 and the dash gray line shows the matter dark energy quality.
+
+9
+00:04:08,130 --> 00:04:34,460
+Next, we look at the deacceleration parameter q of z, which tells us how the rate of cosmic acceleration changes with redshift. The dotted vertical line around z equals to 0.8 marks the point when the universe transitioned from deceleration to acceleration, much before matter-dark energy quality at z equals to 0.4. Interestingly, the W0WA model suggests that the universe has started accelerating earlier than predicted by lambda cdm.
+
+10
+00:04:34,570 --> 00:05:03,930
+However, if we look at the present epoch, we see the hints that the rate of acceleration might actually be slowing down compared to lambda CDM. To test the robustness of this result, we start by considering several two-parameter extensions with different functional form. As we can see in the plot, all five parameterizations capture similar trend and a low-rid ship. Despite the differences in the high Z behavior, they give identical or worse fit to the data, indicating data's inability to distinguish between these functional forms.
+
+11
+00:05:05,570 --> 00:05:35,580
+Rather than restricting ourselves to two-parameter extension, we can ask how many dark energy parameters are needed. We introduce additional degree of freedom to see what kind of our trends emerge. Here we use Cheveshev polynomial to expand W around minus 1. In the top right figure, I'm showing our results for n equals to 3 with dc plus cmb in orange and dc plus cmb plus union 3 in blue with black dashed line showing a prediction for lambda cdm.
+
+12
+00:05:36,840 --> 00:05:45,880
+In addition to this, we also explore giving a similar freedom to dark energy density, which even allows for negative values. The result follows similar trend as w0w.
+
+13
+00:05:49,450 --> 00:06:19,130
+We can repeat this exercise using different orders of Chebyshev expansion and plot how improvement in the delta chi-square relative to lambda CDM changes with number of free parameters. We find that the improvement in the fit tends to saturate around 2 for W and 3 for dark energy density. The dotted black line shows W0W improvement for comparison. Moving on to our next section where we use the non-parametric techniques to reconstruct the dark energy.
+
+14
+00:06:20,810 --> 00:06:48,920
+We start by using a bin functional form for the dark energy described on the bottom left. The bins are connected using tan hyperbolic function with the smoothing factor of Z. Here on the top left plot I am showing the results from three uniform bins ranging from 0 to 2.1 and one additional bin to model high Z behavior. The lower structure bin shows a deviation of more than 3 sigma and overall trend that is consistent with W0W.
+
+15
+00:06:51,650 --> 00:07:10,680
+We have tested several additional binning schemes for W of Z, including logarithmic binning, binning aligned with BAO traces, and even binning intervals. The right panel shows the results from three, four, and five uniform bins, highlighting how constraints compare with W0WA constraints.
+
+16
+00:07:11,970 --> 00:07:43,640
+Lastly, we also explore a bin reconstruction of the dark energy density itself, where we allow for the priors to include the negative values, meaning we are not explicitly assuming that the rho dark energy must be positive. Interestingly, even with this flexible setup, the data consistently prefers the positive value of the rho d across all red shifts, roughly at two sigma level. Another non-parametric approach we use is a Gaussian process regression. Instead of assuming a specific functional form for W of z,
+
+17
+00:07:43,750 --> 00:08:12,830
+We use GP to draw samples from the functional space. The GP is defined by a mean function, in our case, lambda ctm prediction of w equals to minus 1, and two hyper parameters, sigma f, that quantifies deviation away from mean function, and correlation length, which sets how the smooth functions are. This setup allows us to draw smooth w of z from the prior and test them against the data. You can think of it as marginalizing over a family of curves rather than the parameters of your model.
+
+18
+00:08:14,850 --> 00:08:39,740
+On the right we show equation of state reconstruction from Gaussian process using DAISY plus CMB plus union 3 and find our posterior shown in the blue consistent with trends seen in the orange curve showing CPL constraints. Here we show how our constraints change when different combination of the data sets are considered using DAISY plus CMB in the green.
+
+19
+00:08:39,810 --> 00:09:11,830
+DZ plus union 3 in the orange and all three data sets combined in blue. As we can see in the plot, all data set combinations through varying degrees indicate a rise in dark energy density or equivalency W greater than minus 1 at low redshift. In the appendix of the paper, you can also find the detailed validation of these non-parametric methods using mock data. Each panel here shows how well different reconstruction techniques recover or known input W shown
+
+20
+00:09:11,940 --> 00:09:39,480
+as the dashed black line. Now that we have to attest the robustness of the strength, what does it mean for dark energy? To answer this question, we consider three dark energy classes. The first class is called thawing. It describes a subclass of the quintessence model in which the scalar field is initially frozen due to the Hubble friction, but as the universe expands, the field thaws away from the constant.
+
+21
+00:09:40,200 --> 00:10:06,520
+Rather than focusing on a specific quintessence model, we use a generalized parameterization shown in the top right equation that captures this behavior. As an illustrative example, we show how dynamics of axion field translate into evolution of W , which is very well described by this form. It is important to note that this parameterization does not permit phantom crossings and assumes a monotonic evolution of dark energy density.
+
+22
+00:10:06,730 --> 00:10:38,870
+The top right panel shows constraint on W using dC plus CMB plus union 3, while the bottom panel illustrates how these constraints vary with different supernova combinations. Next, we consider emergent dark energy class. This describes scenarios where dark energy undergoes a second-order phase transition. This evolution can be captured by equation on the left, where delta controls how steep the phase transition is, and Zt is a redshift for matter dark energy quality.
+
+23
+00:10:38,980 --> 00:10:57,530
+The bottom panel shows the observation constraints on both W and dark energy density from DAISY alone in combination with CMB in combination with union 3 and all three data set combined. This class does not fit data particularly well because the parameterization is not allowed to cross minus one.
+
+24
+00:11:00,360 --> 00:11:28,990
+The last class we explore is called the mirage. This is more of a phenomenological class where we maintain the same distance to the CMB as in the lambda CDM, but allow for the late-time dynamics in the dark energy. This can be achieved by restricting the slope of w0 and wa around minus 3.66, and thus we create a mirage of constant w equals to minus 1, even though w is evolving. On the right, this mirage direction shown in the magenta line
+
+25
+00:11:29,220 --> 00:11:54,910
+aligns very well with our constraints from DZDR1 and DZDR2. This mirage direction can fully capture the DE phenomenology suggested by different dataset combinations with one degree of freedom W0 that quantifies the strength of the mirage. Within GR framework, this mirage effect is also expected to preserve the growth of cosmic structure as in lambda CDM.
+
+26
+00:11:58,790 --> 00:12:28,090
+To test whether there is an evidence of the phantom crossing in the data, we compare how well different dark energy classes fit. This table shows improvement in the chi-square for each model relative to lambda CDM. We see that the W0WM model provides the best fit overall, improving the chi-square by 10 to 21, depending upon the supernova combination considered. Whereas thawing models that do not allow for the phantom crossing do not perform as well as model that allows for W less than minus 1.
+
+27
+00:12:30,180 --> 00:12:59,670
+To summarize, we see strong hints of dynamical dark energy that are very well captured by W0WA. Form independent reconstructions align very well with the trend seen in W0WA. Current data prefers models with W-1 over non-minimally coupled scalar field with rapid late-time evolution. If we take data at face value, then our results suggest far more richer dark energy sector than previously expected, potentially hinting at new physics.
+
+28
+00:13:03,050 --> 00:13:12,280
+Thank you for listening. Looking forward to hearing your comments and questions in the discussion session. You can also reach me out on kusharlodha at directkasi.ari.k. Thank you.

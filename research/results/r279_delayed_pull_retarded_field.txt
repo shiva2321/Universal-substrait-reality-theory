@@ -1,0 +1,30 @@
+
+==============================================================================
+A. Orbit-averaged power on one body, in units of P0 = (Coulomb force) x v
+==============================================================================
+  v/c =  0.003:  naive delayed pull P/P0 = +3.000e-03   retarded vector field P/P0 = -7.200e-08   (instantaneous control -1.6e-18)
+  v/c =  0.005:  naive delayed pull P/P0 = +5.000e-03   retarded vector field P/P0 = -3.333e-07   (instantaneous control +8.6e-19)
+  v/c =  0.010:  naive delayed pull P/P0 = +1.000e-02   retarded vector field P/P0 = -2.666e-06   (instantaneous control +8.6e-19)
+  v/c =  0.020:  naive delayed pull P/P0 = +2.000e-02   retarded vector field P/P0 = -2.131e-05   (instantaneous control +8.6e-19)
+  v/c =  0.030:  naive delayed pull P/P0 = +3.001e-02   retarded vector field P/P0 = -7.182e-05   (instantaneous control -4.9e-19)
+  v/c =  0.050:  naive delayed pull P/P0 = +5.004e-02   retarded vector field P/P0 = -3.310e-04   (instantaneous control +2.2e-19)
+  v/c =  0.100:  naive delayed pull P/P0 = +1.003e-01   retarded vector field P/P0 = -2.594e-03   (instantaneous control +2.2e-19)
+  fitted exponents: naive delayed pull ~ (v/c)^1.00,  retarded field ~ (v/c)^2.99
+  sign of the naive pull's effect: anti-damping (the orbit gains energy); sign of the retarded field's: loss (expected: loss, radiation reaction)
+
+==============================================================================
+B. What that means for a Hulse-Taylor-like orbit
+==============================================================================
+  circular analogue at v/c = 1e-03: fractional orbital energy change per orbit = 4 pi P/P0
+    naive delayed pull : +1.26e-02 per orbit (gain), observed |dE/E| = 4.5e-08 loss  ->  x2.8e+05 too large, wrong sign
+    retarded vector    : +3.35e-08 per orbit (loss), i.e. 0.75 of the observed (a coincidence of the toy: EM has dipole radiation, gravity does not)
+  Gravity's tensor field has no dipole radiation: its first loss is the quadrupole at (v/c)^5 relative [established].
+
+==============================================================================
+C. Plain reading
+==============================================================================
+  1. The old kill is real and sharp: a pull toward the retarded position carries a first-order, same-sign work.
+  2. The retarded FIELD of a Lorentz-invariant medium has no first-order work; what is left is a loss at (v/c)^3 or higher.
+  3. So 'delayed pull' as such stays dead, while 'the field arrives with a delay' is exactly what version B and GR already use.
+  4. Shivam's history idea survives only as the field's memory (E120 position shifts, E204) and the tail term of the self-force,
+     which is far below any orbit test (order-of-magnitude statement, not computed here).

@@ -1,0 +1,81 @@
+
+==============================================================================
+P1  Linear blueshift at the inner horizon of the E64 geometry
+==============================================================================
+Blueshift of advanced time at r_-:  e^(kappa_- v).  A quantum of energy E reaches M c^2 after N = ln(M c^2 / E) e-folds, in time N/kappa_-.
+  E = mean CMB photon 6.34e-04 eV;  E = one Hubble-rate quantum 1.2e-33 eV.
+
+  hole             kappa_- [1/t_P]    1/kappa_- [s]     N (CMB)   time (CMB) [s]    N (Hubble)  time (Hubble) [s]
+  1 Msun             1.94e+13         2.79e-57      159.4       4.44e-55       227.9       6.35e-55
+  10 Msun            4.17e+13         1.29e-57      161.7       2.09e-55       230.2       2.98e-55
+  Sgr A*             3.15e+15         1.71e-59      174.7       2.99e-57       243.2       4.17e-57
+  1e23 kg            7.15e+10         7.55e-55      142.6       1.08e-52       211.1       1.59e-52
+  1e11 kg            7.15e+06         7.55e-51      115.0       8.68e-49       183.5       1.38e-48
+  -> The inner horizon is destroyed within ~1e-54 s of the first quantum arriving, for a solar-mass hole.  The exponent
+     N = ln(M c^2/E) is 160-230 whatever the quantum: the time is N/kappa_-, never longer than ~1e-43 s for M >> m_P.
+
+  Near the end of evaporation kappa_- -> 0 (the two horizons merge).  The hole is stable for the age of the universe only if
+  kappa_- < N/age = 2.85e-59 /t_P.  Distance from M_min needed:
+    M = M_min + 1e-01 m_P:  kappa_- = 0.497 /t_P
+    M = M_min + 1e-03 m_P:  kappa_- = 0.0338 /t_P
+    M = M_min + 1e-06 m_P:  kappa_- = 0.00102 /t_P
+    M = M_min + 1e-09 m_P:  kappa_- = 3.21e-05 /t_P
+    M = M_min + 1e-15 m_P:  kappa_- = 3.26e-08 /t_P
+  kappa_- ~ sqrt(Delta): the needed Delta ~ (3e-59/0.5)^2 = 3e-117 m_P, far below the quantum scale Delta* = 0.0165 m_P (E67).
+  So in this geometry the nondegenerate inner horizon is always unstable until the very end.  [computed]
+
+==============================================================================
+P2  Two crossing null shells (Ori-type model): Reissner-Nordstrom vs the density floor
+==============================================================================
+Regions: A (before both shells, mass m_A = M), B (after the ingoing shell, m_B = M + d1), D (after the outgoing shell,
+m_D = M + d2), C (after both).  Both shells carry positive energy.  DTR relation at the crossing radius r:  f_A f_C = f_B f_D.
+Crossing radius r = r_-(A) (1 + eps); eps -> 0 is later and later advanced time (eps ~ e^(-kappa_- v)).
+
+Test case M = 1e+04 m_P, d1 = d2 = 1e-06 M.  (RN: e = 0.9 M, r_- = 5641; floor: r_b = 18)
+
+   eps        RN:  m_C/M        floor: m_C/M     floor: u_C^2/(r^2/beta)   floor: f_C
+     1e-01              1         1.000002           0.74872            -250.8
+     1e-02              1         1.000002           0.11746            -32.3
+     1e-04              1         1.000002          0.004786            -0.3305
+     1e-06              1         1.000002         0.0036031            -0.00148
+     1e-08         1.0002         0.999969         0.0037228            -0.03475
+     1e-10         1.0229         0.996659          0.016879            -3.692
+     1e-12         3.2942     (no real solution: compression rate would exceed the floor)
+     1e-14         230.42     (no real solution: compression rate would exceed the floor)
+     1e-16          22943     (no real solution: compression rate would exceed the floor)
+     1e-18     2.2942e+06     (no real solution: compression rate would exceed the floor)
+     1e-20     2.2942e+08     (no real solution: compression rate would exceed the floor)
+     1e-24     2.2942e+12     (no real solution: compression rate would exceed the floor)
+     1e-30     2.2942e+18     (no real solution: compression rate would exceed the floor)
+
+  Floor: the crossing cannot get closer than eps_min = 1.334e-12 (blueshift 1/eps_min = 7.498e+11); there
+  m_C/M = 0.5005 (the junction of the two branches is at r^3/beta = M/2 near r_b).
+  RN: m_C/M reaches 2.29e+18 at eps = 1e-30 and keeps growing like 1/eps (mass inflation).
+  Floor: m_C stays between M/2 and M(1+d): the inflation is replaced by a bounded O(1) rearrangement.  The reason is simple:
+  f_C = f_B f_D / f_A would need u_C^2 = 1 - f_C > r^2/beta, but u/r is a compression rate and E64 caps it at c/sqrt(beta).
+  Approach to the cap: at eps = 1.334e-12 the compression rate is 1.000000 of its cap and m_C/M = 0.5005.
+
+Other sign (outgoing shell carries negative energy, m_D = M - d2):  f_D < 0, f_C > 0 and f_C grows like 1/eps,
+  at eps = 1e-10: f_B = 0.00111, f_D = -0.00111, f_A = -3.33e-07, f_C = 3.69
+  f_C > 1 means u_C^2 < 0, i.e. mean density above rho_c: forbidden by the floor.  Such a crossing is excluded, not inflated.
+  [thin-shell toy model; assumes the E64 metric form f(r; m) holds in every region.  It is the same toy that gives mass
+   inflation for RN and for generic regular black holes (Carballo-Rubio et al. 2018, 2021).]
+
+==============================================================================
+P3  How long the inflation runs before the floor stops it
+==============================================================================
+e-folds = ln(1/eps_min), time = e-folds / kappa_-.  The influx is d1 = d2 = E/(m_P c^2) of one quantum.
+
+  hole             quantum E          d/M         eps_min       e-folds   kappa_- [1/s]   time [s]
+  1 Msun               0.000634 eV    5.69e-70   4.310e-139     318.6    3.591e+56      8.873e-55
+  1 Msun               1.19e-33 eV    1.07e-99   1.517e-198     455.5    3.591e+56      1.269e-54
+  1 Msun, 1e-6 M       1.12e+60 eV    1.00e-06    1.333e-12      27.3    3.591e+56      7.615e-56
+  Sgr A*               0.000634 eV    1.32e-76   2.334e-152     349.1    5.837e+58      5.981e-57
+  1e23 kg              0.000634 eV    1.13e-62   1.704e-124     285.0    1.325e+54      2.150e-52
+  The floor does not make the inner horizon stable: the same few hundred e-folds (about 2 ln(M/d), two shells) happen within ~1e-54 s.  What changes is the
+  END of the inflation: a bounded rearrangement of the core instead of a divergent curvature.  [toy model]
+  The literature agrees on the generic fact: nondegenerate inner horizons are unstable (Carballo-Rubio et al. 2018, 2021), and
+  some regular black holes have features that bound the mass function (Bonanno, Khosravi & Saueressig 2021; disputed).
+  Inner-extremal geometries (kappa_- = 0) avoid the exponential growth (Carballo-Rubio et al. 2022); E64's does not (kappa_- > 0).
+
+[runtime] 2.0 s

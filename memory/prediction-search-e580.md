@@ -1,0 +1,13 @@
+---
+name: Search for one forced testable prediction (E580-E581)
+description: Verdict: no clean prediction; A's UHE photon test needs hadrons protected (kappa<6e-6)
+---
+- 2026-12-16, /mnt/project-files/E580 (E580 ranking md, E581 md, r585 script/output, r586). Used E580-E581/r585-r586; E582-E589/r587-r594 free.
+- Verdict: nothing passes "forced number + no free knob + checkable". Ranking table of 10 candidates in E580.
+- New (E581): if protons share the photon's grain coefficient (kappa = fraction inherited; natural 0.03-0.3 from sum of parton x^3), photo-pion threshold moves above CMB energies at 1e19-1e20 eV. Photon brightness B(10 EeV) = 46 at kappa 1e-6, 0.33 at 1e-5, ~1e-10 at natural kappa. E141/E360's "decided by proton fraction" holds only if kappa < ~6e-6 (|delta_had,2| < 3e-62 eV^-2). Auger hadron bounds (2112.06773) cover positive delta only. Heavy-nuclei photodisintegration unaffected (additive nucleons); pion LIV irrelevant.
+- A's consistent UHE consequence: no GZK/cosmogenic photons or nu from protons above ~1e19 eV; degenerate with "no protons" (GRAND200k reaches p fraction 5-10 %, arXiv:1809.04866).
+- Auger photon limits still 2022 (1.6/1.2/3.2 % at >10/20/40 EeV); no 2025-26 update found (arXiv:2509.05113 review).
+- Single extra assumption for a prediction: A + protected hadrons (then E141 test alive), or fixed a0(z)=cH(z)/2pi (input, not forced). B offers no number.
+- Caveats: toy cross section, CMB only, no CRPropa; additive-parton kappa is a model.
+- UPDATE 2026-12-18 (E600/r605): Multi-background (CMB+EBL+URB) + Bethe-Heitler + EM-cascade transport refutes B~1e-10 photon silence: EBL photo-pion keeps B_full(>10 EeV)=13.0-20.1 (baseline) and 73.7-107 (SFR m=3) at natural kappa=0.03-0.3. However, pure-proton phi_A(>10 EeV)=6.4e-4..7.1e-4 (m=0) or 2.9e-3..3.5e-3 (SFR) remains below Auger's 1.6% bound today. Erases proton GZK cutoff: S_GZK(60 EeV)=3.0-7.4.
+- UPDATE 2026-12-18 (E630-E631/r635-r636): Mixed nuclear chain (Fe->p) + cosmogenic neutrino test vs Auger & IceCube. Nuclear photodisintegration has zero LIV shift (rel_shift <= 4.2e-17), so Auger rigidity-limited mixed composition (S1, R_cut=10^18.2 V, gamma_HE=-1.0) behaves almost identically to GR across kappa=0..0.3 (phi(>10)=4e-14..9e-14 vs 1.6%, nu(1 EeV)=3e-14..7e-14 vs IceCube 1e-8); Cand A stays viable and indistinguishable from GR on mixed S1. On high-rigidity proton alternatives (S2, f_p>=20%), kappa>=0.03 suppresses 1 EeV neutrinos (17-55x below GR) and >40 EeV photons, so constraint comes from the >60-100 EeV spectrum tail (S(100)=0.70-1.17 vs Auger 0.21) and f_p(>40)=21-48% Xmax.

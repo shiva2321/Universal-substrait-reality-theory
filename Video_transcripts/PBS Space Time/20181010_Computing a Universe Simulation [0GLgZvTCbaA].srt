@@ -1,0 +1,151 @@
+1
+00:00:02,850 --> 00:00:29,660
+Physics seems to be telling us that it's possible to simulate the entire universe on a computer smaller than the universe. If we go along with this crazy notion, how powerful would that computer need to be and how long would it take? Believe it or not, we can figure it out. Look, I'm not saying the universe is a simulation. I mean, it might be. I'm just not saying it.
+
+2
+00:00:29,860 --> 00:00:43,580
+And perhaps it doesn't make any difference. Even if this is the prime, the original physical universe, rather than somewhere deep in the simulation nest, we can still think of our universe's underlying mechanics as computation.
+
+3
+00:00:43,970 --> 00:01:03,820
+Imagine a universe in which the most elementary components are stripped of all properties besides some binary notion of existence or non-existence. Like if the tiniest chunks of spacetime or chunks of quantum fields or elements in the abstract space of quantum mechanical states can either be full or empty.
+
+4
+00:01:03,820 --> 00:01:27,810
+These elements interact with their neighbors by a simple set of rules, leading to oscillations, elementary particles, atoms, and ultimately to all of the emergent laws of physics, physical structure, and ultimately the universe. I just described the cellular automaton hypothesis. In this picture, the universe is a multidimensional version of Conway's Game of Life.
+
+5
+00:01:27,810 --> 00:01:52,430
+Such a universe could be reasonably thought of as a computation, cells stripped of all properties until they are indistinguishable from pure information, and together they form a sort of computer whose sole task is to compute its own evolution. This may not be how our reality works, but it's an idea that many physicists take seriously. And even if we aren't emergent patterns of a cellular automaton,
+
+6
+00:01:52,430 --> 00:02:21,980
+We can think of any physical reality as a computation so long as its underlying mechanics are rules-based evolution over time. That includes most formulations of quantum mechanics and proposals for theories of everything. We'll come back to the question, is the universe a computer? And we'll look at cellular automata and pancomputationalism, and in general, the idea of digital physics and an informational universe. But today, let's answer a simple question.
+
+7
+00:02:22,280 --> 00:02:50,170
+If the universe is a computer, how good a computer is it? And an even more fun question. Could you build a computer inside this universe to simulate this universe? In answering this, we'll also answer the recent challenge question. And I encourage you to watch that episode before you watch this one. The power of a computer can be crudely broken down into two things. How much information can it store? And how quickly can it perform computations on that information?
+
+8
+00:02:50,410 --> 00:03:16,580
+The laws of physics prescribe fundamental limits on both. The first one, the memory capacity of the universe, is a topic we've looked at. It's defined by the Bekenstein bound, which tells us the maximum information that can be stored in a volume of space is proportional to the surface area of that volume. Specifically, it's the number of tiny Planck areas you can fit over that surface area divided by four.
+
+9
+00:03:16,580 --> 00:03:27,100
+It was in studying black holes that Jacob Bekenstein realized that they must contain the maximum possible amount of hidden information, the maximum possible entropy.
+
+10
+00:03:27,270 --> 00:03:47,770
+If you fill a region of the universe with information equal to its Bekenstein bound, it'll immediately become a black hole. We saw in our episode on the information content of the universe that the maximum information content the Bekenstein bound of the observable universe is around 10 to the power of 120 bits based on its surface area.
+
+11
+00:03:47,910 --> 00:04:12,510
+At the same time, the actual information content in matter and radiation is probably more like 10 to the power of 90 bits, roughly corresponding to the number of particles of matter and radiation. Bizarrely, the Bekenstein bound suggests that we could hold all of the information in the observable universe within a storage device smaller than the observable universe. Which brings us to the first part of the challenge question.
+
+12
+00:04:12,870 --> 00:04:32,820
+Assuming you can build a computer that stores information at the Bekenstein bound, essentially your memory device is the event horizon of a black hole, how large would that black hole need to be to store all of the information about all of the particles in the universe? We'll figure out the case for just matter and for matter and radiation.
+
+13
+00:04:32,820 --> 00:04:57,900
+So there are something like 10 to the power of 80 hydrogen atoms in the universe. If we instead count all the elementary particles with mass, we might get 10 to the 81 particles. But let's just go with a nice round order of magnitude, 10 to the 80 bits assuming one bit per particle. Again, the Bekenstein bound is the event horizon surface area in Planck areas with an extra factor of a quarter that Stephen Hawking figured out.
+
+14
+00:04:57,900 --> 00:05:22,160
+So our Bekenstein-bound hard drive needs to be roughly 4 by 10 to the power of 80 Planck areas, corresponding to 40 billion square meters. That corresponds to a spherical black hole with a radius around 100 kilometers. So informationally speaking, you could store the entire observable universe of non-radiation particles on the surface area of a black hole.
+
+15
+00:05:22,160 --> 00:05:51,490
+The size of Switzerland. The radius I gave is the Schwarzschild radius, the radius of the event horizon of a non-rotating neutral black hole, again like Switzerland. It's directly proportional to its mass. The mass of a 100km radius black hole would be 30 times that of our sun. It's a hard drive the size of a picturesque European nation with the mass of the heaviest stars in the universe and with the storage capacity to register every atom in the universe.
+
+16
+00:05:51,490 --> 00:06:16,400
+Not exactly portable, but you'd never need to defrag again. If you want to include photons, neutrinos, dark matter, et cetera, and not just atoms, you need to scale up the surface area by a factor of 10 billion and the radius by a factor of 100,000. You need a black hole a few million times the mass of the sun and 10 million kilometers in radius. That's pretty close to the size of the supermassive black hole in the center of the Milky Way.
+
+17
+00:06:16,400 --> 00:06:40,740
+Those are some big masses from our puny human perspective. But remember, we're storing all of the information in the universe on just one of these black holes. That is quite the zip file. Storing all of the information in the universe is one thing, but a real computer must compute. Every instant in time must progress to the next instant. Every quantum state must be processed into the following state.
+
+18
+00:06:40,740 --> 00:07:08,800
+There's a fundamental limit to the speed with which quantum states can change. The Margolis-Leverton theorem tells us the maximum rate at which the quantum states of a system can shift into completely independent quantum states, or orthogonal states in quantum jargon. The rate is proportional to the average energy of the system, and that makes some intuitive sense. The more energy in the system, the quicker its quantum states can evolve.
+
+19
+00:07:08,800 --> 00:07:35,600
+This maximum rate of state changes is also the maximum speed of logical operations for any computer. For example, a simple quantum system would be a group of electrons with spins pointing up or down, corresponding to a single bit of information each. Flipping the spin of an electron is a change to an orthogonal state, but it can also be thought of as a single operation, in this case the knot operation.
+
+20
+00:07:35,600 --> 00:08:04,060
+This sort of quantum spin array is exactly the system used in most quantum computers, and so the Megolis-Levitin theorem also gives us the speed limit of operations in quantum computing. In fact, for any computing, but only quantum computing can expect to get close to this limit. Using this theorem, we can also figure out the computational capacity of the entire universe. This follows a paper by Seth Lloyd that I pointed you to in the challenge question.
+
+21
+00:08:04,060 --> 00:08:32,090
+For the energy of the system, we use the mass of the observable universe, around 10 to the power of 52 kilograms, and then apply good old e equals mc squared to get energy. We get that if every single particle in the universe were used to make a computation, it should process 5 by 10 to the power of 102 logical operations per second. Not bad. That's why the universe can dial up its graphic settings so high.
+
+22
+00:08:32,710 --> 00:08:58,300
+The universe has been around for 13.8 billion years, or 4 by 10 to the power of 17 seconds. So it could have performed around 10 to the power of 120 operations in that time. And that's actually independent of the number of particles or degrees of freedom the universe is using to do that computation. The number is based on its energy content, and it has to spread that computational power over its particles.
+
+23
+00:08:58,300 --> 00:09:25,620
+On the other hand, our Switzerland-sized black hole computer is a little slower. Instead of using the mass of the universe to figure out the computation speed, we only have 30 solar masses. It can do 3 by 10 to the power of 82 logical ops per second, a factor of 10 to the power of 20 slower than the computational speed of the whole universe. Assuming the universe is computing its own evolution at maximum speed, our black hole computer
+
+24
+00:09:25,620 --> 00:09:38,270
+It would take a factor of 10 to the power of 20 longer or 10 to the power of 30 years to simulate the universe to the present day. Protons will have started to decay by the time we simulate last Monday.
+
+25
+00:09:38,760 --> 00:10:02,430
+Our supermassive black hole scale computer does a bit better, taking only 10 to the power of 25 years. I don't know, maybe if we turn off anti-aliasing? Again, this assumes that we needed all of those 10 to the power of 120 ops. We can instead estimate the computational history of the universe by assuming that all entropy generated over the history of the universe comes from its internal computation.
+
+26
+00:10:02,600 --> 00:10:22,940
+The Landauer limit gives the entropy cost for computation and, approximating very crudely, it's one bit of entropy per operation. Matter and radiation combined have an entropy of 10 to the power of 90 bits, so maybe they processed 10 to the 90 ops since the Big Bang. Our smaller black hole computer could do that
+
+27
+00:10:23,050 --> 00:10:52,400
+In a year. And our big one in five minutes. Unfortunately, you can only read out the simulation results in Hawking radiation as those black holes evaporate, which will take 10 to the power of 70 years minimum. Hell of an input-output bottleneck. But hey, you could simulate 10 to the power of 70 universes in that time. OK, so wildly different results depending on your assumptions. Either way, getting the results of the simulation will take forever.
+
+28
+00:10:52,400 --> 00:11:17,970
+Nearly literally. Some of you gave answers close to these by various ingenious methods. We chose six correct enough responses at random listed below. If you see your name, you are a lucky winner of a Spacetime T-shirt. Shoot us an email at pbsspacetime at gmail.com with your name, address, US T-shirt size, small, medium, extra, extra large, whatever, and let us know which T you'd like.
+
+29
+00:11:17,970 --> 00:11:40,830
+For me, the big takeaway from this exercise isn't so much the numbers, which are enormous and hard to get our heads around. It's first that our universe can be simulated within the universe. I suppose that has implications for the simulation hypothesis, but I remain dubious. It's not clear that programming and then reading out from an event horizon computer is even possible.
+
+30
+00:11:41,090 --> 00:12:06,870
+What blows my mind even more is that we can use our current incomplete understanding of physics, in particular very standard ideas on general relativity and quantum mechanics, to figure out the computational properties of our universe. This will be important as quantum computers develop. These insights may also lead to real paradigm shifts, perhaps ultimately revealing the fundamentally informational nature of spacetime.
+
+31
+00:12:07,300 --> 00:12:37,270
+Last week we looked at an amazing new result in which gravitational waves were used to search for and rule out the existence of an extra spatial dimension beyond our familiar three. Let's discuss. Glenn Stone asks about the fact that the gravitational waves from this neutron star merger arrived two seconds before the light from the merger. How then can we say that the gravitational waves and the light traveled at the same speed?
+
+32
+00:12:37,640 --> 00:13:02,710
+Daniel Mora had an insightful answer. Those gravitational waves and that light traveled a crazy long distance, 40 megaparsecs, or around 150 million light years. Surely the very low density of gas along that vast distance slowed down the light a little bit, effectively increasing the index of refraction of space in the same way that light is slowed in air or water.
+
+33
+00:13:02,760 --> 00:13:14,910
+Well, Daniel is right. Light traveling through space is slowed down from the full light speed of the perfect vacuum. That led to the radio emission arriving hours after the gravitational waves.
+
+34
+00:13:15,170 --> 00:13:43,760
+But that's radio, which can interact strongly with the rare charged electrons and protons in intergalactic space. Gamma rays should be barely slowed down at all, far less than the measured 2-ish seconds time delay. That 2 seconds delay was actually due to the fact that the kilonerva explosion from the neutron star merger started slightly after the gravitational wave signal. The gravitational waves start to get strong
+
+35
+00:13:43,760 --> 00:13:54,590
+Before the neutron stars even make contact. But you don't see the electromagnetic explosion until the merger. Pavlos Papagiorgio said something cool. Let me just quote.
+
+36
+00:13:54,980 --> 00:14:23,410
+Null results are the best. Science works by falsification, and null results rule out huge chunks of theory space, greatly advancing our certainty. The Jotvos experiment, Michelson-Morley, and the Doubleset experiment were all intensely exciting because they let us put narrower constraints on the way the universe can behave. It's such a good point. So much attention is given to crazy new discoveries.
+
+37
+00:14:23,410 --> 00:14:36,220
+But the hard work goes into critical nondiscoveries, and it's all too often ignored. Squirrel bacon is bothered when people use the term dimension to refer to parallel universe.
+
+38
+00:14:36,390 --> 00:15:05,430
+Hell yeah. That really bugs me. An extra dimension would add infinite layers to the current universe, while a parallel universe would just add a single separate 3D universe. Seriously, Hollywood screenwriters really need to hire spacetimers as consultants to get their terminology right and pay us lots of money. Nameless wonders whether in a 2D world are there line-earthers. Don't believe NASA, sheeple. Left and right are a conspiracy.

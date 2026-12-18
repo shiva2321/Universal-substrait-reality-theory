@@ -1,0 +1,159 @@
+{
+  "metadata": {
+    "video_id": "q_oHv6HCMX4",
+    "url": "https://www.youtube.com/watch?v=q_oHv6HCMX4",
+    "title": "How to See Black Holes + Kugelblitz Challenge Answer",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 677,
+    "upload_date": "20170104",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 11.3,
+  "created_at": "2026-12-15T04:42:47.446535+00:00",
+  "text": "We've been talking a bit about black holes lately, and will continue to do so. We tend to be pretty theoretical in how we think of them, partly because the theory predicts some fun stuff that no human will likely ever experience. In fact, the second part of this episode will be the answer to our Escape the Kugelblitz challenge, which is highly theoretical and, in fact, a little implausible. So to ground us a little bit first, I want to talk about actual real black holes. In particular, how we see these things. There's been no reasonable doubt about the reality of black holes for some time. Although they don't emit any light themselves, they can have a very visible effect on their surroundings. The most spectacular effect is when black holes feed. Matter falling into the extreme gravitational well of a black hole will reach incredible speeds and temperatures, causing the region around black holes to shine. This gives us things like quasars, supermassive black holes in galaxy cores that feed on a superheated whirlpool of gas. That accretion disk shines so brightly that we see them to the ends of the universe. Then there are X-ray binaries. Sometimes the motion of a visible star reveals it to be in orbit around a companion that is dark in visible light, but bright in fluctuating X-ray emission. This happens when the substance of a visible star is accreting onto a companion neutron star or black hole. The most famous and the closest is the Cygnus X1 black hole, 6,000 light-years away. At around 15 times the mass of the Sun, the dark object in this system can't be anything but a black hole. The other famous black hole in the Milky Way is, of course, its own supermassive black hole. By the way, almost all galaxies have these lurking at their cores. From our perspective, that places it in the constellation of Sagittarius. We call our supermassive black hole Sagittarius A-star. Sag A-star is visible in X-rays, which occasionally flash brighter as it gobbles up a wisp of gas. But more compellingly, we've tracked the motion of stars near the galactic core for many years. They show crazy slingshot orbits around an empty patch of space. These orbits tell us that a dark something... of around 4 million solar masses lurks in the center. The recent observations of gravitational waves from a pair of merging black holes by LIGO could be considered our first direct detection of black holes. However, some upcoming studies are expected to lead to even better understanding. The Event Horizon Telescope is right now in the process of mapping space around the Milky Way's Sag A star black hole. The EHT isn't a single telescope. It's a collaboration of currently nine and eventually 12 or more radio telescopes distributed across the planet. They use very long baseline interferometry, VLBI, to synthesize observations at millimeter and submillimeter wavelengths. The effect is a telescope thousands of kilometers in diameter. At least in terms of its spatial resolution. EHT could currently detect an orange on the surface of the moon if oranges were bright in microwaves. This has enabled EHT to map the strange magnetic field structures around the Sag A star black hole. Now, the actual event horizon is even smaller than this insane resolution, but EHT isn't finished yet. It's expected that over the next year or so, as EHT brings more and more telescopes online, it will actually see the dark circular shadow of the Sagittarius event horizon. Interferometry is going to be used to study much smaller black holes in our galaxy, the remnants of dead stars. These black holes occasionally pass in front of more distant background stars, gravitationally lensing the star's light. At visible wavelengths, this should look like a brightening of the star, an effect called microlensing. But interferometry will enable incredibly high-res mapping, and the distant star should appear to split into two or four images As its light passes around the gravitational field of the black hole. Between the Event Horizon Telescope and microlensing studies, and of course more LIGO gravitational wave observations, over the next few years we'll have mapped the space around black holes in ways that were once thought impossible. Black holes definitely exist, but these studies will be powerful tests of whether they behave as predicted by Einstein's general theory of relativity. Or whether there are tantalizing discrepancies. Okay, on to the challenge answer. I propose the following unfortunate scenario. An extremely advanced alien race has decided to destroy the Earth by enveloping it in a giant kugelblitz, a black hole made entirely of light. They direct an intense shell of light inwards towards the Earth. It has enough energy to produce a black hole with a mass of 100,000 suns and an event horizon that almost reaches the moon's orbit. We become aware of the problem and develop two possible solutions. One. Project Phoenix Egg is to build a giant Dyson sphere just outside the moon's orbit to absorb the incoming radiation. While two, Project Disco Ball, proposes a satellite network orbiting the Earth at half the moon's orbital radius capable of generating a reflective force shield to bounce the pulse back the way it came. You've been called in as a consultant to help choose between these options. Which is the least hopeless of these options? I also asked you to draw a Penrose diagram to justify your choice. And that's exactly where we should start. In the challenge question, I showed you the Penrose diagram for a star collapsing into a black hole. It looks like this. I'm drawing only the right part of the usual Penrose diagram here. You can think of the vertical-ish lines as representing points in space that are a constant distance from our center point. So one of those vertical lines represents the surface of a sphere of a given radius. The surface of our star is represented by its starting radius at t equals 0. But as time moves forward, the radius shrinks as the star collapses. Eventually, it gets small enough for the event horizon to form. On the Penrose diagram, that horizon extends both forwards and backwards in time. This is because there are regions of the universe that are doomed to end up in the singularity even before the true event horizon forms. They just can't travel fast enough away to get away before that happens. However, only part of this doomed triangle above the collapsing star's surface actually has the crazy space-time behavior of the interior of a black hole. Okay, let's change this to represent our death by Kugelblitz situation. Now, the collapsing star is replaced with a collapsing shell of light. That shell takes a 45 degree path, as do all light speed things on the Penrose diagram. It looks like this. When all of the energy of that shell is concentrated in a volume smaller than its own Schwarzschild radius, an event horizon forms as spacetime flows faster than the speed of light towards that super dense region of space. The fun thing about black holes made this way is that the interior region, that sad, doomed little triangle inside the collapsing shell, doesn't even know that anything is wrong until the shell overtakes it. Even after the true event horizon forms, there remains this shrinking patch of normal flat spacetime. In our Kugelblitz scenario, Earth won't even see the incoming shell of light until it reaches us. Let's look at the scenarios for stopping the Kugelblitz before it consumes the Earth. First, the Penrose diagram for Project Disco Ball. We generate a perfectly reflective sphere at approximately half the radius of the eventual event horizon. Then we wait. The light shell passes the moon's orbit and a true event horizon forms. Space below that shell remains comfortably flat, but above the shell, spacetime is cascading behind the shell towards the soon-to-be-formed singularity. When the light reaches our reflective barrier, it is indeed perfectly reflected straight back into a region of spacetime that will carry even that light inexorably downwards to form the singularity. See, once the event horizon forms, all paths below it lead to that singularity, even outgoing light paths. The only direction is down. And on the Penrose diagram, that's seen as the future light cone of everything below the event horizon leading to the singularity, even of the reflected light shell. Our other plan was to build a Dyson sphere just outside the moon's orbit. As you might be guessing, this is the winner. As long as the event horizon has not yet formed, the incoming light can be stopped. The Dyson sphere absorbs all of the energy from the shell, so it immediately gains the entire mass equivalence, 100,000 suns worth. Fortunately, I said that the sphere was infinitely strong, so somehow it supports that weight. Just above the sphere, which is only a bit larger than that event horizon that was going to form, the spacetime curvature is pretty insane. But it's not quite a black hole. And so in principle, the sphere doesn't have to collapse. Note that the original mass of the sphere isn't going to add enough to the 100,000 suns of the near Kugelblitz to appreciably increase the size of the event horizon. If you see your name below, we randomly selected you from the correct submissions. Email us at pbsspacetime at gmail.com with your name, mailing address, US t-shirt size, small, medium, large, et cetera. And let us know which of these T's you'd like. We'll send you your just reward for saving humanity. Now, some of you may still be wondering, what about the inside of the sphere? Well, here we're saved by Newton's Shell Theorem, which states that the gravitational force inside a perfectly symmetric shell is zero. In Einsteinian terms, spacetime is flat within the sphere. Admittedly, there's the slight problem of having blocked out the sun, but hey, we just built an infinitely strong Dyson sphere and charged it with an impossible amount of energy. Maybe we can just build a mini-sun inside after we blast the aliens and save space-time.",
+  "segments": [
+    {
+      "start": 2.82,
+      "end": 27.16,
+      "text": "We've been talking a bit about black holes lately, and will continue to do so. We tend to be pretty theoretical in how we think of them, partly because the theory predicts some fun stuff that no human will likely ever experience. In fact, the second part of this episode will be the answer to our Escape the Kugelblitz challenge, which is highly theoretical and, in fact, a little implausible."
+    },
+    {
+      "start": 27.3,
+      "end": 40.09,
+      "text": "So to ground us a little bit first, I want to talk about actual real black holes. In particular, how we see these things. There's been no reasonable doubt about the reality of black holes for some time."
+    },
+    {
+      "start": 40.33,
+      "end": 59.9,
+      "text": "Although they don't emit any light themselves, they can have a very visible effect on their surroundings. The most spectacular effect is when black holes feed. Matter falling into the extreme gravitational well of a black hole will reach incredible speeds and temperatures, causing the region around black holes to shine."
+    },
+    {
+      "start": 60.17,
+      "end": 88.95,
+      "text": "This gives us things like quasars, supermassive black holes in galaxy cores that feed on a superheated whirlpool of gas. That accretion disk shines so brightly that we see them to the ends of the universe. Then there are X-ray binaries. Sometimes the motion of a visible star reveals it to be in orbit around a companion that is dark in visible light, but bright in fluctuating X-ray emission."
+    },
+    {
+      "start": 89.16,
+      "end": 119.23,
+      "text": "This happens when the substance of a visible star is accreting onto a companion neutron star or black hole. The most famous and the closest is the Cygnus X1 black hole, 6,000 light-years away. At around 15 times the mass of the Sun, the dark object in this system can't be anything but a black hole. The other famous black hole in the Milky Way is, of course, its own supermassive black hole. By the way, almost all galaxies have these lurking at their cores."
+    },
+    {
+      "start": 119.37,
+      "end": 148.09,
+      "text": "From our perspective, that places it in the constellation of Sagittarius. We call our supermassive black hole Sagittarius A-star. Sag A-star is visible in X-rays, which occasionally flash brighter as it gobbles up a wisp of gas. But more compellingly, we've tracked the motion of stars near the galactic core for many years. They show crazy slingshot orbits around an empty patch of space. These orbits tell us that a dark something..."
+    },
+    {
+      "start": 148.23,
+      "end": 168.92,
+      "text": "of around 4 million solar masses lurks in the center. The recent observations of gravitational waves from a pair of merging black holes by LIGO could be considered our first direct detection of black holes. However, some upcoming studies are expected to lead to even better understanding."
+    },
+    {
+      "start": 169.03,
+      "end": 197.85,
+      "text": "The Event Horizon Telescope is right now in the process of mapping space around the Milky Way's Sag A star black hole. The EHT isn't a single telescope. It's a collaboration of currently nine and eventually 12 or more radio telescopes distributed across the planet. They use very long baseline interferometry, VLBI, to synthesize observations at millimeter and submillimeter wavelengths. The effect is a telescope thousands of kilometers in diameter."
+    },
+    {
+      "start": 197.96,
+      "end": 223.03,
+      "text": "At least in terms of its spatial resolution. EHT could currently detect an orange on the surface of the moon if oranges were bright in microwaves. This has enabled EHT to map the strange magnetic field structures around the Sag A star black hole. Now, the actual event horizon is even smaller than this insane resolution, but EHT isn't finished yet."
+    },
+    {
+      "start": 223.3,
+      "end": 235.35,
+      "text": "It's expected that over the next year or so, as EHT brings more and more telescopes online, it will actually see the dark circular shadow of the Sagittarius event horizon."
+    },
+    {
+      "start": 235.46,
+      "end": 263.49,
+      "text": "Interferometry is going to be used to study much smaller black holes in our galaxy, the remnants of dead stars. These black holes occasionally pass in front of more distant background stars, gravitationally lensing the star's light. At visible wavelengths, this should look like a brightening of the star, an effect called microlensing. But interferometry will enable incredibly high-res mapping, and the distant star should appear to split into two or four images"
+    },
+    {
+      "start": 263.49,
+      "end": 290.04,
+      "text": "As its light passes around the gravitational field of the black hole. Between the Event Horizon Telescope and microlensing studies, and of course more LIGO gravitational wave observations, over the next few years we'll have mapped the space around black holes in ways that were once thought impossible. Black holes definitely exist, but these studies will be powerful tests of whether they behave as predicted by Einstein's general theory of relativity."
+    },
+    {
+      "start": 290.21,
+      "end": 299.03,
+      "text": "Or whether there are tantalizing discrepancies. Okay, on to the challenge answer. I propose the following unfortunate scenario."
+    },
+    {
+      "start": 299.17,
+      "end": 326.2,
+      "text": "An extremely advanced alien race has decided to destroy the Earth by enveloping it in a giant kugelblitz, a black hole made entirely of light. They direct an intense shell of light inwards towards the Earth. It has enough energy to produce a black hole with a mass of 100,000 suns and an event horizon that almost reaches the moon's orbit. We become aware of the problem and develop two possible solutions. One."
+    },
+    {
+      "start": 326.25,
+      "end": 351.67,
+      "text": "Project Phoenix Egg is to build a giant Dyson sphere just outside the moon's orbit to absorb the incoming radiation. While two, Project Disco Ball, proposes a satellite network orbiting the Earth at half the moon's orbital radius capable of generating a reflective force shield to bounce the pulse back the way it came. You've been called in as a consultant to help choose between these options."
+    },
+    {
+      "start": 351.78,
+      "end": 369.47,
+      "text": "Which is the least hopeless of these options? I also asked you to draw a Penrose diagram to justify your choice. And that's exactly where we should start. In the challenge question, I showed you the Penrose diagram for a star collapsing into a black hole. It looks like this."
+    },
+    {
+      "start": 369.99,
+      "end": 397.5,
+      "text": "I'm drawing only the right part of the usual Penrose diagram here. You can think of the vertical-ish lines as representing points in space that are a constant distance from our center point. So one of those vertical lines represents the surface of a sphere of a given radius. The surface of our star is represented by its starting radius at t equals 0. But as time moves forward, the radius shrinks as the star collapses."
+    },
+    {
+      "start": 397.54,
+      "end": 427.29,
+      "text": "Eventually, it gets small enough for the event horizon to form. On the Penrose diagram, that horizon extends both forwards and backwards in time. This is because there are regions of the universe that are doomed to end up in the singularity even before the true event horizon forms. They just can't travel fast enough away to get away before that happens. However, only part of this doomed triangle above the collapsing star's surface actually has the crazy space-time behavior of the interior of a black hole."
+    },
+    {
+      "start": 427.3,
+      "end": 444.35,
+      "text": "Okay, let's change this to represent our death by Kugelblitz situation. Now, the collapsing star is replaced with a collapsing shell of light. That shell takes a 45 degree path, as do all light speed things on the Penrose diagram. It looks like this."
+    },
+    {
+      "start": 444.93,
+      "end": 472.76,
+      "text": "When all of the energy of that shell is concentrated in a volume smaller than its own Schwarzschild radius, an event horizon forms as spacetime flows faster than the speed of light towards that super dense region of space. The fun thing about black holes made this way is that the interior region, that sad, doomed little triangle inside the collapsing shell, doesn't even know that anything is wrong until the shell overtakes it."
+    },
+    {
+      "start": 473.32,
+      "end": 503.48,
+      "text": "Even after the true event horizon forms, there remains this shrinking patch of normal flat spacetime. In our Kugelblitz scenario, Earth won't even see the incoming shell of light until it reaches us. Let's look at the scenarios for stopping the Kugelblitz before it consumes the Earth. First, the Penrose diagram for Project Disco Ball. We generate a perfectly reflective sphere at approximately half the radius of the eventual event horizon. Then we wait."
+    },
+    {
+      "start": 503.94,
+      "end": 530.78,
+      "text": "The light shell passes the moon's orbit and a true event horizon forms. Space below that shell remains comfortably flat, but above the shell, spacetime is cascading behind the shell towards the soon-to-be-formed singularity. When the light reaches our reflective barrier, it is indeed perfectly reflected straight back into a region of spacetime that will carry even that light inexorably downwards to form the singularity."
+    },
+    {
+      "start": 530.78,
+      "end": 558.97,
+      "text": "See, once the event horizon forms, all paths below it lead to that singularity, even outgoing light paths. The only direction is down. And on the Penrose diagram, that's seen as the future light cone of everything below the event horizon leading to the singularity, even of the reflected light shell. Our other plan was to build a Dyson sphere just outside the moon's orbit. As you might be guessing, this is the winner."
+    },
+    {
+      "start": 559.24,
+      "end": 587.67,
+      "text": "As long as the event horizon has not yet formed, the incoming light can be stopped. The Dyson sphere absorbs all of the energy from the shell, so it immediately gains the entire mass equivalence, 100,000 suns worth. Fortunately, I said that the sphere was infinitely strong, so somehow it supports that weight. Just above the sphere, which is only a bit larger than that event horizon that was going to form, the spacetime curvature is pretty insane."
+    },
+    {
+      "start": 587.94,
+      "end": 616.76,
+      "text": "But it's not quite a black hole. And so in principle, the sphere doesn't have to collapse. Note that the original mass of the sphere isn't going to add enough to the 100,000 suns of the near Kugelblitz to appreciably increase the size of the event horizon. If you see your name below, we randomly selected you from the correct submissions. Email us at pbsspacetime at gmail.com with your name, mailing address, US t-shirt size, small, medium, large, et cetera. And let us know which of these T's you'd like."
+    },
+    {
+      "start": 616.87,
+      "end": 640.86,
+      "text": "We'll send you your just reward for saving humanity. Now, some of you may still be wondering, what about the inside of the sphere? Well, here we're saved by Newton's Shell Theorem, which states that the gravitational force inside a perfectly symmetric shell is zero. In Einsteinian terms, spacetime is flat within the sphere."
+    },
+    {
+      "start": 641.03,
+      "end": 660.76,
+      "text": "Admittedly, there's the slight problem of having blocked out the sun, but hey, we just built an infinitely strong Dyson sphere and charged it with an impossible amount of energy. Maybe we can just build a mini-sun inside after we blast the aliens and save space-time."
+    }
+  ]
+}

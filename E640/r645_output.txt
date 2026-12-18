@@ -1,0 +1,25 @@
+====================================================================================
+E640 / r645: Sorkin-Johnston Causal-Set Multi-Particle QM, Microcausality & Bell CHSH
+====================================================================================
+
+--- PART A. Control 1: 1+1D Lattice Causal Diamond Benchmark (M=22, N=484) ---
+Lattice N=484 (|A|=36, |B|=36): max|Delta_spacelike|=0.00e+00  ccr_err=4.30e-15  [qA,qB]=0.00e+00  S_bell=2.828427  E_N(vac)=0.0000
+
+--- PART B. 1+1D Poisson Causal Sets (20 seeds, N=512): Bare, Massive, Smeared, Acausal Control ---
+1+1D Bare m=0                     : sp_Delta=0.00e+00  ccr=5.17e-15  [qA,qB]=0.00e+00  S_bell=2.828427  E_N=0.000  SSEE(raw/tr)=15.07/5.34
+1+1D Massive m=2.0                : sp_Delta=0.00e+00  ccr=2.08e-15  [qA,qB]=0.00e+00  S_bell=2.828427  E_N=0.000  SSEE(raw/tr)=15.06/5.33
+1+1D Smeared N_s=10 (causal)      : sp_Delta=0.00e+00  ccr=2.15e-15  [qA,qB]=0.00e+00  S_bell=2.828427  E_N=0.000  SSEE(raw/tr)=17.83/6.76
+1+1D Acausal Gaussian (CONTROL)   : sp_Delta=5.00e-02  ccr=5.40e-15  [qA,qB]=1.08e-05  S_bell=2.828427  E_N=0.000  SSEE(raw/tr)=20.61/5.36
+
+--- PART C. 3+1D Poisson Causal Sets (20 seeds, N=800): Scalar Bare, Massive, Smeared, Dirac ---
+3+1D Scalar Bare m=0         (n=20): sp_Delta=0.00e+00  ccr=3.14e-15  [qA,qB]=0.00e+00  S_bell=2.828427  E_N=0.000  SSEE(raw/tr)=9.69/9.26
+3+1D Scalar Massive m=2.0    (n=20): sp_Delta=0.00e+00  ccr=3.13e-15  [qA,qB]=0.00e+00  S_bell=2.828427  E_N=0.000  SSEE(raw/tr)=9.69/9.26
+3+1D Scalar Smeared N_s=10   (n=20): sp_Delta=0.00e+00  ccr=2.91e-15  [qA,qB]=0.00e+00  S_bell=2.828427  E_N=0.000  SSEE(raw/tr)=9.35/8.93
+3+1D 2nd-Order Dirac K_N     (n=20): sp_Delta=0.00e+00  ccr=3.17e-15  [qA,qB]=0.00e+00  S_bell=2.828427  E_N=0.000  SSEE(raw/tr)=9.69/9.26
+
+--- PART D. 3+1D SSEE Area vs Volume Scaling vs Diamond Radius (10 seeds, N=1000) ---
+rad=0.14: mean N_sub=   7.3  SSEE_raw=   1.93  SSEE_trunc(5%)=  1.93
+rad=0.20: mean N_sub=  24.3  SSEE_raw=  10.62  SSEE_trunc(5%)= 10.62
+rad=0.26: mean N_sub=  72.2  SSEE_raw=  40.95  SSEE_trunc(5%)= 29.70
+rad=0.32: mean N_sub= 168.8  SSEE_raw= 106.58  SSEE_trunc(5%)= 46.74
+SSEE ~ N_sub^alpha: raw alpha=1.28 (1.0=volume, 0.5=area in 4D), trunc alpha=1.02

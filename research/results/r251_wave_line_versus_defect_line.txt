@@ -1,0 +1,53 @@
+
+==============================================================================
+A. Exact linear theory of the stripe (BdG): growth rate against transverse wavenumber
+==============================================================================
+  q       max Im(omega)
+  0.05    0.02551
+  0.10    0.05463
+  0.20    0.10753
+  0.30    0.15513
+  0.40    0.19650
+  0.50    0.22989
+  0.60    0.25282
+  0.70    0.26157
+  0.80    0.24978
+  1.00    0.00509
+  1.20    0.00000
+  Unstable (Im omega > 0) for q below about 1.00; fastest growth 0.2616 at q = 0.70, i.e. e-folding time 3.8.
+  (Healing length 1, sound speed 1. The stripe is unstable to every bend longer than about 5 healing lengths: no bend is too gentle to grow.)
+
+==============================================================================
+B. Nonlinear simulation: growth of a small bend
+==============================================================================
+  Box 64.0 x 32.0, dx = 0.4, dt = 0.02, initial bend amplitude 0.03, stripes at x = 16 and 48 (box periodic).
+  n     q        growth rate (simulation)   growth rate (BdG)   ratio
+  1   0.1963      0.10720                 0.10569            1.014
+  2   0.3927      0.19560                 0.19372            1.010
+  3   0.5890      0.25054                 0.25092            0.999
+  4   0.7854      0.25082                 0.25317            0.991
+  Reading: the bend grows exponentially at the rate the linear theory gives (within a few %), starting from 0.03; at q above the
+  cut-off it should not grow (n=4 here is near it).
+
+==============================================================================
+C. Let a noisy stripe run: what does it turn into?
+==============================================================================
+  Counter self-test: vortex-antivortex pair -> (+,-) = (1, 1), bare stripe -> (0, 0)  (must be (1, 1) and (0, 0)).
+  time    vortices (+)   antivortices (-)   fraction of line length still a node
+    0.0      0             0                  1.00
+   10.0      2             3                  1.00
+   20.0      1             1                  1.00
+   30.0      0             1                  0.76
+   40.0      4             3                  0.17
+   50.0      3             2                  0.11
+   60.0      2             2                  0.14
+   70.0      3             4                  0.11
+   80.0      5             4                  0.11
+   90.0      4             4                  0.09
+  100.0      2             3                  0.14
+  110.0      1             3                  0.10
+  120.0      1             3                  0.10
+  A straight stripe has no vortices at t = 0. It develops a snake, then pinches into vortex-antivortex pairs.
+  The topologically protected lines (vortices) are what is left; the wave line is not.
+  For contrast: a domain wall of a real scalar with two vacua (phi^4 kink) is held up by the two vacua (topological);
+  a stripe in a complex condensate has no such protection and is not stable.

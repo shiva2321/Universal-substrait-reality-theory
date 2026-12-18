@@ -1,0 +1,46 @@
+
+==============================================================================
+r208 / E203  Quantum relaxation toy (Valentini-Westman style), written independently
+==============================================================================
+Particle in a 2D box [0,pi]^2, 16 modes (M=4), equal amplitudes, fixed random phases (seed 7).
+Start: rho(0)=|phi_11|^2 (ground-state density), N=1,000,000 particles, 32x32 cells, RK4 dt=0.004.
+Finite-sample bias of H-bar: (cells-1)/(2N) = 5.12e-04 (subtracted below).
+
+A. coarse-grained H-bar(t)
+   t =  0.000   H-bar = 0.89693   (minus bias 0.89642)
+   t =  0.100   H-bar = 0.84076   (minus bias 0.84025)
+   t =  0.200   H-bar = 0.79837   (minus bias 0.79786)
+   t =  0.400   H-bar = 0.75161   (minus bias 0.75110)
+   t =  0.800   H-bar = 0.71833   (minus bias 0.71782)
+   t =  1.200   H-bar = 0.65685   (minus bias 0.65634)
+   t =  1.600   H-bar = 0.57361   (minus bias 0.57309)
+   t =  2.000   H-bar = 0.57257   (minus bias 0.57206)
+   t =  2.400   H-bar = 0.52393   (minus bias 0.52342)
+   t =  2.800   H-bar = 0.51055   (minus bias 0.51004)
+   t =  3.200   H-bar = 0.46992   (minus bias 0.46941)
+   t =  4.000   H-bar = 0.41597   (minus bias 0.41545)
+   t =  5.000   H-bar = 0.35567   (minus bias 0.35516)
+   fit H-bar - bias = 0.819 exp(-t/tc) over t<=2pi:  tc = 5.67   (same order as Valentini & Westman 2005 for similar states; not a like-for-like comparison)
+   H-bar ratio t=0 -> t=4pi: 0.897 -> 0.087 (bias-corrected 0.8964 -> 0.0867); fall by x10.3
+   particles that left the box or hit a node blow-up: max over the run = 0 of 1000000
+   time-step test (200k particles, same seeds): max |H-bar(dt=.004) - H-bar(dt=.002)| = 6.29e-03
+
+B. control, start in equilibrium rho=|psi(0)|^2 (N=500,000; bias 0.00102):
+   H-bar at t=0, 2pi, 4pi: 0.00105, 0.00160, 0.00154   (noise floor = bias 0.00102)
+   => equilibrium stays in equilibrium (the flow preserves |psi|^2): max H-bar - bias = 1.1e-03
+
+C. How many modes does it take? (N=300,000 each; bias 0.0017)
+   M  modes   H-bar(0)  H-bar(2pi)  H-bar(4pi)   (minus bias)   fall factor at 4pi
+   1      1    -0.0000    -0.0000     -0.0000      trivial: start is already |psi|^2, v = 0
+   2      4     0.3894     0.3600      0.3359      x1.2
+   3      9     0.7321     0.2761      0.1419      x5.2
+   4     16     0.8933     0.2611      0.0850      x10.5
+   5     25     0.7179     0.0677      0.0062      x115.2
+
+Interpretation (this toy):
+  * a non-equilibrium ensemble relaxes towards |psi|^2 over a few time units (16 modes: H-bar falls x10 in 4 pi, decay time 5.7);
+  * an ensemble already in equilibrium stays there;
+  * a wave function with few modes relaxes poorly (4 modes: x1.2 in 4 pi; 9 modes: x5; 16: x10; 25: x115). One mode is trivial here
+    (the start density is already |psi|^2) and, analytically, a single real eigenstate has zero velocity, so a non-equilibrium
+    start would never move [not simulated]. The Born rule is a typical, not an inevitable, state, like a thermal state.
+  * Caveat: pilot-wave flow is nonlocal and needs an absolute 'now' (a preferred frame).

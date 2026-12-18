@@ -1,0 +1,67 @@
+
+==============================================================================
+r205 / E200  Self-tuning vacuum (q-theory): what the medium can do about Lambda
+==============================================================================
+A. the size of the problem
+   observed dark-energy density (Planck 2018, H0=67.36, OmegaL=0.6847): 5.245e-10 J/m^3
+   Planck energy density c^7/(hbar G^2):                               4.633e+113 J/m^3
+   ratio: 10^122.9
+   one cell-size cutoff a = 3.15 lP,   1 fields (hbar c / a^4 each): 10^121.0 above observed
+   one cell-size cutoff a = 3.15 lP, 100 fields (hbar c / a^4 each): 10^123.0 above observed
+   'age' estimate used in the paper: rho_P (t_P/t_now)^2 = 7.10e-09 J/m^3  = 13.54 x observed
+   (and rho_crit c^2 = 7.66e-10 J/m^3; the estimate is just the critical density up to a number of order one)
+
+B. symbolic check of the paper's equations:
+   d/dt(Friedmann) after using vacuum+matter equations  = (8*pi*PM + 2*Gi(t)*Derivative(H(t), t) - H(t)*Derivative(Gi(t), t) + 8*pi*rM(t) + Derivative(Gi(t), (t, 2)))*H(t)
+   acceleration equation residual                       = 8*pi*PM + 2*Gi(t)*Derivative(H(t), t) - H(t)*Derivative(Gi(t), t) + 8*pi*rM(t) + Derivative(Gi(t), (t, 2))
+   their ratio simplifies to                            = H(t)
+   => the three equations are mutually consistent (ratio = +-H): YES
+
+C. relaxation of the vacuum energy after a disturbance y0 (dimensionless units, tau = 1 is about one Planck time)
+   initial data have y_dot = 0, so y0 is the only disturbance (y0 = 0.3 is a Planck-size one).
+   matter type: dust   (y0 = 0.3)
+     tau in [ 100, 300): <r_V> tau^2 = 0.0188  <h> tau = 0.7281  <r_V>/<crit> = 0.031  <r_M>/<crit> = 9.10e-01
+     tau in [ 300, 900): <r_V> tau^2 = 0.0188  <h> tau = 0.7310  <r_V>/<crit> = 0.031  <r_M>/<crit> = 9.08e-01
+     tau in [ 900,2700): <r_V> tau^2 = 0.0189  <h> tau = 0.7319  <r_V>/<crit> = 0.031  <r_M>/<crit> = 9.08e-01
+     ln a vs ln tau slope = 0.6662  ->  q = 1/p - 1 = 0.501   (matter: +0.5, radiation: +1, de Sitter: -1)
+   matter type: radiation   (y0 = 0.3)
+     tau in [ 100, 300): <r_V> tau^2 = 0.1364  <h> tau = 0.6260  <r_V>/<crit> = 0.243  <r_M>/<crit> = 2.84e-01
+     tau in [ 300, 900): <r_V> tau^2 = 0.1799  <h> tau = 0.6547  <r_V>/<crit> = 0.277  <r_M>/<crit> = 1.72e-01
+     tau in [ 900,2700): <r_V> tau^2 = 0.2191  <h> tau = 0.6801  <r_V>/<crit> = 0.302  <r_M>/<crit> = 9.68e-02
+     ln a vs ln tau slope = 0.6163  ->  q = 1/p - 1 = 0.623   (matter: +0.5, radiation: +1, de Sitter: -1)
+   radiation share of the total fades as tau^-0.49 (expect -2/3 once the vacuum has taken over).
+   radiation share fell from 0.28 to 0.10 over tau = 200..1800 and is still falling (it keeps falling at least this fast).
+   [extrapolation of that exponent to BBN, t = 1 s] radiation would be <= 2e-21 of the critical density there: no radiation era, no standard BBN.
+
+   How big must the disturbance be? Radiation era, scan of y0 (ratio R = <r_V>/<r_M> at tau in [900,2700)):
+     y0        R(tau~1600)      R/y0^2     R(tau 900-2700)/R(tau 100-300)  (expect (1600/200)^0.5 = 2.83)
+     0.3       3.1154e+00      34.6154        3.642
+     0.1       2.7099e-01      27.0992        3.124
+     0.03      2.3750e-02      26.3889        3.000
+     0.01      2.6541e-03      26.5415        2.988
+     0.003     2.3976e-04      26.6398        2.986
+     0.001     2.6672e-05      26.6724        2.986
+   small-y0 scaling: R ~ y0^2.00  (linear theory: y0^2);  R = K y0^2 tau^(1/2),  K = 6.640e-01
+   [extrapolation using R grows like a ~ tau^(1/2) in the radiation era] for the vacuum to be comparable with matter
+   at equality (a_eq/a_Planck = 1.5e+28) the initial disturbance must be y0 ~ 9.9e-15; i.e. its energy ~ y0^2/2 = 5e-29 of the Planck value.
+   => the 10^-122 tuning is replaced by an initial amplitude y0 ~ 1e-14 (energy 5e-29 of Planck) AND the result is dust, not dark energy.
+
+D. add a big bare constant Delta to eps(F) (units: depth of the vacuum potential), self-sustained mu each time:
+     Delta   F_eq    mu      initial rho_V   late <rho_V>/<rho_crit> (tau 100-300)
+         0   1.000    -0.33       0.06435    0.0013   (ok=True)
+         1   1.414     0.47        0.3474    0.0018   (ok=True)
+        10   2.236     5.22         2.509    0.0044   (ok=True)
+       100   3.828    33.56         22.81    0.0048   (ok=True)
+      1000   6.725   196.03         221.6    0.0048   (ok=True)
+   => the bare constant is absorbed by mu and by where the vacuum sits; after relaxation the vacuum is a fixed
+      fraction of the critical density that settles (0.0048 for Delta >= 100): a big bare constant does not matter.
+   BUT: 'self-sustained mu' (P = 0 at zero external pressure) is an ASSUMPTION about the medium,
+   not something this model derives. For any other mu the vacuum sits at rho_V != 0 and gives de Sitter.
+
+E. against measurements
+   measured deceleration (flat LCDM, DESI DR2 + CMB, Omega_m = 0.3027 +- 0.0036): q0 = -0.546 (conservative error 0.05)
+   q-theory with variable G, oscillation-averaged: q = 0.501  -> acceleration is not produced (10 sigma at +-0.1).
+   Verdict: the self-tuning vacuum removes the 10^122 problem (given a self-sustained mu), and any leftover
+   vacuum energy decays as 1/t^2. But it behaves like DUST on average, so it is NOT dark energy. A Planck-size
+   disturbance also swamps the radiation era; avoiding that needs an initial amplitude y0 ~ 1e-14 (extrapolated).
+   Observed acceleration is untouched and unexplained.

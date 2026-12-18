@@ -1,0 +1,249 @@
+{
+  "metadata": {
+    "video_id": "ElulEJruhRQ",
+    "url": "https://www.youtube.com/watch?v=ElulEJruhRQ",
+    "title": "Thorium and the Future of Nuclear Energy",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1122,
+    "upload_date": "20190701",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 17.439,
+  "created_at": "2026-12-15T02:56:19.297276+00:00",
+  "text": "Energy too cheap to meter. That was the promise of nuclear power in the 1950s, at least according to Lewis Strauss, chairman of the Atomic Energy Commission. That promise has not yet come to pass. But with some incredible new technologies, perhaps it still could. The question is, should it? Energy isn't scarce. It's everywhere. Seriously, literally, all mass is energy. The trick is getting at it. Burn coal and you liberate a tiny bit of the energy locked in its chemical bonds. That's easy and cheap to do, but the energy you get is pathetic per kilogram of coal, and worse, per tonne of carbon dioxide released into the atmosphere. At the other end of the spectrum is the energy released when particles of matter and antimatter are brought together. They annihilate each other, releasing 100% of the energy contained. Sounds great, except that antimatter is incredibly difficult to create and store. In between breaking chemical bonds and matter-antimatter annihilation, we have nuclear energy. The strong nuclear force holding nuclei together contains an enormous amount of it. The sun is powered that way, releasing a mere 0.4% of the mass of hydrogen nuclei as it fuses them into helium. But that's enough to power the sun for 10 billion years. Practical fusion power stations are a holy grail of energy production, but are still a long way off. Until then, our only viable source of nuclear energy is fission, which means breaking very heavy nuclei into more stable, smaller parts. If we want to convert mass into energy, fission gives us the most bang for our buck. Unfortunately, that bang can be literal. And there's also the problem of nuclear waste and the specter of horrible accidents. This last one was painted in terrifying detail in the recent dramatization of the Chernobyl disaster. Nuclear reactors sound scary because the disasters are pretty epic. However, the reality is that far, far more people die from straight-up air pollution due to coal-fired power plants than ever died in nuclear reactor accidents. In fact, the radioactivity around coal-fired plants is also higher due to the trace but completely uncontained radioactive products of coal burning. But the most compelling attraction is that nuclear power doesn't directly produce carbon emissions. In fact, nuclear power may be our most sure path to reducing carbon emissions and halting climate change. But can we do nuclear power safely enough? There are modern ideas, including the much-hyped thorium reactor, that suggest maybe we can. Before we can understand those, we'll need to review how nuclear reactors work. Every fission reactor exploits the same phenomenon. Certain very large nuclei like uranium and plutonium can split into smaller nuclei when hit by a single neutron. When these nuclei split they release energy and fast-moving neutrons. Those new neutrons can smash into nearby nuclei, breaking them up and releasing more neutrons. If you have enough of these heavy nuclei, if you exceed what we call the critical mass, then neutrons produced in every fission trigger at least one more fission. That's a chain reaction, a domino effect. That can be a runaway chain reaction in which each split nucleus causes multiple other nuclei to split, resulting in an explosive release of energy. That would be an atomic bomb. But if you can regulate the process, make sure that each nucleus splitting causes, on average, only one other nucleus to break, Then the reaction can be controlled. It can be made to produce a steady amount of heat that is used to power a turbine, often just by boiling water. The most common commercial power plants use uranium fuel, in particular the isotope uranium-235. Uranium-235 has 92 protons and 143 neutrons. It makes up less than a percent of naturally occurring uranium, which is mostly uranium-238 with three extra neutrons. U-235 is useful because it's highly fissile, which means it has a high probability of intercepting a stray neutron and splitting. It's fissile in the presence of the fast-moving neutrons created by its own fission. But it's many times more fissile if those neutrons are first slowed to become so-called thermal neutrons. On the other hand, the more stable uranium-238 is only fissile to fast-moving neutrons and not at all to slow neutrons. In fact, it's much more likely to absorb slow-moving neutrons. The cheapest way to do commercial fission is to take advantage of uranium-235's high visibility to these thermal neutrons. To sustain thermal fission in uranium, you need to enrich it by a few percent. Increase the proportion of U-235 relative to U-238 so that more neutrons get created and fewer get absorbed. You also have to slow down those neutrons into the sweet spot for splitting U-235. To do this, thermal reactors use some sort of moderator. The most common moderator is plain old water. Because hydrogen nuclei in H2O are around the same mass as neutrons, they absorb a lot of momentum in neutron collisions. And conveniently, that same water can also work as a coolant. It takes heat away from the uranium fuel, preventing meltdown to where it's needed, which is to drive a turbine either directly or via a secondary loop of water. I just described, very, very crudely, the principles behind the light water thermal reactor. These are the most common because they're the cheapest. But let's talk about the problems. First, there's safety. Every major disaster has been with a thermal reactor due to a cooling failure. In Three Mile Island, the water escaped a jammed hatch. In Chernobyl, water boiled, increasing the neutron count. And in Fukushima, a tsunami knocked out the water pumps. The common issue is that water cooling requires active effort to maintain, and so is prone to disruption. Modern light water thermal reactors address the failures of the past, and repeats of these disasters are very unlikely, but unforeseen failures are still possible, especially due to human error. Even the smartest nuclear engineer can have a Homer Simpson moment. One way around the cooling issues is to use molten metals or molten salts. These can be liquid over a very large range of temperatures, reducing the chance of accidental boiling, and they allow the system to be operated at much higher temperatures, which increases efficiency, and at much lower pressure than water. The high pressures required for water-cooled reactors add a lot of complexity and size and potential to explode. Perhaps the worst downside of the common modern reactor is the waste. They use only around 1% of the uranium extracted from the ground, the U-235. Some of the U-238 gets converted to fissile plutonium by absorbing neutrons, but most of it is either unused or converted to heavier non-fissile elements. These are the so-called transuranic actinides. Elements heavier than uranium on the actinite sequence of the periodic table. They are very radioactive and have half-lives of tens of thousands of years. That means they're dangerous on geological timescales. And there is literally no place on Earth we can guarantee their containment vessels will be safe against earthquakes, volcanic activity, or eventual crushing by Ice Age glaciers. A possible solution to this nightmare waste disposal issue is to try to burn all of the heavy nuclei as fuel. One way to do this is to use fast neutrons. A fast reactor doesn't try to slow down the neutrons. That means U-238 can split along with U-235, and along with any actinide that happens to be produced by neutron absorption. The waste products of a fast reactor are the fission products, much smaller nuclei than the actinides. Some of these are incredibly nasty, like cesium-137, but they have half-lives of centuries, not tens of millennia. So safe storage is at least plausible. Fast neutron reactors get to be smaller than their slow thermal cousins because they don't need a neutron moderator. That makes them ideal for things like submarines. The issue with these guys is that you need much more enriched fuel. The U-235 content needs to be over 20%, several times higher than in a thermal reactor. And that's just because the overall fission rate is much lower per fast neutron compared to slow neutrons. That enrichment is expensive, and so after abundant natural uranium deposits were discovered and fuel became cheap, commercial interests opted for the thermal reactor. Even though it wastes 99% of the fuel and leads to eons of looming environmental catastrophe, fast reactors also have the advantage that they can create, or breed, their own fuel. Although fast neutrons don't hit nuclei as easily, when they do hit, they liberate more free neutrons than when a slow neutron causes fission, typically two to three neutrons per split. That means you have one neutron to contribute to the fission chain reaction and at least one more to be absorbed by a non-fissile element to turn it into something fissile. An element that can do this is called fertile. For example, uranium-238 is fertile because it can absorb a neutron and be transformed into plutonium-239. A typical breeder reactor includes a reactor core burning highly enriched uranium or plutonium surrounded by a blanket of fertile material that cycles into the core as it becomes fissile. Thermal and fast reactors have different advantages and disadvantages regarding nuclear proliferation. The waste of a thermal reactor isn't fissile, but it could be bred into fissile material. The ultimate waste products of a fast breeder reactor are not dangerous in this way, but the intermediate products include weapons-grade plutonium, which you definitely don't want in the wrong hands. Some of the advantages of both of these reactor types can be achieved by switching to a completely different fuel, thorium. That's the thorium reactor. Thorium is another actinide, two spaces lighter on the periodic table compared to uranium. It's not naturally fissile, but it is fertile. Upon absorption of a neutron, it decays into protactinium-233 and then into uranium-233. And U-233 is nicely fissile. It's even better than U-235 and plutonium-239 because it absorbs fewer neutrons, which means better neutron economy. And more importantly, on average, uranium-233 produces slightly more than two neutrons per split, even when it's split by a slow-moving neutron. That means it's possible to breed new uranium-233 from thorium in a thermal reactor. You don't need a fast reactor. There are different ways to build a thorium reactor, but perhaps the most promising is the liquid fluoride thorium reactor, or FLTR, LIFTER. In this design, both thorium and uranium-233 are bonded with fluorine and dissolved in a molten fluoride salt, beryllium or lithium fluoride. The fission in the uranium produces heat and neutrons to sustain fission and to breed more uranium from the thorium. The uranium and thorium can either be mixed together or separated with a thorium blanket surrounding the uranium core. In either case, the molten salt containing the uranium also transports heat out of the core to secondary circuits that ultimately power a turbine. The actual fusion only happens in the reactor core because that's where the moderator slows down the neutrons to make fission much more likely. In this case, the moderator is a lattice of graphite channels through which the fluid flows. Graphite is particularly great because it slows neutrons without absorbing them. When the fluid is away from the graphite, neutrons speed up, which means fission slows down. Because it's in liquid form, the fuel can be quickly drained from the reactor in emergencies. A plug with a low melting temperature will melt if the core gets too hot or if power supplying a cooling fan goes out. The fuel then drains into a tank where fission is impossible. In addition, built the right way, the liquid fuel becomes less fissile as temperature increases. That's because at high temperatures, thorium is increasingly good at absorbing neutrons, so not enough neutrons are left to continue the fission. This whole setup is a great example of passive or walk-away safety, meaning that in the event of an emergency, even if every mechanical or human mechanism failed, the reactor would simply power down. Another compelling advantage of the lifter and molten salt reactors in general is that they can be small because they don't need giant structures to handle the high-pressure water. In fact, it was for use in submarines and aircraft that molten coolant reactors were first conceived. But now this compactness and modularity means they could be inserted into the current electrical grid to replace coal or natural gas plants. Or, you know, on a lunar or Martian settlement, or a starship. But that same modularity poses perhaps the biggest risk. If small thorium reactors became widespread, they become less easy to regulate and monitor. We'd want to be very careful that the reactor design leaves the weaponizable U-233 completely inaccessible without enormous effort. Nuclear power is a possible solution to our dire energy and climate challenges. The question is, do we need it? Or can we meet those challenges with renewables like wind and solar, assuming significant advances in battery tech? I don't know the answer and I'd love to hear your opinions. What I do know is that we face an enormous hurdle in our progression as a technological species, one which may take all of the ingenuity we can muster. We should think very carefully about whether the power of the atom is necessary to survive and thrive into the next technological stage and send us to greater distances and further futures in spacetime. In a recent episode we talked about how black holes influenced the galaxies they formed in, often by killing them. Let's see what you had to say. Steve C. comments that this whole black hole killing star formation thing seems like a negative feedback interaction. More gas equals more active black hole equals more outward radiation and wind equals less gas suitable for star formation or feeding a black hole. Like a thermostat at the center of a galaxy. Well put Steve, that's exactly what it is. Chuck Rittersdorf asks whether quasar jets have a preferred direction relative to the galaxy as a whole. And how does this influence their effect on the galaxy? So full-blown quasars, the most luminous of accreting black holes or active galactic nuclei, are typically in ball-like elliptical galaxies, so orientation isn't as meaningful as in a spiral galaxy. Weaker active galactic nuclei tend to live in spiral galaxies, for example, Seaford galaxies, and they can have their jets pointing in any direction, at right angles to the disk or even straight into the disk. But in general, when such a jet is first launched, it tends to balloon out and spread its energy through a good fraction of the galaxy, so orientation isn't so important. Proghead777 asks whether the central supermassive black hole's gravitational influence is extended by frame dragging. Well, the answer is yes, but not very far. Frame dragging is the dragging of the fabric of space around a rotating massive object. In the case of a black hole its most obvious effect is that it changes how closely an object can orbit the black hole in a stable way. If objects orbit in the same direction as a black hole's rotation they can be stable much closer in. But if they orbit in the opposite direction then the stability limit is further out. This results in a black hole shadow, a blank region in the middle of the accretion disk that depends on black hole spin. It's one way we'll be able to measure that spin. But this definitely doesn't extend more than 10 or so times the black hole event horizon. Oppie asks why NASA isn't dedicating more resources to investigating all the West-themed planets in elliptical galaxies. I don't know, Oppie. I just don't know. Probably the same evil conspiracy that got Firefly cancelled after one season. Why do the powers that be fear space cowboys so much?",
+  "segments": [
+    {
+      "start": 0.17,
+      "end": 33.37,
+      "text": "Energy too cheap to meter. That was the promise of nuclear power in the 1950s, at least according to Lewis Strauss, chairman of the Atomic Energy Commission. That promise has not yet come to pass. But with some incredible new technologies, perhaps it still could. The question is, should it? Energy isn't scarce. It's everywhere. Seriously, literally, all mass is energy. The trick is getting at it."
+    },
+    {
+      "start": 33.51,
+      "end": 55.0,
+      "text": "Burn coal and you liberate a tiny bit of the energy locked in its chemical bonds. That's easy and cheap to do, but the energy you get is pathetic per kilogram of coal, and worse, per tonne of carbon dioxide released into the atmosphere. At the other end of the spectrum is the energy released when particles of matter and antimatter are brought together. They annihilate each other, releasing 100% of the energy contained."
+    },
+    {
+      "start": 55.17,
+      "end": 83.1,
+      "text": "Sounds great, except that antimatter is incredibly difficult to create and store. In between breaking chemical bonds and matter-antimatter annihilation, we have nuclear energy. The strong nuclear force holding nuclei together contains an enormous amount of it. The sun is powered that way, releasing a mere 0.4% of the mass of hydrogen nuclei as it fuses them into helium. But that's enough to power the sun for 10 billion years."
+    },
+    {
+      "start": 83.43,
+      "end": 114.17,
+      "text": "Practical fusion power stations are a holy grail of energy production, but are still a long way off. Until then, our only viable source of nuclear energy is fission, which means breaking very heavy nuclei into more stable, smaller parts. If we want to convert mass into energy, fission gives us the most bang for our buck. Unfortunately, that bang can be literal."
+    },
+    {
+      "start": 114.28,
+      "end": 142.91,
+      "text": "And there's also the problem of nuclear waste and the specter of horrible accidents. This last one was painted in terrifying detail in the recent dramatization of the Chernobyl disaster. Nuclear reactors sound scary because the disasters are pretty epic. However, the reality is that far, far more people die from straight-up air pollution due to coal-fired power plants than ever died in nuclear reactor accidents."
+    },
+    {
+      "start": 143.05,
+      "end": 169.15,
+      "text": "In fact, the radioactivity around coal-fired plants is also higher due to the trace but completely uncontained radioactive products of coal burning. But the most compelling attraction is that nuclear power doesn't directly produce carbon emissions. In fact, nuclear power may be our most sure path to reducing carbon emissions and halting climate change. But can we do nuclear power safely enough?"
+    },
+    {
+      "start": 169.32,
+      "end": 193.43,
+      "text": "There are modern ideas, including the much-hyped thorium reactor, that suggest maybe we can. Before we can understand those, we'll need to review how nuclear reactors work. Every fission reactor exploits the same phenomenon. Certain very large nuclei like uranium and plutonium can split into smaller nuclei when hit by a single neutron."
+    },
+    {
+      "start": 193.86,
+      "end": 214.59,
+      "text": "When these nuclei split they release energy and fast-moving neutrons. Those new neutrons can smash into nearby nuclei, breaking them up and releasing more neutrons. If you have enough of these heavy nuclei, if you exceed what we call the critical mass, then neutrons produced in every fission trigger at least one more fission."
+    },
+    {
+      "start": 214.69,
+      "end": 236.63,
+      "text": "That's a chain reaction, a domino effect. That can be a runaway chain reaction in which each split nucleus causes multiple other nuclei to split, resulting in an explosive release of energy. That would be an atomic bomb. But if you can regulate the process, make sure that each nucleus splitting causes, on average, only one other nucleus to break,"
+    },
+    {
+      "start": 236.81,
+      "end": 258.36,
+      "text": "Then the reaction can be controlled. It can be made to produce a steady amount of heat that is used to power a turbine, often just by boiling water. The most common commercial power plants use uranium fuel, in particular the isotope uranium-235. Uranium-235 has 92 protons and 143 neutrons."
+    },
+    {
+      "start": 258.41,
+      "end": 279.51,
+      "text": "It makes up less than a percent of naturally occurring uranium, which is mostly uranium-238 with three extra neutrons. U-235 is useful because it's highly fissile, which means it has a high probability of intercepting a stray neutron and splitting. It's fissile in the presence of the fast-moving neutrons created by its own fission."
+    },
+    {
+      "start": 279.56,
+      "end": 302.07,
+      "text": "But it's many times more fissile if those neutrons are first slowed to become so-called thermal neutrons. On the other hand, the more stable uranium-238 is only fissile to fast-moving neutrons and not at all to slow neutrons. In fact, it's much more likely to absorb slow-moving neutrons."
+    },
+    {
+      "start": 302.37,
+      "end": 318.04,
+      "text": "The cheapest way to do commercial fission is to take advantage of uranium-235's high visibility to these thermal neutrons. To sustain thermal fission in uranium, you need to enrich it by a few percent."
+    },
+    {
+      "start": 318.15,
+      "end": 340.76,
+      "text": "Increase the proportion of U-235 relative to U-238 so that more neutrons get created and fewer get absorbed. You also have to slow down those neutrons into the sweet spot for splitting U-235. To do this, thermal reactors use some sort of moderator. The most common moderator is plain old water."
+    },
+    {
+      "start": 340.84,
+      "end": 371.55,
+      "text": "Because hydrogen nuclei in H2O are around the same mass as neutrons, they absorb a lot of momentum in neutron collisions. And conveniently, that same water can also work as a coolant. It takes heat away from the uranium fuel, preventing meltdown to where it's needed, which is to drive a turbine either directly or via a secondary loop of water. I just described, very, very crudely, the principles behind the light water thermal reactor."
+    },
+    {
+      "start": 371.72,
+      "end": 395.71,
+      "text": "These are the most common because they're the cheapest. But let's talk about the problems. First, there's safety. Every major disaster has been with a thermal reactor due to a cooling failure. In Three Mile Island, the water escaped a jammed hatch. In Chernobyl, water boiled, increasing the neutron count. And in Fukushima, a tsunami knocked out the water pumps."
+    },
+    {
+      "start": 396.04,
+      "end": 420.28,
+      "text": "The common issue is that water cooling requires active effort to maintain, and so is prone to disruption. Modern light water thermal reactors address the failures of the past, and repeats of these disasters are very unlikely, but unforeseen failures are still possible, especially due to human error. Even the smartest nuclear engineer can have a Homer Simpson moment."
+    },
+    {
+      "start": 420.33,
+      "end": 448.73,
+      "text": "One way around the cooling issues is to use molten metals or molten salts. These can be liquid over a very large range of temperatures, reducing the chance of accidental boiling, and they allow the system to be operated at much higher temperatures, which increases efficiency, and at much lower pressure than water. The high pressures required for water-cooled reactors add a lot of complexity and size and potential to explode."
+    },
+    {
+      "start": 449.57,
+      "end": 477.85,
+      "text": "Perhaps the worst downside of the common modern reactor is the waste. They use only around 1% of the uranium extracted from the ground, the U-235. Some of the U-238 gets converted to fissile plutonium by absorbing neutrons, but most of it is either unused or converted to heavier non-fissile elements. These are the so-called transuranic actinides."
+    },
+    {
+      "start": 477.89,
+      "end": 491.67,
+      "text": "Elements heavier than uranium on the actinite sequence of the periodic table. They are very radioactive and have half-lives of tens of thousands of years. That means they're dangerous on geological timescales."
+    },
+    {
+      "start": 491.75,
+      "end": 515.0,
+      "text": "And there is literally no place on Earth we can guarantee their containment vessels will be safe against earthquakes, volcanic activity, or eventual crushing by Ice Age glaciers. A possible solution to this nightmare waste disposal issue is to try to burn all of the heavy nuclei as fuel. One way to do this is to use fast neutrons."
+    },
+    {
+      "start": 515.17,
+      "end": 535.96,
+      "text": "A fast reactor doesn't try to slow down the neutrons. That means U-238 can split along with U-235, and along with any actinide that happens to be produced by neutron absorption. The waste products of a fast reactor are the fission products, much smaller nuclei than the actinides."
+    },
+    {
+      "start": 536.04,
+      "end": 563.42,
+      "text": "Some of these are incredibly nasty, like cesium-137, but they have half-lives of centuries, not tens of millennia. So safe storage is at least plausible. Fast neutron reactors get to be smaller than their slow thermal cousins because they don't need a neutron moderator. That makes them ideal for things like submarines. The issue with these guys is that you need much more enriched fuel."
+    },
+    {
+      "start": 563.75,
+      "end": 589.53,
+      "text": "The U-235 content needs to be over 20%, several times higher than in a thermal reactor. And that's just because the overall fission rate is much lower per fast neutron compared to slow neutrons. That enrichment is expensive, and so after abundant natural uranium deposits were discovered and fuel became cheap, commercial interests opted for the thermal reactor."
+    },
+    {
+      "start": 589.61,
+      "end": 617.59,
+      "text": "Even though it wastes 99% of the fuel and leads to eons of looming environmental catastrophe, fast reactors also have the advantage that they can create, or breed, their own fuel. Although fast neutrons don't hit nuclei as easily, when they do hit, they liberate more free neutrons than when a slow neutron causes fission, typically two to three neutrons per split."
+    },
+    {
+      "start": 618.18,
+      "end": 643.19,
+      "text": "That means you have one neutron to contribute to the fission chain reaction and at least one more to be absorbed by a non-fissile element to turn it into something fissile. An element that can do this is called fertile. For example, uranium-238 is fertile because it can absorb a neutron and be transformed into plutonium-239."
+    },
+    {
+      "start": 643.69,
+      "end": 671.9,
+      "text": "A typical breeder reactor includes a reactor core burning highly enriched uranium or plutonium surrounded by a blanket of fertile material that cycles into the core as it becomes fissile. Thermal and fast reactors have different advantages and disadvantages regarding nuclear proliferation. The waste of a thermal reactor isn't fissile, but it could be bred into fissile material."
+    },
+    {
+      "start": 672.26,
+      "end": 701.69,
+      "text": "The ultimate waste products of a fast breeder reactor are not dangerous in this way, but the intermediate products include weapons-grade plutonium, which you definitely don't want in the wrong hands. Some of the advantages of both of these reactor types can be achieved by switching to a completely different fuel, thorium. That's the thorium reactor. Thorium is another actinide, two spaces lighter on the periodic table compared to uranium."
+    },
+    {
+      "start": 701.77,
+      "end": 712.63,
+      "text": "It's not naturally fissile, but it is fertile. Upon absorption of a neutron, it decays into protactinium-233 and then into uranium-233."
+    },
+    {
+      "start": 712.71,
+      "end": 735.71,
+      "text": "And U-233 is nicely fissile. It's even better than U-235 and plutonium-239 because it absorbs fewer neutrons, which means better neutron economy. And more importantly, on average, uranium-233 produces slightly more than two neutrons per split, even when it's split by a slow-moving neutron."
+    },
+    {
+      "start": 735.94,
+      "end": 763.83,
+      "text": "That means it's possible to breed new uranium-233 from thorium in a thermal reactor. You don't need a fast reactor. There are different ways to build a thorium reactor, but perhaps the most promising is the liquid fluoride thorium reactor, or FLTR, LIFTER. In this design, both thorium and uranium-233 are bonded with fluorine and dissolved in a molten fluoride salt, beryllium or lithium fluoride."
+    },
+    {
+      "start": 764.1,
+      "end": 790.27,
+      "text": "The fission in the uranium produces heat and neutrons to sustain fission and to breed more uranium from the thorium. The uranium and thorium can either be mixed together or separated with a thorium blanket surrounding the uranium core. In either case, the molten salt containing the uranium also transports heat out of the core to secondary circuits that ultimately power a turbine."
+    },
+    {
+      "start": 790.53,
+      "end": 817.69,
+      "text": "The actual fusion only happens in the reactor core because that's where the moderator slows down the neutrons to make fission much more likely. In this case, the moderator is a lattice of graphite channels through which the fluid flows. Graphite is particularly great because it slows neutrons without absorbing them. When the fluid is away from the graphite, neutrons speed up, which means fission slows down."
+    },
+    {
+      "start": 818.5,
+      "end": 837.08,
+      "text": "Because it's in liquid form, the fuel can be quickly drained from the reactor in emergencies. A plug with a low melting temperature will melt if the core gets too hot or if power supplying a cooling fan goes out. The fuel then drains into a tank where fission is impossible."
+    },
+    {
+      "start": 837.48,
+      "end": 866.97,
+      "text": "In addition, built the right way, the liquid fuel becomes less fissile as temperature increases. That's because at high temperatures, thorium is increasingly good at absorbing neutrons, so not enough neutrons are left to continue the fission. This whole setup is a great example of passive or walk-away safety, meaning that in the event of an emergency, even if every mechanical or human mechanism failed, the reactor would simply power down."
+    },
+    {
+      "start": 867.05,
+      "end": 896.54,
+      "text": "Another compelling advantage of the lifter and molten salt reactors in general is that they can be small because they don't need giant structures to handle the high-pressure water. In fact, it was for use in submarines and aircraft that molten coolant reactors were first conceived. But now this compactness and modularity means they could be inserted into the current electrical grid to replace coal or natural gas plants. Or, you know, on a lunar or Martian settlement, or a starship."
+    },
+    {
+      "start": 896.58,
+      "end": 925.59,
+      "text": "But that same modularity poses perhaps the biggest risk. If small thorium reactors became widespread, they become less easy to regulate and monitor. We'd want to be very careful that the reactor design leaves the weaponizable U-233 completely inaccessible without enormous effort. Nuclear power is a possible solution to our dire energy and climate challenges. The question is, do we need it?"
+    },
+    {
+      "start": 925.64,
+      "end": 946.75,
+      "text": "Or can we meet those challenges with renewables like wind and solar, assuming significant advances in battery tech? I don't know the answer and I'd love to hear your opinions. What I do know is that we face an enormous hurdle in our progression as a technological species, one which may take all of the ingenuity we can muster."
+    },
+    {
+      "start": 946.95,
+      "end": 970.87,
+      "text": "We should think very carefully about whether the power of the atom is necessary to survive and thrive into the next technological stage and send us to greater distances and further futures in spacetime. In a recent episode we talked about how black holes influenced the galaxies they formed in, often by killing them. Let's see what you had to say."
+    },
+    {
+      "start": 971.24,
+      "end": 994.33,
+      "text": "Steve C. comments that this whole black hole killing star formation thing seems like a negative feedback interaction. More gas equals more active black hole equals more outward radiation and wind equals less gas suitable for star formation or feeding a black hole. Like a thermostat at the center of a galaxy. Well put Steve, that's exactly what it is."
+    },
+    {
+      "start": 994.92,
+      "end": 1019.39,
+      "text": "Chuck Rittersdorf asks whether quasar jets have a preferred direction relative to the galaxy as a whole. And how does this influence their effect on the galaxy? So full-blown quasars, the most luminous of accreting black holes or active galactic nuclei, are typically in ball-like elliptical galaxies, so orientation isn't as meaningful as in a spiral galaxy."
+    },
+    {
+      "start": 1019.59,
+      "end": 1042.84,
+      "text": "Weaker active galactic nuclei tend to live in spiral galaxies, for example, Seaford galaxies, and they can have their jets pointing in any direction, at right angles to the disk or even straight into the disk. But in general, when such a jet is first launched, it tends to balloon out and spread its energy through a good fraction of the galaxy, so orientation isn't so important."
+    },
+    {
+      "start": 1043.11,
+      "end": 1069.5,
+      "text": "Proghead777 asks whether the central supermassive black hole's gravitational influence is extended by frame dragging. Well, the answer is yes, but not very far. Frame dragging is the dragging of the fabric of space around a rotating massive object. In the case of a black hole its most obvious effect is that it changes how closely an object can orbit the black hole in a stable way."
+    },
+    {
+      "start": 1069.57,
+      "end": 1095.55,
+      "text": "If objects orbit in the same direction as a black hole's rotation they can be stable much closer in. But if they orbit in the opposite direction then the stability limit is further out. This results in a black hole shadow, a blank region in the middle of the accretion disk that depends on black hole spin. It's one way we'll be able to measure that spin. But this definitely doesn't extend more than 10 or so times the black hole event horizon."
+    },
+    {
+      "start": 1095.62,
+      "end": 1116.47,
+      "text": "Oppie asks why NASA isn't dedicating more resources to investigating all the West-themed planets in elliptical galaxies. I don't know, Oppie. I just don't know. Probably the same evil conspiracy that got Firefly cancelled after one season. Why do the powers that be fear space cowboys so much?"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+  Inputs (CODATA 2022 / PDG, from scipy.constants):
+    m_e = 0.510999 MeV, m_p = 938.272, m_n = 939.565, m_n - m_p = 1.2933 MeV, M_Planck = 1.221e+22 MeV
+
+  Window for m_e (units of the real m_e):
+    1+2. HARD upper limit  m_e < m_n - m_p = 1.293 MeV = 2.53 x the real m_e.
+    4.   SOFT lower limit  Rydberg x m/m_e > 30 kT(300 K) = 0.78 eV: m > 0.057 x the real m_e = 0.029 MeV
+    3.   SOFT BO check: (m_e/m_p)^(1/4) = 0.153 now; for m = 2.53 x it is 0.193; for 16x it is 0.306 (Lindemann 0.1-0.2).
+  => allowed: 0.06 x  <  m_e  <  2.53 x real, a factor of 44 in mass = 3.8 e-folds = 1.65 decades.
+
+  In the exponent form m = M_P e^(-x):  x_now = 51.53;  chemistry needs x between 50.60 and 54.39   (width 3.8, i.e. x to +-4% of itself).
+  A broad prior on x (0 to 100) puts 4% of its weight in the window (a flat prior in m_e itself is meaningless over 22 decades).
+  So: the electron is NOT in a razor-thin chemical window.  The exponent x needs only ~4 e-folds of freedom (8% of 51), which is what E71 found (no fine tuning of M l).
+  What chemistry does NOT do: it does not explain why x is ~51 rather than 5 or 500.  x = 40 gives m = 1e+05 x today's electron mass (no hydrogen); x = 60 gives 2e-04 x (bonds 5000x too weak).
+
+  Other leptons in the same test:
+    if the lightest charged lepton were the muon (105.7 MeV = 207 x m_e): above the hydrogen-stability limit by x82 -> no hydrogen, no atoms as we know them (muonic atoms exist only briefly: the muon lives 2.2 us).
+    if the lightest charged lepton were the tau (1776.8 MeV = 3477 x m_e): above the hydrogen-stability limit by x1374 -> no hydrogen, no atoms as we know them (muonic atoms exist only briefly: the tau lives 2.9e-13 s).
+  So the ordering e << mu << tau is not only 'three generations': the LIGHTEST charged lepton has to sit below 1.3 MeV for atomic chemistry, and the e/mu/tau gaps (207, 3477) then
+  play no role in chemistry at all: chemistry sees only the lightest state, which is why chemistry says nothing about generations.

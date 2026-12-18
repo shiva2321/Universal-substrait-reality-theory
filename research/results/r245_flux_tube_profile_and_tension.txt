@@ -1,0 +1,51 @@
+
+==============================================================================
+A. Bogomolny check: at beta = 1 the tension is exactly 2 pi eta^2 n
+==============================================================================
+  n = 1: eps = 0.999998657   (exact 1)   difference -1.34e-06
+  n = 2: eps = 1.999999453   (exact 2)   difference -5.47e-07
+  n = 3: eps = 2.999999453   (exact 3)   difference -5.47e-07
+
+==============================================================================
+B. Tension against beta (units 2 pi eta^2) and the two-vortex test
+==============================================================================
+  beta     eps_1       eps_2     eps_2 - 2 eps_1   (n=2 pair: <0 attract, >0 repel)
+   0.05   0.566471   0.952012  -1.809e-01
+   0.10   0.639009   1.114183  -1.638e-01
+   0.25   0.757419   1.391266  -1.236e-01
+   0.50   0.867909   1.662141  -7.368e-02
+   0.75   0.942349   1.850745  -3.395e-02
+   1.00   0.999999   1.999999  +2.139e-06
+   1.50   1.088527   2.234379  +5.733e-02
+   2.00   1.156759   2.419155  +1.056e-01
+   4.00   1.340591   2.934018  +2.528e-01
+  10.00   1.626926   3.782389  +5.285e-01
+  20.00   1.875338   4.560704  +8.100e-01
+  sign change of (eps_2 - 2 eps_1) at beta_c = 0.99998318   (Jacobs-Rebbi / BPS: 1 exactly; lambda = 2 e^2)
+  Reading: for beta < 1 (type I) vortices attract and merge; for beta > 1 (type II) they repel; at 1 they feel no force.
+  A medium whose strings are to be stable and separate (a gas of lines, not one fat line) needs beta >= 1.
+
+==============================================================================
+C. How wide is the string?
+==============================================================================
+  Masses in units e*eta:  m_A = sqrt(2),  m_H = sqrt(2 beta)   (so m_H/m_A = sqrt(beta))
+  beta = 0.25: flux/(2pi/e) = 1.000000 (exact 1), rms flux radius = 1.995 /(e eta), condensate reaches 90% at 3.016, 1/m_A = 0.707, 1/m_H = 1.414
+  beta = 1.00: flux/(2pi/e) = 0.999999 (exact 1), rms flux radius = 1.732 /(e eta), condensate reaches 90% at 1.757, 1/m_A = 0.707, 1/m_H = 0.707
+  beta = 4.00: flux/(2pi/e) = 0.999999 (exact 1), rms flux radius = 1.564 /(e eta), condensate reaches 90% at 1.024, 1/m_A = 0.707, 1/m_H = 0.354
+
+==============================================================================
+D. Take the gauge field away (plain superfluid / Goldstone line): the tension is not finite
+==============================================================================
+  R/xi     eps_global(R)    (2 pi eta^2 ln R /(2 pi eta^2) = ln R)
+      10      2.68640       2.30259
+      30      3.78237       3.40120
+     100      4.98608       4.60517
+     300      6.08467       5.70378
+    1000      7.28864       6.90776
+    3000      8.38725       8.00637
+   10000      9.59122       9.21034
+  slope d eps / d ln R = 1.00000   (theory: 1, i.e. E/L = 2 pi eta^2 ln(R/xi) for |phi| = eta);  offset (core) = 0.3809
+  For R = Hubble radius, xi = Planck length: ln(R/xi) = 141.5  -> tension = 2 pi eta^2 x 141 (against 2 pi eta^2 for a gauge string at beta = 1)
+  A line in a medium with no gauge field costs energy that grows without limit with the size of the region;
+  its waves and its neighbours feel a 1/d force (2D Coulomb). Only a gauge (flux-confining) medium gives a finite tension,
+  which is exactly what string physics (Regge slope, Nambu-Goto) assumes. E71 already says light must be a gauge wave.

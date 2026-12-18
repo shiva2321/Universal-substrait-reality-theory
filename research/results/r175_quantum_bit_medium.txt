@@ -1,0 +1,66 @@
+r175 / E170 -- quantum bit medium: fermions, one light cone, fixed mass ratios
+
+==============================================================================
+A. A medium of quantum bits has fermion particles (Jordan-Wigner, exact)
+==============================================================================
+  h/J = 0.7: 1024 ED levels vs 1024 free-fermion levels, max |diff| = 3.4e-14
+  h/J = 1.3: 1024 ED levels vs 1024 free-fermion levels, max |diff| = 5.9e-14
+  -> every one of the 2^10 levels is a sum of single-fermion energies with each momentum
+     used at most once (Pauli exclusion). Bits (bosonic, local) -> fermion particles.
+     [established: Jordan-Wigner 1928, Lieb-Schultz-Mattis 1961, Pfeuty 1970; confirmed here]
+
+==============================================================================
+B. The particle mass is the gap 2|h-J| (lattice units): small masses need tuning
+==============================================================================
+   h/J    ED k=0 gap (L=16)   free-fermion 2|h-J|   (disordered side, single particle at rest)
+   1.00      0.09825         0.00000
+   1.10      0.23443         0.20000
+   1.20      0.41134         0.40000
+   1.30      0.60383         0.60000
+   1.40      0.80136         0.80000
+  (agree away from h=J; at h=J the finite ring has the 1/L critical gap instead of 0.
+   On the ordered side the particles are kinks, made in pairs on a ring; same mass 2|h-J|.)
+  -> to get m/M_lattice = 4.2e-23 (electron/Planck) this medium needs |h-J|/J ~ 2e-23:
+     a tuned medium. A quantum medium does not make small masses by itself.
+
+==============================================================================
+C. Fixed mass ratios with no fitting: Ising chain at h=J in a field g (E8)
+==============================================================================
+   g      m1       m2/m1(L=22)  m2/m1(L=24)   m3/m1(L=24)
+  0.15   1.9633     1.61174      1.61196       1.97226
+  0.20   2.2867     1.60976      1.60978       1.97246
+  0.25   2.5734     1.60742      1.60743       1.97052
+  0.30   2.8336     1.60498      1.60498       1.96729
+  0.40   3.2979     1.59989      1.59989       1.95842
+  continuum extrapolation (m1^2 -> 0, linear vs quadratic spread as error):
+    m2/m1 = 1.6188 +- 0.0009   E8 prediction (golden ratio) 1.6180   diff +0.8 sigma
+    m3/m1 = 1.9778 +- 0.0101   E8 prediction 2cos(pi/30)      1.9890   diff -1.1 sigma
+  (m3 at L=24 still moves by ~3e-3 between L=22 and 24 at g=0.15; its error is the larger one)
+  m1 vs g: local slope d ln m1 / d ln g = 0.530 at g=0.15-0.25 (scaling limit 8/15 = 0.533;
+           lattice corrections at these g make it smaller)
+  [measured] Coldea et al., Science 327, 177 (2010), CoNb2O6: the two lowest masses approach
+           the golden ratio near the critical field (neutron scattering).
+  -> A quantum medium CAN fix mass ratios with zero adjustable numbers: they follow from the
+     medium's symmetry at its critical point. But the ratios are O(1) (1.618, 1.989, 2.405,
+     ...). The leptons need 206.8 and 3477: no critical-point spectrum gives such gaps.
+
+==============================================================================
+D. Do the medium's particles share one speed? (one light cone)
+==============================================================================
+  g=0.15: m1=1.9633 m2=3.1644 (lattice units; light speed of the critical chain = 2J)
+     k=1*2pi/22: c1=1.9534  c2=1.9171  c2/c1-1=-0.0186
+     k=2*2pi/22: c1=1.9607  c2=1.9058  c2/c1-1=-0.0280
+     k=3*2pi/22: c1=1.9727  c2=1.9199  c2/c1-1=-0.0268
+     k=4*2pi/22: c1=1.9893  c2=1.9398  c2/c1-1=-0.0249
+  g=0.3: m1=2.8336 m2=4.5479 (lattice units; light speed of the critical chain = 2J)
+     k=1*2pi/22: c1=1.8991  c2=1.7678  c2/c1-1=-0.0691
+     k=2*2pi/22: c1=1.9056  c2=1.7744  c2/c1-1=-0.0688
+     k=3*2pi/22: c1=1.9162  c2=1.7856  c2/c1-1=-0.0682
+     k=4*2pi/22: c1=1.9309  c2=1.8012  c2/c1-1=-0.0672
+  speed mismatch at the smallest k: 0.0186 (m1=1.96)  vs 0.0691 (m1=2.83)
+  mismatch ~ m1^3.6 between these two points (two points only: a trend, not a fit).
+  If that trend held down to m/M ~ 1e-22 the mismatch would be ~1e-79.
+  -> both particles move with the same limiting speed 2J to a few per cent, and the mismatch
+     shrinks as the masses get smaller than the lattice scale: one light cone EMERGES for
+     all particles that are excitations of one critical medium (as in E80's requirement).
+     [established: emergent Lorentz invariance at quantum critical points]

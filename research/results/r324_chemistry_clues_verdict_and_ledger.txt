@@ -1,0 +1,87 @@
+
+==============================================================================
+A. Consistency check: recompute the headline numbers and compare with what the scripts saved
+==============================================================================
+  quantity                                     recomputed      in file      ok?
+  A's leak alpha/(6 pi)                         0.0003871      0.00039      yes
+  leak / clock bound                            1.046e+10      1.1e+10      yes
+  CMB-frame beta                                 0.001234     0.001234      yes
+  spin-frame eps < b~/(m_e beta)                 2.38e-25      2.4e-25      yes
+  |1+w| bound for p = 1/4 (clock)               8.515e-07      8.5e-07      yes
+  x = ln(M_P/m_e)                                   51.53        51.53      yes
+  chemistry window factor                            44.4           44      yes
+  Rb - Cs in sigma                                  5.488         5.49      yes
+  => all 8 headline numbers agree with the saved result files: True
+  Periodic-table cliffs (r320): measured [2, 10, 18, 36, 54], code [2, 10, 18, 36, 54]: identical = True
+
+==============================================================================
+B. The ledger: what each piece of chemistry/atomic data demands, and whom it affects
+==============================================================================
+  entry  constraint                                         hits             new to the project?
+  E310   alpha from Cs vs Rb recoil                         none             known as lab discrepancy
+         size: 5.5 sigma apart; a_e(Cs alpha) 3.9 sigma off
+         effect: needs a species-dependent recoil effect of 6e-10: no medium mechanism; most likely an experimental systematic
+  E311   electron size from atomic spectra                  ideas            no (LEP 2.8e-19 m is 1000x tighter)
+         size: rms < 1.6e-16 m (H), 1.0e-15 m (U91+)
+         effect: bag (7.7e-13 m) and string loop (3.3e-13 m) excluded again, by 2e3-5e3 in radius; B's smearing window unchanged
+  E312   electron's speed limit vs light from chemistry     A                no (cosmic rays 6e-20)
+         size: |c_e/c - 1| < 3e-2 (Au, Hg); 1e-4 (U91+); 1.2e-7 (Si13+ g)
+         effect: chemistry is 17-21 orders too blunt to test A's 1e-23; it only confirms one light cone to the percent
+  E313   atomic-clock Lorentz tests as rest-frame test      A                no (cosmic rays 6e-20)
+         size: |delta| < 3.7e-14 after the CMB-frame boost
+         effect: agrees with E160 (leak 3.9e-4 is 1e10 x the bound) but does NOT beat cosmic rays; boost suppression beta^2 = 1.5e-6
+  E314a  m_e tied to dynamical dark energy                  B, E190          YES
+         size: p < 4.4e-17/(3 H0 |1+w|): p=1/4 needs |1+w| < 8.5e-7
+         effect: a dynamical Lambda (B's ripple, or DESI-like w0 -0.7..-0.9) cannot set a lepton mass: excluded by 4e3 (B ripple) to 5 orders
+  E314b  hidden loop of E70/E71 must be stable              ideas (E71)      YES
+         size: |d ln l| < 4.5e-9 over 7.5 Gyr (x = 51 amplifies)
+         effect: a Hubble-light modulus is excluded by 8 orders; needs a stabilised loop (modulus mass >> H0), no chameleon response
+  E315   periodic table as an experiment                    ideas            partly (E170)
+         size: exactly 2 degenerate internal states; algebraic exclusion; 3D 1/r
+         effect: any extra electron label must be split by >> 10 eV or not occupiable; bag-sized overlap exclusion would be seen in Cu (9e-3 vs 4e-29)
+  E316a  electron roundness |d_e| < 4.1e-30 e cm            ideas (E267)     YES
+         size: centre of charge within 4.1e-32 m of the spin axis (1.5e-13 of 2.8e-19 m)
+         effect: an axis-carrying defect must be CP-even by construction; the medium itself does not need to be CP-odd
+  E316b  spin-frame coupling b_mu = eps m_e u_mu            A                YES
+         size: eps < 2.4e-25 (O(1) mapping factors not tracked)
+         effect: one more tuning for A (CPT-odd, dimension 3, nothing forbids it); B has no frame and no b_mu
+  E316c  extra Yukawa force at 0.1-1 nm (H2 D0)             none             no
+         size: alpha_5 < 1e-12..2e-9 (1e-10 of EM)
+         effect: gravity-like couplings sit 29 orders below; EM-like flux channel already is QED
+  E317   chemistry window for m_e                           ideas (E70/E71)  YES (framing)
+         size: 0.06 x < m_e < 2.53 x real: factor 44, exponent x within +-4%
+         effect: x ~ 51 does not need fine tuning; chemistry cannot explain why x ~ 51; lightest charged lepton must be < 1.29 MeV; says nothing about generations
+  E318   audit of the chemistry analogies                   none             YES
+         size: dispersion 8e27-3e30 x gravity, C6/m^2 spread x408; ligand field needs cancellation 5e-3
+         effect: of nine mappings: 1 constraint (Kramers/T-invariance), 2 structural matches (BO, bag), 4 fail a number, 2 irrelevant
+  12 ledger lines; 6 carry a constraint or framing the project did not have; none reverses an earlier verdict.
+
+==============================================================================
+C. Candidate A's tuning bill before and after this thread (orders of magnitude between natural size and bound)
+==============================================================================
+  species speeds equal, electron vs light (cosmic rays, 6e-20)                   natural  3.9e-04, bound  6.0e-20:  15.8 orders   [E160 (before)]
+  species speeds equal, proton vs light (1e-23)                                  natural  3.9e-04, bound  1.0e-23:  19.6 orders   [E80/E160 (before)]
+  spin-frame coupling eps, natural size = leak alpha/(6 pi)                      natural  3.9e-04, bound  2.4e-25:  21.2 orders   [this thread (E316)]
+  spin-frame coupling eps, natural size = 1 (CPT-odd dim-3, nothing forbids it)  natural  1.0e+00, bound  2.4e-25:  24.6 orders   [this thread (E316)]
+  Caveat: the three rest-frame couplings are one family (a rest frame leaking into the electron sector); a symmetry that kills one may kill all.  The spin-frame bound
+  has O(1) mapping factors untracked.  The honest statement: A's cost list gains a third entry of the same kind, B's does not; no new number separates A from B.
+  B's side: E314a says B's Lambda ripple cannot set masses (p < 6.4e-5), which agrees with E255 (B's Lambda is an input like A's).  Not a new cost, a closed door.
+
+==============================================================================
+D. What chemistry gave, in order of use, and the ranked follow-ups
+==============================================================================
+  Gave something usable (3): (1) m_e cannot track a dynamical dark energy and E70/E71's loop must be stabilised to 1e-9 (E314); (2) a third rest-frame coupling for A (E316);
+  (3) the electron's degrees of freedom are fixed to 2 states + algebraic exclusion + CP-even axis (E315, E316).
+  Confirmed the old wall without moving it: electron size (E311), speed limit (E312), clocks (E313), forces (E316c), mass window (E317).
+  Gave nothing: the alpha triangle (E310) and the analogy list (E318: dispersion, ligand field, superexchange, polaron, rings fail or repeat known results).
+  Chemistry does NOT explain: why x = 51, why 1:207:3477, why 3 colours, Lambda.  It is an after-the-fact consistency check of QED, not a source of a mechanism.
+  1. Pin down the spin-frame bound with the proper SME mapping (Kostelecky-Russell tables, comagnetometer limits) and estimate the loop-level b_mu a rest frame must leak
+     why: cheap, closes the O(1) caveat, could harden or soften A's third cost
+  2. 3+1 D massive/interacting propagator test of B (already the top item of the project)
+     why: decides whether B has a dynamics, not a chemistry question
+  3. UHE photon / proton fraction at 1e19.5-1e20 eV (AugerPrime, GRAND): external data
+     why: the one test in reach that can decide; it can only kill A (E340), chemistry cannot help
+  4. E71 hidden loop: what stabilising modulus (mass, coupling) is needed, and does it spoil a Newtonian fifth-force or chameleon bound
+     why: follows from E314b; only worth it if the E70/E71 route is kept
+  5. Wait for a third alpha(recoil) determination or a Cs re-analysis
+     why: no medium work; the 5.5 sigma gap is an experiment question

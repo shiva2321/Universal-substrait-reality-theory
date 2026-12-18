@@ -1,0 +1,107 @@
+
+==============================================================================
+J0. Half-line entropy of a 1D chain, S_half(mu^2)  (the building block of every flat cut)
+==============================================================================
+    fit for mu^2 <= 1e-3: S_half = -0.0833 ln mu^2 + 0.0006   (conformal field theory, c = 1, one end: slope -1/12 = -0.0833)
+    mu^2 =   1.0e-04:  S_half = 0.767549
+    mu^2 =   1.0e-02:  S_half = 0.385080
+    mu^2 =   1.0e+00:  S_half = 0.055900
+    mu^2 =   1.0e+02:  S_half = 0.000078
+    mu^2 =   1.0e+04:  S_half = 0.000000
+    (large mu^2: S_half ~ (1/mu^2)^2 ln: weakly coupled layers carry almost no entanglement)
+
+==============================================================================
+J1. Is the area coefficient eta the same for every horizon orientation?
+==============================================================================
+  2D square lattice, m^2 = 0.04 (correlation length 5 sites).
+  (a) real space: a strip covering half of a 60 x 60 torus, bounded by two straight cuts of direction (p, q); S / (total cut length) = eta.
+       direction   angle          S  cut length  eta = S/length  eta/eta(1,0)  cut bonds/length
+          (1, 0)    0.0d     7.4742      120.00         0.06229        1.0000            1.0000
+          (1, 1)   45.0d    11.7424      169.71         0.06919        1.1109            1.4142
+          (2, 1)   26.6d    18.7167      268.33         0.06975        1.1199            1.3416
+          (3, 1)   18.4d    26.0705      379.47         0.06870        1.1030            1.2649
+      The two estimates of the boundary length (Euclidean vs number of cut bonds) bracket the possible 'area' definitions on a lattice.
+  (b) transverse Fourier decomposition (exact flat cut, infinite lattice), same mass:
+      2D: eta(1,0) = 0.06214, eta(1,1) = 0.06908, ratio 1.1117   [real space: 0.06229, 0.06919]
+          agreement real space vs Fourier: 0.24 % and 0.17 %
+      3D cubic lattice (the substrate of r13/r14):
+          m^2   eta(100)   eta(110)   eta(111)  110/100  111/100
+            0    0.02418    0.02798    0.03068   1.1570   1.2684
+         0.01    0.02379    0.02757    0.03026   1.1589   1.2718
+          0.1    0.02175    0.02540    0.02800   1.1677   1.2875
+            1    0.01361    0.01633    0.01833   1.1997   1.3469
+      grid check: eta(100, m=0) with 768^2 transverse points = 0.02419 (384^2: 0.02418); r14 (cubes in a 48^3 box, fit) gave 0.02421
+  => The area coefficient depends on the orientation of the cut: eta(110)/eta(100) = 1.157, eta(111)/eta(100) = 1.268 for the massless field.
+     The area-law coefficient is set at the lattice scale, so this anisotropy does NOT fade at large distances: it is a property of every macroscopic horizon.
+     Jacobson's G = 1/(4 hbar eta) per scalar species: G(100) = 10.34, G(110) = 8.93, G(111) = 8.15 a^2 (spread 27 %).
+     Consequence for the tensor step: R_kk = 8 pi G(n) T_kk with G depending on the spatial direction n of the horizon normal is not of the form (tensor) x k k for all null k,
+     so Einstein's equation does NOT follow; one gets Einstein's equation only if the anisotropy is removed (see the verdict).
+
+==============================================================================
+J2. Does eta depend on what the field is? (Jacobson needs one universal constant)
+==============================================================================
+    3D (100), m^2 =     0 (m = 0.00/a): eta = 0.02418  (+0.0 % vs massless)
+    3D (100), m^2 =  0.01 (m = 0.10/a): eta = 0.02379  (-1.6 % vs massless)
+    3D (100), m^2 =   0.1 (m = 0.32/a): eta = 0.02175  (-10.1 % vs massless)
+    3D (100), m^2 =     1 (m = 1.00/a): eta = 0.01361  (-43.7 % vs massless)
+  => a field lighter than ~0.1/a changes eta by a few per cent; a heavy field (m ~ 1/a) carries much less entanglement.  In the continuum this is the known
+     renormalisation of 1/G by matter (Susskind-Uglum, Jacobson 1994): the induced G depends on the masses and on the number of species; it is a constant only after
+     all fields are fixed.  A local change of a mass (e.g. a scalar condensate) would change G locally: a scalar-tensor theory, not GR (EGJ found the same for f(R)).
+
+==============================================================================
+J3. Shape: a wavy cut.  Does the entropy follow the local area law along a curved horizon?
+==============================================================================
+  2D torus 60 x 60, m^2 = 0.04; band {y0 + f(x) <= y < y0 + N/2 + f(x)} with f(x) = round(h sin(2 pi x / N)), both boundaries wavy.
+  Predictions for delta S = S(h) - S(0):  (A) eta(1,0) x change of Euclidean length of the smooth curve;  (B) integral of eta(theta) ds along the smooth curve,
+  with eta(theta) interpolated from the J1(a) strips (smooth in theta);  (C) eta(1,0) x change in the number of cut bonds of the pixelated boundary.
+        h max slope   delta S  (A) eta0 dL  (B) int eta ds  (C) eta0 dBonds  dS/(B)  dS/(C)
+        0     0.000    0.0000       0.0000          0.0000           0.0000     nan     nan
+        1     0.105    0.2426       0.0204          0.1802           0.4983   1.346   0.487
+        2     0.209    0.4855       0.0813          0.4019           0.9966   1.208   0.487
+        3     0.314    0.7307       0.1811          0.6648           1.4948   1.099   0.489
+        4     0.419    0.9834       0.3178          0.9340           1.9931   1.053   0.493
+        5     0.524    1.2542       0.4886          1.2046           2.4914   1.041   0.503
+        6     0.628    1.5350       0.6905          1.4705           2.9897   1.044   0.513
+        8     0.838    2.1158       1.1758          2.0471           3.9863   1.034   0.531
+  (the factor 2 counts the two boundaries.  The smooth-curve length change (A) is second order in the slope, like the shear term -sigma^2 in Raychaudhuri.)
+  => delta S is LINEAR in h, not quadratic: the computed delta S grows by 0.243 per unit of h, while the smooth length change grows as h^2.
+     Each extra step of the pixelated cut carries 0.491 of the entropy of one axis-aligned cut bond (fit to h = 1-4; ratio dS/(C) = 0.49-0.53 for all h).
+     So near a lattice plane the entropy per length has a CUSP, eta(theta) ~ eta(0) (cos theta + w |sin theta|), first order in the tilt, like the surface tension of
+     a crystal at a facet (Wulff construction).  Check of this one-parameter form against the strips: w = 0.491 predicts eta(theta)/eta(0) = 1.104, 1.114, 1.054 at 18.4, 26.6, 45 deg; measured 1.103, 1.120, 1.111.
+
+==============================================================================
+J4. Non-equilibrium version (Eling, Guedens & Jacobson 2006): the horizon's shear viscosity and eta_shear / s
+==============================================================================
+  EGJ: dS = dQ/T + d_iS.  Keeping -sigma_ab sigma^ab in Raychaudhuri, the extra area loss is matched by internal entropy production of a viscous horizon with
+  eta_shear = T alpha / 2  (alpha = entropy per area, T = hbar kappa / 2 pi, kappa = 1 for the unit-normalised boost) = hbar alpha / 4 pi = 1/(16 pi G)  [gr-qc/0602001].
+  So eta_shear / s = eta_shear / alpha = T / 2 = 1 / 4 pi exactly, for ANY alpha:  the ratio does not test the area coefficient at all;
+  it tests only (a) the Unruh normalisation of T and (b) that the entropy reacts to the second-order (shear) area change with the same alpha.
+  (a) from r47 (1D chain, 110 digits): entropy per unit heat / [2 pi d (1 - d/L)] = 1.011-1.042 (potential heat), 1.056-1.165 (kinetic heat) for d = 1.5-9.5 sites;
+      lattice T / T_Unruh = 1/ratio = 0.960-0.989 (potential)  =>  eta_shear / s = 0.960-0.989 x 1/4 pi
+      lattice T / T_Unruh = 1/ratio = 0.858-0.947 (kinetic)  =>  eta_shear / s = 0.858-0.947 x 1/4 pi
+      (the ratio grows with distance from the cut: lattice and mass corrections; at the cut itself B_ii/(2 pi x) -> 0.99, i.e. the Unruh value)
+  (b) from J3: for a horizon lying along a lattice plane a small transverse deformation changes the entropy at FIRST order in its amplitude (w = 0.49 per step),
+      whereas Raychaudhuri's shear term changes the area at SECOND order (-sigma^2).  The EGJ entropy production d_iS = (eta_shear/T) sigma^2 then has no lattice counterpart
+      of the right form near lattice planes: the 'horizon fluid' of a cubic substrate is not a Newtonian viscous fluid there, and eta_shear / s is not defined by the lattice.
+      Away from the cusp, using the measured eta(theta) (interpolated), delta S / int eta ds = 1.03-1.35: consistent with a local, orientation-dependent area law,
+      but the interpolation through the cusp is coarse (4 orientations).
+  The medium's OWN eta/s, as a fluid (not the horizon): for a weakly coupled scalar (lambda/4! phi^4), eta = 3033.54 T^3/lambda^2 at leading order
+  (Jeon 1995; Moore 2007, arXiv:0706.3692), s = 2 pi^2 T^3 / 45 (free massless boson):
+      lambda =   0.1:  eta/s =     691564.2 =    8690451.9 x (1/4 pi)
+      lambda =   1.0:  eta/s =       6915.6 =      86904.5 x (1/4 pi)
+      lambda =  10.0:  eta/s =         69.2 =        869.0 x (1/4 pi)
+      eta/s reaches 1/4 pi only at lambda ~ 295, far outside the weak-coupling formula: a weakly coupled substrate is a poor fluid (eta/s >> 1/4 pi),
+      while its horizons are 'perfect' fluids (eta/s = 1/4 pi).  The 1/4 pi of the horizon comes from the Unruh temperature + Raychaudhuri, not from the medium's collisions.
+
+==============================================================================
+Verdict (every number is computed above or quoted with its source)
+==============================================================================
+   Clausius half: dQ = T dS with T = 1/2 pi d (r47)                   -> HOLDS for localised heat on a 1D chain (1-17 %); not for a mass lump in a nearly massless field (r47 R3b)
+   Area law: dS = eta dA with a constant eta                          -> HOLDS for a given orientation and field content; eta(100) = 0.0242 per a^2 per massless scalar (r14: 0.0242)
+   eta independent of horizon orientation (needed for all null k)     -> FAILS on the cubic lattice: eta(110)/eta(100) = 1.157, eta(111)/eta(100) = 1.268; 2D (1,1)/(1,0) = 1.111
+   eta independent of the matter (one G)                              -> PARTLY: -1.6 % for m = 0.1/a, -44 % for m = 1/a: G is fixed only once the field content is fixed
+   Local area law on curved cuts                                      -> HOLDS as a local but orientation-dependent law (delta S / int eta(theta) ds = 1.03-1.35); a CUSP at lattice planes makes delta S first order in the tilt
+   Einstein's equation from the lattice                               -> NOT DERIVED: the geometric half (Raychaudhuri, a dynamical metric) is assumed, and the anisotropic eta breaks the tensor step
+   EGJ shear viscosity, eta_shear/s = 1/4 pi                          -> IDENTITY of the argument (= T/2 with T = 1/2 pi), not a prediction; with r47's lattice T: (0.86-0.99) x 1/4 pi; near lattice planes the cusp gives O(|sigma|), not O(sigma^2), so no viscosity is defined there
+   The medium itself as a fluid has eta/s = 1/4 pi                    -> NO at weak coupling (eta/s ~ 6900/lambda^2; needs lambda ~ 295)
+   runtime 12 s

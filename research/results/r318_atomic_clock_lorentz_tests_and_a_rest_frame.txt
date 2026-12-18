@@ -1,0 +1,37 @@
+
+==============================================================================
+A. The laboratory's velocity through the substrate frame (taken as the CMB frame) in Sun-centred coordinates
+==============================================================================
+  v = 369.82 km/s toward RA 167.9 deg, Dec -6.9 deg:  beta = 1.234e-03
+  Sun-centred components: beta_X = -1.198e-03, beta_Y = +2.558e-04, beta_Z = -1.491e-04
+  (Earth's orbital 30 km/s adds a yearly modulation of relative size 0.08; ignored here.)
+
+  Bound on delta from each Yb+ coefficient (1 sigma, |central| + 1 sigma, then divided by the boost factor):
+  coefficient  boost factor       Yb+ value +- sigma    delta bound (1 sigma)   Ca+ 2015 bound
+  cX-Y          6.84e-07   +9.0e-21 +-  1.6e-20                  3.7e-14          3.7e-12
+  cXY           3.06e-07   -6.9e-21 +-  8.0e-21                  4.9e-14          6.5e-12
+  cXZ           1.79e-07   +1.3e-20 +-  1.3e-20                  1.5e-13          6.3e-12
+  cYZ           3.82e-08   +1.7e-20 +-  1.3e-20                  7.9e-13          2.3e-11
+  cTX           1.20e-03   -4.6e-17 +-  8.4e-17                  1.1e-13                 
+  cTY           2.56e-04   +4.8e-17 +-  8.5e-17                  5.2e-13                 
+  cTZ           1.49e-04   -2.4e-16 +-  1.6e-16                  2.7e-12                 
+  Best single bound: |delta| < 3.7e-14  (this is a two-sided bound on the electron-photon speed difference in the preferred frame).
+
+==============================================================================
+B. Compared with the other bounds and with the leak E160 says A cannot avoid
+==============================================================================
+    3.9e-04  A's quantum leak, light vs electrons (E160 floor alpha/(6 pi))
+    1.0e-07  Resonator (Michelson-Morley) test in the CMB frame, [E160: indicative]
+    1.2e-11  Collider: vacuum Cherenkov at LEP + photon decay at Tevatron [checked, Hohensee 2009]
+    3.7e-14  Atomic clocks (Yb+ 2019) mapped to delta with the CMB-frame boost (this script)
+    6.0e-20  UHE photons / cosmic rays: kappa_tr (E160: 6e-20 from Auger, Klinkhamer & Schreck 2008)
+    1.0e-23  Needed for protons vs light (E80, Coleman & Glashow)
+
+  The leak is 1.1e+10 times the clock bound and 6.5e+15 times the cosmic-ray bound.
+  So atomic clocks agree with E160: a rest-frame substrate cannot let the electron differ from light by its natural loop size.
+  They do NOT improve on the cosmic-ray limit.  The reason is the boost suppression: clocks see delta only through beta^2 = 1.5e-6
+  (space-space) or beta = 1.2e-3 (time-space), and delta ~ 6e-20 would need c_jk ~ 1e-25, far beyond clock reach.
+
+  What would change this?  A direct, isotropic comparison of the electron's and the photon's speed is not possible with clocks (an
+  isotropic shift of all speeds is unobservable); only anisotropy is.  So the cosmic-ray and collider tests remain the decisive ones for A.
+  To match 6e-20 through the (X-Y) coefficient a clock would have to reach c_(X-Y) ~ 4e-26, i.e. 4e+05 times better than Yb+ 2019.

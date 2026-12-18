@@ -1,0 +1,4 @@
+random Delaunay graph (400 vertices, 1181 edges, 782 faces, degree 5.91): e-around-m braid sign = (-1)^(m inside loop) in 2000/2000 trials; fraction of -1 results 0.03
+square lattice 20x20: same test passes 2000/2000, fraction -1 0.12
+e-e and m-m full braids: loop operators are all-Z (or all-X) and commute with the other species' strings of same type -> +1 exactly.
+=> theta_psi = 0 + 0 + pi : the composite psi = e x m is a FERMION, on a random graph as on a square lattice. Only needs a planar cell structure, no regularity.

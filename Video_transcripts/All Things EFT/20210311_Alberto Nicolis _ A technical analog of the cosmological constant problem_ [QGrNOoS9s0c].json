@@ -1,0 +1,649 @@
+{
+  "metadata": {
+    "video_id": "QGrNOoS9s0c",
+    "url": "https://www.youtube.com/watch?v=QGrNOoS9s0c",
+    "title": "Alberto Nicolis | A technical analog of the cosmological constant problem: vacuum energy in framids",
+    "channel": "All Things EFT",
+    "channel_id": "UC1_KF6kdJFoDEcLgpcegwCQ",
+    "channel_url": "https://www.youtube.com/channel/UC1_KF6kdJFoDEcLgpcegwCQ",
+    "duration_seconds": 3342,
+    "upload_date": "20210311",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 46.016,
+  "created_at": "2026-12-15T06:31:08.392599+00:00",
+  "text": "for the invitation to speak. Good morning, or afternoon, or good evening to everybody, depending on where you are. I want to tell you about a paper I recently published with my students, Joanna and Guanhao. And it's about some technical aspects of vacuum energy in frameids. So I want to tell you first what frameids are and what these subtle questions about their vacuum energy are. And even though I do see a vague connection with the cosmological constant problem, I have nothing particularly relevant to say about the cosmological constant problem itself. Nor am I going to review it because everybody has different opinions about it. And so by experience, I know that that derails the conversation for at least 20 minutes. So I assume that you know what the cosmological constant problem is and you have your personal take on it. OK, so what are these frameworks I want to tell you about? So from a relativistic quantum field theory perspective, we can think of condensed matter phases, condensed matter systems, as particular states in relativistic quantum field theories that break Lorentz invariance. if you want this is a possible definition of what condensed matter is it's a usually some homogeneous perhaps even isotropic state not necessarily isotropic for instance crystals are not isotropic but it's some state that is at least at large distances homogeneous and however it breaks boosts it picks a frame okay and this breaking of boost is spontaneous as it should be because as far as we know boost invariance is a fundamental symmetry of nature so the only sources of its breaking are spontaneous at least in normal materials that's what we observe now there's been in the past decade or so there's been a substantial effort in trying to understand condensed matter systems from an effective theory viewpoint, investing on the idea of the spontaneous breaking of space-time symmetry. So for instance, boosts are broken, sometimes other symmetries are also broken, like for solids, translations are broken, for superfluids and internal charges broken. And so most phases of matter are understood from this viewpoint, and the corresponding effective theory is being written down. Fermi liquids, even though they are understood in terms of effective theory, they have a peculiar relationship with the spontaneous breaking of boosts. Fermi liquids break boosts and other symmetries, as far as we can tell. However, the corresponding ghost-on bosons are nowhere to be found. And in fact, it turns out that for Fermi liquids, if you write down the Goldstone theorem for spontaneously broken boosts, for Fermi liquids, that theorem is saturated not by single particle states, like ordinary Goldstone bosons, but by particle hole states, which form a continuum, and also they are more similar to multi-particle states rather than single particle states. Now, these hypothetical framies that I want to tell you about are the simplest possibility in these frameworks, meaning they are defined as the effective field theory for three ghost-on-bosons associated with broken boosts and nothing else. So they are the most economical, if you want, condensed matter system, according to this viewpoint. They only break boosts. and the only low energy degrees of freedom are the corresponding Boston bosons. And it's kind of peculiar that since they correspond to the most economical possibilities, they don't exist, meaning at least we haven't found them yet. Certainly in ordinary condensed metal systems in the lab, there's no room for framing. And I will tell you why that's the case. So it turns out that the reason has to do with some peculiarities of boost ghost terms themselves so suppose that I take a system that only breaks boosts which I denote by k the generators of boosts and but it does not break translations and for simplicity let's not break rotations either so p and j are generators of translations and rotations so and then suppose I given this pattern of symmetry breaking the stress energy tensor operator which exists in the theory should have expectation values for the zero zero component the ij components should be the diagonal and the zero i components should be zero because we are not breaking rotations so let me call rho mp the energy density and the pressure okay so these expectation values now suppose i imply the usual know-how that we sort of got from dealing with the Goldstone bosons in particle physics, in particular relativistic theories. So the fact that the Goldstone theorem tells you that there are single particle excitations that saturate the Goldstone theorem. And associated with these simple particle excitations, there's going to be some local fields, the Goldstone fields, at least the flow energies. And then somehow these Goldstone fields can be thought of as some transformation parameters for the broken symmetries, weakly modulated in space and time. OK, that's somehow the connection between spontaneous breaking Goldstone fields and Goldstone bosons, meaning particles. OK, so if I apply the same logic here and I ask, what is the perturbation? in the energy of the system and in the momentum of the system, if I perform a broken boost transformation, weakly modulated in space-time by a Goldstone field, okay? To linear order in the Goldstones and to zeroth order in derivatives, I just apply the fact that the stress energy tensor is a covariant Lorentz tensor, and so I know exactly how its expectation values must transform under Lorentz boosts. So the energy picks up the contribution from a tie times T zero I by T zero I is zero on the ground state and so the energy at linear order and the zero forward in derivatives is not perturbed. But the momentum picks up a contribution from T zero zero and the contribution from TJ both of these are non zero and we get that two linear order in the Boston fields and two zero forward in derivatives we get rho plus P eta I okay now. This is a puzzle or it's some sort of paradox. Why? Because if translations are unbroken, as I am assuming, the excitations must diagonalize the momentum operator. So in particular, the Goldstone bosons, if they exist, must be against taste of the momentum operator. But to be against taste of the momentum operator, the momentum operator cannot start at linear order in eta. Because if it starts in an order in eta, eta in terms of creation and alienation operators is a plus a dagger. And the single particle states are never eigenstates of a plus a dagger. They are eigenstates of a dagger a. So for the momentum operator to be diagonalized by the Gaussian boson states, it must start at quadratic order in eta. Now, how do ordinary systems get around this paradox? So for Fermi liquids, as I told you, the Goldstone bosons don't even exist. There's no single particle states that saturate the Goldstone theorem. It's saturated by multiparticle states. So there's no local field interpolating this multiparticle continuum. For solids, translations are broken. So there's no paradox. There's no reason now why the excitations of the system should diagonalize the translations. They are spontaneously broken. For superfluids, there's a subtlety which is familiar to those of you who have explored a little bit the Cosette construction for spontaneously broken space-time symmetries. And it's the statement that when you break space-time symmetries, in general, you have fewer independent Goldstone fields than the broken generators. So in particular, superfluids also break an internal charge, and there is an associated Goldstone boson for this internal charges is the phonon field. It turns out that the Goldstone fields for boosts can be expressed as gradients of that Goldstone field. And so now this integral that we had when we tried to compute the perturbation in the total momentum is zero because it's the integral of a special gradient. So all these familiar systems evade this puzzle in different ways. now for the frame is as I will uh argue in a second the puzzle so remember a frame it is a system that only breaks boosts and there's ghost on bosons for this boost goes on fields for this spontaneous breaking the uh the arg I don't know what happens sorry the uh argument does not apply because it turns out that rho plus p is zero okay so it uh Alberto can I just throw in a question here yes So when you set the problem up, you said that part of the puzzle was that eta came to you as a sum of a plus a dagger, and so that would be inconsistent with it being an eigenstate of p. But having eta be a combination of a plus a dagger is kind of a relativistic thing, right? And you've broken boosts. So if I had had a Schrodinger field, it would not have been a combination of a and a dagger. It would have just been a, say. Well, yes. But even in that case, the single particle states are not eigenstates of a or a dagger. So there's no way out where you get to use coherent states or anything? I mean, but then, yeah, maybe. That's a good question. It's a good question. In fact, yeah, it's an excellent question because, for instance, in Fermi liquids... There are certain bosonical excitations that are zero sound and spin waves, and though there are indications that those are in fact coherent states of particle hole states. So there could be a way out involving coherent states. I don't know. This is a heuristic argument. So I just wanted to show that there is some peculiarities here compared to ordinary, spontaneous breaking of ordinary, more ordinary symmetries. okay thanks it's not a theorem okay so I agree with you there could be some subtleties it's an interesting point about coherent state that I don't know okay thank you thank you for this frame is instead rho plus p is zero as we will see in a second okay now notice that this is peculiar because rho plus p equals zero corresponds to t mu nu proportional to eta mu nu that is to say the expectation value t mu nu is Lorentz invariant But by assumption, the ground state breaks Lorentz. So it looks like a very finely tuned expectation value that has no symmetry reason to be what it is. OK. And I will make that claim more precise. And that's where the connection with the cosmological constant problem comes in. Well, let me first introduce the framing effective theory. So, how do we construct the framing defective theory? So remember, we want to have spontaneously broken boosts and we want to have those from boson sources custom fields associated with these boosts. So, there's two possible ways to construct the effective theory, the quick one and the responsible one. The responsible one would be to use the cassette construction for spontaneously broken symmetries. Okay, that gives you some building, the most general building blocks that are covariant under all the symmetries including the broken ones and then you put them together like when you construct let's say the chiral lagrangian using the set construction now we did that and we got exactly the same result as the quick way of doing it so let me just do the quick way the quick way says okay suppose that boosts are broken by some order parameter by definition disorder parameter must transform under boosts so let's take the simplest possibility it's a vector operator this could be a fundamental vector or more in general a composite operator let's say current for instance so suppose that your ground state is such that there's a vector operator that takes a time like expectation value so that we only break boosts but we don't break rotations or translations and then we introduce the Goldstone fields simply by acting with the exponential of the broken boosts times the Goldstone fields acting on this ground state expectation value, okay? This is analogous, for instance, if you break a U1 symmetry, it's analogous to parameterize the Goldstone field as E to the I pi acting on the wave of the order parameter that breaks the U1 symmetry. So this is just the non-linear, non-abelian generalization, sorry, of that. And then you write down the most general action, but writing down explicitly, manifestly covariant terms in terms of V mu. with the derivatives in a derivative expansion as usual so it turns out that at the two derivative level there's only three operators you can write down up to integration by parts notice that you cannot now take functions of v mu v mu v mu because those are automatically constant they don't carry any goldstone fields because v mu is normalized to one in these units. And so when I act on it with boosts, its normalization does not change. So whatever function of V mu V mu I write down is just a constant. So desire derivative corrections, which we can neglect at low energies. And then since we already know that it's difficult to keep the cosmological constant zero, we might as well add it. because most probably we're going to get it anyway when we try to include quantum corrections and now if I derive the stress energy tensor from this theory okay it's kind of subtle how to derive it by varying with respect to the metric you can derive the neutral stress energy tensor or if you want to get the let's call it gravitational stress energy tensor you have to be more careful because the variation of the metric has to be such as to not touch this constraint on the on the norm of the vector field okay so it's more easily done if you use the tetrad anyway you get if you up to equations of motion and and the usual total derivative ambiguities of the stress energy tensor let's call them improvement terms you get the strategy tensor that has the this form it has terms with two derivatives acting on v mu and then it has the cosmological constant part now the ground state is such that v mu is constant okay And so, at least at three level, when I evaluate the stress energy tensor on the ground state, all the first line here gives me zero, because those V mu's are acted on by derivatives, but that expectation value is constant. So at least at three level, even though boosts are spontaneously broken, the stress energy tensor has an expectation value, which is proportional to eta mu, so it's Lorentz invariant. This is a mystery because, as I said, there's no, since the ground state breaks Lorentz, there is no standard selection rule enforcing this proportionality. In the sense that TmU is a covariant operator, and I can act on it with the unitary operator representing Lorentz boost, but this is, Lorentz boosts are broken by the ground state, so the ground state does not transform nicely under those. and so there is no way to apply the selection directly a selection rule to this expectation value and get a communion and this is if you want where I see the connection with the cosmological constant problem for the cosmological constant problem we have the the expectation value of the new is let's say zero in practice we know much much smaller than any natural value whatever that means it should have but there is no or at least we could not find any selection rule enforcing the fact that because what the expectation value of the union is so small this is where I see the connection in both cases there is no selection rule enforcing the smallness of certain expectation values of the stress energy tensor here in the cosmological constant problem we are talking about the smallness of all the components here we are talking about the expectation the smallness of the expectation value of the Lorentz violating components let's say the off diagonal ones for instance so this is where I see the connection and as I said I have nothing to say in particular about the cosmological constant problem but I want to see you I want to show you how things work out for the frame when we include quantum corrections so so our paper was about that to actually compute the first quantum corrections in particular the one loop corrections to that expectation value and see what we get So to do that, we expand the EFT that I gave you in the Goldstone fields. OK, so we have the quadratic Lagrangian, which is parametrized by two different speeds in general, longitudinal and transfer speeds. And then we have cubic interactions, quartic interactions. We have all order interactions with two derivatives for this EFT that I gave you. In fact, Gernot Wagner- For these EFT that they gave you in fact there was a formal sort of relationship between these EFT and the chiral Lagrangian. Gernot Wagner- At least in certain limits of these CF EFT, so the structure of interactions is quite similar okay, however, with the added complication that your interactions or the quadratic action itself are not manifest the Lawrence invariant. Lawrence invariance is spontaneously broken and so it's only not linearly realized so Lawrence invariance gives you relationships between terms with different numbers of fields but it doesn't tell you that each individual interaction should be Lawrence invariant and so now Lawrence invariance is not manifest the ground state breaks it why should the expectation value of the stress energy tensor at one loop have this magic property of being proportional to eta million So, what we did was to just compute the expectation value of the stress energy tensor at one loop. So, to do the computation, what loop one only needs the quadratic Lagrangian, okay, because we are computing something on the vacuum and one loop on the vacuum corresponds to doing a path integral using only the quadratic Lagrangian. Essentially, it corresponds to a determinant, functional determinant. however there are some technical complications we have to deal with and be aware of so the first has to do with the path integral measure so here the way we did computation was not to use path integrals however we know that canonical quantization of these Lagrangian is equivalent to doing path integrals with the trivial measure the eta now that measure is clearly not Lorentz invariant because eta transforms non-linearly under Lorentz and so there could be subtleties that one has to be aware of coming from the measure by the way these subtleties can also be formulated in canonical formalism but they are more complicated to figure out now so we checked explicitly how to make the measure Lorentz invariant and it turns out that that subtlety is not a problem in dimensional regularization never so most of the times dimensional regularization sort of erases all subtleties about the measure not always but most of the time and or with using other regulators it's not relevant at one loop which is the order we are working at so in both cases regardless of the regulator that we use we don't need to care okay we don't we don't need to worry about the balance of the measure Instead, since, of course, as usual, the expectation value of the stress energy tensor at one loop is going to be UV divergent, we have to be particularly careful about how to regulate the UV divergences. And the reason is that Lorentz invariance is spontaneously broken. But since our question has to do with Lorentz invariance, in particular, whether a certain expectation value is Lorentz invariant, we want to make sure that the UV regulator that we use is compatible with Lorentz invariance. But now it's tricky because the loop integrals we're going to get are not manifestly Lorentz invariant or covariant. So what does it mean to cut them off in a Lorentz invariant fashion? For instance, if we go to Euclidean space, they cut them off on a Lorentz invariant sphere with a hard cutoff. It doesn't make much sense because the Goldstones already have different speeds and those speeds are in general different from one. So why should there propagators be cut off in a Lorentz invariant fashion with a half cut off. So it turns out that dimensional regularization and the suitable generalization of Pauli-Villard are compatible in a way that I will explain with spontaneously broken Lorentz invariants. And so we use those and we use two so we can check that somehow in both cases we get a result that makes sense. Alberto? Yes. You're not seeing any IR divergences that you need to regulate? Well, at the order we are working, there's no IR divergences. Only these cosmos are derivatively coupled. So yeah, I don't know if there's going to be any order at which the IR divergences are an issue. But at the order we're working, there's no IR divergences. Thanks. And since you've been stopped, your statement, your calculation is a one-loop calculation, and you have no statement beyond one loop, right? I have no statement beyond one loop yeah I have no statement beyond one loop however you will see that already in one loop things work out in some magical way so I don't know if we can learn something from that example but you'll see okay thank you okay so now as a warm-up since we will be doing computations that don't have manifest Lorentz invariants let's check for a relativistic massive scalar so let's forget for a second about frames for a relativistic massive scalar let's check how we can find it one loop t mu nu proportional eta mu nu without ever using manifest Lorentz invariant okay Lorentz invariance sorry so I give you the Lagrange for a massive scalar and then by so the stress energy tensor operator is a quadratic operator in terms of the field with derivatives and I know that for instance if I use points please first I split the points slightly and then I take them to be coincident only at the end of the computation, I know that I can rewrite. the expectation value of the stress energy tensor as certain derivatives acting on the Green's function, in particular, acting on the Whiteman function. Because when I do this point splitting, there's no particular order I'm choosing. I'm just taking phi of x, phi of y. So when I write the expectation value of the stress energy tensor as derivatives, of the Whiteman function, and then I take the limit for the two points to go together, then I get an integral in d4k of k mu, k mu, k mu, k mu, k mu times the white one function. Okay, now at this stage, I usually would say, okay, now let me use manifest Lorentz invariance. This integral is proportional to a mu mu and then from there you already know that the result is going to be proportional to it and you just need to compute the scalar factor in front which is uv divergent however let me not do that let me instead use the delta function that is there in the white mountain point function to evaluate the integral in k0 and so i'm left with an integral in d3k of this structure k mu k mu over omega k where omega k is the usual k squared plus m squared over square root underscore root so in particular now if I read off rho and p so the expectation value of rho and the expectation value of p sorry the expectation value of t zero zero and the expectation value of tij they look like this rho is the integral of omega k and p is the integral of k square over omega k so these are two very different integrals at face value okay they the integrands are very different and moreover the integrals are both positive definite so how on earth can you get at the end rho plus p equals zero at face value these are both positive so the result the rho plus p is combination is positive however these integrals are really divergent so it doesn't make much sense to try to evaluate them without regulating them and the regulator has to be consistent with Lorentz invariance So since here we already integrated out k0, now we cannot impose, for instance, Lorentz invariance by a hard cutoff anymore because k0 is already gone. So we cannot do that. So let's use dimensional regularization or Pauli-Villard. So dimensional regularization is compatible with Lorentz invariance because already dimensional regularization directly of the three-dimensional integral is compatible with Lorentz invariance because it corresponds to formulating the original theory in d plus one dimensions. go through the same computation, integrating out k0, and if one does that, one is left precisely with these now d-dimensional integrals, which are the dimensional regularized version of the three-dimensional integral I showed to you. And even though they looked very different, the rho and the p integral, you get exactly the same result up to a sine, so that rho plus p is zero. This is a non-trivial check of Lorentz invariance without ever using manifest Lorentz invariance. We can do the same with the generalization of Pauli Vilar. So Pauli Vilar in its simplest form corresponds to modifying the Feynman propagator by subtracting another Feynman propagator with a much higher mass. And that is enough to regulate logarithmically divergent integrals. Okay, now here we know already that rho and p are cortical divergent. And so we need to improve on that. So it turns out that one can keep adding Feynman propagators of different masses and different poles with different, sorry, different masses in different residues. And in particular, if the residues are this CA and the masses that I add of the new poles are a common large mass and a certain order one coefficients, alpha A. one can choose the CAs and the alpha AAs to be order one and have particular values such that the modified propagator now has a very good high energy behavior. It goes like one over k to the eighth and that's enough to regulate quartic divergences. Okay, so this is a standard generalization of Pauli Bilac. It is manifestly compatible with Lorentz invariants because we are using the Lorentz invariant propagators and we are modifying them with other Lorentz invariants propagator. Now notice that in the In this case, we are using the Whiteman to point function on the final propagator, but there's a linear relationship between Whiteman to point functions and Feynman to point functions. And so once one knows how to modify the Feynman to point functions, one automatically has a modification to the Whiteman to point function. So if one does that, one finds not surprisingly that row is modified by the row of my field with mass m plus a linear combination of the rows of the fields with masses alpha m times the residue C. Okay, that's a very natural formula. And in fact, that's what you get. So if you do this integral now, even though this integral looks kind of terrible, it turns out to be finite. as long as capital M is finite, which is your UB regulator. These functions are all functions of the alpha coefficients, okay? And a nice check is that the logarithmic term is alpha independent, so its its coefficient is completely and regulator independent, as it should be because we know that the logarithmic divergence is also associated with the log of an infrared scale, and this should be computable in effective theory without any dependence on the UV regulator. In fact, if you go back to the... dimensional regularization and you expand the 4d close to 3 you get exactly the same logarithmic term with exactly some coefficient okay anyway p again is this is a linear combination of the different p's a very different combination from this however again you get minus rho so rho plus p is equal to zero in this case as well Now, a property of this Pauli-Villar regulator, which is crucial for us for what we do later, is that it corresponds. So Pauli-Villar regulator always corresponds to adding higher derivative terms to the Lagrangian. So it's really a local modification of the Lagrangian. So it's almost a physical regulator. I say almost because some of the residues for these poles have to be negative. So they violate unitarity. So it cannot be pushed too far, the physical interpretation. Pauli Villarreal regulator. However, it has this very good property that corresponds to a local modification of the Lagrangian. And this can be seen simply because the combination of this, for instance, the simplest Pauli Villar case, the combination of two propagators like this, if I combine denominators, is simply k squared plus k to the fourth. And this can be interpreted as the inverse of a quadratic. term in the Lagrangian in which I added a higher derivative term. And the same is true for these more complicated combinations with other poles and other residues. okay now we do the same for the frame it since we know to do computations without manifest Lorentz invariance but in a way compatible with Lorentz invariance we do the same so I gave you the Lagrangian for the Goldstone fields and it's a matter of simple derivatives to compute the stress energy tensor operator okay and then to check what it looks like when I take the expectation value on the ground state. Again, applying this trick of rewriting the stress analysis operator as derivatives acting on a white man two point function. And for MP I get see very simple generalizations of the relativistic case. Remember for the relativistic case I had Omega K here. Now we have the Omega for the longitudinal fields plus twice the Omega for the transverse fields because I have two transverse polarizations in three dimensions. and the same for p in the relativistic case I had the k square over omega k now I have cl square k square over omega l and there's a two here sorry I forgot the two two ct square k square over omega t so it looks very similar so it's almost tempting to say okay then it works out in the same way but again now we have to be careful about regularization because now it's less obvious how to regulate these integrals in a way compatible with Lorentz invariance So let's try to apply the ideas for Pauli Villar that I just told you about. So it turns out, so again, I can split the eta field into a longitudinal part and the transverse part, so divergence-free and curl-free. And it turns out that if I can do, and it's a big if, okay, that we will have to motivate in a second. If we can do Pauli Villar separately for the longitudinal and transverse fields, more properly for the longitudinal and transverse propagators, then everything works out. And the reason is this. So the longitudinal Feynman propagator is the same as the relativistic Feynman propagator for a rescaled k mu, in which omega is omega, but k is replaced by clk. Not surprisingly, because a quadratic order for for fields with a linear dispersion relation, there is an accidental Lorentz invariance if I rescale coordinates. So, and the same for the transverse field. And so now I can, if I can do separately the analysis for the longitudinal field and for the transverse field by rescaling coordinates in different ways. up to an overall factor which is this now I get the rho and p are the same as the relativistic rho and the relativistic p and so I get rho plus p equals zero okay now this is a big if why is it the big if because as we said Pauli Villar should be, or in general is, and so let's take this as a guiding principle, a Pauli Villar in general is equivalent to having a local and Lorentz invariant modification to the Lagrange. So if for the frame, we can write this polyvilar prescription that I just gave you in this form of adding local Lorentz invariant terms to the Lagrangian, we know that we are doing something quite sensible. I don't have a proof that this is the only possibility to implement polyvilar, but certainly if we can implement it in this way with local Lorentz invariant corrections to the Lagrangian, then this is a good regulator. In particular, it is manifestly compatible with the Lorentz invariant. Now this is tricky because I told you that for the things to work like in the previous slide, I need to do separate Pauli-Villard for eta L and eta T with different speeds. OK. But the splitting between eta L and eta T is not low, is non-local. I need to apply non-local projectors to extract from eta the longitudinal part and the transverse part. And moreover, eta transforms nonlinearly under Lorentz. And so the transformation properties of the two-point function are absolutely non-trivial. And in particular, it's not clear now how to do Pauli Villar, which is a modification directly to the two-point function in a way compatible with Lorentz invariance. Now it turns out that both of these issues can be solved. So the first issue, let's start with the locality. So what we need is, so this is the propagator for the longitudinal field. Remember that KL is this particular combination. And what we need to do is we need to do that the polyvilla procedure for the longitudinal field and then for the transverse field, which corresponds to having these modified denominator, if you want. Okay, so that at very high case, it goes like K to the eighth. And this corresponds to a quadratic Lagrangian. This corresponds to the correction to the quadratic Lagrangian for the eta field that looks like this, where box L is this modified. the Lambertian operator, and the same for the transverse field, but now with a different speed of the transfer speed. Okay, now the question is, are these are the sum, is the sum of these two blocks, a local operator acting on the field eta, it's not obvious because eta l and eta t are non locally related to eta. Now it turns out that it is because I can rewrite delta L, so the sum of all these, as a sum of terms of this form where I apply local operator, local differential operators with integer powers, A, B, and C, to the full field eta. And the reason is that for all the eta L and eta T that are acted on by special derivatives, I can select eta L or eta T by applying this local operator, dI, dJ. And for those that are not acted on by special derivatives, but only time derivatives, the coefficient that I have here and here are the same. And so they sum up to give me the full field eta. So bottom line is that, yes, this modification is local. It can be written as a local modification to the Lagrangian for the eta field without ever invoking non-local projectors. Alberto, sorry, can I ask a question? Yes. So how consistent it is, at least while you're doing the regularization, right? How consistent it is to modify the Lagrangian for Pauli Villard and not have the standard higher derivative corrections to the EFT? Of course, maybe when I send the masses to infinity eventually won't matter, but in between. Well, I think, in effect, in theory, the implicit logic is always that the UV regulator we use for loop computations. So it should be below the strong coupling scale, if you want. Since at the strong coupling scale, all our derivative corrections become important, to do loop corrections in a way consistent with the derivative expansion, implicitly the UV cutoff that we use in the integrals should be below the strong coupling scaling. So in a sense, the corrections that you're talking about are more are suppressed compared to these. All right, so you said they stay small during the procedure? Yes, that's my understanding, but I'm sure there are people who are much more experts about these things in the audience, so if they want to comment. All right, thanks. Okay, now we come to the issue of Lorentz invariance of these terms. So, we are asking, okay, now we can write these as sum of local terms. So, let's look at these local terms here, okay? Can these local terms be made compatible with Lorentz invariance? Not always at all. We have the IDJ, we have a lot of special Laplacians and we have time derivatives. So remember that V mu, our order parameter can be written as an exponential of the ghost comes acting on the expectation value of the other parameter. So now I can expand. in Goldstone fields, I noticed that V zero is one plus order at a square and V is linear indicators. So I can ask whether I can rewrite this as the quadratic approximation of something built out covariantly from the V views. Okay, and up to integration by parts, which is useful to look here to just prove this fact. I can rewrite all of these terms when C zero and C is one, which are the only two possibilities, by the way, so this exponent for the operator of the IDJ. I can rewrite it in these manifestly covariance form in the sense that when I take this form and expand it to quadratic order in etas, I get this up to integration by parts with C equals zero. and when I take this and expand up to what I can coordinate us after integration by parts I get this with C equal one and these these derivatives parallel and perpendicular are parallel and perpendicular compared to V mu not to k so these are completely local projectors you see the only base they're only based on it so the bottom line is that for Pauli Villar we can write down local Lorentz invariant additions to the Lagrangian that implement the Pauli-Villard trick that worked for this relativistic scalar, they implemented separately for the longitudinal and transverse and the factors work out, the relative factors work out in such a way that rho plus p again is zero. Then just to have an independent check, we did dimensional regularization. And this is where things are either trivial or extremely complicated. Okay, so let's first look at the trivial case. So the case is I just take those integrals that I was telling you about the define OMP. These are three dimensional integrals. I dimensionally continue them to be dimensions. Again, this is Lorenz invariant for the same reason as it was in the relativistic scalar case because it's equivalent to formulating the original theory for V mu in D plus one dimensions and that's manifest the Lorenz invariant. And then go through the intermediate steps that they went through generically in D plus one dimensions and eventually one ends up for it and be with these D dimensional integrals. But now these since the gold stones are massless and so these integrals don't have any non-trivial propagator in them they don't have any structure like one over p squared minus square for instance. there's no mass parameter in these integrals and so the or is there any external momentum because this expectation value is essentially zero momentum quantity observable so these integrals are trivially zero in dimensional regularization because they are integrals of pure powers so yes rho plus p is zero in this case but trivially however I mean this is as disappointing and saying that I don't know in the cosmological constant problem. There's no quartic divergence of the cosmological constant problem in dimensional regularization because quartic divergences are just zero. You only see logarithmic divergences. So one can phrase hierarchy problems, if you want, in dimensional regularization by introducing a heavy scalar, a heavy field in general. So for simplicity, let's take it to be a scalar. Let's call it a matter of scalar field. And let's couple the scalar to our frame it in all ways allowed by symmetries and again in some perturbative expansion so let me stop at quadratic order in the scalar or in the perturbations of scalar and eta if you want and at the two derivative level so it so happens that after integration by parts these are the only terms that I can write down for the matter Lagrangian is to say the Lagrangian for the scalar including couplings to the frame and you see here you have this venues and then we expand in goldstones and at quadratic order these are the terms that we have so we have the quadratic lagrangian for the goldstone that we had before we have the quadratic lagrangian for the scalar and then we have non-trivial corrections this is a correction to the relative time and spatial derivatives of phi so if you want it's a correction to the speed of phi and these are instead mixings with the gold stones in particular with the longitudinal goals because the scalar quadratic order can only couple to be least zero component of data and there's three independent coefficients b1 b2 and b3 so now I write down the stress energy tensor which now also of course gets contributions from these new terms and I write down its expectation value it turns out to be this up to terms that I can neglect the quadratic order, the expectation value on the ground state of the Lagrangian. So, these are all MP you see things are becoming complicated there's a minor simplification that by a. A change of units that do not affect the ratio P over row one can set to be three to zero, this is not trivial and in fact i'm still. confused about it but I mean it's really minor simplification so one could keep B3 around in fact originally we did but we later realize that but there is this change of units that are not effect does not affect p and rho p the ratio of p over all and so in particular B3 can be set to zero so let's set B3 to zero So now I can apply the same technique and compute this expectation value in terms of derivatives of Whiteman two-point functions. However, now the white one two-point functions. There's many of them there is a data that is Phi Phi and then there is the mixed two-point function and the mixed two-point function would be no zero because there are mixing terms in the Lagrangian. By the way, we also try to diagonalize the Lagrangian and do the computation there, but it was a mess. So in the end of this, this is how to be simple, simpler. So, we are left with a 40 sorry a d plus one for now dimensional integral of this particular structure and now. So, the now the relationship between white one two point function and final two point function. If you have mixing terms is more complicated in particular one can prove simply by taking by looking at the definition of the final two point function versus the definition of the white one two point function that if we transform one should do some sort of Gernot Wagner- integral like this. Okay, simply because essentially this factor is the full transform of the data of D and the final two point function as papers. Okay, so we were not able so using these if you want by by doing the integral in Omega prime and then Omega we can be left with the fact with an integral in d dimensions. Okay, however, it was impossible for us using Mathematica. It was impossible to do the final integral for generic b1 and b2 Because it is the integral of certain integrans that involve doubles for the root structures of K, which is an absolute mess. So we are not able to do it. So we did it for small b one and b two to lowest order in the one and b two, which turns out to be b square order b square. So we have before I give you the result. We have the drop plus P if we write directly or plus P is the sum of 11 terms with suitable coefficients. Okay, that will show you in a second in a table. of integrals like this with the suitable powers alpha gamma and beta uses a quadratic order in B. Now these integrals are a mess. Okay, they are gamma functions and the hyper geometric functions and for certain values of the exponents that we have these hyper geometric functions reduced to more. more. I mean, I, I personally have zero intuition about the geometric functions, but in certain cases, these are used to more humane functions like I don't know trigonometric functions or gamma functions. However, for other exponents that we do have, we are, we are left with the trigonometric. So with the hypergeometric and not only these. So you see the each single integral is a mess and the exponents that we have and the coefficients are given in this table and you see that okay we have many many combinations of different exponents and the coefficients are totally not trivial they depend on the speed on the longitudinal speed they depend on these coefficients b1 and b2 etc and they depend on the dimensions now each individual term is no zero you sum everything together and you get ropa's p equals zero with no obvious structure in the computation meaning it's not obvious at all when you're doing the computation why the cancellations should be there or even there is no sign that maybe they will be there these cancellations it's really a sum of very complicated terms and just to check that okay we didn't do something wrong so that our rho plus p was trivially zero because we don't know how to do these computations we did the same computation for a superfluid where we don't expect rho plus p equals zero in fact let's say a superfluid in the lab like helium four as an energy density which is the mass density times speed of light square but it has a pressure that is much smaller than rho so we certainly don't expect that an ordinary superfluid as rho plus p equals zero so the superfluid again can be formulated as an effective field theory now for a for a derivatively coupled scalar psi expanded about a non-trivial time dependent background where mu here is the chemical potential and pi is the form field we did exactly the same computation coupling a massive scalar to the superfluid again in all ways allowed by symmetries and if you follow the same steps you don't get zero for rho plus p in particular we get a rho plus p which matches exactly something that we got in an independent computation using some path integral techniques for another project that is not published yet but at least we have a non-trivial cross-check that this way of computing things is consistent with other ways of computing things So, that's it. This is our contribution to this puzzle. So, we have a system, the Framid, that is a concrete example of a quantum system that is unnatural in the sense that... a certain expectation value as certain symmetry properties that it shouldn't have. So in particular, this expectation value is not enforced by standard selection rules because the ground state breaks Lorentz. One could argue that fundamentally it is enforced by symmetries because in the way we constructed the effective field theory, we wrote down all the terms allowed by symmetries and that's what we get, but certainly It's enforced by symmetries in a contrite way, not directly by a selection rule that one can check at the level of expectation values by applying directed transformations of the symmetries to the stress, to the operator and to the state. And from the effective interior viewpoint, as we saw, at least in dimensional regularization, the cancellations needed to maintain these, at least in one look, are absolutely non-trivial. They look like a miracle. And I think an interesting question is whether this has anything to do with the cosmological constant problem, in particular, perhaps much more modestly, whether this is an isolated example of something like this, or whether we can find more examples, whether all those examples should involve some spontaneous breaking of spacetime symmetries, for instance, or can we do the same for internal symmetries? or in general whether one can find a structure in these cancellations that I just told you about. For us it was just a miracle that you sum up 11 very complicated terms and they all sum up to zero but maybe if one investigates the computation a little closer one can find the structure in the cancellations and maybe that's also instructive for other hierarchy problems like the cosmological constant problem for instance. Thank you.",
+  "segments": [
+    {
+      "start": 0.65,
+      "end": 16.35,
+      "text": "for the invitation to speak. Good morning, or afternoon, or good evening to everybody, depending on where you are. I want to tell you about a paper I recently published with my students, Joanna and Guanhao."
+    },
+    {
+      "start": 16.77,
+      "end": 39.71,
+      "text": "And it's about some technical aspects of vacuum energy in frameids. So I want to tell you first what frameids are and what these subtle questions about their vacuum energy are. And even though I do see a vague connection with the cosmological constant problem, I have nothing particularly relevant to say about the cosmological constant problem itself."
+    },
+    {
+      "start": 39.75,
+      "end": 67.64,
+      "text": "Nor am I going to review it because everybody has different opinions about it. And so by experience, I know that that derails the conversation for at least 20 minutes. So I assume that you know what the cosmological constant problem is and you have your personal take on it. OK, so what are these frameworks I want to tell you about? So from a relativistic quantum field theory perspective,"
+    },
+    {
+      "start": 67.81,
+      "end": 79.51,
+      "text": "we can think of condensed matter phases, condensed matter systems, as particular states in relativistic quantum field theories that break Lorentz invariance."
+    },
+    {
+      "start": 79.94,
+      "end": 108.53,
+      "text": "if you want this is a possible definition of what condensed matter is it's a usually some homogeneous perhaps even isotropic state not necessarily isotropic for instance crystals are not isotropic but it's some state that is at least at large distances homogeneous and however it breaks boosts it picks a frame okay and this breaking of boost is spontaneous as it should be because as far as we know"
+    },
+    {
+      "start": 108.53,
+      "end": 128.86,
+      "text": "boost invariance is a fundamental symmetry of nature so the only sources of its breaking are spontaneous at least in normal materials that's what we observe now there's been in the past decade or so there's been a substantial effort in trying to understand condensed matter systems"
+    },
+    {
+      "start": 129.25,
+      "end": 156.47,
+      "text": "from an effective theory viewpoint, investing on the idea of the spontaneous breaking of space-time symmetry. So for instance, boosts are broken, sometimes other symmetries are also broken, like for solids, translations are broken, for superfluids and internal charges broken. And so most phases of matter are understood from this viewpoint, and the corresponding effective theory is being written down."
+    },
+    {
+      "start": 156.93,
+      "end": 177.95,
+      "text": "Fermi liquids, even though they are understood in terms of effective theory, they have a peculiar relationship with the spontaneous breaking of boosts. Fermi liquids break boosts and other symmetries, as far as we can tell. However, the corresponding ghost-on bosons are nowhere to be found."
+    },
+    {
+      "start": 178.12,
+      "end": 202.14,
+      "text": "And in fact, it turns out that for Fermi liquids, if you write down the Goldstone theorem for spontaneously broken boosts, for Fermi liquids, that theorem is saturated not by single particle states, like ordinary Goldstone bosons, but by particle hole states, which form a continuum, and also they are more similar to multi-particle states rather than single particle states."
+    },
+    {
+      "start": 202.63,
+      "end": 230.23,
+      "text": "Now, these hypothetical framies that I want to tell you about are the simplest possibility in these frameworks, meaning they are defined as the effective field theory for three ghost-on-bosons associated with broken boosts and nothing else. So they are the most economical, if you want, condensed matter system, according to this viewpoint. They only break boosts."
+    },
+    {
+      "start": 230.34,
+      "end": 261.21,
+      "text": "and the only low energy degrees of freedom are the corresponding Boston bosons. And it's kind of peculiar that since they correspond to the most economical possibilities, they don't exist, meaning at least we haven't found them yet. Certainly in ordinary condensed metal systems in the lab, there's no room for framing. And I will tell you why that's the case. So it turns out that the reason has to do with some peculiarities of"
+    },
+    {
+      "start": 261.45,
+      "end": 292.86,
+      "text": "boost ghost terms themselves so suppose that I take a system that only breaks boosts which I denote by k the generators of boosts and but it does not break translations and for simplicity let's not break rotations either so p and j are generators of translations and rotations so and then suppose I given this pattern of symmetry breaking the stress energy tensor operator which exists in the theory"
+    },
+    {
+      "start": 293.41,
+      "end": 314.14,
+      "text": "should have expectation values for the zero zero component the ij components should be the diagonal and the zero i components should be zero because we are not breaking rotations so let me call rho mp the energy density and the pressure okay so these expectation values now suppose i imply the usual know-how"
+    },
+    {
+      "start": 315.17,
+      "end": 342.87,
+      "text": "that we sort of got from dealing with the Goldstone bosons in particle physics, in particular relativistic theories. So the fact that the Goldstone theorem tells you that there are single particle excitations that saturate the Goldstone theorem. And associated with these simple particle excitations, there's going to be some local fields, the Goldstone fields, at least the flow energies."
+    },
+    {
+      "start": 342.95,
+      "end": 367.42,
+      "text": "And then somehow these Goldstone fields can be thought of as some transformation parameters for the broken symmetries, weakly modulated in space and time. OK, that's somehow the connection between spontaneous breaking Goldstone fields and Goldstone bosons, meaning particles. OK, so if I apply the same logic here and I ask, what is the perturbation?"
+    },
+    {
+      "start": 367.72,
+      "end": 396.51,
+      "text": "in the energy of the system and in the momentum of the system, if I perform a broken boost transformation, weakly modulated in space-time by a Goldstone field, okay? To linear order in the Goldstones and to zeroth order in derivatives, I just apply the fact that the stress energy tensor is a covariant Lorentz tensor, and so I know exactly how its expectation values must transform under Lorentz boosts."
+    },
+    {
+      "start": 397.29,
+      "end": 427.42,
+      "text": "So the energy picks up the contribution from a tie times T zero I by T zero I is zero on the ground state and so the energy at linear order and the zero forward in derivatives is not perturbed. But the momentum picks up a contribution from T zero zero and the contribution from TJ both of these are non zero and we get that two linear order in the Boston fields and two zero forward in derivatives we get rho plus P eta I okay now."
+    },
+    {
+      "start": 427.81,
+      "end": 455.87,
+      "text": "This is a puzzle or it's some sort of paradox. Why? Because if translations are unbroken, as I am assuming, the excitations must diagonalize the momentum operator. So in particular, the Goldstone bosons, if they exist, must be against taste of the momentum operator. But to be against taste of the momentum operator, the momentum operator cannot start at linear order in eta."
+    },
+    {
+      "start": 456.2,
+      "end": 484.28,
+      "text": "Because if it starts in an order in eta, eta in terms of creation and alienation operators is a plus a dagger. And the single particle states are never eigenstates of a plus a dagger. They are eigenstates of a dagger a. So for the momentum operator to be diagonalized by the Gaussian boson states, it must start at quadratic order in eta. Now, how do ordinary systems get around this paradox?"
+    },
+    {
+      "start": 484.71,
+      "end": 517.63,
+      "text": "So for Fermi liquids, as I told you, the Goldstone bosons don't even exist. There's no single particle states that saturate the Goldstone theorem. It's saturated by multiparticle states. So there's no local field interpolating this multiparticle continuum. For solids, translations are broken. So there's no paradox. There's no reason now why the excitations of the system should diagonalize the translations. They are spontaneously broken."
+    },
+    {
+      "start": 518.02,
+      "end": 545.47,
+      "text": "For superfluids, there's a subtlety which is familiar to those of you who have explored a little bit the Cosette construction for spontaneously broken space-time symmetries. And it's the statement that when you break space-time symmetries, in general, you have fewer independent Goldstone fields than the broken generators. So in particular, superfluids also break an internal charge, and there is an associated"
+    },
+    {
+      "start": 545.47,
+      "end": 574.87,
+      "text": "Goldstone boson for this internal charges is the phonon field. It turns out that the Goldstone fields for boosts can be expressed as gradients of that Goldstone field. And so now this integral that we had when we tried to compute the perturbation in the total momentum is zero because it's the integral of a special gradient. So all these familiar systems evade this puzzle in different ways."
+    },
+    {
+      "start": 574.98,
+      "end": 606.78,
+      "text": "now for the frame is as I will uh argue in a second the puzzle so remember a frame it is a system that only breaks boosts and there's ghost on bosons for this boost goes on fields for this spontaneous breaking the uh the arg I don't know what happens sorry the uh argument does not apply because it turns out that rho plus p is zero okay so it uh Alberto can I just throw in a question here yes"
+    },
+    {
+      "start": 607.01,
+      "end": 635.39,
+      "text": "So when you set the problem up, you said that part of the puzzle was that eta came to you as a sum of a plus a dagger, and so that would be inconsistent with it being an eigenstate of p. But having eta be a combination of a plus a dagger is kind of a relativistic thing, right? And you've broken boosts. So if I had had a Schrodinger field, it would not have been a combination of a and a dagger. It would have just been a, say. Well, yes. But even in that case, the single particle states are not eigenstates of a or a dagger."
+    },
+    {
+      "start": 635.65,
+      "end": 653.63,
+      "text": "So there's no way out where you get to use coherent states or anything? I mean, but then, yeah, maybe. That's a good question. It's a good question. In fact, yeah, it's an excellent question because, for instance, in Fermi liquids..."
+    },
+    {
+      "start": 654.89,
+      "end": 679.93,
+      "text": "There are certain bosonical excitations that are zero sound and spin waves, and though there are indications that those are in fact coherent states of particle hole states. So there could be a way out involving coherent states. I don't know. This is a heuristic argument. So I just wanted to show that there is some peculiarities here compared to ordinary, spontaneous breaking of ordinary, more ordinary symmetries."
+    },
+    {
+      "start": 680.23,
+      "end": 709.08,
+      "text": "okay thanks it's not a theorem okay so I agree with you there could be some subtleties it's an interesting point about coherent state that I don't know okay thank you thank you for this frame is instead rho plus p is zero as we will see in a second okay now notice that this is peculiar because rho plus p equals zero corresponds to t mu nu proportional to eta mu nu that is to say the expectation value t mu nu is Lorentz invariant"
+    },
+    {
+      "start": 709.22,
+      "end": 741.24,
+      "text": "But by assumption, the ground state breaks Lorentz. So it looks like a very finely tuned expectation value that has no symmetry reason to be what it is. OK. And I will make that claim more precise. And that's where the connection with the cosmological constant problem comes in. Well, let me first introduce the framing effective theory."
+    },
+    {
+      "start": 741.8,
+      "end": 768.15,
+      "text": "So, how do we construct the framing defective theory? So remember, we want to have spontaneously broken boosts and we want to have those from boson sources custom fields associated with these boosts. So, there's two possible ways to construct the effective theory, the quick one and the responsible one. The responsible one would be to use the cassette construction for spontaneously broken symmetries. Okay, that gives you some building, the most general building blocks that are"
+    },
+    {
+      "start": 768.33,
+      "end": 798.3,
+      "text": "covariant under all the symmetries including the broken ones and then you put them together like when you construct let's say the chiral lagrangian using the set construction now we did that and we got exactly the same result as the quick way of doing it so let me just do the quick way the quick way says okay suppose that boosts are broken by some order parameter by definition disorder parameter must transform under boosts so let's take the simplest possibility it's a vector operator this could be"
+    },
+    {
+      "start": 798.57,
+      "end": 823.1,
+      "text": "a fundamental vector or more in general a composite operator let's say current for instance so suppose that your ground state is such that there's a vector operator that takes a time like expectation value so that we only break boosts but we don't break rotations or translations and then we introduce the Goldstone fields simply by acting with the exponential of the broken boosts"
+    },
+    {
+      "start": 823.3,
+      "end": 853.31,
+      "text": "times the Goldstone fields acting on this ground state expectation value, okay? This is analogous, for instance, if you break a U1 symmetry, it's analogous to parameterize the Goldstone field as E to the I pi acting on the wave of the order parameter that breaks the U1 symmetry. So this is just the non-linear, non-abelian generalization, sorry, of that. And then you write down the most general action, but writing down explicitly, manifestly covariant terms in terms of V mu."
+    },
+    {
+      "start": 853.67,
+      "end": 876.41,
+      "text": "with the derivatives in a derivative expansion as usual so it turns out that at the two derivative level there's only three operators you can write down up to integration by parts notice that you cannot now take functions of v mu v mu v mu because those are automatically constant they don't carry any goldstone fields because v mu"
+    },
+    {
+      "start": 876.52,
+      "end": 904.79,
+      "text": "is normalized to one in these units. And so when I act on it with boosts, its normalization does not change. So whatever function of V mu V mu I write down is just a constant. So desire derivative corrections, which we can neglect at low energies. And then since we already know that it's difficult to keep the cosmological constant zero, we might as well add it."
+    },
+    {
+      "start": 904.97,
+      "end": 935.99,
+      "text": "because most probably we're going to get it anyway when we try to include quantum corrections and now if I derive the stress energy tensor from this theory okay it's kind of subtle how to derive it by varying with respect to the metric you can derive the neutral stress energy tensor or if you want to get the let's call it gravitational stress energy tensor you have to be more careful because the variation of the metric has to be such as to not"
+    },
+    {
+      "start": 936.39,
+      "end": 955.39,
+      "text": "touch this constraint on the on the norm of the vector field okay so it's more easily done if you use the tetrad anyway you get if you up to equations of motion and and"
+    },
+    {
+      "start": 955.97,
+      "end": 975.9,
+      "text": "the usual total derivative ambiguities of the stress energy tensor let's call them improvement terms you get the strategy tensor that has the this form it has terms with two derivatives acting on v mu and then it has the cosmological constant part now the ground state is such that v mu is constant okay"
+    },
+    {
+      "start": 976.04,
+      "end": 1002.87,
+      "text": "And so, at least at three level, when I evaluate the stress energy tensor on the ground state, all the first line here gives me zero, because those V mu's are acted on by derivatives, but that expectation value is constant. So at least at three level, even though boosts are spontaneously broken, the stress energy tensor has an expectation value, which is proportional to eta mu, so it's Lorentz invariant."
+    },
+    {
+      "start": 1010.66,
+      "end": 1036.92,
+      "text": "This is a mystery because, as I said, there's no, since the ground state breaks Lorentz, there is no standard selection rule enforcing this proportionality. In the sense that TmU is a covariant operator, and I can act on it with the unitary operator representing Lorentz boost, but this is, Lorentz boosts are broken by the ground state, so the ground state does not transform nicely under those."
+    },
+    {
+      "start": 1037.0,
+      "end": 1052.95,
+      "text": "and so there is no way to apply the selection directly a selection rule to this expectation value and get a communion and this is if you want where I see the connection with the cosmological constant problem for the cosmological constant problem we have the"
+    },
+    {
+      "start": 1053.13,
+      "end": 1076.51,
+      "text": "the expectation value of the new is let's say zero in practice we know much much smaller than any natural value whatever that means it should have but there is no or at least we could not find any selection rule enforcing the fact that because what the expectation value of the union is so small this is where I see the connection"
+    },
+    {
+      "start": 1076.61,
+      "end": 1103.55,
+      "text": "in both cases there is no selection rule enforcing the smallness of certain expectation values of the stress energy tensor here in the cosmological constant problem we are talking about the smallness of all the components here we are talking about the expectation the smallness of the expectation value of the Lorentz violating components let's say the off diagonal ones for instance so this is where I see the connection"
+    },
+    {
+      "start": 1103.75,
+      "end": 1129.47,
+      "text": "and as I said I have nothing to say in particular about the cosmological constant problem but I want to see you I want to show you how things work out for the frame when we include quantum corrections so so our paper was about that to actually compute the first quantum corrections in particular the one loop corrections to that expectation value and see what we get"
+    },
+    {
+      "start": 1129.54,
+      "end": 1157.91,
+      "text": "So to do that, we expand the EFT that I gave you in the Goldstone fields. OK, so we have the quadratic Lagrangian, which is parametrized by two different speeds in general, longitudinal and transfer speeds. And then we have cubic interactions, quartic interactions. We have all order interactions with two derivatives for this EFT that I gave you. In fact,"
+    },
+    {
+      "start": 1158.66,
+      "end": 1183.45,
+      "text": "Gernot Wagner- For these EFT that they gave you in fact there was a formal sort of relationship between these EFT and the chiral Lagrangian. Gernot Wagner- At least in certain limits of these CF EFT, so the structure of interactions is quite similar okay, however, with the added complication that your interactions or the quadratic action itself are not manifest the Lawrence invariant."
+    },
+    {
+      "start": 1183.85,
+      "end": 1210.36,
+      "text": "Lawrence invariance is spontaneously broken and so it's only not linearly realized so Lawrence invariance gives you relationships between terms with different numbers of fields but it doesn't tell you that each individual interaction should be Lawrence invariant and so now Lawrence invariance is not manifest the ground state breaks it why should the expectation value of the stress energy tensor at one loop have this magic property of being proportional to eta million"
+    },
+    {
+      "start": 1211.53,
+      "end": 1238.94,
+      "text": "So, what we did was to just compute the expectation value of the stress energy tensor at one loop. So, to do the computation, what loop one only needs the quadratic Lagrangian, okay, because we are computing something on the vacuum and one loop on the vacuum corresponds to doing a path integral using only the quadratic Lagrangian. Essentially, it corresponds to a determinant, functional determinant."
+    },
+    {
+      "start": 1239.81,
+      "end": 1271.03,
+      "text": "however there are some technical complications we have to deal with and be aware of so the first has to do with the path integral measure so here the way we did computation was not to use path integrals however we know that canonical quantization of these Lagrangian is equivalent to doing path integrals with the trivial measure the eta now that measure is clearly not Lorentz invariant because eta transforms non-linearly under Lorentz and so"
+    },
+    {
+      "start": 1271.69,
+      "end": 1301.56,
+      "text": "there could be subtleties that one has to be aware of coming from the measure by the way these subtleties can also be formulated in canonical formalism but they are more complicated to figure out now so we checked explicitly how to make the measure Lorentz invariant and it turns out that that subtlety is not a problem in dimensional regularization never so most of the times dimensional regularization sort of"
+    },
+    {
+      "start": 1301.99,
+      "end": 1324.38,
+      "text": "erases all subtleties about the measure not always but most of the time and or with using other regulators it's not relevant at one loop which is the order we are working at so in both cases regardless of the regulator that we use we don't need to care okay we don't we don't need to worry about the balance of the measure"
+    },
+    {
+      "start": 1325.38,
+      "end": 1352.86,
+      "text": "Instead, since, of course, as usual, the expectation value of the stress energy tensor at one loop is going to be UV divergent, we have to be particularly careful about how to regulate the UV divergences. And the reason is that Lorentz invariance is spontaneously broken. But since our question has to do with Lorentz invariance, in particular, whether a certain expectation value is Lorentz invariant, we want to make sure that the UV regulator that we use is compatible with Lorentz invariance."
+    },
+    {
+      "start": 1353.41,
+      "end": 1383.9,
+      "text": "But now it's tricky because the loop integrals we're going to get are not manifestly Lorentz invariant or covariant. So what does it mean to cut them off in a Lorentz invariant fashion? For instance, if we go to Euclidean space, they cut them off on a Lorentz invariant sphere with a hard cutoff. It doesn't make much sense because the Goldstones already have different speeds and those speeds are in general different from one. So why should there"
+    },
+    {
+      "start": 1384.17,
+      "end": 1413.72,
+      "text": "propagators be cut off in a Lorentz invariant fashion with a half cut off. So it turns out that dimensional regularization and the suitable generalization of Pauli-Villard are compatible in a way that I will explain with spontaneously broken Lorentz invariants. And so we use those and we use two so we can check that somehow in both cases we get a result that makes sense."
+    },
+    {
+      "start": 1414.63,
+      "end": 1448.12,
+      "text": "Alberto? Yes. You're not seeing any IR divergences that you need to regulate? Well, at the order we are working, there's no IR divergences. Only these cosmos are derivatively coupled. So yeah, I don't know if there's going to be any order at which the IR divergences are an issue. But at the order we're working, there's no IR divergences. Thanks. And since you've been stopped, your statement, your calculation is a one-loop calculation, and you have no statement beyond one loop, right?"
+    },
+    {
+      "start": 1449.22,
+      "end": 1485.72,
+      "text": "I have no statement beyond one loop yeah I have no statement beyond one loop however you will see that already in one loop things work out in some magical way so I don't know if we can learn something from that example but you'll see okay thank you okay so now as a warm-up since we will be doing computations that don't have manifest Lorentz invariants let's check for a relativistic massive scalar so let's forget for a second about frames for a relativistic massive scalar"
+    },
+    {
+      "start": 1485.8,
+      "end": 1511.74,
+      "text": "let's check how we can find it one loop t mu nu proportional eta mu nu without ever using manifest Lorentz invariant okay Lorentz invariance sorry so I give you the Lagrange for a massive scalar and then by so the stress energy tensor operator is a quadratic operator in terms of the field with derivatives and I know that for instance if I use points please first I split the points slightly"
+    },
+    {
+      "start": 1512.1,
+      "end": 1520.89,
+      "text": "and then I take them to be coincident only at the end of the computation, I know that I can rewrite."
+    },
+    {
+      "start": 1521.06,
+      "end": 1542.46,
+      "text": "the expectation value of the stress energy tensor as certain derivatives acting on the Green's function, in particular, acting on the Whiteman function. Because when I do this point splitting, there's no particular order I'm choosing. I'm just taking phi of x, phi of y. So when I write the expectation value of the stress energy tensor as derivatives,"
+    },
+    {
+      "start": 1543.53,
+      "end": 1567.9,
+      "text": "of the Whiteman function, and then I take the limit for the two points to go together, then I get an integral in d4k of k mu, k mu, k mu, k mu, k mu times the white one function. Okay, now at this stage, I usually would say, okay, now let me use manifest Lorentz invariance. This integral is proportional to a mu mu and then"
+    },
+    {
+      "start": 1568.01,
+      "end": 1597.4,
+      "text": "from there you already know that the result is going to be proportional to it and you just need to compute the scalar factor in front which is uv divergent however let me not do that let me instead use the delta function that is there in the white mountain point function to evaluate the integral in k0 and so i'm left with an integral in d3k of this structure k mu k mu over omega k where omega k is the usual k squared plus m squared over square root underscore root"
+    },
+    {
+      "start": 1598.95,
+      "end": 1621.85,
+      "text": "so in particular now if I read off rho and p so the expectation value of rho and the expectation value of p sorry the expectation value of t zero zero and the expectation value of tij they look like this rho is the integral of omega k and p is the integral of k square over omega k so these are two very different integrals at face value okay they the integrands are very different"
+    },
+    {
+      "start": 1622.69,
+      "end": 1650.65,
+      "text": "and moreover the integrals are both positive definite so how on earth can you get at the end rho plus p equals zero at face value these are both positive so the result the rho plus p is combination is positive however these integrals are really divergent so it doesn't make much sense to try to evaluate them without regulating them and the regulator has to be consistent with Lorentz invariance"
+    },
+    {
+      "start": 1651.21,
+      "end": 1681.5,
+      "text": "So since here we already integrated out k0, now we cannot impose, for instance, Lorentz invariance by a hard cutoff anymore because k0 is already gone. So we cannot do that. So let's use dimensional regularization or Pauli-Villard. So dimensional regularization is compatible with Lorentz invariance because already dimensional regularization directly of the three-dimensional integral is compatible with Lorentz invariance because it corresponds to formulating the original theory in d plus one dimensions."
+    },
+    {
+      "start": 1681.8,
+      "end": 1714.01,
+      "text": "go through the same computation, integrating out k0, and if one does that, one is left precisely with these now d-dimensional integrals, which are the dimensional regularized version of the three-dimensional integral I showed to you. And even though they looked very different, the rho and the p integral, you get exactly the same result up to a sine, so that rho plus p is zero. This is a non-trivial check of Lorentz invariance without ever using manifest Lorentz invariance."
+    },
+    {
+      "start": 1714.28,
+      "end": 1740.35,
+      "text": "We can do the same with the generalization of Pauli Vilar. So Pauli Vilar in its simplest form corresponds to modifying the Feynman propagator by subtracting another Feynman propagator with a much higher mass. And that is enough to regulate logarithmically divergent integrals. Okay, now here we know already that rho and p are cortical divergent."
+    },
+    {
+      "start": 1741.16,
+      "end": 1769.79,
+      "text": "And so we need to improve on that. So it turns out that one can keep adding Feynman propagators of different masses and different poles with different, sorry, different masses in different residues. And in particular, if the residues are this CA and the masses that I add of the new poles are a common large mass and a certain order one coefficients, alpha A."
+    },
+    {
+      "start": 1769.86,
+      "end": 1789.72,
+      "text": "one can choose the CAs and the alpha AAs to be order one and have particular values such that the modified propagator now has a very good high energy behavior. It goes like one over k to the eighth and that's enough to regulate quartic divergences."
+    },
+    {
+      "start": 1789.83,
+      "end": 1807.39,
+      "text": "Okay, so this is a standard generalization of Pauli Bilac. It is manifestly compatible with Lorentz invariants because we are using the Lorentz invariant propagators and we are modifying them with other Lorentz invariants propagator. Now notice that in the"
+    },
+    {
+      "start": 1807.88,
+      "end": 1832.31,
+      "text": "In this case, we are using the Whiteman to point function on the final propagator, but there's a linear relationship between Whiteman to point functions and Feynman to point functions. And so once one knows how to modify the Feynman to point functions, one automatically has a modification to the Whiteman to point function. So if one does that, one finds not surprisingly that row is modified by"
+    },
+    {
+      "start": 1832.61,
+      "end": 1856.63,
+      "text": "the row of my field with mass m plus a linear combination of the rows of the fields with masses alpha m times the residue C. Okay, that's a very natural formula. And in fact, that's what you get. So if you do this integral now, even though this integral looks kind of terrible, it turns out to be finite."
+    },
+    {
+      "start": 1856.93,
+      "end": 1880.35,
+      "text": "as long as capital M is finite, which is your UB regulator. These functions are all functions of the alpha coefficients, okay? And a nice check is that the logarithmic term is alpha independent, so its its coefficient is completely"
+    },
+    {
+      "start": 1880.39,
+      "end": 1900.86,
+      "text": "and regulator independent, as it should be because we know that the logarithmic divergence is also associated with the log of an infrared scale, and this should be computable in effective theory without any dependence on the UV regulator. In fact, if you go back to the..."
+    },
+    {
+      "start": 1901.7,
+      "end": 1922.23,
+      "text": "dimensional regularization and you expand the 4d close to 3 you get exactly the same logarithmic term with exactly some coefficient okay anyway p again is this is a linear combination of the different p's a very different combination from this however again you get minus rho so rho plus p is equal to zero in this case as well"
+    },
+    {
+      "start": 1922.6,
+      "end": 1951.44,
+      "text": "Now, a property of this Pauli-Villar regulator, which is crucial for us for what we do later, is that it corresponds. So Pauli-Villar regulator always corresponds to adding higher derivative terms to the Lagrangian. So it's really a local modification of the Lagrangian. So it's almost a physical regulator. I say almost because some of the residues for these poles have to be negative. So they violate unitarity. So it cannot be pushed too far, the physical interpretation."
+    },
+    {
+      "start": 1951.44,
+      "end": 1980.54,
+      "text": "Pauli Villarreal regulator. However, it has this very good property that corresponds to a local modification of the Lagrangian. And this can be seen simply because the combination of this, for instance, the simplest Pauli Villar case, the combination of two propagators like this, if I combine denominators, is simply k squared plus k to the fourth. And this can be interpreted as the inverse of a quadratic."
+    },
+    {
+      "start": 1980.81,
+      "end": 1991.1,
+      "text": "term in the Lagrangian in which I added a higher derivative term. And the same is true for these more complicated combinations with other poles and other residues."
+    },
+    {
+      "start": 1991.91,
+      "end": 2015.77,
+      "text": "okay now we do the same for the frame it since we know to do computations without manifest Lorentz invariance but in a way compatible with Lorentz invariance we do the same so I gave you the Lagrangian for the Goldstone fields and it's a matter of simple derivatives to compute the stress energy tensor operator okay and then to check what it looks like"
+    },
+    {
+      "start": 2016.26,
+      "end": 2044.76,
+      "text": "when I take the expectation value on the ground state. Again, applying this trick of rewriting the stress analysis operator as derivatives acting on a white man two point function. And for MP I get see very simple generalizations of the relativistic case. Remember for the relativistic case I had Omega K here. Now we have the Omega for the longitudinal fields plus twice the Omega for the transverse fields because I have two transverse polarizations in three dimensions."
+    },
+    {
+      "start": 2045.19,
+      "end": 2073.11,
+      "text": "and the same for p in the relativistic case I had the k square over omega k now I have cl square k square over omega l and there's a two here sorry I forgot the two two ct square k square over omega t so it looks very similar so it's almost tempting to say okay then it works out in the same way but again now we have to be careful about regularization because now it's less obvious how to regulate these integrals in a way compatible with Lorentz invariance"
+    },
+    {
+      "start": 2076.68,
+      "end": 2105.02,
+      "text": "So let's try to apply the ideas for Pauli Villar that I just told you about. So it turns out, so again, I can split the eta field into a longitudinal part and the transverse part, so divergence-free and curl-free. And it turns out that if I can do, and it's a big if, okay, that we will have to motivate in a second. If we can do Pauli Villar separately for the longitudinal and transverse fields,"
+    },
+    {
+      "start": 2105.41,
+      "end": 2130.65,
+      "text": "more properly for the longitudinal and transverse propagators, then everything works out. And the reason is this. So the longitudinal Feynman propagator is the same as the relativistic Feynman propagator for a rescaled k mu, in which omega is omega, but k is replaced by clk. Not surprisingly, because a quadratic order for"
+    },
+    {
+      "start": 2130.82,
+      "end": 2153.15,
+      "text": "for fields with a linear dispersion relation, there is an accidental Lorentz invariance if I rescale coordinates. So, and the same for the transverse field. And so now I can, if I can do separately the analysis for the longitudinal field and for the transverse field by rescaling coordinates in different ways."
+    },
+    {
+      "start": 2153.57,
+      "end": 2176.28,
+      "text": "up to an overall factor which is this now I get the rho and p are the same as the relativistic rho and the relativistic p and so I get rho plus p equals zero okay now this is a big if why is it the big if because as we said"
+    },
+    {
+      "start": 2177.06,
+      "end": 2189.72,
+      "text": "Pauli Villar should be, or in general is, and so let's take this as a guiding principle, a Pauli Villar in general is equivalent to having a local and Lorentz invariant modification to the Lagrange."
+    },
+    {
+      "start": 2189.8,
+      "end": 2218.99,
+      "text": "So if for the frame, we can write this polyvilar prescription that I just gave you in this form of adding local Lorentz invariant terms to the Lagrangian, we know that we are doing something quite sensible. I don't have a proof that this is the only possibility to implement polyvilar, but certainly if we can implement it in this way with local Lorentz invariant corrections to the Lagrangian, then this is a good regulator. In particular, it is manifestly compatible with the Lorentz invariant."
+    },
+    {
+      "start": 2218.99,
+      "end": 2243.13,
+      "text": "Now this is tricky because I told you that for the things to work like in the previous slide, I need to do separate Pauli-Villard for eta L and eta T with different speeds. OK. But the splitting between eta L and eta T is not low, is non-local. I need to apply non-local projectors to extract from eta the longitudinal part and the transverse part."
+    },
+    {
+      "start": 2244.07,
+      "end": 2270.75,
+      "text": "And moreover, eta transforms nonlinearly under Lorentz. And so the transformation properties of the two-point function are absolutely non-trivial. And in particular, it's not clear now how to do Pauli Villar, which is a modification directly to the two-point function in a way compatible with Lorentz invariance. Now it turns out that both of these issues can be solved."
+    },
+    {
+      "start": 2272.01,
+      "end": 2284.76,
+      "text": "So the first issue, let's start with the locality. So what we need is, so this is the propagator for the longitudinal field. Remember that KL is this particular combination."
+    },
+    {
+      "start": 2286.02,
+      "end": 2314.81,
+      "text": "And what we need to do is we need to do that the polyvilla procedure for the longitudinal field and then for the transverse field, which corresponds to having these modified denominator, if you want. Okay, so that at very high case, it goes like K to the eighth. And this corresponds to a quadratic Lagrangian. This corresponds to the correction to the quadratic Lagrangian for the eta field that looks like this, where box L is this modified."
+    },
+    {
+      "start": 2315.14,
+      "end": 2340.41,
+      "text": "the Lambertian operator, and the same for the transverse field, but now with a different speed of the transfer speed. Okay, now the question is, are these are the sum, is the sum of these two blocks, a local operator acting on the field eta, it's not obvious because eta l and eta t are non locally related to eta."
+    },
+    {
+      "start": 2340.65,
+      "end": 2372.15,
+      "text": "Now it turns out that it is because I can rewrite delta L, so the sum of all these, as a sum of terms of this form where I apply local operator, local differential operators with integer powers, A, B, and C, to the full field eta. And the reason is that for all the eta L and eta T that are acted on by special derivatives, I can select eta L or eta T by applying this local operator, dI, dJ."
+    },
+    {
+      "start": 2372.74,
+      "end": 2400.54,
+      "text": "And for those that are not acted on by special derivatives, but only time derivatives, the coefficient that I have here and here are the same. And so they sum up to give me the full field eta. So bottom line is that, yes, this modification is local. It can be written as a local modification to the Lagrangian for the eta field without ever invoking non-local projectors. Alberto, sorry, can I ask a question?"
+    },
+    {
+      "start": 2400.77,
+      "end": 2433.27,
+      "text": "Yes. So how consistent it is, at least while you're doing the regularization, right? How consistent it is to modify the Lagrangian for Pauli Villard and not have the standard higher derivative corrections to the EFT? Of course, maybe when I send the masses to infinity eventually won't matter, but in between. Well, I think, in effect, in theory, the implicit logic is always that the UV regulator"
+    },
+    {
+      "start": 2433.83,
+      "end": 2463.42,
+      "text": "we use for loop computations. So it should be below the strong coupling scale, if you want. Since at the strong coupling scale, all our derivative corrections become important, to do loop corrections in a way consistent with the derivative expansion, implicitly the UV cutoff that we use in the integrals should be below the strong coupling scaling. So in a sense, the corrections that you're talking about are"
+    },
+    {
+      "start": 2463.88,
+      "end": 2498.75,
+      "text": "more are suppressed compared to these. All right, so you said they stay small during the procedure? Yes, that's my understanding, but I'm sure there are people who are much more experts about these things in the audience, so if they want to comment. All right, thanks. Okay, now we come to the issue of Lorentz invariance of these terms. So, we are asking, okay, now we can write these as sum of local terms. So, let's look at these local terms here, okay?"
+    },
+    {
+      "start": 2499.24,
+      "end": 2526.04,
+      "text": "Can these local terms be made compatible with Lorentz invariance? Not always at all. We have the IDJ, we have a lot of special Laplacians and we have time derivatives. So remember that V mu, our order parameter can be written as an exponential of the ghost comes acting on the expectation value of the other parameter. So now I can expand."
+    },
+    {
+      "start": 2527.11,
+      "end": 2552.57,
+      "text": "in Goldstone fields, I noticed that V zero is one plus order at a square and V is linear indicators. So I can ask whether I can rewrite this as the quadratic approximation of something built out covariantly from the V views. Okay, and up to integration by parts, which is useful to look here to just prove this fact."
+    },
+    {
+      "start": 2553.13,
+      "end": 2575.55,
+      "text": "I can rewrite all of these terms when C zero and C is one, which are the only two possibilities, by the way, so this exponent for the operator of the IDJ. I can rewrite it in these manifestly covariance form in the sense that when I take this form and expand it to quadratic order in etas, I get this up to integration by parts with C equals zero."
+    },
+    {
+      "start": 2575.69,
+      "end": 2604.83,
+      "text": "and when I take this and expand up to what I can coordinate us after integration by parts I get this with C equal one and these these derivatives parallel and perpendicular are parallel and perpendicular compared to V mu not to k so these are completely local projectors you see the only base they're only based on it so the bottom line is that for Pauli Villar we can write down local Lorentz invariant additions to the Lagrangian"
+    },
+    {
+      "start": 2605.29,
+      "end": 2633.4,
+      "text": "that implement the Pauli-Villard trick that worked for this relativistic scalar, they implemented separately for the longitudinal and transverse and the factors work out, the relative factors work out in such a way that rho plus p again is zero. Then just to have an independent check, we did dimensional regularization."
+    },
+    {
+      "start": 2634.41,
+      "end": 2663.23,
+      "text": "And this is where things are either trivial or extremely complicated. Okay, so let's first look at the trivial case. So the case is I just take those integrals that I was telling you about the define OMP. These are three dimensional integrals. I dimensionally continue them to be dimensions. Again, this is Lorenz invariant for the same reason as it was in the relativistic scalar case because it's equivalent to formulating the original theory for V mu in D plus one dimensions and that's manifest the Lorenz invariant."
+    },
+    {
+      "start": 2663.37,
+      "end": 2691.16,
+      "text": "And then go through the intermediate steps that they went through generically in D plus one dimensions and eventually one ends up for it and be with these D dimensional integrals. But now these since the gold stones are massless and so these integrals don't have any non-trivial propagator in them they don't have any structure like one over p squared minus square for instance."
+    },
+    {
+      "start": 2691.37,
+      "end": 2724.54,
+      "text": "there's no mass parameter in these integrals and so the or is there any external momentum because this expectation value is essentially zero momentum quantity observable so these integrals are trivially zero in dimensional regularization because they are integrals of pure powers so yes rho plus p is zero in this case but trivially however I mean this is as disappointing and saying that I don't know in"
+    },
+    {
+      "start": 2727.88,
+      "end": 2755.58,
+      "text": "the cosmological constant problem. There's no quartic divergence of the cosmological constant problem in dimensional regularization because quartic divergences are just zero. You only see logarithmic divergences. So one can phrase hierarchy problems, if you want, in dimensional regularization by introducing a heavy scalar, a heavy field in general. So for simplicity, let's take it to be a scalar. Let's call it a matter of scalar field. And let's couple the scalar"
+    },
+    {
+      "start": 2756.01,
+      "end": 2785.11,
+      "text": "to our frame it in all ways allowed by symmetries and again in some perturbative expansion so let me stop at quadratic order in the scalar or in the perturbations of scalar and eta if you want and at the two derivative level so it so happens that after integration by parts these are the only terms that I can write down for the matter Lagrangian is to say the Lagrangian for the scalar including couplings to the frame and you see here you have this venues"
+    },
+    {
+      "start": 2785.61,
+      "end": 2811.61,
+      "text": "and then we expand in goldstones and at quadratic order these are the terms that we have so we have the quadratic lagrangian for the goldstone that we had before we have the quadratic lagrangian for the scalar and then we have non-trivial corrections this is a correction to the relative time and spatial derivatives of phi so if you want it's a correction to the speed of phi"
+    },
+    {
+      "start": 2811.65,
+      "end": 2847.45,
+      "text": "and these are instead mixings with the gold stones in particular with the longitudinal goals because the scalar quadratic order can only couple to be least zero component of data and there's three independent coefficients b1 b2 and b3 so now I write down the stress energy tensor which now also of course gets contributions from these new terms and I write down its expectation value it turns out to be this"
+    },
+    {
+      "start": 2850.25,
+      "end": 2879.07,
+      "text": "up to terms that I can neglect the quadratic order, the expectation value on the ground state of the Lagrangian. So, these are all MP you see things are becoming complicated there's a minor simplification that by a. A change of units that do not affect the ratio P over row one can set to be three to zero, this is not trivial and in fact i'm still."
+    },
+    {
+      "start": 2879.62,
+      "end": 2898.75,
+      "text": "confused about it but I mean it's really minor simplification so one could keep B3 around in fact originally we did but we later realize that but there is this change of units that are not effect does not affect p and rho p the ratio of p over all and so in particular B3 can be set to zero so let's set B3 to zero"
+    },
+    {
+      "start": 2898.95,
+      "end": 2927.35,
+      "text": "So now I can apply the same technique and compute this expectation value in terms of derivatives of Whiteman two-point functions. However, now the white one two-point functions. There's many of them there is a data that is Phi Phi and then there is the mixed two-point function and the mixed two-point function would be no zero because there are mixing terms in the Lagrangian. By the way, we also try to diagonalize the Lagrangian and do the computation there, but it was a mess. So in the end of this, this is how to be simple, simpler."
+    },
+    {
+      "start": 2928.81,
+      "end": 2959.93,
+      "text": "So, we are left with a 40 sorry a d plus one for now dimensional integral of this particular structure and now. So, the now the relationship between white one two point function and final two point function. If you have mixing terms is more complicated in particular one can prove simply by taking by looking at the definition of the final two point function versus the definition of the white one two point function that if we transform one should do some sort of"
+    },
+    {
+      "start": 2960.26,
+      "end": 2973.79,
+      "text": "Gernot Wagner- integral like this. Okay, simply because essentially this factor is the full transform of the data of D and the final two point function as papers. Okay, so"
+    },
+    {
+      "start": 2974.21,
+      "end": 2996.63,
+      "text": "we were not able so using these if you want by by doing the integral in Omega prime and then Omega we can be left with the fact with an integral in d dimensions. Okay, however, it was impossible for us using Mathematica. It was impossible to do the final integral for generic b1 and b2"
+    },
+    {
+      "start": 2997.29,
+      "end": 3027.83,
+      "text": "Because it is the integral of certain integrans that involve doubles for the root structures of K, which is an absolute mess. So we are not able to do it. So we did it for small b one and b two to lowest order in the one and b two, which turns out to be b square order b square. So we have before I give you the result. We have the drop plus P if we write directly or plus P is the sum of 11 terms with suitable coefficients. Okay, that will show you in a second in a table."
+    },
+    {
+      "start": 3028.45,
+      "end": 3059.51,
+      "text": "of integrals like this with the suitable powers alpha gamma and beta uses a quadratic order in B. Now these integrals are a mess. Okay, they are gamma functions and the hyper geometric functions and for certain values of the exponents that we have these hyper geometric functions reduced to more."
+    },
+    {
+      "start": 3060.13,
+      "end": 3090.65,
+      "text": "more. I mean, I, I personally have zero intuition about the geometric functions, but in certain cases, these are used to more humane functions like I don't know trigonometric functions or gamma functions. However, for other exponents that we do have, we are, we are left with the trigonometric. So with the hypergeometric and not only these. So you see the each single integral is a mess and the exponents that we have and the coefficients are given in this table and you see that"
+    },
+    {
+      "start": 3090.73,
+      "end": 3122.68,
+      "text": "okay we have many many combinations of different exponents and the coefficients are totally not trivial they depend on the speed on the longitudinal speed they depend on these coefficients b1 and b2 etc and they depend on the dimensions now each individual term is no zero you sum everything together and you get ropa's p equals zero with no obvious structure in the computation meaning it's not obvious at all when you're doing the computation why"
+    },
+    {
+      "start": 3123.4,
+      "end": 3153.11,
+      "text": "the cancellations should be there or even there is no sign that maybe they will be there these cancellations it's really a sum of very complicated terms and just to check that okay we didn't do something wrong so that our rho plus p was trivially zero because we don't know how to do these computations we did the same computation for a superfluid where we don't expect rho plus p equals zero in fact let's say a superfluid in the lab like helium four"
+    },
+    {
+      "start": 3153.19,
+      "end": 3183.13,
+      "text": "as an energy density which is the mass density times speed of light square but it has a pressure that is much smaller than rho so we certainly don't expect that an ordinary superfluid as rho plus p equals zero so the superfluid again can be formulated as an effective field theory now for a for a derivatively coupled scalar psi expanded about a non-trivial time dependent background where mu here is the chemical potential and pi is the form field we did exactly the same computation"
+    },
+    {
+      "start": 3183.46,
+      "end": 3213.21,
+      "text": "coupling a massive scalar to the superfluid again in all ways allowed by symmetries and if you follow the same steps you don't get zero for rho plus p in particular we get a rho plus p which matches exactly something that we got in an independent computation using some path integral techniques for another project that is not published yet but at least we have a non-trivial cross-check that this way of computing things is consistent with other ways of computing things"
+    },
+    {
+      "start": 3213.99,
+      "end": 3228.89,
+      "text": "So, that's it. This is our contribution to this puzzle. So, we have a system, the Framid, that is a concrete example of a quantum system that is unnatural in the sense that..."
+    },
+    {
+      "start": 3229.19,
+      "end": 3256.95,
+      "text": "a certain expectation value as certain symmetry properties that it shouldn't have. So in particular, this expectation value is not enforced by standard selection rules because the ground state breaks Lorentz. One could argue that fundamentally it is enforced by symmetries because in the way we constructed the effective field theory, we wrote down all the terms allowed by symmetries and that's what we get, but certainly"
+    },
+    {
+      "start": 3257.22,
+      "end": 3285.11,
+      "text": "It's enforced by symmetries in a contrite way, not directly by a selection rule that one can check at the level of expectation values by applying directed transformations of the symmetries to the stress, to the operator and to the state. And from the effective interior viewpoint, as we saw, at least in dimensional regularization, the cancellations needed to maintain these, at least in one look, are absolutely non-trivial. They look like a miracle."
+    },
+    {
+      "start": 3285.93,
+      "end": 3312.28,
+      "text": "And I think an interesting question is whether this has anything to do with the cosmological constant problem, in particular, perhaps much more modestly, whether this is an isolated example of something like this, or whether we can find more examples, whether all those examples should involve some spontaneous breaking of spacetime symmetries, for instance, or can we do the same for internal symmetries?"
+    },
+    {
+      "start": 3312.58,
+      "end": 3340.25,
+      "text": "or in general whether one can find a structure in these cancellations that I just told you about. For us it was just a miracle that you sum up 11 very complicated terms and they all sum up to zero but maybe if one investigates the computation a little closer one can find the structure in the cancellations and maybe that's also instructive for other hierarchy problems like the cosmological constant problem for instance. Thank you."
+    }
+  ]
+}

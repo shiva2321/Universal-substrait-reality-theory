@@ -1,0 +1,76 @@
+
+==============================================================================
+A. Checks of the construction
+==============================================================================
+  g5 R D is Hermitian: max |H - H^dagger| = 0.00e+00   (so |eig(H)| = singular values of D)
+  Q = 0, no noise, M5 = 1, periodic in space (an exact p = 0 chiral mode): sigma_min = 5.0e-15, 4.2e-16, 5.5e-16, 9.1e-16  for Ls = 4, 8, 12, 16
+  (M5 = 1 is the free-field optimum: the p = 0 surface modes do not overlap at all; the residual is zero to machine precision.)
+  free, M5 = 0.5: sigma_min = 4.74e-02, 2.93e-03, 1.83e-04 for Ls = 4, 8, 12; expected (1 - M5)^Ls = 6.25e-02, 3.91e-03, 2.44e-04
+  free, M5 = 0.8: sigma_min = 1.54e-03, 2.46e-06, 3.93e-09 for Ls = 4, 8, 12; expected (1 - M5)^Ls = 1.60e-03, 2.56e-06, 4.10e-09
+
+==============================================================================
+B. The Hermitian Wilson kernel H_W = g5 (D_W - M5): near-zero modes against roughness (L = 12, M5 = 1, 80 media)
+==============================================================================
+  phase  sd 0.0 (plaquette-angle sd ~ 0.0 rad):  lowest |lambda_W|: median 0.978, 5th percentile 0.978, min 0.978
+  phase  sd 0.1 (plaquette-angle sd ~ 0.2 rad):  lowest |lambda_W|: median 0.892, 5th percentile 0.865, min 0.861
+  phase  sd 0.2 (plaquette-angle sd ~ 0.4 rad):  lowest |lambda_W|: median 0.751, 5th percentile 0.667, min 0.589
+  phase  sd 0.3 (plaquette-angle sd ~ 0.6 rad):  lowest |lambda_W|: median 0.584, 5th percentile 0.446, min 0.315
+  phase  sd 0.5 (plaquette-angle sd ~ 1.0 rad):  lowest |lambda_W|: median 0.182, 5th percentile 0.027, min 0.004
+  phase  sd 0.8 (plaquette-angle sd ~ 1.6 rad):  lowest |lambda_W|: median 0.013, 5th percentile 0.002, min 0.001
+  phase  sd 1.2 (plaquette-angle sd ~ 2.4 rad):  lowest |lambda_W|: median 0.007, 5th percentile 0.001, min 0.001
+  length sd 0.1 (plaquette-angle sd ~ 0.0 rad):  lowest |lambda_W|: median 0.874, 5th percentile 0.843, min 0.840
+  length sd 0.3 (plaquette-angle sd ~ 0.0 rad):  lowest |lambda_W|: median 0.650, 5th percentile 0.589, min 0.567
+  length sd 0.6 (plaquette-angle sd ~ 0.0 rad):  lowest |lambda_W|: median 0.391, 5th percentile 0.345, min 0.332
+  length sd 1.0 (plaquette-angle sd ~ 0.0 rad):  lowest |lambda_W|: median 0.165, 5th percentile 0.131, min 0.105
+  The lowest |lambda_W| is the gap that sets the per-layer decay of the residual chiral breaking; a gap that closes means the e^(-omega Ls) is lost.
+
+==============================================================================
+B2. Pockets: the fraction of Wilson-kernel modes near zero (L = 16, 40 media per point), against roughness
+==============================================================================
+  A region where the kernel gap has closed has NO exponential protection: its chiral breaking is order one.  An electron spread over many
+  grains averages over the medium, so (guess) its residual mass is at least  M0 x (fraction of the medium in such pockets).
+  phase  sd 0.30: fraction of modes with |lambda_W| < 0.01: 0.00e+00;  < 0.03: 0.00e+00;  < 0.1: 0.00e+00
+  phase  sd 0.50: fraction of modes with |lambda_W| < 0.01: 0.00e+00;  < 0.03: 1.46e-04;  < 0.1: 4.88e-04
+  phase  sd 0.65: fraction of modes with |lambda_W| < 0.01: 3.91e-04;  < 0.03: 1.61e-03;  < 0.1: 5.47e-03
+  phase  sd 0.80: fraction of modes with |lambda_W| < 0.01: 1.71e-03;  < 0.03: 4.93e-03;  < 0.1: 1.50e-02
+  length sd 0.60: fraction of modes with |lambda_W| < 0.01: 0.00e+00;  < 0.03: 0.00e+00;  < 0.1: 0.00e+00
+  length sd 1.00: fraction of modes with |lambda_W| < 0.01: 0.00e+00;  < 0.03: 0.00e+00;  < 0.1: 0.00e+00
+  length sd 1.40: fraction of modes with |lambda_W| < 0.01: 0.00e+00;  < 0.03: 0.00e+00;  < 0.1: 6.74e-03
+  length sd 2.00: fraction of modes with |lambda_W| < 0.01: 1.51e-03;  < 0.03: 7.81e-03;  < 0.1: 3.20e-02
+  phase noise: ln(fraction with |lambda_W|<0.1) ~ -1.9 -1.42/sd^2  (Gaussian-tail law, fit over the three non-zero points, sd 0.5..0.8)
+    extrapolated to link sd 0.1 (QED at the cutoff, plaquette sd ~0.21 rad -> link sd ~0.1): fraction ~ exp(-144) = 4.7e-63
+    extrapolated to link sd 0.2 (a stronger gauge sector, link sd 0.2): fraction ~ exp(-37) = 6.1e-17
+  (guess) Reading: residual mass fraction ~ pocket fraction, so the medium must keep pockets rarer than 1 grain in 1e23 for a 1e-23 mass.
+  The Gaussian-tail extrapolation (3 non-zero points, sd 0.5..0.8) puts the limit at link-phase sd ~ 0.17 (plaquette-angle sd ~ 0.33 rad); a weak U(1)
+  (plaquette sd sqrt(2 pi alpha) = 0.21 rad) passes, a strongly coupled sector at the grain scale does not.  Random link STRENGTH noise (random
+  grain spacing, sd up to 1.0) leaves the gap open (lowest |lambda_W| >= 0.1 in all media), so a Poisson-like spacing is not by itself a problem in this toy.
+
+==============================================================================
+C. Smallest singular value of the domain-wall operator in the Q = 1 background (L = 6, M5 = 1, 6 media per point)
+==============================================================================
+  phase  sd 0.0: sigma_min = 6.0e-05, 1.1e-06, 9.0e-08, 1.0e-08, 1.3e-09, 2.7e-11  for Ls = 4, 6, 8, 10, 12, 16;  rate omega = 1.18 per layer
+  phase  sd 0.1: sigma_min = 2.8e-04, 6.5e-05, 9.5e-06, 3.0e-06, 4.1e-07, 2.6e-08  for Ls = 4, 6, 8, 10, 12, 16;  rate omega = 0.78 per layer
+  phase  sd 0.2: sigma_min = 1.8e-03, 2.4e-04, 7.0e-05, 2.1e-05, 5.4e-06, 4.7e-07  for Ls = 4, 6, 8, 10, 12, 16;  rate omega = 0.67 per layer
+  phase  sd 0.3: sigma_min = 4.1e-03, 1.2e-03, 2.4e-04, 1.2e-04, 1.4e-05, 4.3e-06  for Ls = 4, 6, 8, 10, 12, 16;  rate omega = 0.59 per layer
+  phase  sd 0.5: sigma_min = 2.0e-02, 7.3e-03, 4.3e-03, 1.7e-03, 1.2e-03, 4.2e-04  for Ls = 4, 6, 8, 10, 12, 16;  rate omega = 0.32 per layer
+  phase  sd 0.8: sigma_min = 1.4e-01, 3.8e-02, 6.4e-02, 3.8e-02, 2.8e-02, 4.0e-02  for Ls = 4, 6, 8, 10, 12, 16;  rate omega = 0.09 per layer
+  length sd 0.3: sigma_min = 7.0e-03, 1.1e-03, 2.8e-04, 8.2e-05, 1.3e-05, 2.7e-06  for Ls = 4, 6, 8, 10, 12, 16;  rate omega = 0.66 per layer
+  length sd 0.6: sigma_min = 3.8e-02, 8.9e-03, 3.0e-03, 1.5e-03, 7.8e-04, 1.0e-04  for Ls = 4, 6, 8, 10, 12, 16;  rate omega = 0.47 per layer
+  volume check, phase sd 0.3, L = 6: sigma_min = 4.0e-03, 2.5e-04, 3.8e-05 for Ls = 4, 8, 12 (single medium)
+  volume check, phase sd 0.3, L = 8: sigma_min = 2.8e-03, 4.3e-04, 1.3e-05 for Ls = 4, 8, 12 (single medium)
+
+==============================================================================
+D. Meaning: layers needed for a residual 1e-23, and how smooth the medium must be
+==============================================================================
+  phase  sd 0.0: omega = 1.18/layer  ->  Ls = 40 layers for m_res = 1e-23 (hidden length = Ls grain spacings)
+  phase  sd 0.1: omega = 0.78/layer  ->  Ls = 61 layers for m_res = 1e-23 (hidden length = Ls grain spacings)
+  phase  sd 0.2: omega = 0.67/layer  ->  Ls = 73 layers for m_res = 1e-23 (hidden length = Ls grain spacings)
+  phase  sd 0.3: omega = 0.59/layer  ->  Ls = 84 layers for m_res = 1e-23 (hidden length = Ls grain spacings)
+  phase  sd 0.5: omega = 0.32/layer  ->  Ls = 158 layers for m_res = 1e-23 (hidden length = Ls grain spacings)
+  phase  sd 0.8: omega = 0.09/layer  ->  Ls = 584 layers for m_res = 1e-23 (hidden length = Ls grain spacings)
+  length sd 0.3: omega = 0.66/layer  ->  Ls = 76 layers for m_res = 1e-23 (hidden length = Ls grain spacings)
+  length sd 0.6: omega = 0.47/layer  ->  Ls = 110 layers for m_res = 1e-23 (hidden length = Ls grain spacings)
+  Reading: the exponential survives roughness, but its rate per grain layer drops (1.2 clean, 0.6-0.8 for gauge-size noise, 0.3-0.5 for strong noise)
+  and it is gone when the Wilson-kernel gap closes (link-phase sd about 0.8 rad).  So 51 e-folds (the Planck-wall electron) cost 40 to 150 grain
+  layers of hidden direction in a rough medium, against 40 on a clean lattice: the layer count is the same number as E71's 'l = 55', now with a
+  roughness-dependent rate.  The 1e-23 target also needs the medium's pockets (closed kernel gap) rarer than 1 grain in 1e23 (see B2).

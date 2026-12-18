@@ -1,0 +1,11 @@
+(A) SM generation, Y3 / grav Y / SU2^2 Y / SU3^2 Y / doublets (Witten needs even)
+  Nc=1: ['0', '0', '0', '0', '2']
+  Nc=3: ['0', '0', '0', '0', '4']
+  Nc=5: ['0', '0', '0', '0', '6']
+  Nc=3, drop right-handed e^c (left-only content not completed): ['-1', '-1', '0', '0', '4']
+  Nc=3, drop the lepton doublet: ['1/4', '1', '1/2', '0', '3']
+  Nc=3, wrong Y_Q=1/3: ['-3/4', '0', '1/2', '0', '4']
+  2D edge 3-4-5-0: sum qL^2 - sum qR^2 = 0 (0 = consistent single-wall gauge theory)
+  2D edge single doublet q=1 left only: sum = 1 (anomalous: needs bulk inflow or partner wall)
+(B) causal set, 400 points in 3+1: relations 6919; reflected copy identical? True
+    spatial handedness of point 4-tuples flips under mirror in 3000 of 3000 (so the points know it), causal order is blind to it

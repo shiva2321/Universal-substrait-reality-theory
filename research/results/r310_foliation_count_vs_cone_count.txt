@@ -1,0 +1,41 @@
+r310  E305  grains counted on a foliation instead of in the light cone
+
+(A) Size.  V_fol = Vc * int_0^t0 a^3 dt  (Vc = comoving volume of the whole universe, a0 = 1).  V_cone = past-cone 4-volume (real LCDM).
+    particle-horizon ball V_obs = 134.7 (c/H0)^3, int a^3 dt = 0.2679/H0, V_cone = 0.1230 H0^-4;  V_obs * I3 / V_cone = 293.6
+      Vc / V_obs  V_fol [H0^-4]  xi_fol = Lambda_obs sqrt(V_fol)   inside [1/8pi, 8pi]?
+           1e+00      3.610e+01                           12.346                    yes
+           3e+00      1.083e+02                           21.384                    yes
+           1e+01      3.610e+02                           39.042                     NO
+           1e+02      3.610e+03                          123.462                     NO
+           1e+03      3.610e+04                          390.420                     NO
+           1e+04      3.610e+05                         1234.618                     NO
+           1e+06      3.610e+07                        12346.178                     NO
+           1e+10      3.610e+11                      1234617.793                     NO
+           1e+30      3.610e+31            12346177934723734.000                     NO
+    => the observed size is reproduced (coefficient in [1/8pi, 8pi]) only if Vc / V_obs lies between 1.0e-05 and 4: a universe at most ~2 times the observable
+       radius.  For an infinite or very large universe the foliation count gives Lambda -> 0 (xi -> infinity): the size success belongs to the LIGHT-CONE count,
+       a causal patch, not to a foliation of the whole universe.  A preferred foliation does not help unless the universe is compact and small.
+
+(B) Mean field: rho_L = beta / (3 sqrt(I)), I = int a^3 dt (fresh, H0-free; omega_m, beta fitted; same data and engine as r308)
+    best fit: omega_m = 0.1175, beta = 0.2417, H0 = 48.5;  chi2 - chi2(LCDM) = +2116.6;  Omega_L today = 0.501
+    early shares at the best fit: BBN 6.83e-11, CMB 3.59e-03, z<50 max 1.37e-01
+    shape: rho_L falls like I^(-1/2) ~ t^(-3/2) in the matter era (a^(-9/4)), steeper than a constant and shallower than matter: the dark-energy share grows as a^(3/4)
+    and rho_L(z=1)/rho_L(0) = 4.5 (a constant would be 1; the data allow 0.7-1.3).
+
+(C) Zero-mean noise on the foliation: Lambda = beta S'/I, S' Wiener in I.  Omega_L = Lambda / (3 H^2) = [beta / (3 H^2 sqrt(I))] N,  N a unit OU process in ln I (rate 1/2).
+    profile sigma(a) per unit beta  (rms of Omega_L before feedback):
+    a=2e-10: 2.434e-12  a=3e-09: 1.551e-10  a=1e-06: 7.977e-07  a=9e-04: 7.276e-03  a=1e-02: 5.215e-02  a=1e-01: 2.984e-01  a=5e-01: 9.994e-01  a=1e+00: 1.681e+00
+    ratio today / BBN = 1.1e+10, today / CMB epoch = 2.3e+02  (cone count: ratio 0.66 to 1.5, E252)
+    => with Vc finite the share is NOT fixed: for the beta that makes Omega_L ~ 0.7 today the share at nucleosynthesis and recombination is tiny and the early universe passes.
+    late test grid a = 0.01 to 1 (498 points), reference LCDM (SN + BAO shape): Omega_m = 0.307, chi2 = 711.2
+    Monte Carlo (fresh stationary N at a = 0.01, full feedback, closure H^2 = rho_NL + Lambda/3), per beta:
+      beta  histories  alive  P(Om_today in .65-.72)  + steady 30%  + z<50 (<0.02)  P(dchi2<4)  min dchi2  median dchi2
+      0.05    2000000  1.000                0.00e+00      0.00e+00        0.00e+00    0.00e+00 1000000000.0           nan   (14 s)
+      0.10    2000000  1.000                0.00e+00      0.00e+00        0.00e+00    0.00e+00 1000000000.0           nan   (11 s)
+      0.20    2000000  1.000                1.50e-06      0.00e+00        0.00e+00    0.00e+00       70.8            83   (12 s)
+      0.30    2000000  0.985                1.20e-03      1.25e-05        5.00e-06    5.00e-07        1.2           320   (13 s)
+      0.50    2000000  0.798                2.91e-02      5.75e-05        1.70e-05    0.00e+00       16.6           897   (17 s)
+      0.80    2000000  0.471                5.87e-02      2.10e-05        3.50e-06    0.00e+00       81.6          2025   (20 s)
+
+    Reading: the foliation count fixes the EARLY universe (shares of 1e-5 to 1e-8 at nucleosynthesis and recombination because Vc is a second scale), but the late supernova + BAO test
+    still fails like the cone count: the noise has a memory of about a Hubble time, so Lambda changes by O(1) between z = 0 and z = 1 (E252).  Steadiness is the killer, not the early universe.

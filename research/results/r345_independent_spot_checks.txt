@@ -1,0 +1,76 @@
+
+==============================================================================
+A. Koide ratio from PDG masses
+==============================================================================
+  Q = 0.6666645 +- 0.0000051   (THEORY_CURRENT: 0.6666645 +- 0.0000051);   (Q-2/3)/sigma = -0.43
+  u^2 = 6 (Q - 1/3) = 1.999987   (Koide: 2);  fractional miss -6.61e-06
+  Brannen phase: found assignment ((2, 1, 0), np.float64(-0.22222476190402585), np.float64(1.414208888561729))  (2/9 = 0.222222)
+  predicted m_tau = 1776.9690 MeV;  PDG 1776.93 +- 0.09  -> +0.43 sigma   (THEORY_CURRENT: 1776.969, +0.43 sigma)
+
+==============================================================================
+B. QED dressing: one-loop shift of Q between a scale mu and the pole
+==============================================================================
+  mu =     1e+03 MeV: Q(mu) - Q(pole) = +1.157e-03
+  mu =  9.12e+04 MeV: Q(mu) - Q(pole) = +1.175e-03
+  mu =     1e+06 MeV: Q(mu) - Q(pole) = +1.186e-03
+  mu =     1e+12 MeV: Q(mu) - Q(pole) = +1.247e-03
+  mu =     1e+19 MeV: Q(mu) - Q(pole) = +1.328e-03
+  THEORY_CURRENT: +1.15e-3 for any cutoff above m_tau; +1.26e-3 from published MS-bar masses at M_Z
+  Q from MS-bar masses at M_Z (XZZ 2012 values typed from memory): 0.667929;  minus pole Q = +1.264e-03
+  sigma of the pole Q is 5.1e-06, so the shift is 261 sigma (THEORY_CURRENT: 226 sigma)
+
+==============================================================================
+C. Arithmetic: UHE photon ratio, wall, kappa of real composites
+==============================================================================
+  |eta| = 0.67 vs 0.0149: ratio  45.0   [E141 eta, Auger 5 sigma edge 0.0149 (E141 text)]
+  |eta| = 0.67 vs 0.02: ratio  33.5   [E141 eta, limit 0.020 (THEORY_CURRENT sec. 9 wording)]
+  |eta| = 0.83 vs 0.02: ratio  41.5   [E140 eta, limit 0.020]
+  |eta| = 0.67 vs 0.015: ratio  44.7   [E141 eta, limit 0.015]
+  electron kappa allowed = 7.25e-07  (limit radius 2.8e-19 m);  shortfall for kappa=1.99: 2.74e+06
+  muon     kappa allowed = 1.50e-04  (limit radius 2.8e-19 m);  shortfall for kappa=1.99: 1.33e+04
+  tau      kappa allowed = 2.52e-03  (limit radius 2.8e-19 m);  shortfall for kappa=1.99: 7.89e+02
+  pi+ (r_ch 0.659 fm, typed)   kappa = M r/hbar c = 0.47
+  K+ (0.560 fm, typed)         kappa = M r/hbar c = 1.40
+  proton (0.841 fm)            kappa = M r/hbar c = 4.00
+  The wall kappa >= 1.99 is a bag/soliton number (rms radius of the confined quanta), the composites use CHARGE radii; apples and pears,
+  and the electron limit is a contact-interaction scale (LEP Bhabha), not an rms radius.  Direction of the conclusion is not affected.
+
+==============================================================================
+D. Size of an everpresent Lambda: how much of 'right size' is convention?
+==============================================================================
+  Lambda = 1.091e-52 1/m^2;  Lambda l_P^2 = 2.85e-122;  rho_L/rho_P = 1.13e-123;  8 pi rho_L/rho_P = 2.85e-122
+  past-light-cone 4-volume (flat LCDM, repo integrator) = 1.72e+243 Planck 4-volumes   (THEORY_CURRENT: 1.7e243)
+  1/sqrt(V) = 2.41e-122   vs  Lambda l_P^2 = 2.85e-122  (ratio 1.18)
+  Same 1/sqrt(V) against rho_L/rho_P: ratio 0.047;  against 8 pi rho_L/rho_P: ratio 1.18
+  V x 1.00 (repo V): 1/sqrt(V) = 2.41e-122
+  V x 2.50 (V = (c t0)^4-style estimate (x2.5)): 1/sqrt(V) = 1.52e-122
+  V x 0.25 (V a factor 4 smaller (causal diamond-type)): 1/sqrt(V) = 4.82e-122
+  => the exponent (10^-122) is reproduced; the coefficient is convention-dependent by a factor ~ 10-30 (8 pi, 4-volume definition) and alpha is free.
+
+==============================================================================
+E. Viscous damping of a gravitational wave (Hawking 1966): what does eta <~ 1e9 Pa s mean?
+==============================================================================
+  eta =  1.0e+08 Pa s over 40 Mpc: amplitude damping exponent 0.00768
+  eta =  1.0e+09 Pa s over 40 Mpc: amplitude damping exponent 0.0768
+  eta =  1.0e+10 Pa s over 40 Mpc: amplitude damping exponent 0.768
+  eta =  2.0e+69 Pa s over 40 Mpc: amplitude damping exponent 1.54e+59
+  KSS-saturating Planck medium (hbar/(4 pi l_P^3)): eta ~ 2.0e+69 Pa s
+  => a medium that is a Planck-density quantum fluid cannot sit near the KSS value; it must be >= 60 orders below it (or not couple as Hawking's fluid).
+
+==============================================================================
+G. Delta N_eff of two massless bosons at T_CMB
+==============================================================================
+  Delta N_eff = 4.403   (THEORY_CURRENT: 4.40)
+
+==============================================================================
+F. Late-data pipeline (late_data.py): does it reproduce a known result?
+==============================================================================
+  flat LCDM best fit on SN (1580) + 13 DESI DR2 BAO numbers: Omega_m = 0.307, chi2 = 711.2 (SN 699.4, BAO 11.8)
+  best w0wa (grid) vs best LCDM, SN diag + BAO: Delta chi2 = -8.9 at Om, w0, wa = (np.float64(0.31), np.float64(-0.85), np.float64(-0.3))
+    published: DESI DR2 BAO + Pantheon+ (+CMB) prefer w0wa over LCDM at 2.8 sigma (Delta chi2 ~ -10 to -17 with the CMB); BAO + SN alone is weaker
+  DESI-like point (w0, wa) = (-0.75, -0.86): Delta chi2 = -6.4
+  constant w = -0.9, Om free: Delta chi2 = -8.1 (Om 0.300)   -> scale for what 'none within 4 or 9' means
+  supernova rows used: 1580, distinct objects 1466, extra duplicate rows 114 (7.2 %); diag errors only, no systematic covariance
+  chi2/N of the SN part with diagonal errors = 0.44: the diagonal errors are larger than the scatter (peculiar-velocity terms), while the dropped
+  off-diagonal systematics (smooth in z) would make smooth shape changes cheaper.  Sign of the net effect on Delta chi2 is not known from this file;
+  Delta chi2 ~ 800-1000 survives any plausible change, but the cut at Delta chi2 4-9 (E253: best 5.9) is inside the pipeline's own systematic uncertainty.

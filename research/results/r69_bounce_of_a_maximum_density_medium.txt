@@ -1,0 +1,76 @@
+
+==============================================================================
+P1  Can matter pressure alone stop a collapse in GR?  (homogeneous ball, p = w rho)
+==============================================================================
+GR flow law for a homogeneous ball (marginally bound): H^2 = (8 pi G/3) rho,  continuity: drho/dt = -3 H rho (1+w).
+A bounce needs H to pass through zero.  H = 0 requires rho = 0.  For any w > -1, rho grows during collapse, so
+H^2 = (8 pi G/3) rho > 0 never vanishes: no bounce, for ANY stiffness, even w = 1 (the stiffest causal matter).
+  [exact; the general statement is Penrose's 1965 singularity theorem: once a trapped surface forms, matter obeying
+   the null energy condition cannot prevent a singularity.]  So 'a hard incompressible core' does NOT bounce in GR:
+   pressure itself gravitates.  A bounce needs the MEDIUM's own flow law to change, not just the matter.
+
+==============================================================================
+P2  A lattice medium has a bounded compression rate -> effective flow law with a maximum density
+==============================================================================
+Classical: H = b/gamma ; on the constraint b^2 = 8 pi G gamma^2 rho/3  ->  H^2 = 8 pi G rho/3 (GR).
+Lattice:   H = sin(2*b*lambda)/(2*gamma*lambda)
+H^2 on the constraint minus (8 pi G/3) rho (1 - rho/rho_c), with rho = rho_c sin^2(lam b): 0
+  -> exact.  rho_c = 3 / (8 pi G gamma^2 lambda^2).  As lambda -> 0 (continuum medium) rho_c -> infinity and GR returns.
+  Medium reading: on a lattice of spacing ~lambda, a 'momentum' only enters through shifts e^{i lambda b}, so it lives on a
+  circle (Brillouin zone) -- like a phonon's maximum frequency.  The compression rate H is bounded:
+  H_max^2 = 2 pi G rho_c / 3, reached at rho = rho_c/2.  Bounded compression rate  <=>  maximum density.
+  [established in loop quantum cosmology (Ashtekar, Pawlowski & Singh 2006; Taveras 2008); the lattice-substrate reading
+   is ours.  The same law follows from 'limiting curvature' mimetic gravity, a theory with a preferred time field
+   (Chamseddine & Mukhanov 2017) -- the khronon of E60.]
+  LQC value (area gap, gamma = 0.2375): rho_c = sqrt(3)/(32 pi^2 gamma^3) = 0.4094 rho_P = 2.11e+96 kg/m^3  (nuclear: 2.3e17 kg/m^3)
+
+==============================================================================
+P3  Collapse of a dust ball (Oppenheimer-Snyder) in the lattice medium
+==============================================================================
+  classical rho = 1/(6 pi G tau^2): H^2 - law = 0
+  bounce   rho = rho_c/(1 + 6 pi G rho_c tau^2): H^2 - law = 0
+  The bounce solution is symmetric in tau: the ball contracts, reaches rho_c at tau = 0, and re-expands --
+  the time-reverse of a black-hole collapse is a white-hole explosion, at the same place.
+  Width of the bounce in the ball's own time: 1/sqrt(6 pi G rho_c) = 0.360 t_P = 1.94e-44 s, whatever the mass.
+  w = 0.000: bounces at rho = 1.000000 rho_c, symmetric re-expansion (rho at +/-0.3 t: 0.3712 / 0.3710)
+  w = 0.333: bounces at rho = 1.000000 rho_c, symmetric re-expansion (rho at +/-0.3 t: 0.2493 / 0.2491)
+  w = 1.000: bounces at rho = 1.000000 rho_c, symmetric re-expansion (rho at +/-0.3 t: 0.1283 / 0.1285)
+
+==============================================================================
+P4  Outside the ball: the modified river law and its horizons
+==============================================================================
+Ball surface (areal radius R, dust, marginally bound): Rdot^2 = (2M/R)(1 - rho/rho_c), rho = 3M/(4 pi R^3).
+A radial E=1 geodesic of ds^2 = -f dt^2 + dr^2/f + r^2 dOmega^2 has Rdot^2 = 1 - f(R).  With beta = 3/(2 pi rho_c):
+  residual = 0
+  -> the exterior is f(r) = 1 - 2M/r + beta M^2/r^4, beta = 3/(2 pi rho_c).  In river form (E53):
+     r u^2 = 2 G M (1 - rho_mean(r)/rho_c),  rho_mean(r) = 3M/(4 pi r^3).
+     The inflow slows where the mean enclosed density nears rho_c and reverses inside: a whirlpool with a floor.
+  LQC: beta = 16 sqrt(3) pi gamma^3 = 1.1663; from rho_c: 1.1663 l_P^2 (Lewandowski, Ma & Yang, PRL 130, 101501 (2023))
+  df/dr = 0 at r^3 = 2 beta M;  f there = 1 - 3M/(2r);  horizons vanish when that is > 0:
+  smallest black hole: M_min = sqrt(16 beta/27) = 0.8314 m_P = 1.81e-08 kg.  Lighter collapsed objects have
+  no horizon at all: horizonless Planck-scale remnants (cf. Rovelli & Vidotto's white-hole remnants as dark matter).
+
+  mass                 r+ [l_P or m]          r- (inner)             bounce radius r_b      r-/r_b
+  2 m_P                    6.34e-35 m   1.912e-35 m   1.701e-35 m   1.123997
+  1e3 m_P                  3.233e-32 m   1.352e-34 m   1.35e-34 m   1.001398
+  1e23 kg (bouncing today) 0.0001485 m   2.245e-25 m   2.245e-25 m   1.000000
+  1 Msun                   2953 m   6.082e-23 m   6.082e-23 m   1.000000
+  Sgr A*                   1.269e+10 m   9.887e-21 m   9.887e-21 m   1.000000
+  For any large hole the inner horizon sits at the bounce radius (r- -> r_b, since r_b^3 = beta M/2).
+  A solar-mass star bounces at ~1e-22 m: far below a proton (8e-16 m), far above the Planck length.
+
+==============================================================================
+P5  Stability: the inner horizon again
+==============================================================================
+  f'(r-) -> -6M/r-^2 for large M, so kappa_- = 3M/r-^2 = 3 M^(1/3) (2/beta)^(2/3)  [Planck units]
+  1 Msun: kappa+ = 2.74e-39/t_P (e-fold 1.97e-05 s);  kappa- = 1.94e+13/t_P (e-fold 2.79e-57 s)
+  Sgr A*: kappa+ = 6.37e-46/t_P (e-fold 84.7 s);  kappa- = 3.15e+15/t_P (e-fold 1.71e-59 s)
+  Anything that falls in after the star is blueshifted at r- by one e-fold every ~1e-57 s (solar mass): this
+  'regular' black hole has the same mass-inflation problem as Kerr (Carballo-Rubio, Di Filippo, Liberati, Pacilio &
+  Visser, JHEP 07 (2018) 023).  The steady, eternal version (white hole in a NEW universe after an infinite chain of
+  horizons) is therefore unstable.  What survives: the bounce must happen FAST compared with the build-up, i.e. a
+  short black-hole phase followed by a white-hole explosion in OUR universe (Barcelo, Carballo-Rubio & Garay 2016;
+  single-region geometry: Han, Rovelli & Soltani 2023).  The outside delay is then set by quantum effects at the
+  outer horizon (tau ~ M^2 estimate, E62), not by this classical metric.  [open]
+
+[runtime] 2.5 s

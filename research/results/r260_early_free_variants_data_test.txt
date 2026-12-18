@@ -1,0 +1,10 @@
+
+==============================================================================
+Late data test for the early-free variants (3e7 histories each, started from stage-1 survivors)
+==============================================================================
+  reference: best flat LCDM chi^2 = 711.2; Delta chi^2 = chi^2(history) - that (SN + BAO shape, H0, r_d, M marginalised).
+     variant  alpha  histories  P(today)    P(30%)  median    min     P(<4)     P(<9)    P(<25)   P(<100)  (per history)
+        pow2  0.700    3.0e+07  4.53e-02  1.66e-04    1090    5.9   0.0e+00(0)   6.7e-08(2)   1.4e-06(42)   1.9e-04(5555)   [351s]
+   collapsed  0.700    3.0e+07  4.65e-02  3.21e-05    1694   12.4   0.0e+00(0)   0.0e+00(0)   3.3e-08(1)   1.1e-05(320)   [688s]
+    step3e-2  0.264    3.0e+07  1.17e-02  1.29e-05    1115    8.1   0.0e+00(0)   3.3e-08(1)   4.7e-07(14)   3.6e-05(1067)   [993s]
+    step3e-3  0.264    3.0e+07  1.04e-02  1.06e-05    1122    8.2   0.0e+00(0)   6.7e-08(2)   5.7e-07(17)   3.0e-05(914)   [1284s]

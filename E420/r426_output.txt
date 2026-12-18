@@ -1,0 +1,13 @@
+lmax=7  ||[J_i, n.tau]|| = 8.19e-13   ||[L_i, n.tau]|| = 6.93e+00  (J=L+tau/2)
+g=0.5: lowest levels E=[-0.118 -0.118  1.938  1.938  1.938  1.938  2.118  2.118  5.959  5.959
+  5.959  5.959]
+   J of those states: [0.5 0.5 1.5 1.5 1.5 1.5 0.5 0.5 2.5 2.5 2.5 2.5]
+g=2.0: lowest levels E=[-1.236 -1.236  1.172  1.172  1.172  1.172  3.236  3.236  5.394  5.394
+  5.394  5.394]
+   J of those states: [0.5 0.5 1.5 1.5 1.5 1.5 0.5 0.5 2.5 2.5 2.5 2.5]
+g=5.0: lowest levels E=[-4.099 -4.099 -1.385 -1.385 -1.385 -1.385  3.169  3.169  3.169  3.169
+  3.169  3.169]
+   J of those states: [0.5 0.5 1.5 1.5 1.5 1.5 2.5 2.5 2.5 2.5 2.5 2.5]
+J values are half-integers only: the doublet bound to a hedgehog carries half-integer angular momentum although both ingredients are bosonic.
+Weyl node at kz=+1.57: Berry flux/2pi = 1.000
+Weyl node at kz=-1.57: Berry flux/2pi = -1.000

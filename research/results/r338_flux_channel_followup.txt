@@ -1,0 +1,99 @@
+
+==============================================================================
+r338 / E333  The flux channel: like charges, the coupling's dependence on the alphabet, and a random substrate
+==============================================================================
+Part 1. FOUR defects (+,+,-,-) on the 8^3 torus, flux Monte Carlo (4 chains x 1e6 sweeps) against an exact Coulomb gas
+   weight exp(-K sum_{i<j} q_i q_j G(x_i - x_j)) with the lattice Green function; K from the EMPTY vacuum (E202: 1.110 at L = 16).
+   shell   n_vec   P(like) flux     P(like) Coulomb gas K=1.1     P(unlike) flux   P(unlike) Coulomb gas K=1.1
+    1.00      6   1.839e-03        1.836e-03                    2.089e-03         2.094e-03
+    1.41     12   1.893e-03        1.902e-03                    2.017e-03         2.021e-03
+    1.73      8   1.924e-03        1.922e-03                    1.998e-03         1.993e-03
+    2.00      6   1.919e-03        1.917e-03                    1.993e-03         2.001e-03
+    2.24     24   1.936e-03        1.936e-03                    1.977e-03         1.977e-03
+    2.45     24   1.943e-03        1.947e-03                    1.971e-03         1.971e-03
+    2.83     12   1.942e-03        1.960e-03                    1.968e-03         1.958e-03
+    3.00     30   1.957e-03        1.953e-03                    1.961e-03         1.958e-03
+    3.16     24   1.953e-03        1.954e-03                    1.962e-03         1.959e-03
+    3.32     24   1.961e-03        1.959e-03                    1.959e-03         1.959e-03
+    3.46      8   1.957e-03        1.965e-03                    1.957e-03         1.956e-03
+    3.61     24   1.960e-03        1.966e-03                    1.954e-03         1.955e-03
+    3.74     48   1.963e-03        1.960e-03                    1.951e-03         1.950e-03
+    4.00      3   1.969e-03        1.958e-03                    1.962e-03         1.964e-03
+    4.12     36   1.961e-03        1.962e-03                    1.948e-03         1.949e-03
+    4.24     24   1.963e-03        1.962e-03                    1.946e-03         1.950e-03
+    4.36     24   1.965e-03        1.962e-03                    1.947e-03         1.945e-03
+    4.47     12   1.966e-03        1.975e-03                    1.948e-03         1.953e-03
+    4.58     24   1.969e-03        1.968e-03                    1.948e-03         1.948e-03
+    4.69     24   1.971e-03        1.960e-03                    1.942e-03         1.947e-03
+    4.90     12   1.971e-03        1.958e-03                    1.950e-03         1.939e-03
+    5.00     12   1.964e-03        1.969e-03                    1.947e-03         1.949e-03
+    5.10     24   1.967e-03        1.967e-03                    1.942e-03         1.947e-03
+    5.20      8   1.982e-03        1.967e-03                    1.940e-03         1.941e-03
+    5.39     24   1.966e-03        1.973e-03                    1.942e-03         1.944e-03
+    5.66      3   1.972e-03        1.978e-03                    1.936e-03         1.943e-03
+    5.74      6   1.974e-03        1.974e-03                    1.944e-03         1.941e-03
+    5.83     12   1.969e-03        1.969e-03                    1.943e-03         1.943e-03
+    6.00      6   1.969e-03        1.969e-03                    1.945e-03         1.942e-03
+    6.40      6   1.968e-03        1.963e-03                    1.951e-03         1.941e-03
+    6.93      1   1.955e-03        1.990e-03                    1.942e-03         1.948e-03
+
+   best-fit Coulomb-gas coupling from the LIKE-pair distribution   : K = 1.16 +- 0.01   (chi2 min 118 for 30 shells)
+   best-fit Coulomb-gas coupling from the UNLIKE-pair distribution : K = 1.02 +- 0.01   (chi2 min 177)
+   K = 0 (no force) gives chi2 = 3327 (like) and 4434 (unlike); the K = 1.1 prediction gives 141 and 181
+   probability of the closest shells relative to uniform (1/511): like pairs at d = 1: 0.94, d = sqrt3: 0.98 ; unlike pairs at d = 1: 1.07
+   -> like charges are pushed apart (probability below uniform) and unlike ones pulled together; both are given by ONE Gaussian K.
+
+Part 2. the coupling versus the flux alphabet {-m..m}  (all allowed configurations equally likely; vacuum, L = 12, modes k = 2 pi j/12, j=1..3)
+   m    <n^2> per link    K(k) at j=1,2,3                          K0 (k->0)    K0/(4 pi) = 'alpha per cell' if T a/(hbar c)=1     1/alpha
+   1    0.604             1.104  1.110  1.105   1.106        0.0880                                            11.4
+   2    1.741             0.383  0.384  0.384   0.384        0.0305                                            32.8
+   3    3.447             0.193  0.194  0.193   0.193        0.0154                                            65.0
+   4    5.724             0.116  0.116  0.117   0.116        0.0092                                            108.5
+   -> K falls roughly like 1/<n^2> as the alphabet widens: it is a property of the medium (here the number of allowed flux values),
+      not a constant.  The coupling felt by a charge is alpha = K (T a/(hbar c))/(4 pi), where T is the medium's own temperature (the entropic
+      force is proportional to T) and a its cell size: TWO numbers (the alphabet and T a/(hbar c)), neither fixed by the medium.
+   with T a/(hbar c) = 1, 4 pi alpha = K: needs K = 0.0917 for alpha = 1/137.036; the alphabets give K = 1.106, 0.384, 0.193, 0.116 -> one integer can land within a
+   factor ~1.5 of any target between them; nothing selects m.  (Extrapolating K ~ 1/<n^2>: m = 5, 6 give about 0.07 and 0.05.)
+
+Part 3. a RANDOM substrate: points at random in an 8^3 box (density 1), links between points closer than 1.35, triangles of the clique complex as
+   the elementary flux moves; same equal-weight integer flux {-1,0,1}, same hard-core + / - defect pair.
+   graph   edges  triangles   G_graph = c G_continuum + b:   c      scatter/std     c(axis pairs)   c(diagonal pairs)   anisotropy
+   0       2619     4176                                  0.748   0.897           0.745           0.762              -2.2 %
+   1       2542     3997                                  0.819   0.844           0.828           0.895              -7.4 %
+   2       2650     4347                                  0.745   0.814           0.757           0.755              +0.2 %
+   3       2727     4534                                  0.680   0.769           0.682           0.622              +9.6 %
+   cubic lattice, same box and range: c = 1.002, scatter/std = 0.125, anisotropy axis/diagonal = +32.0 %
+
+   entropic force on the random graph: Gaussian theory says P(i,j) ~ exp(-(K/2) R_ij) with R_ij = G_ii + G_jj - 2 G_ij the effective resistance
+   (on a cubic lattice R = 2 (G(0) - G(d)), so the same K as in E202).  4 graphs x 1.5e6 sweeps, pairs binned by R in 40 quantile bins:
+   fitted K for the 4 graphs: 0.971, 1.065, 0.990, 0.986
+   mean K = 1.003 +- 0.021 (spread of the 4 graphs).  Cubic lattice (E202, same definition): 1.09 +- 0.03.
+   correlation between ln P and R over the 40 bins x 4 graphs: -0.98
+
+   split test: ln P(i,j) = const + K_self * [-(G_ii + G_jj)/2] + K_cross * G_ij   (Poisson regression on the pair counts, nearest 20 % of pairs dropped).
+   The Gaussian theory says K_self = K_cross = K.  K_self is each defect's own energy (local density); K_cross is the force between the two.
+   graph 0: K_self = 0.991 +- 0.024   K_cross = 1.122 +- 0.134   deviance/dof = 1.03  (1185405 counts)
+   graph 1: K_self = 1.064 +- 0.026   K_cross = 1.160 +- 0.134   deviance/dof = 1.04  (1183373 counts)
+   graph 2: K_self = 0.986 +- 0.022   K_cross = 1.222 +- 0.136   deviance/dof = 1.04  (1183642 counts)
+   graph 3: K_self = 0.981 +- 0.024   K_cross = 0.891 +- 0.142   deviance/dof = 1.05  (1184493 counts)
+   mean over the 4 graphs: K_self = 1.006 +- 0.020, K_cross = 1.099 +- 0.072  (errors from the graph-to-graph spread; the per-graph errors ignore Monte Carlo correlation)
+
+   what R is made of on a random graph: <R_ij> and its spread at fixed Euclidean distance r (minimum-image distance on the torus):
+   graph 0:  r 1.5-2.0: 0.274 +- 0.094   r 2.0-2.5: 0.287 +- 0.087   r 2.5-3.0: 0.298 +- 0.087   r 3.0-3.5: 0.306 +- 0.086
+   graph 1:  r 1.5-2.0: 0.295 +- 0.090   r 2.0-2.5: 0.305 +- 0.085   r 2.5-3.0: 0.312 +- 0.081   r 3.0-3.5: 0.317 +- 0.081
+   graph 2:  r 1.5-2.0: 0.276 +- 0.100   r 2.0-2.5: 0.291 +- 0.095   r 2.5-3.0: 0.302 +- 0.094   r 3.0-3.5: 0.307 +- 0.091
+   graph 3:  r 1.5-2.0: 0.262 +- 0.092   r 2.0-2.5: 0.276 +- 0.088   r 2.5-3.0: 0.289 +- 0.086   r 3.0-3.5: 0.294 +- 0.084
+   -> in this box R rises only from about 0.27 to 0.31 between r = 1.5 and 3.5, while its spread at fixed r is +-0.09: at these sizes R is mostly each point's
+      local density (the self-terms), and the distance dependence is a small, noisy part.  So the pair force on a random graph is a Gaussian-Green-function
+      force with strong cell-to-cell scatter; a clean 1/r with small scatter needs larger boxes (not run).
+   -> a flux medium on a lattice-free random substrate gives the same attraction between opposite defects, governed by the SAME kind of
+      Gaussian Green function, now of the random graph: a lattice is not needed.
+
+SUMMARY (computed here)
+   * Like charges repel, unlike attract, with one coupling (E202's gap closed).
+   * The coupling K depends on the flux alphabet and the medium's temperature; it is not fixed by the structure.
+   * The flux channel survives on a random substrate: the defect pair follows the Gaussian weight of the random graph's own Green function
+     (K = 1.00 overall; split into self-energy 1.01 and pair force 1.10, all of order 1 and within about 10 % of the cubic lattice's 1.1;
+     the random graph's own empty-vacuum K was not measured separately); the mean Green function shows no systematic
+     direction dependence (anisotropy spread +-7 %, mean 0, against +32 % for a cubic lattice of the same range), but single pairs scatter strongly
+     because at this box size the resistance is mostly local density.

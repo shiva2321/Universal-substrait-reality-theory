@@ -1,0 +1,30 @@
+# Book Quantum Gravitational Constant Discovery From Fine Structure Constant (?)
+
+- **Channel:** Antoine Khai Nguyen
+- **URL:** [https://www.youtube.com/watch?v=QfB8QP848_U](https://www.youtube.com/watch?v=QfB8QP848_U)
+- **Video ID:** `QfB8QP848_U`
+- **Duration:** 06:32
+- **Upload Date:** 20250615
+- **Detected Language:** `en` (100%) via `transcribe`
+- **Engine:** `large-v3-turbo` (`cuda` / `float16`) in 6.8s
+
+## Transcript
+
+- **[00:01](https://www.youtube.com/watch?v=QfB8QP848_U&t=0s)** This video is about my book titled as Quantum Gravitational Constant Discovery from Five Structure Constants. Based on my potential findings, Newton's gravitational constant g appears to have a constant twin, denminated here as quantum gravitational constant gk, and defined by the present equation.
+- **[00:37](https://www.youtube.com/watch?v=QfB8QP848_U&t=36s)** Based on my potential findings, the quantum gravitational constant Gk appears to be consistent with Newton's gravitational constant G. This is because, first, the two constants share the same SI unit,
+- **[00:53](https://www.youtube.com/watch?v=QfB8QP848_U&t=53s)** And second, the ratio between quantum gravitational constant gk and Newton's gravitational constant g matches the ratio between the electromagnetic force and gravity.
+- **[01:08](https://www.youtube.com/watch?v=QfB8QP848_U&t=68s)** Based on my potential findings, the equation of the quantum gravitational constant Gk, presented here, reveals the unification of the electromagnetic force and the gravitational force, both exerted on and by the same proton and electron. The electromagnetic force is materialized here
+- **[01:30](https://www.youtube.com/watch?v=QfB8QP848_U&t=90s)** by electric charges of the proton and the electron while the gravitational force is materialized by the masses thereof.
+- **[01:41](https://www.youtube.com/watch?v=QfB8QP848_U&t=100s)** Based on my potential findings, it turns out that by using the discovered quantum gravitational constant Gk, it becomes possible to reformulate some fundamental equations of quantum mechanics, such as the reduced Planck constant, the electron-bored radius, the reduced Compton wavelength, and the electron-classical radius.
+- **[02:09](https://www.youtube.com/watch?v=QfB8QP848_U&t=128s)** We can see in the reformulated equation of the reduced supply constant emerges the gravitational energy quanta that is constituted by the quantum gravitational content gk and the masses of the proton-electron pair. And in the reformulated equation of the reduced constant wavelength emerges the gravitational energy quanta
+- **[02:36](https://www.youtube.com/watch?v=QfB8QP848_U&t=155s)** that is constituted by the quantum gravitational constant gk and the mass on the proton only. We can see in the reformulated equation of the electron classical radius emerges the gravitational energy quanta that is constituted by the quantum gravitational constant gk and the mass on the proton only. The terms of the reformulated equation
+- **[03:04](https://www.youtube.com/watch?v=QfB8QP848_U&t=183s)** Clearly, she reveals that the so-called electron classical radius is, in fact, the basic proton's gravitational energy quanta, and this confirms the fact that everyone knows that the electron classical radius cannot be measured.
+- **[03:23](https://www.youtube.com/watch?v=QfB8QP848_U&t=202s)** And we can see also in the reformulated equation of the electron board radius emerges the gravitational energy quanta that is constituted by the quantum gravitational constant gk and the Barsan proton only and the quantizer is the inverse of the phi-structure constant.
+- **[03:46](https://www.youtube.com/watch?v=QfB8QP848_U&t=225s)** In conclusion, these reformulated equations of quantum mechanics via the discovered quantum gravitational constant gk reveal that the quantum gravitational content gk can become part of a gravitational energy quanta via the formula gkm over c squared, the same way that Newton's gravitational content g does via gm over c squared.
+- **[04:16](https://www.youtube.com/watch?v=QfB8QP848_U&t=255s)** The five-structured constant alpha can become a universal quantizer as part of a quantization mechanism that nature uses to determine many fundamental components at the quantum scale, such as the nuclei atoms.
+- **[04:35](https://www.youtube.com/watch?v=QfB8QP848_U&t=275s)** Based on my analysis, should the fundamental components, such as quanta and quantizer, of this potentially discovered quantum gravitational constant-based quantization mechanism at the quantum scale be the signature paradigm of quantum gravity, then the latter reveals itself as the heart of quantum mechanics.
+- **[05:01](https://www.youtube.com/watch?v=QfB8QP848_U&t=300s)** Based on my potential findings, this potentially discovered quantum gravitational constant-based quantization mechanism paradigm at a quantum scale appears to have a turn at a cosmic scale
+- **[05:15](https://www.youtube.com/watch?v=QfB8QP848_U&t=315s)** This is because my previous discovered Frequential Orbital Motion Quantization Mechanism and the Cosmic Scale shows exactly how capital-defined celestial objects, such as stars, organize the orbital motions, such as orbital velocity, radius, and period, of their captive celestial objects, such as planets.
+- **[05:43](https://www.youtube.com/watch?v=QfB8QP848_U&t=342s)** In a present diagram emerges the correspondence between a discovered quantum gravity paradigm and a discovered classical gravity paradigm via their respective equations.
+- **[05:57](https://www.youtube.com/watch?v=QfB8QP848_U&t=357s)** Finally, all the relevant details regarding the process, mathematical verification and demonstration can be found in the book Quantum Gravitational Constant Discovery, Form V Structure Constant. And my other relevant books are orbital velocity, radius quantization mechanisms hidden behind Newton-Einstein gravity,
+- **[06:25](https://www.youtube.com/watch?v=QfB8QP848_U&t=385s)** And finally, Heisenberg Kepler wave functions at quantum speed of gravity's six-cubes.

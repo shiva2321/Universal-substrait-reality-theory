@@ -1,0 +1,11 @@
+r535 results (run 2026-12-16, analysis tool; SPARC 147 gal, 2696 pts, Y_disk 0.5 Y_bulge 0.7; cH0(H0=70)=6.80e-10, cH0/2pi=1.08e-10)
+Rule (gbar = mu(g/a_s) g)                 best a_s     x(cH0/2pi)  scatter dex
+McGaugh RAR                               1.00e-10     0.92        0.133
+Verlinde-like g=gb+sqrt(a gb)             2.00e-10     1.84        0.133
+simple-mu MOND                            1.26e-10     1.16        0.133
+Deser-Levin thermal mu=x^2/(1+x^2)        3.98e-11     0.37        0.145  (natural a_s = cH0 = 6.8e-10: 17x too high)
+Unruh Planck-mode cutoff (mode wavelength < k c/H0)  1.00e-10   0.164   needs k = 4pi^2 cH0/a_s = 268 Hubble radii (natural k~1: a_s 270x too high)
+data slope d log gobs/d log gbar at gbar<5e-12: 0.42 (deep MOND 0.5)
+Cluster toy (RECALLED approximate inputs, RAR a0=1.06e-10): needed/observed M_dyn/M_b shortfall x1.5 (1 Mpc Coma-like), x1.3 (2 Mpc), x2.0 (0.5 Mpc Perseus-like)
+a0^2/(8 pi G) / (rho_Lambda c^2) = 1/(12 pi^2 Omega_L) = 0.0123
+CMB (CAMB 2.0.5, same H0, ombh2=0.0224; no extra gravity): LCDM peaks l=220,536,813 p2/p1=0.45 p3/p2=0.98; baryon-only l=294,400,770 p2/p1=0.77 p3/p2=0.51

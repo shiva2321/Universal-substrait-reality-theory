@@ -1,0 +1,27 @@
+== 1. Does equal temperature give a0? ==
+H0=67.4: cH0=6.548e-10  cH0/2pi=1.042e-10  cH0/6=1.091e-10  a0/cH0=0.162 (1/2pi=0.159)
+H0=73.0: cH0=7.093e-10  cH0/2pi=1.129e-10  cH0/6=1.182e-10  a0/cH0=0.149 (1/2pi=0.159)
+Unruh T=hbar a/(2 pi c k); dS T=hbar H/(2 pi k): equal at a=cH0 = 6.18 x a0_measured (= 2pi would be 6.28)
+Deser-Levin T_eff^2 ~ a^2+(cH)^2: at a=a0 the Unruh part is 2.6% of T^2
+
+== 2. Three redshift laws, a0(z)/a0(0) ==
+ z    H/H0   Hsqrt(1-q)/..  const(Lambda)
+0.0   1.00     1.00     1.00   q=-0.53
+0.5   1.32     1.12     1.00   q=-0.09
+0.9   1.69     1.27     1.00   q=+0.14
+1.5   2.37     1.58     1.00   q=+0.32
+2.0   3.03     1.92     1.00   q=+0.39
+2.3   3.46     2.15     1.00   q=+0.41
+4.0   6.33     3.71     1.00   q=+0.47
+q-form today a0 = cH0 sqrt(1-q0)/2pi = 1.288e-10
+
+== 3. Predicted offsets if a0 ~ H(z) ==
+z=0.9: E=1.69; BTFR at fixed v: M lower by 0.23 dex (or v at fixed M higher by 1.14x = 0.057 dex)
+z=1.5: E=2.37; BTFR at fixed v: M lower by 0.37 dex (or v at fixed M higher by 1.24x = 0.094 dex)
+z=2.3: E=3.46; BTFR at fixed v: M lower by 0.54 dex (or v at fixed M higher by 1.36x = 0.135 dex)
+
+== 4. phantom-DM fraction at g_N, RAR nu(y)=1/(1-exp(-sqrt y)) ==
+g_N= 1 a0: zeta(a0)=0.58  zeta(1.8a0)=0.90  zeta(3a0)=1.27
+g_N= 3 a0: zeta(a0)=0.21  zeta(1.8a0)=0.38  zeta(3a0)=0.58
+g_N= 5 a0: zeta(a0)=0.12  zeta(1.8a0)=0.23  zeta(3a0)=0.37
+g_N=11 a0: zeta(a0)=0.04  zeta(1.8a0)=0.09  zeta(3a0)=0.17

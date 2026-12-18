@@ -1,0 +1,112 @@
+r179 / E174 -- does the quantum ring choose its own flux and spacing?
+
+==============================================================================
+A. Flux potential of the fermion sea (exact continuum solver, m = M = 1, gap g = 10/M)
+==============================================================================
+  (the 3 light states carry all the flux dependence; heavy-state flux terms ~ e^{-M ell} = 1e-26)
+  theta = 0   : masses [9.38026558e-12 1.00000000e+00 1.00000000e+00]   (exact zero mode + a degenerate pair)
+  theta = pi  : masses [0.49999994 0.49999994 1.        ]   (three comparable masses, no hierarchy)
+  sea energy -sum s: lowest at theta = 3.142 (pi = 3.142); V(0) - V(pi) = +4.86e-05 (units M) = 0.54 x the lightest mass
+  -> the fermion sea chooses the flux with NO light state: masses (1, 1, 2) t. The flux with an
+     electron-like light state (theta=0) is the energy MAXIMUM. [computed]
+  Every species in the same ring has the same functional form of V(theta), so mixing species or
+  adding bosons only flips the sign of V (min <-> max): the vacuum flux is 0 or pi, never generic.
+
+==============================================================================
+B. Effective 3x3 tunnelling model vs the full continuum Dirac sea (theta = pi, g = 10)
+==============================================================================
+  even ring: light singular values / t = [1.         1.         2.00000023]  (effective model: 1, 1, 2)
+  change of the SUM of the 3 light singular values, in units of t, full solver vs effective model:
+   m=3 (alternate gaps, Z3-symmetric): eps=0.05: +0.0124 vs +0.0125  eps=0.10: +0.0496 vs +0.0497  eps=0.20: +0.1955 vs +0.1962  eps=0.40: +0.7477 vs +0.7505
+   m=2 (Z3-breaking): eps=0.05: +0.0033 vs +0.0033  eps=0.10: +0.0129 vs +0.0129  eps=0.20: +0.0499 vs +0.0501  eps=0.40: +0.1887 vs +0.1894
+   m=1 (Z3-breaking): eps=0.05: +0.0025 vs +0.0025  eps=0.10: +0.0100 vs +0.0100  eps=0.20: +0.0400 vs +0.0401  eps=0.40: +0.1615 vs +0.1621
+  worst relative deviation: 4.0e-03  -> the 3x3 model reproduces the light sector (g=10).
+  Heavy states (s ~ M): their change is UV-sensitive. With the mode cut-off n_max:
+     n_max=100: heavy-state change 3.896e-05   (light: 4.494e-06)
+     n_max=200: heavy-state change 4.256e-05   (light: 4.494e-06)
+     n_max=300: heavy-state change 4.557e-05   (light: 4.494e-06)
+  The heavy part grows with the cut-off (log-divergent): it is the fermion loop's correction to the
+  kink repulsion (Coleman-Weinberg renormalisation of the scalar potential, ~ cos(phi)). It has the
+  same e^{-m g} form as the scalar repulsion and is absorbed into its coefficient A (a free number).
+
+==============================================================================
+C. Stability of the even ring against displacement of folds
+==============================================================================
+  kink repulsion coefficient (exact static solution of the periodic sine-Gordon ring):
+     g =  6/m: pressure / (m^2 e^(-m g)) = 30.8127   (32 expected; U = 32 m e^(-m g))
+     g = 10/m: pressure / (m^2 e^(-m g)) = 31.9536   (32 expected; U = 32 m e^(-m g))
+     g = 14/m: pressure / (m^2 e^(-m g)) = 31.9987   (32 expected; U = 32 m e^(-m g))
+  hopping t = c0(m/M) M e^{-M g} from the full solver (theta = pi, g = 14):
+     m/M = 0.50: c0 = 5.7703
+     m/M = 0.75: c0 = 2.8266
+     m/M = 1.00: c0 = 1.9999
+     m/M = 1.25: c0 = 1.6480
+     m/M = 1.50: c0 = 1.4610
+     m/M = 2.00: c0 = 1.2732
+  sea curvature (E_sea = -sum s) of the even ring, per Z6 Fourier sector m of gap displacements:
+   theta_3 = 0 (no zero mode; the sea's choice): lambda_m (units of t, 1/M^2) = [-0.6667 -0.8889 -1.6667 -0.8889 -0.6667] for m = 1..5
+      = -2/3, -8/9, -5/3, -8/9, -2/3 -> exact fractions -0.6667 -0.8889 -1.6667
+  total curvature = alpha rho^2 + lambda_m with alpha = 32 rho e^{-rho g}/(c0 e^{-g}) per unit t. Stable iff
+     alpha rho^2 > 2/3 (m=1,5),  8/9 (m=2,4: Z3-breaking),  5/3 (m=3: dimerisation, Z3-symmetric)
+  => as the attraction wins (alpha falls) the FIRST mode to go unstable is m=3: the ring dimerises
+     (pairs of folds approach) with Z3 intact. Z3-breaking modes go unstable only later.
+  At theta_3 = pi the zero-mode level gives a cusp -|delta| in the m=3 mode: unstable at any alpha.
+  Window in m/M where alpha*rho^2 lies between the thresholds, for the electron's exponent g = 43.4/M
+     threshold dimerisation 5/3: m/M = 1.0569
+     threshold Z3-breaking 8/9: m/M = 1.0727
+     threshold Z3-breaking 2/3: m/M = 1.0799
+  -> for m/M < 1.057 the ring is stable and exactly even: masses (1,1,2) t.
+     the Z3-breaking window is only 0.023 wide in m/M;
+     for larger m/M the folds attract and collapse. A fermion multiplicity N_f shifts the window by
+     ln(N_f)/g ~ 0.09 for N_f = 45 but does not widen it.
+
+==============================================================================
+D. Ground states of E(gaps, theta) = alpha sum e^{-rho g_j} - sigma sum(light s)
+==============================================================================
+  sigma = +1: net fermionic; sigma = -1: boson-dominated (opposite sign). Gaps and flux free,
+  mean gap fixed, |gap deviation| <= 3.9/M (core-overlap limit). 14 random starts per point.
+   sigma=+1 rho=0.80 alpha=   0.3: collapse (no interior minimum)
+   sigma=+1 rho=0.80 alpha=   0.8: collapse (no interior minimum)
+   sigma=+1 rho=0.80 alpha=   1.2: collapse (no interior minimum)
+   sigma=+1 rho=0.80 alpha=   1.8: collapse (no interior minimum)
+   sigma=+1 rho=0.80 alpha=   3.0: even, theta_3=0.00, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=0.80 alpha=  10.0: even, theta_3=6.28, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=0.80 alpha= 100.0: even, theta_3=6.28, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=1.00 alpha=   0.3: collapse (no interior minimum)
+   sigma=+1 rho=1.00 alpha=   0.8: collapse (no interior minimum)
+   sigma=+1 rho=1.00 alpha=   1.2: dimerised, Z3 intact, theta_3=6.28, m/m_max=[0.7692 0.7692 1.    ], f=0.4580
+   sigma=+1 rho=1.00 alpha=   1.8: even, theta_3=6.28, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=1.00 alpha=   3.0: even, theta_3=6.28, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=1.00 alpha=  10.0: even, theta_3=0.00, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=1.00 alpha= 100.0: even, theta_3=6.28, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=1.05 alpha=   0.3: collapse (no interior minimum)
+   sigma=+1 rho=1.05 alpha=   0.8: dimerised, Z3 intact, theta_3=6.28, m/m_max=[0.9986 0.9986 1.    ], f=0.3339
+   sigma=+1 rho=1.05 alpha=   1.2: dimerised, Z3 intact, theta_3=0.00, m/m_max=[0.6688 0.6688 1.    ], f=0.5278
+   sigma=+1 rho=1.05 alpha=   1.8: even, theta_3=6.28, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=1.05 alpha=   3.0: even, theta_3=0.00, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=1.05 alpha=  10.0: even, theta_3=0.00, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=+1 rho=1.05 alpha= 100.0: even, theta_3=0.00, m/m_max=[0.5 0.5 1. ], f=0.6667
+   sigma=-1 rho=0.80 alpha=   0.3: even, theta_3=3.14, m/m_max=[7.1619e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=0.80 alpha=   0.8: even, theta_3=3.14, m/m_max=[6.3751e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=0.80 alpha=   1.2: even, theta_3=3.14, m/m_max=[7.8446e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=0.80 alpha=   1.8: even, theta_3=3.14, m/m_max=[1.1676e-15 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=0.80 alpha=   3.0: even, theta_3=3.14, m/m_max=[7.1812e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=0.80 alpha=  10.0: even, theta_3=3.14, m/m_max=[1.4252e-15 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=0.80 alpha= 100.0: even, theta_3=3.14, m/m_max=[1.065e-13 1.000e+00 1.000e+00], f=0.5000
+   sigma=-1 rho=1.00 alpha=   0.3: even, theta_3=3.14, m/m_max=[5.0775e-17 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.00 alpha=   0.8: even, theta_3=3.14, m/m_max=[2.1759e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.00 alpha=   1.2: even, theta_3=3.14, m/m_max=[9.5816e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.00 alpha=   1.8: even, theta_3=3.14, m/m_max=[5.0654e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.00 alpha=   3.0: even, theta_3=3.14, m/m_max=[1.6362e-15 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.00 alpha=  10.0: even, theta_3=3.14, m/m_max=[1.0594e-15 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.00 alpha= 100.0: even, theta_3=3.14, m/m_max=[2.7579e-14 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.05 alpha=   0.3: even, theta_3=3.14, m/m_max=[3.2e-16 1.0e+00 1.0e+00], f=0.5000
+   sigma=-1 rho=1.05 alpha=   0.8: even, theta_3=3.14, m/m_max=[1.3793e-15 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.05 alpha=   1.2: even, theta_3=3.14, m/m_max=[2.8203e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.05 alpha=   1.8: even, theta_3=3.14, m/m_max=[6.8666e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.05 alpha=   3.0: even, theta_3=3.14, m/m_max=[6.7951e-16 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.05 alpha=  10.0: even, theta_3=3.14, m/m_max=[6.6078e-15 1.0000e+00 1.0000e+00], f=0.5000
+   sigma=-1 rho=1.05 alpha= 100.0: even, theta_3=3.14, m/m_max=[4.9288e-14 1.0000e+00 1.0000e+00], f=0.5000
+  points with a Z3-broken ground state: 0 of 42; with a lepton-like hierarchy (f>=0.99): 0
+  -> the symmetric ring is stable for large alpha, collapses for small alpha, and in between nothing
+     Z3-broken appears as a ground state in this model. The hierarchy has to be put in by hand.

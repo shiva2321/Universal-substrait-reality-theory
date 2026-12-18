@@ -1,0 +1,73 @@
+
+==============================================================================
+A. The alpha triangle: Cs recoil, Rb recoil and the electron g-2
+==============================================================================
+  1/alpha  values [typed, checked against arXiv:2506.18328]:
+    Cs recoil (Berkeley 2018, Parker)      137.035999046 +- 27e-9   (relative 2.0e-10)
+    Rb recoil (Paris 2020, Morel)          137.035999206 +- 11e-9   (relative 8.0e-11)
+    electron g-2 + QED (Harvard 2023)      137.035999166 +- 15e-9   (relative 1.1e-10)
+
+  Pairwise differences (in 1/alpha), with combined 1-sigma:
+    Rb recoil (P - Cs recoil (B =  +160.0e-9  +- 29.2e-9   = +5.49 sigma  (relative +1.17e-09)
+    electron g-2 - Cs recoil (B =  +120.0e-9  +- 30.9e-9   = +3.89 sigma  (relative +8.76e-10)
+    electron g-2 - Rb recoil (P =   -40.0e-9  +- 18.6e-9   = -2.15 sigma  (relative -2.92e-10)
+
+  Self-check of the series: the Harvard a_e = 1.15965218059e-03 gives 1/alpha = 137.035999168
+  (published 137.035999166(15)): difference +1.6e-9, i.e. +0.11 of the quoted sigma.
+  Series pieces at alpha = 1/137.036:  C1:+1.161e-03, C2:-1.772e-06, C3:+1.480e-08, C4:-5.567e-11, C5:+4.556e-13
+
+  a_e predicted from each alpha, minus the Harvard measurement (units 1e-14; sigma from alpha's error and a_e error):
+    Cs recoil (Berkeley 2018, Parker)      a_e(pred) - a_e(exp) =   +102.8e-14   (sigma  26.3e-14)  -> +3.91 sigma
+    Rb recoil (Paris 2020, Morel)          a_e(pred) - a_e(exp) =    -32.4e-14   (sigma  16.0e-14)  -> -2.03 sigma
+    electron g-2 + QED (Harvard 2023)      a_e(pred) - a_e(exp) =     +1.4e-14   (sigma  18.2e-14)  -> +0.08 sigma
+  (the 10th-order coefficient 6.737 +- 0.159 adds +-1 e-14; hadronic term +-1e-14: both far below these differences)
+
+  What would be needed to heal the Cs-Rb split?  Relative gap in alpha:
+    Cs and Rb 1/alpha differ by 1.17e-09 of itself.  Recoil measures h/m_atom, so a species-dependent change in the recoil
+    velocity of 5.8e-10 (alpha ~ sqrt of it) between Cs and Rb would do it.  Compare the best bound on any species-
+    dependent inertia/weight difference: eta(Ti,Pt) = 1.5e-15 (MICROSCOPE final, [typed]) and, for the electron against a nucleon,
+    |k_e - k_n| < 2.1e-10 (E262).  Atoms-in-free-fall (Rb vs K, 1e-9 level) are comparable in size but are weight tests, not recoil tests.
+    => a medium effect acting on Cs and Rb differently at the 1e-9 level would be a new kind of effect (not EP-type); nothing in
+       the medium picture predicts one.  Most likely an experimental systematic (wavefront/phase, as Parker et al. discuss).
+
+==============================================================================
+B. The electron dossier: precise numbers, and what each demands
+==============================================================================
+  * Charge neutrality of atoms |q_p + q_e|/e
+      value: < 1e-21 [typed]  [measured]
+      demands: all electrons carry the same charge to 1e-21 (E71 used it); gauge-wave zero mode must be exactly flat
+  * Electron mass universality, free vs bound in H-like 12C5+, 28Si13+ (Penning trap g-factor)
+      value: agree to ~1e-11 [typed]  [measured]
+      demands: binding energy up to 2e-4 m c^2 (Si: Z alpha = 0.10) adds inertia exactly as E=mc^2: needs ONE light cone
+  * Electron g-2 vs QED+SM (using Rb alpha)
+      value: theory(Rb alpha) - exp = -32e-14 (+-16e-14); with Cs alpha +103e-14 (+-26e-14)  [computed above]
+      demands: no room for structure: a_e agrees at 1e-10 relative; a compositeness scale Lambda gives delta_a ~ (m/Lambda)^2
+  * H 1S-2S frequency
+      value: 2 466 061 413 187 035(10) Hz = 4e-15 relative [typed]  [measured]
+      demands: QED + electron/proton masses; theory limited by the proton radius (other thread)
+  * Positron vs electron: charge/mass/g
+      value: |m+ - m-|/m < 8e-9, g-factors equal to 2e-12 [typed]  [measured]
+      demands: particle and antiparticle exactly mirror: CPT-exact structure in the medium
+  * Electron EDM
+      value: |d_e| < 4.1e-30 e cm (HfF+, 90%, E_eff ~ 23 GV/cm) [checked]  [measured (molecular ion)]
+      demands: no CP-odd orientation: a defect with an axis (E267) must not shift charge along its spin: length 4e-32 m
+  * Pauli exclusion for electrons
+      value: beta^2/2 < 4.2e-29 (VIP-2, copper) [checked]  [measured]
+      demands: exchange antisymmetry holds to 29 digits: must be algebraic (fermion statistics), not an approximate overlap effect
+  * Drift of alpha, mu = m_p/m_e
+      value: 1.0(1.1)e-18/yr and -8(36)e-18/yr [checked, Lange 2021]  [measured (clocks)]
+      demands: constants of the medium are constant: any m_e set by a changing medium variable has coupling < ~1e-6 (see r319)
+  * Electron's Lorentz-violating coefficients (c_XY etc.)
+      value: about 1e-20 in space-space components (Yb+, 2019) [checked]  [measured (clocks)]
+      demands: a rest frame in the medium must not show up in the electron's kinetic term to ~1e-20 (see r318)
+  * Electron's size
+      value: < 2.8e-19 m [typed; LEP contact-interaction bound as used in E191]  [measured (scattering)]
+      demands: the wall behind five kills (E271); atomic data alone give only ~1e-16..1e-15 m (see r316)
+
+==============================================================================
+C. Open discrepancies in atomic data and whether the medium could address them
+==============================================================================
+  * Cs vs Rb recoil alpha: 5.5 sigma [computed above] -> needs a species-dependent recoil effect 6e-10; no medium mechanism predicts it; experimental systematic more likely
+  * a_e(SM, Cs alpha) vs a_e(exp): +3.9 sigma [computed above] -> same as above; a_e from Rb alpha is fine
+  * Yb+ / Yb King-plot nonlinearity: 4.3 sigma second source after nuclear structure (Hur 2022) [checked] [measured] -> a new boson coupling electrons to neutrons is allowed, not required; the medium makes no such force (E202: EM-like channel only)
+  * Proton radius, muon g-2, Hubble, lithium: separate anomalies thread [-] -> not treated here

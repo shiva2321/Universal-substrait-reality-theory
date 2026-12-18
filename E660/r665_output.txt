@@ -1,0 +1,23 @@
+====================================================================================
+E660 / r665: Koide u^2=2 RG Attractor Test & Casimir / Goldberger-Wise Wall Hierarchy
+====================================================================================
+
+--- PART A. Koide u^2=2 (Q=2/3) RG Dynamical Attractor Test ---
+SM Yukawa (y_tau~0.01, 400 random starts): std(Q_UV)=0.1921 -> std(Q_IR)=0.1921, mean shift=-2.022e-06
+High Yukawa (y_tau~0.8, 400 random starts): std(Q_UV)=0.1921 -> std(Q_IR)=0.1920, mean shift=-0.0096
+Exact PDG Q_UV=0.666664 -> SM IR Q=0.666659 (delta=-5.08e-06), High-Y IR Q=0.641981
+
+General cubic flow dY/dt = Y(c1 Y^2 + c2 Tr(Y^2) - 0.3) across (c1, c2):
+  c1=-1.0  c2=-0.5: mean Q_end=0.3813 +- 0.0539  frac(|Q-2/3|<0.01)=0.00
+  c1=-1.0  c2=+0.5: mean Q_end=0.3599 +- 0.0305  frac(|Q-2/3|<0.01)=0.00
+  c1=+0.0  c2=-0.5: mean Q_end=0.3975 +- 0.0644  frac(|Q-2/3|<0.01)=0.00
+  c1=+0.0  c2=+0.5: mean Q_end=0.3399 +- 0.0302  frac(|Q-2/3|<0.01)=0.00
+  c1=+1.0  c2=-0.5: mean Q_end=0.6183 +- 0.2400  frac(|Q-2/3|<0.01)=0.02
+  c1=+1.0  c2=+0.5: mean Q_end=0.3414 +- 0.0436  frac(|Q-2/3|<0.01)=0.00
+
+--- PART B. Dynamical Modulus Stabilization of Domain Wall / Warped Hierarchy ---
+Targets: ln(M_P/v_EW)=38.44, ln(M_P/m_e)=51.53, y_e=2.935e-06 (-ln y_e=12.74)
+B1 Pure 5D Casimir (M_0=M_P, c=0.05): requires Lambda_5/M_P^5=5.51e-10; m_rad=4.60e+15 GeV (passes E293 4 meV!)
+B2 Goldberger-Wise Warped 5D (v0/v1=3.0): eps=0.0286 (m_Phi/k=0.338), m_rad~46.0 GeV (range 4.3e-18 m)
+   Bulk fermion zero-mode overlap gives y_e=2.94e-06 at O(1) c_L=0.831 (or c_L=c_R=0.666)
+   E560 tau leak eps_R(K=42): 2.12e-03 (M=250 GeV) or 3.32e-05 (M=2 TeV) vs PDG 0.17

@@ -1,0 +1,179 @@
+1
+00:00:00,170 --> 00:00:16,990
+We'd like to thank Audible for supporting PBS. Quantum computing is cool, but you know what would be extra awesome? A quantum internet. In fact, if we want the first, we'll need the latter. And the first step to a quantum internet is quantum cryptography.
+
+2
+00:00:22,050 --> 00:00:45,910
+Quantum theory may seem like an obscure subject of questionable relevance to the average person, but in fact much of our technological world depends on our understanding of the quantum properties of the subatomic universe. And soon, perhaps very soon, we'll be interacting with the weirdness of quantum mechanics even more directly, with the coming of quantum computing and the quantum internet.
+
+3
+00:00:46,150 --> 00:01:04,120
+Today, we're going to talk about the latter, specifically quantum cryptography and quantum key distribution, the foundations of the prospective quantum internet. We may come back to quantum computers in detail, but for now, just a word on why their advent will demand a quantum internet.
+
+4
+00:01:04,290 --> 00:01:27,450
+The logic gates of a quantum computer exist in a state of quantum superposition of many simultaneous configurations. This allows the iterations of certain types of calculation to be done in parallel and vastly more quickly than a classical computer. For example, a quantum computer can calculate the prime factors of large numbers extremely quickly.
+
+5
+00:01:27,560 --> 00:01:45,630
+This is bad because prime factoring is a cornerstone of internet cryptography. For the best description of classical internet cryptography on the internet, head to Infinite Series. By comparison, my summary will be pathetic, but here it is.
+
+6
+00:01:45,860 --> 00:01:58,200
+To send encrypted emails or credit card details, two parties need to share a cryptographic key. This can be as simple as a number that you need in order to unscramble a message.
+
+7
+00:01:58,370 --> 00:02:27,300
+The most secure way to do this would be to meet under a bridge on a rainy night and swap the key in advance, a so-called private key. That's impractical, so we use public keys. The most widespread example is the RSA protocol. Choose two prime numbers, one of which is very large, multiply them together to get an even larger number, and broadcast that as your public key. Anyone can then send you an encrypted message
+
+8
+00:02:27,300 --> 00:02:51,950
+by scrambling the message with the public key using a special one-way function. It's a mathematical process that can't be undone with the public key, only with its prime factors, which only you have. All of this works as long as the public key can't be easily factorized back into its two primes. This is another type of one-way function. It's much, much harder
+
+9
+00:02:51,950 --> 00:03:12,220
+to factorize large numbers than it is to create them by multiplication in the first place. At least as long as we're limited by classical computing. Once quantum computers can factorize public keys quickly, the entire public key system falls apart. There are two levels of snooping that encryption should prevent.
+
+10
+00:03:12,330 --> 00:03:37,890
+Simple eavesdropping and man-in-the-middle attacks. Eavesdropping is just someone reading some of your message data without you noticing. In an MITM attack, someone fully intercepts and controls a communication stream, essentially impersonating both parties to each other. The latter is especially dangerous because the attacker could potentially control the sharing of a public key, inserting their own key in the middle.
+
+11
+00:03:37,890 --> 00:04:03,290
+Entire new levels of authentication are required to fix this. Of course, you could just meet under a bridge, a metaphorical quantum mechanical bridge, which allows the sharing of a secure private key. Enter quantum key distribution. This is a scheme to allow the generation of a shared private key, which can be used with a traditional encryption algorithm.
+
+12
+00:04:03,330 --> 00:04:08,510
+Or as a one time pad which encrypts each message for a one time use.
+
+13
+00:04:08,710 --> 00:04:36,180
+While QKD doesn't really solve the authentication problem, it does make undetected eavesdropping impossible. QKD is actually two different schemes, at least that we'll look at today. Each highlights a different fundamental weirdness of quantum mechanics, the Heisenberg uncertainty principle and quantum entanglement. These will be the keys to unbreakable cryptography of the quantum internet. We'll start with Heisenberg.
+
+14
+00:04:36,180 --> 00:05:01,980
+Which of course we've done an episode on already. The uncertainty principle tells us that we cannot simultaneously know the values of certain pairs of properties. For example, a particle's position and momentum. These are so-called complementary or conjugate variables. Another example is the polarization of a photon, a quantum of electromagnetic wave. Polarization defines the direction that its electric and magnetic fields
+
+15
+00:05:01,980 --> 00:05:28,700
+You can either measure vertical versus horizontal polarization or diagonal versus other diagonal polarization. Rectilinear and diagonal polarization are complementary properties. Measure one perfectly and you lose all information about the other. An unmeasured photon exists in a state of maybe vertical, maybe horizontal, a superposition of the two with maybe a preference for one or the other.
+
+16
+00:05:28,700 --> 00:05:39,800
+It also exists in a superposition of diagonal states. You can measure the state by, for example, sending the photon through a polarizing filter. That act
+
+17
+00:05:39,850 --> 00:06:05,370
+Force the photon to make a choice. First, which basis, rectilinear or diagonal, then which actual direction. So, for example, pass a randomly polarized photon through a horizontal polarization filter, like a polarized sunglasses lens, and the photon will either decide it's vertically polarized and be blocked, or horizontal and get through.
+
+18
+00:06:05,830 --> 00:06:35,580
+Run that now horizontally polarized photon through a vertical filter and it'll be blocked because its vertical polarization component has been measured to be zero. In fact, here's a quantum experiment you can try at home. Try this with two polarized sunglasses lenses at 90 degrees. You'll see that all light gets blocked. Now place a third lens in between at 45 degrees. Bizarrely, now some light gets through.
+
+19
+00:06:36,010 --> 00:07:02,810
+What did you just do? You just switched between different quantum representations of reality, and then back again, and so invoked the uncertainty principle. See, any photon coming out of the first filter has its rectilinear polarization perfectly measured, which means its diagonal polarization is completely undefined. So when it then reaches that diagonal filter it has a 50-50 chance of passing through.
+
+20
+00:07:03,140 --> 00:07:32,000
+Then, its diagonal polarization is perfectly defined, making its rectilinear polarization undefined, so it has a 50-50 chance to traverse that third vertical filter. This is the basis of one of the first quantum key distribution algorithms developed in 1984 by Bennett and Brassard, and known as BB84. And no, no astromech droids were named after this key distribution protocol. Which...
+
+21
+00:07:32,000 --> 00:07:43,100
+Works like this. Imagine we have Alice and Bob, no, Albert and Niels, who want to decide on a private key for their messages, but they don't want to meet.
+
+22
+00:07:43,270 --> 00:08:07,420
+Alpert generates a random string of bits, zeros and ones, and encodes these bits using photons polarized in a particular basis, and uses a randomly chosen basis, either rectilinear or diagonal for each of the photons. These bits are then sent over an open channel to Niels, who then randomly picks a basis of his own for each photon and projects onto that.
+
+23
+00:08:07,590 --> 00:08:33,150
+If he uses the same basis that Albert did, he gets the same result, i.e. Albert sent a 1 and Niels also gets a 1. Otherwise, he gets a random result. Albert sends a 1, but Niels will get a 1 or a 0 with equal probability. Now, over the same public channel, they randomly pick a subset of those bits and Albert reveals which basis was used for those photons and what he sent.
+
+24
+00:08:33,410 --> 00:08:55,290
+If Niels uses a different basis, he ignores the result, because he knows it'll be random. If he uses the same basis, he should get the same answer. If he doesn't, he knows that something was up, and this is where the quantum part becomes useful. If someone, not Eve, Werner.
+
+25
+00:08:55,330 --> 00:09:14,520
+Intercepted these messages, which were after all sent on a public channel and did his own measurements, he will have disturbed the system in a way that Albert and Niels could detect. That's because Werner, like Niels, can only pick a random basis each time on which to project the photons.
+
+26
+00:09:14,630 --> 00:09:37,180
+If he picks the right one, the photon state is unchanged. Otherwise, it'll project the photon onto a random state, meaning that Niels isn't guaranteed to get the same answer as Albert, even though they know that they used the same basis. In this way, Albert and Niels can detect a man-in-the-middle attack. They would know that someone had knocked.
+
+27
+00:09:37,250 --> 00:10:06,140
+Once they have done this test and verified that the information wasn't intercepted, they discard the non-matching measurements and keep the rest. Each translates to a bit, one or zero, depending on the basis choice, rectilinear or diagonal. This gives a number that becomes their private key, which now only they know. It's possible for Werner to get lucky and guess the exact same basis as Albert and so not disturb the state.
+
+28
+00:10:06,340 --> 00:10:34,170
+But the chance is one in two to the power of the number of photons, which quickly gets close enough to impossible, given that Werner only gets one shot. This makes eavesdropping on the channel impossible. Man in the middle attacks are in principle still possible because Werner could impersonate Albert and Niels from the very start. But there are classical authentication methods that can make this very difficult.
+
+29
+00:10:34,210 --> 00:10:58,360
+So, that's BB84, and it's one path to a secure quantum internet. Another way to generate secure keys using quantum mechanics was developed by Arthur Eckert in 1991. It uses a similar choice of quantum basis mechanism, but with the added frill of quantum entanglement. In fact, it looks for violations of Bell's inequality.
+
+30
+00:10:58,500 --> 00:11:27,510
+Here, we definitely have to direct you to our full episode on quantum entanglement for the details. But the super brief summary. Create a pair of particles with a quantum property that is correlated between the two. For example, electrons with opposite spin axes or photons with 90 degree polarizations. Our choice of measurement direction will set the direction for those spin or polarization axes. Here's where the entanglement comes in.
+
+31
+00:11:27,780 --> 00:11:58,040
+Choose an axis or basis on which to measure one of those particles, say up-down for spin or rectilinear for polarization. And the other particle will also become measured in that basis. It will have the opposite when measured in the same basis. But even if measured in a different basis to its entangled partner, the results of those measurements will be correlated in a way that depends on the choice of measurement basis at both ends.
+
+32
+00:11:58,600 --> 00:12:18,680
+This gives us another way to transmit a secure key. This time Albert creates a set of entangled particle pairs and transmits one half of those to Niels. He then chooses a set of bases to measure his own particles. The choice of bases represents a set of bits.
+
+33
+00:12:18,790 --> 00:12:41,080
+Niels chooses a random set of bases to measure the particles he receives. Because they're entangled, the outcome of Albert and Niels' measurements should be correlated in a very particular way defined by Bell's theorem. If not, then they know that the message was tampered with by someone, even if they can't say their name.
+
+34
+00:12:41,130 --> 00:13:03,960
+But it was probably that Werner dude. He must have made some measurement and disentangled the particles en route. If Bell's theorem is satisfied, the entanglement must remain intact. No tampering occurred. Albert and Niels can create a private key based on the basis choices that happen to match, just like with BB84.
+
+35
+00:13:04,840 --> 00:13:33,950
+For now, the classical internet is still moderately safe, or at least its biggest vulnerability is human stupidity, which to be fair will probably be the case with the quantum internet. But come quantum computers, even the smartest classical security protocols will be compromised. Then we'll also need a quantum internet, which we now know how to do in theory with quantum cryptography. But it's a different matter to actually build one.
+
+36
+00:13:34,150 --> 00:13:57,500
+Quantum states, and particularly entangled states, are notoriously fragile, and so it's hard to transmit them across large distances. We'll show you how to construct a vast, planet-spanning network of encrypted quantum states real soon. Your browsing history may one day depend on it. And I assume that history isn't just old episodes.
+
+37
+00:13:57,540 --> 00:14:23,350
+We'd like to thank Audible for supporting PBS. Audible's selection of audiobooks includes Audible Originals, audio titles created by storytellers from around the literary world. For example, you can check out Bill Bryson's Appliance of Science, where Bill tells the story of scientific instruments that created the first map of Britain and the device that measures the temperature of the sea from space.
+
+38
+00:14:23,460 --> 00:14:46,430
+It's an exciting narrative that explores the importance of collaboration in the field of scientific discovery. Visit audible.com slash spacetime or text spacetime to 500-500 to learn more. Members own their books and can access them anytime. To learn more, visit audible.com slash spacetime or text spacetime to 500-500.
+
+39
+00:14:46,600 --> 00:14:57,310
+Today we're covering comments from the last two videos, our episode on the galaxy without dark matter, and our coverage of the Event Horizon Telescope's black hole image. Let's get to it.
+
+40
+00:14:57,350 --> 00:15:26,940
+Explode asks about the interaction between dark matter and black holes. Do they interact? Can dark matter form a black hole? Well, assuming that dark matter is some sort of exotic particle, which is the going hypothesis, then black holes would definitely attract dark matter gravitationally and occasionally eat the stuff. But not too much of it. One of dark matter's defining qualities is that it doesn't clump together. It remains diffusely spread out through our galaxy.
+
+41
+00:15:27,240 --> 00:15:35,030
+Occasional dark matter particles would be snared by black holes and they would add to the black hole's mass just like regular matter.
+
+42
+00:15:35,170 --> 00:16:01,580
+But dark matter alone could never clump together densely enough to produce a black hole by itself. Munray asks whether putting radio telescopes around the sun would improve the resolution of an interferometer. Hell yeah, it would. The minimum resolvable distance is inversely proportional to the separation of the antennas. Tommy Barlow states that neither the event horizon nor anything near it was imaged.
+
+43
+00:16:01,580 --> 00:16:29,500
+Yeah, that's right, the event horizon is invisible, but the telescope did resolve down to the size of the event horizon. What was imaged was light escaping from the photon sphere that was produced in a magnetically driven jet. That's probably around five times larger than the event horizon in the case of this quasar. But seriously, the light from outside the event horizon because we can't actually see the event horizon telescope doesn't have such a nice ring to it.
+
+44
+00:16:30,180 --> 00:17:00,120
+The inebriati logs the following. Day 37,736, Einstein still appears to be right about general relativity. I know, right? At this point, do we just give up trying to disprove the old man and just settle for the fact that it's probably all right? Answer? Never. That's not how science works. Still, nice run, Albert. Bellaudry writes from Austria to inform us that their phone ring is now me saying Zwicky.
+
+45
+00:17:00,260 --> 00:17:10,140
+Belodry, please notify us if you're ever coming to New York so that I can not leave the house. Randomly hearing that while walking down the street would creep me out too much.

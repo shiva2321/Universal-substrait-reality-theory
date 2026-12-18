@@ -1,0 +1,389 @@
+{
+  "metadata": {
+    "video_id": "WpuLGd_F5DE",
+    "url": "https://www.youtube.com/watch?v=WpuLGd_F5DE",
+    "title": "JACQUET Maxime, Nonlinear and quantum optics tools for analogue gravity physics",
+    "channel": "Dmitry SOLNYSHKOV",
+    "channel_id": "UC70I2Dj_-CueGdlYd46C0mA",
+    "channel_url": "https://www.youtube.com/channel/UC70I2Dj_-CueGdlYd46C0mA",
+    "duration_seconds": 1840,
+    "upload_date": "20201104",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 27.486,
+  "created_at": "2026-12-15T06:08:04.805235+00:00",
+  "text": "I will start by thanking the organizers of the conference for inviting me to give a talk and I will use this opportunity of giving a talk to present you with some very recent work which is really preliminary results that we have obtained in the Bramati group at Laboratoire Castler-Brussels in Paris and this is teamwork and just the voice of a larger team today and most of the work in fact in the laboratory is done by Ferdinand Claude and Thomas Boullier who is another postdoc in the team. okay so the talk is on polariton hydrodynamics for rotating analog gravity so just like jeff i am interested in recreating some aspects of black hole physics in the laboratory but in our case the black holes rotate and in order to create a rotating black hole I will go in depth into that but basically what we do is that we pump our polaritons with a beam that has some orbital angular momentum and that induces a rotation in the flow of the polaritons that creates a vortex flow and what we do is that we move a small defect across the flow and let me show you a movie of what happens when we have a vortex flow and we move a small defect across the flow so here it starts this is all steady state we are basically moving the cavity and here is a small defect that i'm following with my mouse i'll play it a few more times and what you see basically is that in the wake of the defect as expected for polaritons there are some solitons that form However, those solitons, they do not form exactly in the weight which we would expect if we had a laminar flow of the fluid. So let me show you some screenshots of this experiment which I just showed a movie of. In some regime, say here, I zoom on it, we have two solitons and the solitons don't propagate exactly straight. in some other regime so when the defect which is marked by the red dot has moved a little bit across across the vortex we have only one soliton i mean there is some tiny disturbance here but this is really not a soliton here we have a soliton and in some other regime when the defect has moved further out on the on the vortex so very far away from the core or closer to the edge whichever way you want, there is no more soliton. I mean there is some deep in the density but that's not a soliton. So we have three different regimes of soliton propagation on the vortex flow with two, one and zero solitons and we see that this regime depends on basically where the defect in the wake of which the solitons are created is positioned with respect to the center of the beam or with respect to the center of the vortex. and the question we ask ourselves then is okay so we have this vortex and we have the solitons on it and how can we understand really the first the three different regimes and the trajectories the solitons in those three different regions and what i'm going to present now today to you is basically the blueprint of a systematic study of this question which is very much serendipity it was not at all what we wanted to do when we set off on studying analog black holes in the lab and yet we found that this is interesting. So as I said this is about analog gravity so I will give you a short idea of what analog gravity is to begin with and this basically explains what a black hole is, the curvature of space-time and terms like event horizon and ergo surface which I use very much. Okay so very simply Black holes are objects that are predicted by general relativity and general relativity identifies gravity with the curvature of spacetime meaning that the more compact the denser and the more massive an object the more the spacetime that makes the universe will be curved and we can go from having a small body like the sand to having to having a spacetime for a black hole in which case all the mass of the star is basically concentrated in the central singularity and the object is so dense and compact that it curves the spacetime such that there is an event horizon that forms. An event horizon is a point of no return basically if light crosses or someone cannot signal from inside the event horizon to the outside and we've been able to calculate numerically how a rotating black hole would deform light, bend light for a very long time, since the 1970s, and very recently we've also been able to observe this effect from a real black hole from another galaxy, which is very very exciting. Okay, so black holes basically are defined by their event horizon. And how can we understand what this event horizon really is? There is a very nice way to do that, and it's from a metaphor. that was first drawn by Bill Henry, again, in the 1970s as he was giving a seminar at Oxford. And this metaphor that allows us to understand the black hole is very simple. So basically what we do is that we consider the black hole, the Schwarzschild black hole, that's a non-rotating, spherical black hole, in the Pein-Leuves-Gülstrang coordinates. They are different from the coordinates which everyone is used to, in that they are stationary. and in these coordinates there is an event horizon basically when this term beta here which is the escape velocity equals the speed of light what does that really mean well it's very very simple if you picture a river that's flowing towards the waterfall towards the cascade as the river goes closer to the cascade the flow velocity of the river increases and now if you picture fish in that river that swim at a constant velocity they will have very different kinematic regimes as a function of where they are on the river with respect to the cascade very far away upstream it will be easy for the fish to go back and forth but the closer they get to the cascade and the faster the water flows and so the more difficult it becomes for them to swim back upstream. And there comes a point at which the flow velocity of the water downstream and the maximum speed of the fish swimming upstream is exactly equal. If the fish swims a tiny bit further downstream it will be unable to come back because it will be unable to overcome the flow velocity of the water. So that point, this point of no return for the fish on the cascade, is analogous to an event horizon. And I think as Jeff demonstrated in his experiments, if you replace the water with a superfluid and if you replace the fish with sound, you can get exactly the same picture which is then called a dump hole or a death hole. And that was explicitly shown in a work by Bill Unruh in 1981. so from this we understand the event horizon as the point of no return and that's for a black hole that's non-rotating now a black hole that rotates is slightly more complicated so the sort of simpler black hole that rotates is the non-charged black hole that's also spherical and it's called the Kerr black hole and here I write it in Bayer-Lindquist's coordinates because it's simpler to understand and again in that that rotating black hole has an event horizon And it also has another static surface, another static limit, which is called the ergo surface. I show it here in orange. It's further out from the center of the black hole. That static limit is the limit which a particle cannot cross and remain at rest with respect to an observer at infinity. So if I have an observer sitting here, any particle inside the ergo surface, so in the ergo region, cannot remain at rest with respect to me. And then if the particle crosses the event horizon, it falls in the black hole interior. So rotating black holes have two surfaces, the argosurface and the horizon. Now it's also possible to create rotating flows in the laboratory so the question is how similar are those rotating flows to actual curved spacetime with rotation? So how similar for example is a draining bathtub to a curved black hole? and this question has been very widely studied there are very many references i just put two at the bottom of the screen but basically consider the draining bathtub flow which has the following velocity profile here at the top of the screen and it's basically characterized by its drain d and its circulation and The draining bathtub flow can be written also in terms of Boyer-Linqvist coordinates and just below I write again the Kerr coordinates or the Kerr spacetime for you to see how analogous the two notations are so there is really a one-to-one correspondence almost and from this correspondence it's very easy for the draining bathtub flow to identify an ergo surface where the local total flow velocity of the water equals the velocity of waves say surface waves as well as an event horizon, where the radial flow velocity of the water equals the velocity of waves. So we can, in the laboratory, by having a very still bathtub and opening it such that it drains, create something, a spacetime, which has an ergo surface and an event horizon. So we can create an analog to a rotating black hole in the laboratory. Now the question is, what happens to waves on this analog rotating black hole? I will stick to the water draining bathtub flow for now and then we will move to the polar items. So here on the left for you I plot the flow velocity of the water on the draining bathtub flow. And on the right I calculate what happens to a wave front that propagates from the right to the left across this flow. And what I do is that I treat each point along the wave front as a ray. and it's shown in very many works, but mostly in Theodor's PhD thesis, that this is very good and in very good agreement with the experiments. So I have all those rays, okay, and as a function of the starting position of the ray, they will propagate differently across the vortex flow. So basically the rays on top here, they are in the same direction as the flow. All the red rays we call co-propagating rays. On the other hand, the counter-propagating rays, they go against the flow. And we see that they have very different behaviors. Basically, the red rays, the co-propagating rays, they curl under the influence of the flow until this last stable orbit here, which marks the ergo surface of the black hole. The counter-propagating rays, they just are deflected a bit like they would be by a lens, for example. So that's a bit analogous to gravitational lensing. There is also an entire family of rays that's... fall straight inside the black hole, inside the surface and onto the horizon. Okay so we can calculate analytically here the propagation of the wavefront and in fact it so happens, as I said, that these calculations they match very well what happens in the experiment. So here is a very good experiment by the Weinfurtner group that was led by Theo Torres in 2017. which shows the deformation of a wavefront that's propagating from the right to the left across the vortex flow. And we see how the wavefront is deformed as it propagates and how some bits of the wavefront are taken onto the ergo surface where they reflect and some of them, if they come with the right frequency, reflect with a coefficient that is higher than one, implying that their energy has been amplified by an effect that is called rotational super radiance. that's an effect that was predicted by Zeljdovich for rotating black holes and rotating bodies in general and it so happens that we can also observe it in the in the laboratory and as Jeff also showed it's possible to observe effects like harking radiation so What I'm trying to tell you here is that not only can we recreate the motion of waves on curved spacetime in the laboratory, but we can also observe effects of this curved spacetime, of this effectively curved spacetime, on the waves in the laboratory. And we can observe super radiance, the Hawking effect, and many other effects. And this is what motivated us here in Paris to look into this, because it's quite easy to create an analog rotating black hole with polar atoms. So, because it's a polariton conference and I'm almost the last one to speak, I don't think I need to introduce polaritons much, but basically what we have is a strong laser beam that pumps semiconductor quantum wells inside a microcavity. What we do in the parry group is that we pump quasi-resonantly with continuous excitation. Quasi-resonantly means that we have a slight detuning between the pump and the lower polaritan branch that's created inside the micro cavity. and the wave function of the polaritons that we create with our pumping scheme is a modified Gros-Pitaevsky equation with those two additional terms that are the derivative nature of our system and the fact that we have a modified Gros-Pitaevsky equation implies that the polaritons behave really as a superfluid in some conditions in our experiment and there is much more to be said about this so what I say so Just stay tuned and go to Ferdinand's talk later this afternoon. He will say much more about all of this. So we have a superfluid of polaritons and we can make it rotate. It's very easy to make it rotate. As I said earlier when I showed you the movie, we pump the polaritons with a Lagargo's beam that's also resonant and continuous. Lagargo's beam has this very nice donut shape here. So this is a Lagargo's beam with a number of 20. So that's a very high LG number. and that induces a rotation in the flow and the rotation in the flow we can see for example by looking at the phase of the fluid. What's very important to note here is that yes we have a driven dissipative system but we do not have here at the center of our system a hole by which the polaritons would go out of the system. Instead we have polaritons going out everywhere. our vortex flow is not the draining bathtub flow and this asks the question okay since we do not have the draining bathtub flow how much of the analogy to the Kerr spacetime to the rotating black hole remains because the Kerr spacetime describes a black hole with a central singularity where everything falls in so do we still have an event horizon and do we still have an ergo surface in our rotating flow So what I do to answer this question is that I use a numerical code to simulate really the Gross-Pittewski equation. Here is a steady-state image of the density and I look at a radial cut in the density and I look at the various velocities. So in black here on the left hand side I plot the total velocity of the polar items. the total velocity, yes, and in pink I plot the radial velocity. In red I also plot the sound velocity which is basically the square root of the density. And what we see is that at some point the total velocity equals the speed of sound. As we said earlier for the draining bathtub flow, when the total velocity equals the speed of waves we have an ergo surface. And there is also a point where the radial velocity equals the speed of sound and there we have an event horizon. So although we do not have a draining bathtub flow, we still have those two limits, those two boundaries in our spacetime. So we have effectively created a rotating spacetime with an ergo surface and inside of it an event horizon. Now the question is what happens to waves on this rotating spacetime? And we cannot run the very nice experiments that Theodor Hess ran in Nottingham. Instead, what we can do at the moment is that we can study it analytically. So here is how it goes. I also consider the congruence of rays on the vortex flow. and my arrays they are phonon-like okay so they are low-k bogolibov excitations so the the relation dispersion is omega equals ck with c the speed of sound and i treat the trajectories of those phonons if i may say so with iconal optics so essentially they are freely falling particles that i launch with the local velocity of the of the flow And all the rays originate from the same point a tiny bit above the horizon. And what I do is that I just solved the Hamilton Jacobi equations. So here is a detail of this complicated figure. We see that when we are a bit far from the horizon, inside the ergo surface, the phonons, they may still escape and go out the ergo surface if we give them enough time. But as soon as we come closer to the horizon, all phonons fall inside and then they curl up around the vortex core. and then okay if we go out again further the fanons are again able to escape so they do not meet the horizon and they are able to escape from the agon surface and this gives us this collection of trajectories so that's nice because so far everything is just as expected this is hamilton and mechanics and it works So that's good. And what we learned is that we have a rotating space-time, an ergo-surface, and an ergo-region within, and an event horizon, and we can calculate the trajectories of phonons. So we can use that perhaps to study our solitons. Because yes, we want to go back to what I showed you earlier. I want to explain this nice movie which I showed in the beginning. so in this movie we had our rotating spacetime and on this rotating spacetime we had a defect that moved across the spacetime and in the wake of that defect dark solitons were generated so dark solitons they are density dips that are characterized by a pi phase shift okay and they propagate in the wake or they are generated in the wake of a defect and they propagate with an angle that's inside the charankov cone For what follows, I will consider that they propagate with an angle that's exactly the Cherenkov code. And if you want to learn much more about how to generate solitons and how to tune their propagation and so on, you also go to Ferdinand's talk later. He will say a lot about this. So here is a numerical integration of our analytical formula. for the propagation of solitons and again the same we consider the solitons are starting off at the Cherenkov angle and then we basically consider the propagation of phonons starting off at the Cherenkov angle in the wake of a defect and we look at their respective trajectories so I give you the details When the defect creates a chunk of cone that's very large, such that phonons propagating along the chunk of cone can go out of the ergo surface, they do. All these images here are steady state images after 120 microseconds. So we see that if we are close to the pump, the phonons don't propagate very much. If we go away from the center, from the pump, And away from the high density region, the solutons, or the phonons I should say, they propagate a lot. And then every time they fall inside the horizon, there is no escaping for them, and they curl around the vortex core. We can have them nicely curling around the horizon and then escaping as well, which is very good. And very much in agreement with the movie which I showed you earlier. So here it is. These are the trajectories of our pairs of solutons on the vortex. We can go back closer to the experiment and run a simulation of the experiment. So this is the Gross-Pietewski equation and I create an animation from steady-state images. And I subtract the background density in order to have very good contrast. And what we see is again the same behavior as earlier. When we are close to the vortex core we have two solitones. They are curling along the flow and one of them is even curling very very far inside. when we are further away we have only one solitone and it's curling and when we are very very far when we are close to where the the pump would be where the donut would be of high density we have no solitone so we can simulate numerically something that agrees with the experiment and the trajectories which we see for the solitone that curl around the vortex car agrees very well with our analytical trajectories so that's nice because it means that we basically understand almost everything Here is a comparison for you between these intriguing hydrodynamics which I showed in the beginning with our 2, 1 and 0 Soliton regimes, the corresponding simulations for you to see really the continuation of the density dip. Here of course on the picture we cannot see it because the experiment is not clean enough yet and because we have a lot of chaos in the center of our beam but if we were able to see we would see that nice curling which is again described by our analytical calculation so what do we learn here really that the behavior of our of our falling solitons really corresponds to the trajectories of so-called phonons that set off along the chunk of i mean of course we can we could calculate their trajectories a bit better but Basically, the description of the Cherenkov-Kuhn suffices to capture the physics. But that doesn't explain to us why sometimes we have one soluton and sometimes we have two solutons. In fact, the explanation is very simple. Here on the edges, we have the pump, and the pump sets the phase. So where our solutons are emitted close to the pump, they cannot create a pie phase shift because the pump sets the phase further away they can create a pie phase shift you have two minutes okay i'm just on time so basically we can understand the zero one two soliton behavior from the distance to the high density in the pump and we can understand the trajectory of the solitons on the vortex flow from the trajectory of phonons on the rotating spacetime so analog gravity here really helps us and we can go much further for example at the moment i'm considering a dispersion system of course there is dispersion in all analog systems so it would be nice to include dispersion in here and another thing is that once we do that and we describe the trajectory of our solitons better we could use that to probe analog gravity i mean there are many things which i haven't said many small details and you may ask a lot of questions about this but basically there is a lot to do already with our solitons and then once we've done a lot with our solitons we can move back to studying really the propagation of waves on our rotating space and so the propagation of phonons and then again there is the role of dispersion we can also trace better trajectories that tell us about wave packets rather than just particle like trajectories. We can see whether the trajectories of our phonons and of our solitons follow geodesics or whether they are more like particles that we would throw on the rotating spacetime with some velocity. And we could also study rotational superradiance that would mean 2D correlations. Or we move to something else. There has been a lot of recent work on basically analog gravity with vortices in superfluids, in Bose-Einstein condensates or in polaritons, and we could study vortex instabilities. It so happens that if the vortex is unstable it resembles the instability of black holes, so black hole bombs for example, or ergoregion instabilities. Or we could also study something that's called Penrose superradiance. In a sense you can think of that as being the particle analog to the rotational superradiance of waves. And beyond all of that, accessing basically via analog gravity, accessing the instability of the vortex, the propagation of waves and the emission of correlated modes on the vortex at the horizon or the ergo surface gives us access further to other effects which are like the backreaction of spacetime to quantum emission also. Okay so this is a lot and I'm sure we have a lot of questions. There is one thing that you could do if you have questions you could go and read this very recent issue of the Philosophical Transactions of the Royal Society that was published in this year following on the meeting that was organized in London last year and in this issue there is a paper by Elizabeth Jacobino in which she basically explains how to do analog gravity with polar atoms and sort of explains also what's our strategy in the group to do this. And of course if you have questions I can answer them now or you can write me or Alberto or Elisabeth an email and we will be very happy to talk to you. And also if you have suggestions of what to do with our system and also we are very very interested in hearing from theorists what they would do with this system. Thank you very much. Thank you. Questions please? Hello, could you please show the slide where you compare two metrics, the one corresponds to the flow and the one corresponds to the black hole. My question is what is the meaning in writing the matrix of the flow? For example, the matrix of the black hole is invariant under the Lorentz transformation, but what is the meaning of the tbt matrix? Basically what this metric explains is how a vertex flow is analogous to a curve spacetime. but how it is analogous so the lower line is preserved. Contrarily to what we can do for example in Jeff's experiment where we really have a very nice isomorphism between the wave equation for sound in a 1D flow of atomic Bose-Einstein condensate and the wave equation of light on the on the Schwarzfield black hole here, we can only really study the equatorial slice of the Kerr black hole. And in fact, the two matrix, they are very similar, but they are not exactly the same. And we can see that by looking at how they asymptotically go to infinity. So we are not having a one-to-one isomorphism here. However, what we can see in writing the line element of our analog spacetime is that we have the ergo surface and the event horizon. And basically that's all there is to read in here. All the rest that has to do with the Kerr black hole, the Kerr metric, I think we don't have. thank you i need to stop the discussion sorry sorry we are we are running out of time so would you mind to try to keep your answers short because there are two people more who want to ask the questions basically the only point of writing the metric like this is to see that we have an event horizon and an ergo surface thank you um fabrice Yeah, it's great that you can simulate these black holes, which is general relativity and quantum field theory, but could you simulate your solitone something much simpler, like, I don't know, the twin paradox, something of special relativity, so that you understand to which extent it actually makes simulation of relativistic, general relativistic, and quantum field theory physics? Honestly, I don't know. I don't know. I don't think so. I think what we do here is really that we apply quantum field theory on Kirsten. Please keep your answers short. So if you don't know, it's a perfect answer, I think. Sorry to stop the discussion, but we are running out of time. And we have one more question, Dr. Steinheimer. Okay. Okay. So my question was, you showed this very nice plot of the phase, the experimentally measured phase. Yeah. Can you extract from this the flow velocity and then get a plot of the velocity and then also make a plot of the speed of sound and really see the horizons? So as such, not yet. But we actually extract this from the density because we have a clear relationship between the density. and the sound velocity and from the phase and the velocity of the fluid so it needs the two we need the two of them thank you okay thank you so we need to stop the discussion thank you very much once more for a nice talk",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.8,
+      "text": "I will start by thanking the organizers of the conference for inviting me to give a talk and I will use this opportunity of giving a talk to present you with some very recent work which is really preliminary results that we have obtained in the Bramati group at Laboratoire Castler-Brussels in Paris and this is teamwork and just the voice of a larger team today and most of the work in fact in the laboratory is done by Ferdinand Claude and Thomas Boullier who is another postdoc in the team."
+    },
+    {
+      "start": 28.42,
+      "end": 43.61,
+      "text": "okay so the talk is on polariton hydrodynamics for rotating analog gravity so just like jeff i am interested in recreating some aspects of black hole physics in the laboratory but in our case the black holes rotate"
+    },
+    {
+      "start": 43.75,
+      "end": 71.39,
+      "text": "and in order to create a rotating black hole I will go in depth into that but basically what we do is that we pump our polaritons with a beam that has some orbital angular momentum and that induces a rotation in the flow of the polaritons that creates a vortex flow and what we do is that we move a small defect across the flow and let me show you a movie of what happens when we have"
+    },
+    {
+      "start": 71.69,
+      "end": 98.97,
+      "text": "a vortex flow and we move a small defect across the flow so here it starts this is all steady state we are basically moving the cavity and here is a small defect that i'm following with my mouse i'll play it a few more times and what you see basically is that in the wake of the defect as expected for polaritons there are some solitons that form"
+    },
+    {
+      "start": 99.3,
+      "end": 124.67,
+      "text": "However, those solitons, they do not form exactly in the weight which we would expect if we had a laminar flow of the fluid. So let me show you some screenshots of this experiment which I just showed a movie of. In some regime, say here, I zoom on it, we have two solitons and the solitons don't propagate exactly straight."
+    },
+    {
+      "start": 125.0,
+      "end": 150.3,
+      "text": "in some other regime so when the defect which is marked by the red dot has moved a little bit across across the vortex we have only one soliton i mean there is some tiny disturbance here but this is really not a soliton here we have a soliton and in some other regime when the defect has moved further out on the on the vortex so very far away from the core or closer to the edge"
+    },
+    {
+      "start": 150.37,
+      "end": 175.58,
+      "text": "whichever way you want, there is no more soliton. I mean there is some deep in the density but that's not a soliton. So we have three different regimes of soliton propagation on the vortex flow with two, one and zero solitons and we see that this regime depends on basically where the defect in the wake of which the solitons are created is positioned with respect to the center of the beam or with respect to the center of the vortex."
+    },
+    {
+      "start": 175.97,
+      "end": 200.06,
+      "text": "and the question we ask ourselves then is okay so we have this vortex and we have the solitons on it and how can we understand really the first the three different regimes and the trajectories the solitons in those three different regions and what i'm going to present now today to you is basically the blueprint of a systematic study of this question which is very much serendipity it was not at all what we wanted to do when we"
+    },
+    {
+      "start": 200.36,
+      "end": 224.22,
+      "text": "set off on studying analog black holes in the lab and yet we found that this is interesting. So as I said this is about analog gravity so I will give you a short idea of what analog gravity is to begin with and this basically explains what a black hole is, the curvature of space-time and terms like event horizon and ergo surface which I use very much. Okay so very simply"
+    },
+    {
+      "start": 224.55,
+      "end": 248.15,
+      "text": "Black holes are objects that are predicted by general relativity and general relativity identifies gravity with the curvature of spacetime meaning that the more compact the denser and the more massive an object the more the spacetime that makes the universe will be curved and we can go from having a small body like the sand to having"
+    },
+    {
+      "start": 248.39,
+      "end": 277.95,
+      "text": "to having a spacetime for a black hole in which case all the mass of the star is basically concentrated in the central singularity and the object is so dense and compact that it curves the spacetime such that there is an event horizon that forms. An event horizon is a point of no return basically if light crosses or someone cannot signal from inside the event horizon to the outside and we've been able to calculate numerically"
+    },
+    {
+      "start": 278.44,
+      "end": 302.49,
+      "text": "how a rotating black hole would deform light, bend light for a very long time, since the 1970s, and very recently we've also been able to observe this effect from a real black hole from another galaxy, which is very very exciting. Okay, so black holes basically are defined by their event horizon."
+    },
+    {
+      "start": 302.69,
+      "end": 310.04,
+      "text": "And how can we understand what this event horizon really is? There is a very nice way to do that, and it's from a metaphor."
+    },
+    {
+      "start": 310.41,
+      "end": 338.06,
+      "text": "that was first drawn by Bill Henry, again, in the 1970s as he was giving a seminar at Oxford. And this metaphor that allows us to understand the black hole is very simple. So basically what we do is that we consider the black hole, the Schwarzschild black hole, that's a non-rotating, spherical black hole, in the Pein-Leuves-Gülstrang coordinates. They are different from the coordinates which everyone is used to, in that they are stationary."
+    },
+    {
+      "start": 338.06,
+      "end": 360.57,
+      "text": "and in these coordinates there is an event horizon basically when this term beta here which is the escape velocity equals the speed of light what does that really mean well it's very very simple if you picture a river that's flowing towards the waterfall towards the cascade as the river goes closer to the cascade"
+    },
+    {
+      "start": 360.74,
+      "end": 379.42,
+      "text": "the flow velocity of the river increases and now if you picture fish in that river that swim at a constant velocity they will have very different kinematic regimes as a function of where they are on the river with respect to the cascade very far away upstream it will be easy for the fish to go back and forth"
+    },
+    {
+      "start": 379.53,
+      "end": 408.95,
+      "text": "but the closer they get to the cascade and the faster the water flows and so the more difficult it becomes for them to swim back upstream. And there comes a point at which the flow velocity of the water downstream and the maximum speed of the fish swimming upstream is exactly equal. If the fish swims a tiny bit further downstream it will be unable to come back because it will be unable to overcome the flow velocity of the water. So that point, this point of no return for the fish on the cascade, is analogous to an event horizon."
+    },
+    {
+      "start": 409.19,
+      "end": 430.46,
+      "text": "And I think as Jeff demonstrated in his experiments, if you replace the water with a superfluid and if you replace the fish with sound, you can get exactly the same picture which is then called a dump hole or a death hole. And that was explicitly shown in a work by Bill Unruh in 1981."
+    },
+    {
+      "start": 430.79,
+      "end": 460.79,
+      "text": "so from this we understand the event horizon as the point of no return and that's for a black hole that's non-rotating now a black hole that rotates is slightly more complicated so the sort of simpler black hole that rotates is the non-charged black hole that's also spherical and it's called the Kerr black hole and here I write it in Bayer-Lindquist's coordinates because it's simpler to understand and again in that that rotating black hole has an event horizon"
+    },
+    {
+      "start": 461.41,
+      "end": 491.83,
+      "text": "And it also has another static surface, another static limit, which is called the ergo surface. I show it here in orange. It's further out from the center of the black hole. That static limit is the limit which a particle cannot cross and remain at rest with respect to an observer at infinity. So if I have an observer sitting here, any particle inside the ergo surface, so in the ergo region, cannot remain at rest with respect to me. And then if the particle crosses the event horizon, it falls in the black hole interior."
+    },
+    {
+      "start": 491.94,
+      "end": 517.43,
+      "text": "So rotating black holes have two surfaces, the argosurface and the horizon. Now it's also possible to create rotating flows in the laboratory so the question is how similar are those rotating flows to actual curved spacetime with rotation? So how similar for example is a draining bathtub to a curved black hole?"
+    },
+    {
+      "start": 517.83,
+      "end": 535.74,
+      "text": "and this question has been very widely studied there are very many references i just put two at the bottom of the screen but basically consider the draining bathtub flow which has the following velocity profile here at the top of the screen and it's basically characterized by its drain d and its circulation and"
+    },
+    {
+      "start": 535.74,
+      "end": 566.17,
+      "text": "The draining bathtub flow can be written also in terms of Boyer-Linqvist coordinates and just below I write again the Kerr coordinates or the Kerr spacetime for you to see how analogous the two notations are so there is really a one-to-one correspondence almost and from this correspondence it's very easy for the draining bathtub flow to identify an ergo surface where the local total flow velocity of the water equals the velocity of waves say surface waves"
+    },
+    {
+      "start": 566.41,
+      "end": 596.76,
+      "text": "as well as an event horizon, where the radial flow velocity of the water equals the velocity of waves. So we can, in the laboratory, by having a very still bathtub and opening it such that it drains, create something, a spacetime, which has an ergo surface and an event horizon. So we can create an analog to a rotating black hole in the laboratory. Now the question is, what happens to waves on this analog rotating black hole?"
+    },
+    {
+      "start": 597.16,
+      "end": 629.15,
+      "text": "I will stick to the water draining bathtub flow for now and then we will move to the polar items. So here on the left for you I plot the flow velocity of the water on the draining bathtub flow. And on the right I calculate what happens to a wave front that propagates from the right to the left across this flow. And what I do is that I treat each point along the wave front as a ray."
+    },
+    {
+      "start": 629.57,
+      "end": 657.05,
+      "text": "and it's shown in very many works, but mostly in Theodor's PhD thesis, that this is very good and in very good agreement with the experiments. So I have all those rays, okay, and as a function of the starting position of the ray, they will propagate differently across the vortex flow. So basically the rays on top here, they are in the same direction as the flow. All the red rays we call co-propagating rays."
+    },
+    {
+      "start": 657.09,
+      "end": 687.64,
+      "text": "On the other hand, the counter-propagating rays, they go against the flow. And we see that they have very different behaviors. Basically, the red rays, the co-propagating rays, they curl under the influence of the flow until this last stable orbit here, which marks the ergo surface of the black hole. The counter-propagating rays, they just are deflected a bit like they would be by a lens, for example. So that's a bit analogous to gravitational lensing. There is also an entire family of rays that's..."
+    },
+    {
+      "start": 687.78,
+      "end": 712.6,
+      "text": "fall straight inside the black hole, inside the surface and onto the horizon. Okay so we can calculate analytically here the propagation of the wavefront and in fact it so happens, as I said, that these calculations they match very well what happens in the experiment. So here is a very good experiment by the Weinfurtner group that was led by Theo Torres in 2017."
+    },
+    {
+      "start": 712.97,
+      "end": 743.39,
+      "text": "which shows the deformation of a wavefront that's propagating from the right to the left across the vortex flow. And we see how the wavefront is deformed as it propagates and how some bits of the wavefront are taken onto the ergo surface where they reflect and some of them, if they come with the right frequency, reflect with a coefficient that is higher than one, implying that their energy has been amplified by an effect that is called rotational super radiance."
+    },
+    {
+      "start": 743.43,
+      "end": 759.51,
+      "text": "that's an effect that was predicted by Zeljdovich for rotating black holes and rotating bodies in general and it so happens that we can also observe it in the in the laboratory and as Jeff also showed it's possible to observe effects like harking radiation so"
+    },
+    {
+      "start": 759.56,
+      "end": 789.11,
+      "text": "What I'm trying to tell you here is that not only can we recreate the motion of waves on curved spacetime in the laboratory, but we can also observe effects of this curved spacetime, of this effectively curved spacetime, on the waves in the laboratory. And we can observe super radiance, the Hawking effect, and many other effects. And this is what motivated us here in Paris to look into this, because it's quite easy to create an analog rotating black hole with polar atoms."
+    },
+    {
+      "start": 789.99,
+      "end": 805.37,
+      "text": "So, because it's a polariton conference and I'm almost the last one to speak, I don't think I need to introduce polaritons much, but basically what we have is a strong laser beam that pumps semiconductor quantum wells inside a microcavity."
+    },
+    {
+      "start": 805.54,
+      "end": 820.38,
+      "text": "What we do in the parry group is that we pump quasi-resonantly with continuous excitation. Quasi-resonantly means that we have a slight detuning between the pump and the lower polaritan branch that's created inside the micro cavity."
+    },
+    {
+      "start": 820.58,
+      "end": 846.59,
+      "text": "and the wave function of the polaritons that we create with our pumping scheme is a modified Gros-Pitaevsky equation with those two additional terms that are the derivative nature of our system and the fact that we have a modified Gros-Pitaevsky equation implies that the polaritons behave really as a superfluid in some conditions in our experiment and there is much more to be said about this so what I say so"
+    },
+    {
+      "start": 846.59,
+      "end": 877.79,
+      "text": "Just stay tuned and go to Ferdinand's talk later this afternoon. He will say much more about all of this. So we have a superfluid of polaritons and we can make it rotate. It's very easy to make it rotate. As I said earlier when I showed you the movie, we pump the polaritons with a Lagargo's beam that's also resonant and continuous. Lagargo's beam has this very nice donut shape here. So this is a Lagargo's beam with a number of 20. So that's a very high LG number."
+    },
+    {
+      "start": 877.83,
+      "end": 907.83,
+      "text": "and that induces a rotation in the flow and the rotation in the flow we can see for example by looking at the phase of the fluid. What's very important to note here is that yes we have a driven dissipative system but we do not have here at the center of our system a hole by which the polaritons would go out of the system. Instead we have polaritons going out everywhere."
+    },
+    {
+      "start": 908.04,
+      "end": 933.11,
+      "text": "our vortex flow is not the draining bathtub flow and this asks the question okay since we do not have the draining bathtub flow how much of the analogy to the Kerr spacetime to the rotating black hole remains because the Kerr spacetime describes a black hole with a central singularity where everything falls in so do we still have an event horizon and do we still have an ergo surface in our rotating flow"
+    },
+    {
+      "start": 933.22,
+      "end": 964.06,
+      "text": "So what I do to answer this question is that I use a numerical code to simulate really the Gross-Pittewski equation. Here is a steady-state image of the density and I look at a radial cut in the density and I look at the various velocities. So in black here on the left hand side I plot the total velocity of the polar items."
+    },
+    {
+      "start": 964.23,
+      "end": 991.03,
+      "text": "the total velocity, yes, and in pink I plot the radial velocity. In red I also plot the sound velocity which is basically the square root of the density. And what we see is that at some point the total velocity equals the speed of sound. As we said earlier for the draining bathtub flow, when the total velocity equals the speed of waves we have an ergo surface."
+    },
+    {
+      "start": 992.07,
+      "end": 1012.6,
+      "text": "And there is also a point where the radial velocity equals the speed of sound and there we have an event horizon. So although we do not have a draining bathtub flow, we still have those two limits, those two boundaries in our spacetime. So we have effectively created a rotating spacetime with an ergo surface and inside of it an event horizon."
+    },
+    {
+      "start": 1014.15,
+      "end": 1038.27,
+      "text": "Now the question is what happens to waves on this rotating spacetime? And we cannot run the very nice experiments that Theodor Hess ran in Nottingham. Instead, what we can do at the moment is that we can study it analytically. So here is how it goes. I also consider the congruence of rays on the vortex flow."
+    },
+    {
+      "start": 1038.53,
+      "end": 1062.62,
+      "text": "and my arrays they are phonon-like okay so they are low-k bogolibov excitations so the the relation dispersion is omega equals ck with c the speed of sound and i treat the trajectories of those phonons if i may say so with iconal optics so essentially they are freely falling particles that i launch with the local velocity of the of the flow"
+    },
+    {
+      "start": 1062.76,
+      "end": 1079.32,
+      "text": "And all the rays originate from the same point a tiny bit above the horizon. And what I do is that I just solved the Hamilton Jacobi equations. So here is a detail of this complicated figure."
+    },
+    {
+      "start": 1079.32,
+      "end": 1097.95,
+      "text": "We see that when we are a bit far from the horizon, inside the ergo surface, the phonons, they may still escape and go out the ergo surface if we give them enough time. But as soon as we come closer to the horizon, all phonons fall inside and then they curl up around the vortex core."
+    },
+    {
+      "start": 1098.47,
+      "end": 1119.26,
+      "text": "and then okay if we go out again further the fanons are again able to escape so they do not meet the horizon and they are able to escape from the agon surface and this gives us this collection of trajectories so that's nice because so far everything is just as expected this is hamilton and mechanics and it works"
+    },
+    {
+      "start": 1119.46,
+      "end": 1140.41,
+      "text": "So that's good. And what we learned is that we have a rotating space-time, an ergo-surface, and an ergo-region within, and an event horizon, and we can calculate the trajectories of phonons. So we can use that perhaps to study our solitons. Because yes, we want to go back to what I showed you earlier. I want to explain this nice movie which I showed in the beginning."
+    },
+    {
+      "start": 1141.45,
+      "end": 1168.67,
+      "text": "so in this movie we had our rotating spacetime and on this rotating spacetime we had a defect that moved across the spacetime and in the wake of that defect dark solitons were generated so dark solitons they are density dips that are characterized by a pi phase shift okay and they propagate in the wake or they are generated in the wake of a defect and they propagate with an angle that's inside the charankov cone"
+    },
+    {
+      "start": 1168.74,
+      "end": 1191.64,
+      "text": "For what follows, I will consider that they propagate with an angle that's exactly the Cherenkov code. And if you want to learn much more about how to generate solitons and how to tune their propagation and so on, you also go to Ferdinand's talk later. He will say a lot about this. So here is a numerical integration of our analytical formula."
+    },
+    {
+      "start": 1191.97,
+      "end": 1215.23,
+      "text": "for the propagation of solitons and again the same we consider the solitons are starting off at the Cherenkov angle and then we basically consider the propagation of phonons starting off at the Cherenkov angle in the wake of a defect and we look at their respective trajectories so I give you the details"
+    },
+    {
+      "start": 1217.29,
+      "end": 1242.84,
+      "text": "When the defect creates a chunk of cone that's very large, such that phonons propagating along the chunk of cone can go out of the ergo surface, they do. All these images here are steady state images after 120 microseconds. So we see that if we are close to the pump, the phonons don't propagate very much. If we go away from the center, from the pump,"
+    },
+    {
+      "start": 1242.95,
+      "end": 1270.78,
+      "text": "And away from the high density region, the solutons, or the phonons I should say, they propagate a lot. And then every time they fall inside the horizon, there is no escaping for them, and they curl around the vortex core. We can have them nicely curling around the horizon and then escaping as well, which is very good. And very much in agreement with the movie which I showed you earlier. So here it is. These are the trajectories of our pairs of solutons on the vortex."
+    },
+    {
+      "start": 1272.26,
+      "end": 1300.67,
+      "text": "We can go back closer to the experiment and run a simulation of the experiment. So this is the Gross-Pietewski equation and I create an animation from steady-state images. And I subtract the background density in order to have very good contrast. And what we see is again the same behavior as earlier. When we are close to the vortex core we have two solitones. They are curling along the flow and one of them is even curling very very far inside."
+    },
+    {
+      "start": 1300.74,
+      "end": 1329.82,
+      "text": "when we are further away we have only one solitone and it's curling and when we are very very far when we are close to where the the pump would be where the donut would be of high density we have no solitone so we can simulate numerically something that agrees with the experiment and the trajectories which we see for the solitone that curl around the vortex car agrees very well with our analytical trajectories so that's nice because it means that we basically understand almost everything"
+    },
+    {
+      "start": 1330.73,
+      "end": 1353.66,
+      "text": "Here is a comparison for you between these intriguing hydrodynamics which I showed in the beginning with our 2, 1 and 0 Soliton regimes, the corresponding simulations for you to see really the continuation of the density dip. Here of course on the picture we cannot see it because the experiment is not clean enough yet and because we have a lot of"
+    },
+    {
+      "start": 1353.89,
+      "end": 1382.36,
+      "text": "chaos in the center of our beam but if we were able to see we would see that nice curling which is again described by our analytical calculation so what do we learn here really that the behavior of our of our falling solitons really corresponds to the trajectories of so-called phonons that set off along the chunk of i mean of course we can we could calculate their trajectories a bit better but"
+    },
+    {
+      "start": 1382.5,
+      "end": 1408.35,
+      "text": "Basically, the description of the Cherenkov-Kuhn suffices to capture the physics. But that doesn't explain to us why sometimes we have one soluton and sometimes we have two solutons. In fact, the explanation is very simple. Here on the edges, we have the pump, and the pump sets the phase. So where our solutons are emitted close to the pump,"
+    },
+    {
+      "start": 1408.49,
+      "end": 1438.11,
+      "text": "they cannot create a pie phase shift because the pump sets the phase further away they can create a pie phase shift you have two minutes okay i'm just on time so basically we can understand the zero one two soliton behavior from the distance to the high density in the pump and we can understand the trajectory of the solitons on the vortex flow from the trajectory of phonons on the rotating spacetime so analog gravity here really helps us and we can go much further"
+    },
+    {
+      "start": 1438.37,
+      "end": 1452.76,
+      "text": "for example at the moment i'm considering a dispersion system of course there is dispersion in all analog systems so it would be nice to include dispersion in here and another thing is that once we do that and we describe the trajectory of our solitons better"
+    },
+    {
+      "start": 1453.16,
+      "end": 1481.27,
+      "text": "we could use that to probe analog gravity i mean there are many things which i haven't said many small details and you may ask a lot of questions about this but basically there is a lot to do already with our solitons and then once we've done a lot with our solitons we can move back to studying really the propagation of waves on our rotating space and so the propagation of phonons and then again there is the role of dispersion we can also trace better trajectories that tell us about wave packets rather than just particle like"
+    },
+    {
+      "start": 1481.77,
+      "end": 1509.08,
+      "text": "trajectories. We can see whether the trajectories of our phonons and of our solitons follow geodesics or whether they are more like particles that we would throw on the rotating spacetime with some velocity. And we could also study rotational superradiance that would mean 2D correlations. Or we move to something else. There has been a lot of recent work on basically"
+    },
+    {
+      "start": 1509.25,
+      "end": 1538.65,
+      "text": "analog gravity with vortices in superfluids, in Bose-Einstein condensates or in polaritons, and we could study vortex instabilities. It so happens that if the vortex is unstable it resembles the instability of black holes, so black hole bombs for example, or ergoregion instabilities. Or we could also study something that's called Penrose superradiance. In a sense you can think of that as being the particle analog to the rotational superradiance of waves."
+    },
+    {
+      "start": 1538.98,
+      "end": 1563.29,
+      "text": "And beyond all of that, accessing basically via analog gravity, accessing the instability of the vortex, the propagation of waves and the emission of correlated modes on the vortex at the horizon or the ergo surface gives us access further to other effects which are like the backreaction of spacetime to quantum emission also."
+    },
+    {
+      "start": 1564.04,
+      "end": 1593.69,
+      "text": "Okay so this is a lot and I'm sure we have a lot of questions. There is one thing that you could do if you have questions you could go and read this very recent issue of the Philosophical Transactions of the Royal Society that was published in this year following on the meeting that was organized in London last year and in this issue there is a paper by Elizabeth Jacobino in which she basically explains how to do analog gravity with polar atoms and sort of explains also what's our strategy in the group to do this."
+    },
+    {
+      "start": 1594.18,
+      "end": 1619.99,
+      "text": "And of course if you have questions I can answer them now or you can write me or Alberto or Elisabeth an email and we will be very happy to talk to you. And also if you have suggestions of what to do with our system and also we are very very interested in hearing from theorists what they would do with this system. Thank you very much. Thank you. Questions please?"
+    },
+    {
+      "start": 1620.55,
+      "end": 1649.75,
+      "text": "Hello, could you please show the slide where you compare two metrics, the one corresponds to the flow and the one corresponds to the black hole. My question is what is the meaning in writing the matrix of the flow? For example, the matrix of the black hole is invariant under the Lorentz transformation, but what is the meaning of the tbt matrix? Basically what this metric explains is how a vertex flow is analogous to a curve spacetime."
+    },
+    {
+      "start": 1650.12,
+      "end": 1673.05,
+      "text": "but how it is analogous so the lower line is preserved. Contrarily to what we can do for example in Jeff's experiment where we really have a very nice isomorphism between the wave equation for sound in a 1D flow of atomic Bose-Einstein condensate and the wave equation of light on the"
+    },
+    {
+      "start": 1673.57,
+      "end": 1695.99,
+      "text": "on the Schwarzfield black hole here, we can only really study the equatorial slice of the Kerr black hole. And in fact, the two matrix, they are very similar, but they are not exactly the same. And we can see that by looking at how they asymptotically go to infinity. So we are not having a one-to-one isomorphism here."
+    },
+    {
+      "start": 1696.17,
+      "end": 1716.44,
+      "text": "However, what we can see in writing the line element of our analog spacetime is that we have the ergo surface and the event horizon. And basically that's all there is to read in here. All the rest that has to do with the Kerr black hole, the Kerr metric, I think we don't have."
+    },
+    {
+      "start": 1717.45,
+      "end": 1740.63,
+      "text": "thank you i need to stop the discussion sorry sorry we are we are running out of time so would you mind to try to keep your answers short because there are two people more who want to ask the questions basically the only point of writing the metric like this is to see that we have an event horizon and an ergo surface thank you um fabrice"
+    },
+    {
+      "start": 1741.73,
+      "end": 1765.75,
+      "text": "Yeah, it's great that you can simulate these black holes, which is general relativity and quantum field theory, but could you simulate your solitone something much simpler, like, I don't know, the twin paradox, something of special relativity, so that you understand to which extent it actually makes simulation of relativistic, general relativistic, and quantum field theory physics? Honestly, I don't know. I don't know."
+    },
+    {
+      "start": 1766.12,
+      "end": 1789.11,
+      "text": "I don't think so. I think what we do here is really that we apply quantum field theory on Kirsten. Please keep your answers short. So if you don't know, it's a perfect answer, I think. Sorry to stop the discussion, but we are running out of time. And we have one more question, Dr. Steinheimer. Okay."
+    },
+    {
+      "start": 1789.73,
+      "end": 1820.06,
+      "text": "Okay. So my question was, you showed this very nice plot of the phase, the experimentally measured phase. Yeah. Can you extract from this the flow velocity and then get a plot of the velocity and then also make a plot of the speed of sound and really see the horizons? So as such, not yet. But we actually extract this from the density because we have a clear relationship between the density."
+    },
+    {
+      "start": 1820.33,
+      "end": 1839.58,
+      "text": "and the sound velocity and from the phase and the velocity of the fluid so it needs the two we need the two of them thank you okay thank you so we need to stop the discussion thank you very much once more for a nice talk"
+    }
+  ]
+}

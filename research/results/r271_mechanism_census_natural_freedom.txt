@@ -1,0 +1,20 @@
+r271 / E266 -- census: fraction of random mass triples each mechanism class can accommodate
+  null: 300000 random triples with ln(m_tau/m_e) = 8.15;  leptons: m_e/m_tau = 2.876e-04, m_mu/m_tau = 0.0595
+  natural freedom: O(1) coefficients in [0.33, 3], loop factor <= 1/(4 pi), integer charges <= 6
+
+  class                                                             P(accommodate random triple)   bits  real leptons?  comment
+  R  radiative ladder (tree, 1 loop, 2 loops; one loop factor)                         2.725e-01    1.9  yes            no content: accommodates most triples
+  F  Froggatt-Nielsen ladder (integers <= 6, one eps)                                  9.770e-01    0.0  yes            no content
+  C  circulant-square, u free in [0.3, 3]                                              9.579e-01    0.1  yes            re-parametrisation: 3 numbers for 3 masses
+  K  circulant-square with u = sqrt 2 (Koide), delta free                              1.217e-05   16.3  yes            one relation: m_tau predicted to 2.2e-5
+  K' Koide AND delta = a simple phase (E260 part E)                                    6.000e-08   24.0  yes            two relations (look-elsewhere included); delta not exact
+  Z  even Z3 fold ring, any hopping and flux (E173)                                    1.383e-01    2.9  no             ruled out: needs m_tau^2/sum m^2 <= 2/3
+  U  uneven fold ring (E172), 7 inputs                                                 1.000e+00   -0.0  yes            accommodates everything
+  S  scale-only coupling to texture / clock (E262)                                     1.000e+00   -0.0  no             ratios untouched: inputs
+
+  Reading: F and C accommodate ~96-98 % of random triples (0.0-0.1 bits) and R accommodates 27 % (1.9 bits): a pattern of this
+  kind is a parametrisation, not an explanation.  Z accommodates 14 % of random triples and the leptons are NOT among them
+  (a clean failure, E173).  K is the only class with content: 16 bits (about 1 in 8e4), K' about 24 bits (the 6e-8 is taken
+  from r265 part E), but u = sqrt 2 and the phase are postulates in every version.
+  The 16 bits are the PRICE of postulating u = sqrt 2: a mechanism that DERIVES it earns them; one that assumes it earns 0.
+  (Bits are relative to each class's own natural freedoms; the family and window choices are mine.)

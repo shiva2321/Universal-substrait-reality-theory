@@ -1,0 +1,140 @@
+r62: isotropy of a random substrate.  Lattice units: density 1 (mean spacing a = 1), hbar = 1; CFL wave speed c = 1.
+
+==============================================================================
+W1. Long-wavelength wave speed vs direction: homogenised stiffness tensor D of one random sample (exact corrector solve)
+==============================================================================
+  speed^2 along n = n.D.n / (mass density).  Anisotropy = (largest - smallest eigenvalue of D) / mean.  Speed anisotropy = half of that.
+   d      N   unit graph: aniso (mean +- sd)   mean D   CFL weights: max aniso
+   2    400               0.0846 +- 0.0253        1.892              1.1e-16
+   2   1600               0.0298 +- 0.0162        1.892              0.0e+00
+   2   6400               0.0171 +- 0.0087        1.888              0.0e+00
+   2  25600               0.0102 +- 0.0057        1.890              4.4e-16
+   3    343               0.0828 +- 0.0268        4.196              1.0e-15
+   3   1000               0.0495 +- 0.0157        4.190              8.9e-16
+   3   2744               0.0245 +- 0.0087        4.183              6.7e-16
+   3   8000               0.0188 +- 0.0038        4.193              8.9e-16
+  d=2: unit-graph anisotropy ~ 1.43 N^(-0.498)   (central limit: N^-0.5).
+  d=3: unit-graph anisotropy ~ 1.43 N^(-0.493)   (central limit: N^-0.5).
+  CFL weights: D = identity to rounding error in EVERY sample.  Reason [exact identity]: sum over Voronoi facets of (A/l) e e^T = V x identity,
+  and a linear field is an exact solution (each closed cell has sum A n = 0), so the corrector vanishes.  The long-wavelength speed is
+  exactly isotropic sample by sample, not only on average.  The naive unit graph is isotropic only on average, with sample noise ~ N^-1/2.
+
+==============================================================================
+W2. Short waves: dispersion  1 - omega/(c k) = beta (k a)^2 + ...  and disorder scattering rate Gamma (CFL substrates)
+==============================================================================
+  2D Lloyd-20: 1 sample(s), small-k structure factor S = 0.817 (Poisson 1).
+      beta [     near axis (<15 deg)] = 0.0365   (48 wave vectors, k <= 0.8)
+      beta [               15-30 deg] = 0.0364   (50 wave vectors, k <= 0.8)
+      beta [near diagonal (>=30 deg)] = 0.0364   (50 wave vectors, k <= 0.8)
+      spread of beta between angle classes: 0.3 %
+      scattering: Gamma ~ k^6.60 +- 0.10 over k = 1.39..1.73 (206 resolvable points; Rayleigh predicts k^3);  with the Rayleigh power fixed: Gamma = 0.0012 c k^3 a^2
+      Gamma near axis vs near diagonal (mean log residual): +0.014 vs -0.020  (no direction dependence beyond noise if similar)
+  2D Poisson: 2 sample(s), small-k structure factor S = 0.936 (Poisson 1).
+      beta [     near axis (<15 deg)] = 0.0658   (96 wave vectors, k <= 0.8)
+      beta [               15-30 deg] = 0.0656   (100 wave vectors, k <= 0.8)
+      beta [near diagonal (>=30 deg)] = 0.0655   (100 wave vectors, k <= 0.8)
+      spread of beta between angle classes: 0.5 %
+      scattering: Gamma ~ k^4.15 +- 0.02 over k = 0.70..1.73 (1031 resolvable points; Rayleigh predicts k^3);  with the Rayleigh power fixed: Gamma = 0.0331 c k^3 a^2
+      Gamma near axis vs near diagonal (mean log residual): +0.010 vs -0.006  (no direction dependence beyond noise if similar)
+  3D Poisson: 2 sample(s), small-k structure factor S = 1.032 (Poisson 1).
+      beta [    near (100) (<20 deg)] = 0.0406   (12 wave vectors, k <= 0.8)
+      beta [   near (111) (>=40 deg)] = 0.0408   (16 wave vectors, k <= 0.8)
+      spread of beta between angle classes: 0.5 %
+      scattering: Gamma ~ k^4.13 +- 0.04 over k = 1.18..2.48 (210 resolvable points; Rayleigh predicts k^4);  with the Rayleigh power fixed: Gamma = 0.0085 c k^4 a^3
+      Gamma near axis vs near diagonal (mean log residual): -0.048 vs +0.020  (no direction dependence beyond noise if similar)
+  3D Poisson N=2744: 1 sample(s), small-k structure factor S = 1.018 (Poisson 1).
+      beta [    near (100) (<20 deg)] = 0.0391   (3 wave vectors, k <= 0.8)
+      beta [   near (111) (>=40 deg)] = 0.0406   (8 wave vectors, k <= 0.8)
+      spread of beta between angle classes: 3.8 %
+      scattering: Gamma ~ k^4.18 +- 0.08 over k = 1.27..2.46 (78 resolvable points; Rayleigh predicts k^4);  with the Rayleigh power fixed: Gamma = 0.0085 c k^4 a^3
+      Gamma near axis vs near diagonal (mean log residual): +0.020 vs +0.023  (no direction dependence beyond noise if similar)
+  Lloyd-relaxed vs Poisson (2D), same k: Gamma(Lloyd)/Gamma(Poisson) = 0.013 at k = 1.2, 0.026 at k = 1.5  (Lloyd values near the resolution limit; upper bounds).
+  Reference, square lattice: omega = 2 sqrt(sin^2(kx/2) + sin^2(ky/2)): beta(axis) = 1/24 = 0.0417, beta(diagonal) = 1/48 = 0.0208: 100 % anisotropy.
+  Reference, cubic lattice: beta(n) = (n_x^4+n_y^4+n_z^4)/24: (100) 0.0417, (111) 0.0139: a factor 3.
+
+==============================================================================
+E1. 2D entanglement: area coefficient eta(theta) of straight cuts, CFL Poisson substrate, m^2 = 0.04 (as E52)
+==============================================================================
+  Square lattice 60 x 60 (E52 reproduced): eta(theta)/eta(0) = (1, 0): 1.000, (3, 1): 1.103, (2, 1): 1.120, (1, 1): 1.111;  eta(0) = 0.06229
+     L samples    <eta>  sd(eta) across samples  sd across 9 angles  sd across 2 positions    ensemble eta(theta)/<eta>: min..max
+    30      12  0.06169                  2.36 %              7.37 %                 9.70 %              0.965 .. 1.064
+    45       8  0.06158                  1.67 %              5.71 %                 7.72 %              0.975 .. 1.016
+    60       6  0.06155                  1.55 %              5.16 %                 7.71 %              0.976 .. 1.023
+    80       3  0.06200                  1.49 %              3.83 %                 7.44 %              0.952 .. 1.049
+  Scaling with size: sd across angles ~ L^-0.63, sd across positions ~ L^-0.26  (independent boundary pieces: L^-0.5).
+  Pooled test (noise model sigma_L/sqrt(|n|), sigma_L from all cuts at that size):
+    L = 30: sigma_L = 9.6 %;  chi^2 = 11.1 for 8 dof;  largest |deviation| = 6.4 % (2.3 sigma)
+    L = 45: sigma_L = 7.9 %;  chi^2 = 3.3 for 8 dof;  largest |deviation| = 2.5 % (1.0 sigma)
+    L = 60: sigma_L = 6.7 %;  chi^2 = 4.7 for 8 dof;  largest |deviation| = 2.4 % (1.6 sigma)
+    L = 80: sigma_L = 5.1 %;  chi^2 = 11.6 for 8 dof;  largest |deviation| = 4.9 % (1.9 sigma)
+    all sizes: chi^2 = 30.7 for 32 dof, p = 0.53.  Square lattice for comparison: +10 to +12 % at every tilted angle.
+  Ensemble mean at L = 60, eta(theta)/<eta> (pooled errors): (1, 0): 0.996+-0.027, (3, 1): 0.976+-0.015, (2, 1): 0.991+-0.018, (1, 1): 1.023+-0.023, (1, 2): 1.010+-0.018, (1, 3): 1.005+-0.015, (0, 1): 0.994+-0.027, (-1, 1): 1.012+-0.023, (-1, 2): 0.993+-0.018
+  Reading: the ensemble-mean eta(theta) is flat within the pooled errors (p above), while the square lattice is 10-12 % off at every tilted
+  angle.  Within one sample, eta differs between directions by about as much as two parallel cuts of the SAME direction at different
+  positions differ (compare sigma_L with the 'positions' column for |n| = 1 cuts): position noise from which random sites sit at the cut,
+  not a direction dependence.  The noise falls with size (sigma_L ~ L^-0.6 here; L^-1/2 expected for independent boundary pieces).
+
+==============================================================================
+E2. 3D entanglement, L = 16, m^2 = 0.25: (100), (110), (111) cuts, cubic lattice vs 4 random CFL samples
+==============================================================================
+  cubic:  (100) 1.000, (110) 1.176, (111) 1.302   (eta(100) = 0.01961;  E52 massless: 1.157, 1.268)
+  random (100): eta = 0.02105 (per-sample ratio to (100): 1.000, 1.000, 1.000, 1.000;  mean 1.000 +- 0.000)
+  random (110): eta = 0.02142 (per-sample ratio to (100): 1.006, 1.042, 1.040, 0.985;  mean 1.018 +- 0.014)
+  random (111): eta = 0.02152 (per-sample ratio to (100): 0.996, 1.026, 1.057, 1.011;  mean 1.023 +- 0.013)
+  random: sd across the 11 cut orientations 3.68 %, sd between two positions of the same cut 6.28 %.
+  eta(random) / eta(cubic, 100) = 1.089 at equal density.
+
+==============================================================================
+E3. Wavy cut  y = y0 + h sin(2 pi x / L)  on a 60 x 60 torus: is the area law smooth (delta S ~ h^2) or cusped (delta S ~ |h|)?
+==============================================================================
+  Each sample: 4 phases x 2 signs of h averaged; 6 random samples.
+  h:                            0       1       2       3       4       6       8
+  square  delta S:          0.000   0.243   0.486   0.731   0.986   1.527   2.125   fit: 0.230 h + 0.0043 h^2
+  random  delta S (mean):   0.000   0.217   0.300   0.426   0.341   0.642   1.373   weighted fit: (0.074 +- 0.061) h + (0.0089 +- 0.0102) h^2
+  random  std. error:       0.000   0.157   0.204   0.222   0.159   0.182   0.287
+  smooth continuum law:     0.000   0.020   0.080   0.181   0.322   0.724   1.287   (= 2 eta pi^2 h^2 / L = 0.0201 h^2, eta = 0.0611 from the same samples)
+  Linear (cusp) coefficient: square 0.230 (E52: 0.243), random 0.074 +- 0.061.  Quadratic coefficient, random: 0.0089 +- 0.0102 vs smooth law 0.0201.
+  Site noise of one version (sd over the 8 versions of a sample): 0.000 0.383 0.391 0.427 0.429 0.444 0.388  nats: a random substrate's
+  area law is smooth on average but each individual cut carries O(0.1-0.3) nats of noise from which sites it happens to cross.
+
+==============================================================================
+B. Comparison with measurements (photon = substrate wave, spacing a; Planck length lP = 1.616e-35 m, E_P = 1.221e19 GeV)
+==============================================================================
+  (1) Light-speed anisotropy, laboratory: |dc/c| < ~1e-18 (Nagel et al., Nat. Commun. 6, 8174 (2015); rotating cryogenic sapphire resonators).
+      CFL substrate: exactly 0 at long wavelength.  Unit graph: speed anisotropy ~ 0.71 N^(-0.49); a 1 cm cavity at a = lP holds N = 2.4e+98 sites
+      -> 3e-49.  PASS by ~31 orders.  (Dispersion at optical k: beta (ka)^2 ~ 1e-58.  PASS.)
+  (2) Direction-dependent G: |alpha_2-hat| < 1.6e-9 (95 %; Shao et al., CQG 30, 165019 (2013), solitary pulsars).
+      Ensemble eta is direction-free (E1, E2); the per-patch noise falls as (a/size)^((d-1)/2): 3D, sd ~ 6.3 % x (16 a / l)^1 for a patch of side l.
+      For a 1 m patch at a = lP: ~2e-35.  PASS by ~26 orders.  The cubic lattice's 27 % FAILS by ~8 orders.
+  (3) Photon time of flight, quadratic term: E_QG,2 > 6e-8 E_P (95 %; LHAASO, GRB 221009A, PRL 133, 071501 (2024), arXiv:2402.06009).
+      Random substrate: v_g = c [1 - 3 beta (ka)^2], beta = 0.0407  ->  E_QG,2 = (hbar c / a) / sqrt(2 beta) = 3.50 (lP/a) E_P.  PASS for a < 6e+07 lP.
+      Linear term (E_QG,1 > 10 E_P): absent; odd powers of k vanish for a parity-symmetric ensemble.  PASS.
+  (4) Scattering by the disorder itself (Rayleigh): Gamma = B c k^4 a^3, mean free path l = 1 / (B k^4 a^3).
+      Measured (3D CFL Poisson, k = 1.18..2.48): power 4.13 +- 0.04; B = 0.0085 with the k^4 law fixed.
+      Crab Nebula: photons >= 1.1 PeV detected (LHAASO, Science 373, 425 (2021)), distance ~2.0 kpc.  k = 5.57e+21 /m.
+      At a = lP: mean free path = 0.93 kpc  ->  survival exp(-D/l) = 0.12 if scattering removes a photon from the beam.
+      Requiring l > D: a < 1.25e-35 m = 0.77 lP.  The bound scales as B^(-1/3), so a factor 10 error in B moves it by only 2.2x.
+  (5) Jacobson self-consistency: G = 1/(4 hbar eta_total) with eta_total = N_s eta_1 / a^2 (N_s scalar-equivalent species).
+      eta_1(random) ~ 0.0263 [E52 massless cubic value x this script's random/cubic ratio; approximate].  Then a = lP sqrt(4 N_s eta_1):
+        N_s =   1: a = 0.32 lP  ->  Crab mean free path 27.218 kpc  (survives)
+        N_s =  10: a = 1.03 lP  ->  Crab mean free path 0.861 kpc  (KILLED)
+        N_s = 100: a = 3.25 lP  ->  Crab mean free path 0.027 kpc  (KILLED)
+      Kill threshold: N_s > 5.7.  The Standard Model has ~100 field degrees of freedom (bosons 28 + fermions 90 x 7/8).
+      Locally ordered random substrate (2D Lloyd ratio 0.026 applied to 3D [guess]): a < 2.6 lP, kill threshold N_s > 65:
+      borderline for the Standard Model.  How far a random-but-even substrate can push B down is the open question.
+      [guess] Photons are vector waves, not scalars; Rayleigh scattering of a vector wave on the same disorder has a B of the same order.
+
+==============================================================================
+Verdict
+==============================================================================
+  PASS (rotations): a random substrate restores direction independence.  The long-wavelength speed is exactly isotropic per sample (CFL);
+        the entanglement area coefficient has no direction dependence beyond position noise; the noise falls with size; the cusp of the square
+        lattice is absent.  Every rotational-isotropy bound is passed by tens of orders of magnitude.
+  KILL (disorder) for a Poisson substrate at the Planck spacing: the same randomness scatters short waves.  With the spacing that Jacobson's
+        G requires for the Standard Model's field content, PeV photons from the Crab would not reach us.  Order (a crystal) gives anisotropy;
+        disorder (a Poisson gas) gives scattering.  The escape left open: a random but hyperuniform substrate (no long-wavelength density
+        fluctuations), which is isotropic and, in optics, transparent [guess; not computed beyond the Lloyd test in W2].
+  NOT TESTED: boosts.  A spatial random lattice has a rest frame; only a spacetime (causal-set) sprinkling is boost-invariant in distribution
+        (Bombelli, Henson & Sorkin 2009).  Loop corrections turn Planck-scale frame dependence into large low-energy effects (Collins et al. 2004).
+
+  runtime 0 s

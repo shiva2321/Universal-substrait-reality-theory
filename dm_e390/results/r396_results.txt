@@ -1,0 +1,24 @@
+galaxies/points: 147 2696
+c*H0/2pi: H0=67.4 -> 1.042e-10 ; H0=73 -> 1.129e-10
+RAR (McGaugh 2016)                               a0_fit=1.161e-10 (a0/(cH0/2pi,67.4)=1.11) rms=0.133 dex | rms at cH0/2pi(67.4)=0.134
+superfluid phonon g_b+sqrt(a0 g_b)               a0_fit=7.563e-11 (a0/(cH0/2pi,67.4)=0.73) rms=0.138 dex | rms at cH0/2pi(67.4)=0.145
+simple MOND nu                                   a0_fit=1.133e-10 (a0/(cH0/2pi,67.4)=1.09) rms=0.133 dex | rms at cH0/2pi(67.4)=0.133
+deep-MOND only sqrt(a0 g_b) (no Newton term)     a0_fit=2.298e-10 (a0/(cH0/2pi,67.4)=2.20) rms=0.189 dex | rms at cH0/2pi(67.4)=0.256
+
+mean residual (obs-model, dex) by g_bar bin, at each model's own fitted a0
+model                                             [-13.0,-11.5)  [-11.5,-11.0)  [-11.0,-10.5)  [-10.5,-10.0)  [-10.0,-9.0)
+RAR (McGaugh 2016)                               -0.006(N155)  -0.013(N684)  +0.004(N612)  +0.013(N549)  +0.004(N616)
+superfluid phonon g_b+sqrt(a0 g_b)               +0.048(N155)  +0.020(N684)  +0.008(N612)  -0.021(N549)  -0.069(N616)
+simple MOND nu                                   -0.001(N155)  -0.009(N684)  +0.006(N612)  +0.011(N549)  -0.008(N616)
+deep-MOND only sqrt(a0 g_b) (no Newton term)     -0.124(N155)  -0.113(N684)  -0.063(N612)  +0.009(N549)  +0.150(N616)
+
+=== condensation radius test (BEC if n*lambda^3>2.612, kT=m*sigma^2, isothermal halo rho=sigma^2/(2 pi G r^2)) ===
+m=0.1 eV: r_c(sigma=20)=9.37e+05 kpc, r_c(60)=5.41e+05, r_c(150)=3.42e+05, cluster r_c(sigma=1000)=1.32e+05 kpc
+m=0.3 eV: r_c(sigma=20)=1.04e+05 kpc, r_c(60)=6.01e+04, r_c(150)=3.8e+04, cluster r_c(sigma=1000)=1.47e+04 kpc
+m=0.6 eV: r_c(sigma=20)=2.6e+04 kpc, r_c(60)=1.5e+04, r_c(150)=9.5e+03, cluster r_c(sigma=1000)=3.68e+03 kpc
+m=1.0 eV: r_c(sigma=20)=9.37e+03 kpc, r_c(60)=5.41e+03, r_c(150)=3.42e+03, cluster r_c(sigma=1000)=1.32e+03 kpc
+m=2.0 eV: r_c(sigma=20)=2.34e+03 kpc, r_c(60)=1.35e+03, r_c(150)=855, cluster r_c(sigma=1000)=331 kpc
+m=0.6 eV: fraction of SPARC points lying OUTSIDE the condensate: 0.000
+m=1.0 eV: fraction of SPARC points lying OUTSIDE the condensate: 0.000
+m=2.0 eV: fraction of SPARC points lying OUTSIDE the condensate: 0.000
+m=5.0 eV: fraction of SPARC points lying OUTSIDE the condensate: 0.000

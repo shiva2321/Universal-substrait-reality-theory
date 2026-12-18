@@ -1,0 +1,50 @@
+
+==============================================================================
+1a. Folds without topology: a fold-antifold pair (phi^4 kink + antikink) attracts and annihilates
+==============================================================================
+  initial fold spacing  4: annihilated at t =      2.9
+  initial fold spacing  6: annihilated at t =      8.9
+  initial fold spacing  8: annihilated at t =     24.5
+  initial fold spacing 10: annihilated at t =     67.1
+  initial fold spacing 12: annihilated at t =    182.7
+  initial fold spacing 14: annihilated at t =    496.9
+  collapse time grows as exp(0.503 s)  (attraction ~ e^-s: t ~ e^(s/2) expected)
+  -> two facing folds with nothing protecting them fall together; the pinned particle would vanish.
+
+==============================================================================
+1b. Folds protected by a winding on a hidden circle (sine-Gordon field winding twice)
+==============================================================================
+  start spacing 3.10 -> 8.000 after flow time 3000 (half circumference = 8.00)
+  the two folds repel each other and settle evenly spaced; they cannot annihilate (the winding 2 is conserved)
+  pinned spin-1/2 wave with mass profile M cos(phi/2) (sign flips at each fold):
+   M = 1.0: m_light at l = 8: 9.92e-03, 12: 6.56e-04, 16: 8.70e-05, 20: 1.47e-05, 24: 2.46e-06  -> m ~ exp(-0.510 l)  (vs -M/2 = -0.50 from two overlaps across l/2)
+   M = 2.0: m_light at l = 8: 2.24e-03, 12: 3.05e-05, 16: 6.73e-07, 20: 1.60e-08, 24: 3.69e-10  -> m ~ exp(-0.970 l)  (vs -M/2 = -1.00 from two overlaps across l/2)
+  electron/Planck = 4.19e-23: with M = 2 (fold-field units) needs l = 55; the spacing is l/2, fixed by the circle's size and the winding, not tuned dynamically
+  -> what remains open is the size of the hidden circle (the same open problem as Kaluza-Klein radius stabilisation; Goldberger-Wise 1999 do it with a second field)
+
+==============================================================================
+2. Generations as windings (or any one-parameter law): fit mu/e, predict tau/e
+==============================================================================
+  measured: m_mu/m_e = 206.7683, m_tau/m_e = 3477.23 +- 0.23 (PDG 2024)
+  winding momentum / KK: m_n ~ n        : mu/e =      2.00  tau/e =        3.0  ->  tau off by -1.5e+04 sigma
+  spin-1/2 tower: m_n ~ 2n-1            : mu/e =      3.00  tau/e =        5.0  ->  tau off by -1.5e+04 sigma
+  power law m_n ~ n^p (p = 7.69)        : mu/e =    206.77  tau/e =     4676.9  ->  tau off by +5.1e+03 sigma
+  geometric m_n ~ e^(a n)               : mu/e =    206.77  tau/e =    42753.1  ->  tau off by +1.7e+05 sigma
+  folds l/n apart: m_n ~ e^(-a/n)       : mu/e =    206.77  tau/e =     1222.7  ->  tau off by -9.6e+03 sigma
+  m_n ~ e^(-a/n^2)                      : mu/e =    206.77  tau/e =      555.0  ->  tau off by -1.2e+04 sigma
+  vortex-like m_n ~ n^2                 : mu/e =      4.00  tau/e =        9.0  ->  tau off by -1.5e+04 sigma
+  7 laws tried (look-elsewhere: every one already fails by > 1e3 sigma, so no correction is needed)
+  -> no single winding/excitation number reproduces the lepton masses; a winding can serve as the
+     protected LABEL of a generation, but the mass of each generation needs its own input.
+  In the pinned picture the masses are m_i = M_P e^(-x_i); x_e, x_mu, x_tau = 51.53, 46.20, 43.37  (ratios 1 : 0.897 : 0.842)
+  -> the whole lepton hierarchy is a 16 % spread in an exponent (Arkani-Hamed-Schmaltz split fermions); natural, but these are 3 inputs, not predictions.
+
+==============================================================================
+3. Charge: how a pinned wave couples to light, and why every charge comes out equal
+==============================================================================
+  gauge wave in a lumpy medium (f varies 0.15..2.10): lowest mu^2 = 6.9e-14, profile flat to 1.1e-12
+  charges of 4 particles pinned at different places/widths: max |q_i/q_1 - 1| = 9.2e-13
+  non-gauge mediator (local mass term eps): charge difference between two pinned particles = 1e-06: 4.0e-06, 1e-05: 4.0e-05, 1e-04: 4.0e-04, 1e-03: 4.0e-03, 1e-02: 3.9e-02
+  difference ~ eps^1.00; measured neutrality |q_e + q_p| / e < 1e-21 (Bressi et al. 2011)
+  -> eps < 2e-22 in these units: the light wave must be an exact gauge wave of the medium; its zero mode is then flat and every pinned particle gets the same unit of charge
+  A compact gauge direction also quantises charge (single-valued phase e^{iq theta}): integer multiples only; quark thirds need an extra structure (open).

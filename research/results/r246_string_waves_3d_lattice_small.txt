@@ -1,0 +1,27 @@
+[simulated in 5 s]
+
+==============================================================================
+Setup
+==============================================================================
+  Box 32x32x32, a = 0.25, L = 8.0, string separation 4.0, dt = 0.05, lambda = 2 e^2 (BPS), e = eta = 1
+  Lattice string tension / (2 pi eta^2): 0.97518  (BPS exact 1; the difference is the lattice spacing)
+    2D pair: energy per length 12.2860 -> 12.2545 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.482e-02)
+    kick V0=0.1, k=0.785: max |Gauss residual| 4.32e-10 against max source 1.54e-02
+    run n=1 A=0.1: 800 steps in 5 s; energy drift -5.22e-08; max |Gauss| after run 1.08e-10
+    2D pair: energy per length 12.2860 -> 12.2545 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.482e-02)
+    kick V0=0.15, k=1.571: max |Gauss residual| 6.49e-10 against max source 2.31e-02
+    run n=2 A=0.15: 400 steps in 3 s; energy drift +2.80e-07; max |Gauss| after run 1.62e-10
+    2D pair: energy per length 12.2860 -> 12.2545 after cooling; 2 strings x 2 pi = 12.5664 (relative -2.482e-02)
+    kick V0=0.1, k=0.000: max |Gauss residual| 4.32e-10 against max source 1.54e-02
+    run n=0 A=0.1: 200 steps in 1 s; energy drift -7.74e-09; max |Gauss| after run 1.08e-10
+
+==============================================================================
+Results: wave frequency omega against wavenumber k (c = 1)
+==============================================================================
+  n    k      A      omega        +-       omega/k     fit residual   notes
+  1  0.785  A=0.112  0.78513  0.00025  0.99966   3.3e-03    kick V0=0.10 phase=-1.570 (sine-wave start = -1.571 or +1.571)
+  2  1.571  A=0.088  1.56111  0.00018  0.99383   6.6e-04    kick V0=0.15 phase=-1.565 (sine-wave start = -1.571 or +1.571)
+  0  0.000  kick V0=0.10: uniform translation, centroid speed 0.0873 (kick 0.1000); pinned or slowed
+
+  Reading: for long waves the bend runs at the speed of light in the medium (within the numbers above),
+  as a Nambu-Goto string must. Short waves (k near the inverse width) run slower: the string has a finite thickness.

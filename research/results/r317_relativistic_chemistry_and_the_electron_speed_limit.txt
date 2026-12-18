@@ -1,0 +1,72 @@
+
+==============================================================================
+A. Gold and mercury: how much of their chemistry is relativistic, and how it moves with c
+==============================================================================
+    [nr     c = 10000.000] Au  spin 1: E = -17869.56116410 Eh  (converged, 14 s)
+    [nr     c = 10000.000] Au+ spin 0: E = -17869.29995735 Eh  (converged, 9 s)
+    [nr     c = 10000.000] Hg  spin 0: E = -18413.18842435 Eh  (converged, 9 s)
+    [nr     c = 10000.000] Hg  spin 2: E = -18413.07072832 Eh  (converged, 15 s)
+    [nr     c = 10000.000] Hg+ spin 1: E = -18412.88690145 Eh  (converged, 13 s)
+    [phys   c =   137.036] Au  spin 1: E = -19018.40185891 Eh  (converged, 11 s)
+    [phys   c =   137.036] Au+ spin 0: E = -19018.06536536 Eh  (converged, 7 s)
+    [phys   c =   137.036] Hg  spin 0: E = -19630.09467063 Eh  (converged, 6 s)
+    [phys   c =   137.036] Hg  spin 2: E = -19629.90965919 Eh  (converged, 12 s)
+    [phys   c =   137.036] Hg+ spin 1: E = -19629.72280063 Eh  (converged, 12 s)
+    [plus1  c =   138.406] Au  spin 1: E = -18991.64971282 Eh  (converged, 11 s)
+    [plus1  c =   138.406] Au+ spin 0: E = -18991.31526286 Eh  (converged, 7 s)
+    [plus1  c =   138.406] Hg  spin 0: E = -19601.61166103 Eh  (converged, 7 s)
+    [plus1  c =   138.406] Hg  spin 2: E = -19601.42852789 Eh  (converged, 12 s)
+    [plus1  c =   138.406] Hg+ spin 1: E = -19601.24175761 Eh  (converged, 11 s)
+    [minus1 c =   135.666] Au  spin 1: E = -19046.18887850 Eh  (converged, 11 s)
+    [minus1 c =   135.666] Au+ spin 0: E = -19045.85024672 Eh  (converged, 7 s)
+    [minus1 c =   135.666] Hg  spin 0: E = -19659.68797479 Eh  (converged, 7 s)
+    [minus1 c =   135.666] Hg  spin 2: E = -19659.50099554 Eh  (converged, 12 s)
+    [minus1 c =   135.666] Hg+ spin 1: E = -19659.31404387 Eh  (converged, 11 s)
+
+  observable                                                NR    real c  R_X=real-NR    -2 R_X  dX/dlnc (num.)  note
+  Au ionisation energy (eV)                             7.1078    9.1565      +2.0487   -5.6895         -5.6895  exp 9.2256 eV [typed, NIST]
+  Hg ionisation energy (eV)                             8.2049   10.1191      +1.9142   -5.4795         -5.4795  exp 10.4375 eV [typed, NIST]
+  Hg 6s2 -> 3P (6s6p) excitation, spin-free (eV)        3.2027    5.0344      +1.8317   -5.2327         -5.2327  exp J-average of 3P0,1,2 about 5.15 eV [typed]
+  Au 6s orbital rms radius (Angstrom)                   1.9027    1.6448      -0.2579   +0.6057         +0.6057  no direct experiment
+
+  Check of the scaling: the relativistic part goes as 1/c^2, so dX/dlnc = -2 R_X to leading order (higher orders change it by tens of percent for 5d/6s of Au).
+
+  How well does the real-c calculation match experiment?  (model errors of this simple level of theory)
+    Au ionisation energy (eV)                         : calc   9.1565 vs exp   9.2256: error  -0.069; sensitivity  5.689 eV per unit ln c
+    Hg ionisation energy (eV)                         : calc  10.1191 vs exp  10.4375: error  -0.318; sensitivity  5.480 eV per unit ln c
+    Hg 6s2 -> 3P (6s6p) excitation, spin-free (eV)    : calc   5.0344 vs exp   5.1500: error  -0.116; sensitivity  5.233 eV per unit ln c
+  Even a perfect calculation (error 0.05 eV, coupled-cluster quality) leaves only a few-percent bound on c_e/c.  The bound each observable gives, if the
+  experiment/theory gap were allowed to be as large as the error of THIS model, and as large as a 0.1 eV 'good theory' error:
+    Au ionisation energy (eV)                         : delta_c <   1.2% (this model's error); <   1.8% (if theory were good to 0.1 eV)
+    Hg ionisation energy (eV)                         : delta_c <   5.8% (this model's error); <   1.8% (if theory were good to 0.1 eV)
+    Hg 6s2 -> 3P (6s6p) excitation, spin-free (eV)    : delta_c <   2.2% (this model's error); <   1.9% (if theory were good to 0.1 eV)
+
+==============================================================================
+B. Exact Dirac results for hydrogen-like ions: much sharper
+==============================================================================
+  Rule: with c_e = c(1 + delta) in the Dirac Hamiltonian and the Coulomb coupling unchanged, an atom feels alpha_e = e^2/(hbar c_e).
+  The photon-sector coupling alpha_gamma = e^2/(hbar c_gamma) is what the free-electron g-2 and the atom-recoil measurements give.
+  (The Rydberg energy m e^4/(2 hbar^2) does not contain c at all, so measuring it cannot tell the two apart; relativistic corrections can.)
+
+    U91+ 1s binding: Dirac 1s = -132.280 keV; dE/d(delta) = +46.20 keV per unit delta
+      the measured binding agrees with Dirac+QED+size to 4.6 eV  ->  |delta| < 1.0e-04  (v/c = 0.67)
+    Si13+ bound-electron g: g(Dirac) = 1.993023572 (free value 2); dg/d(delta) = +1.3990e-02
+      experiment 1.99534895910(80) vs theory 1.9953489580(17) [checked, arXiv:1508.00392]: difference 1.1e-9, theory sigma 1.7e-9
+      -> |delta| < 1.2e-07   (v/c = 0.10; assumes alpha_gamma from other sources and no conspiring Z^n QED terms)
+    Hydrogen 2P fine structure scales as 1/c_e^2 (exactly, Dirac): dFS/FS = -2 delta; measured to a few 1e-6 [typed from memory, theory-limited] -> |delta| < ~1e-5
+
+==============================================================================
+C. The ladder of limits on c_e - c_gamma (relative)
+==============================================================================
+      3.0e-02  Relativistic chemistry (Au, Hg, Pb): good theory vs experiment   [computed above, order of magnitude]
+      1.0e-04  H-like U91+ binding energy (v = 0.67 c)   [computed above]
+      1.0e-05  Hydrogen 2P fine structure   [typed]
+      1.2e-07  Si13+ bound-electron g (v = 0.1 c)   [computed above]
+      1.2e-11  Collider: no vacuum Cherenkov (LEP 104.5 GeV), photon decay (Tevatron)   [[checked] kappa_tr - (4/3) c_00 within -5.8e-12..1.2e-11 (Hohensee 2009)]
+      3.7e-14  Atomic-clock Lorentz tests (Yb+ 2019), mapped through the CMB-frame boost   [r318: raw coefficient limit 8e-21 is suppressed by beta^2 = 1.5e-6]
+      6.0e-20  UHE photons (Auger, kappa_tr), as used in E160   [E160 [typed]]
+      1.0e-23  What version A needs: species speeds equal (UHE cosmic rays)   [E80, E160]
+
+  Reading: chemistry fixes the electron's speed limit at the percent level, the one-electron ions at 1e-5 to 1e-7, colliders at 1e-11,
+  clock anisotropy tests at 4e-14 (after the boost suppression), cosmic rays at 6e-20.  A needs 1e-23 for protons.  Chemistry is 17-21 orders too blunt to test A's tuning;
+  what it does show is that the relativistic Dirac electron of chemistry has the same c as light to the percent, with 2 eV of every heavy atom's ionisation energy riding on it.

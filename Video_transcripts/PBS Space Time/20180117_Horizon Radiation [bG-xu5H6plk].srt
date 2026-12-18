@@ -1,0 +1,143 @@
+1
+00:00:02,980 --> 00:00:26,040
+The most successful theory in physics combines the weirdness of quantum mechanics with, well, the weirdness of special relativity to give quantum field theory. This theory tells us that particles can be created and destroyed during interactions. Even so, every observer agrees on whether a particle exists or not, right? Yeah, about that.
+
+2
+00:00:31,170 --> 00:00:53,910
+Both theories of relativity, special and general, tell us that many things are observer dependent. Different observers might disagree about speeds, lengths, or times. But the laws of physics should be the same for everyone. And for two observers with very different but constant speeds, inertial observers, the vacuum itself should appear the same.
+
+3
+00:00:54,500 --> 00:01:17,340
+But relativity can throw some weirder things into the mix. Specifically, the idea of a horizon. For example, the event horizon of a black hole, out of which no information can travel, or the cosmological horizon that limits the observable universe. And a strange type of apparent event horizon even appears when we accelerate.
+
+4
+00:01:17,670 --> 00:01:44,860
+Generally speaking, a horizon is a boundary in spacetime from beyond which no influence can pass. It limits an observer's causal connection to part of the universe. As weird as these spacetimes with horizons may be, the statement from before holds the fundamental laws of physics shouldn't change if we go near a black hole or if we start accelerating. But enforcing this isn't automatic and something has to give.
+
+5
+00:01:44,970 --> 00:02:02,810
+As it turns out, what gives is the nature of the vacuum. And in fact, the notion of what a particle is becomes observer dependent. In coming episodes, we'll be delving into Hawking radiation and the Unruh effect, both of which are very similar and are results of this observer dependent vacuum.
+
+6
+00:02:03,050 --> 00:02:26,900
+There are a couple of compelling but inaccurate explanations of Hawking radiation around. And here at space time, we want to be as simple as we can, but no simpler. So we're going to take this episode to lay the final stepping stone we need to examine these effects in detail and accurately. To get at this idea of observer-dependent particles and vacua,
+
+7
+00:02:26,900 --> 00:02:51,130
+We're going to need some quantum field theory, and we're going to need to draw heavily on this recent episode. In QFT, we think about each particle type as having its own quantum field that exists at all locations in space. If the field vibrates with a single quantum of energy, we see a particle. That oscillation can be distributed over some region of space, representing the possible positions of the particle.
+
+8
+00:02:51,300 --> 00:03:14,320
+The properties of the particles are encoded in the properties of the fields. The laws of physics as we know them are the rules defining how particles interact. For the laws of physics to be consistent, the fundamental properties of these fields must be the same for all observers. Imagine I fire a pair of photons which annihilate to produce an electron-positron pair.
+
+9
+00:03:14,320 --> 00:03:33,240
+All observers, be they floating in empty space or accelerating or orbiting a black hole, should agree on the basic result of that interaction, two photons in, one electron, one positron, out. That means everyone has to agree on the fundamental nature of the quantum fields that describe these particles and the way they interact.
+
+10
+00:03:33,450 --> 00:04:01,380
+There's no conflict for constant speed inertial observers. In fact, quantum field theory is what we call Lorentz invariant. Special relativity is built in, so the equations describing the interaction transform cleanly between inertial reference frames in a way that leaves the laws of physics and the nature of the vacuum intact. But when an observer who sees a horizon tries to write down these equations,
+
+11
+00:04:01,380 --> 00:04:30,870
+In order to preserve the laws of physics, they find they have to redefine the nature of the vacuum itself. To see how this happens, we need to think about how particles, interactions, and vacuums are described in quantum field theory. Imagine the simplest type of quantum field. It's comprised of oscillators at all locations, a bit like a bed of springs that are all attached to each other, or even better, an infinite, extremely flexible drum skin.
+
+12
+00:04:31,050 --> 00:04:51,770
+Now, imagine an oscillation in any one of these locations, a particle perfectly localized in space, a single spring or a single point on the drum skin. That oscillator can increase in energy in discrete chunks, in quanta. And we interpret each quantum of energy as representing a single particle.
+
+13
+00:04:51,810 --> 00:05:16,890
+Now, every point in this field, this drumskin, is connected to neighboring points. The equations we write to describe the oscillations are coupled to each other. This coupling allows the oscillation, the particle, to evolve through space. But it also makes it devilishly difficult to solve those equations, because the individual oscillations in space can't be solved independently.
+
+14
+00:05:17,480 --> 00:05:43,740
+But there's a neat trick to get around this. As we saw in our recent episode on Fourier transforms, it's possible to describe any vibration or wave in two ways. Sound waves can be described in terms of variation over time or variation over frequency. Quantum wave functions and quantum fields can be described in terms of variation with position or variations with momentum.
+
+15
+00:05:43,780 --> 00:06:12,630
+So instead of writing the field as having a value at every possible position in space, we can write it as having a value for every possible momentum. We switch between them with a Fourier transform. So let's take our spatial quantum field, our drum skin, with its single localized particle and transform to momentum space. That momentum field also has infinite oscillators, but now each one represents a different possible momentum for the particle.
+
+16
+00:06:13,130 --> 00:06:40,440
+Bizarrely, in momentum space, that single perfectly localized position oscillation can also be described as an infinite number of unlocalized momentum oscillations. Now, each one of these momentum modes exists at all spatial points in the universe. If we add these momentum oscillations together with the right weightings, they cancel out everywhere except at the spatial location of the original particle.
+
+17
+00:06:40,580 --> 00:07:10,230
+The superposition of infinite universe-sized momentum oscillators, momentum particles, can represent a single spatial oscillator, one particle at one point in the universe. Let's go back to the slightly less abstract infinite drum skin. Now, it starts out with no oscillations, analogous to the vacuum state in quantum field theory. If we were to make an excitation at a particular spot, make a particle,
+
+18
+00:07:10,310 --> 00:07:36,950
+We hit that spot with a drumstick and set the oscillation going. Most of the amplitude will be where we hit it, but really the vibration will extend everywhere on the drum. We could, in principle, make the same oscillation by simultaneously hitting the drum everywhere with an infinite drumstick, adding global vibrations with different frequencies that cancel out everywhere except that one spot.
+
+19
+00:07:37,060 --> 00:08:05,470
+But why exchange a single spatial equation for infinite equations in momentum space? Well, because they actually make the mathematics much easier. Those momentum oscillations have two important qualities. They behave like simple harmonic oscillators, so their value over time is like a simple sine wave. But even more importantly, they are uncoupled. The field at each momentum spot oscillates independently from its neighboring momenta.
+
+20
+00:08:05,610 --> 00:08:35,380
+Dealing with uncoupled equations allows you to add and subtract oscillations without affecting the neighboring momenta. However, changing the momentum modes does affect the superposition, the sum of all oscillations. For example, by creating or destroying particles. OK, so a single particle can be described as many oscillations in momentum space. Those oscillations can be reconfigured with our infinite drumstick to add new particles or remove old ones.
+
+21
+00:08:35,380 --> 00:08:50,910
+For example, to describe a particle interaction, like those two photons annihilating into an electron-positron pair. There's a nice mechanism in quantum field theory for doing this. It's called the field operator, and it is our infinite drumstick.
+
+22
+00:08:51,170 --> 00:09:13,080
+It's comprised of a creation and an annihilation operator that can raise or lower the number of particles one at a time by changing the number of particles or oscillations in each momentum mode. Here, the field operator represents the field properties or the laws of physics. This is the thing that needs to be the same for everyone.
+
+23
+00:09:13,380 --> 00:09:28,790
+But there's no such restriction for the creation and annihilation operators it's made of. And it's these operators that define the vacuum. As discussed in a previous episode, we can think of the vacuum as a sea of virtual particles.
+
+24
+00:09:28,930 --> 00:09:57,400
+In momentum space, we can think of it as a superposition of infinitely many momentum modes, infinite spatially undefined particles with defined momenta. And these just happen to cancel each other out, leaving zero particles or a vacuum. OK, so what happens when we add a horizon to our infinite quantum field? What if, say, there's an edge to the drum skin or we cut a hole in the middle?
+
+25
+00:09:57,610 --> 00:10:26,300
+Now our skin responds very differently to the drumstick. For example, we no longer have access to part of the skin and oscillations can reflect from the boundary. If we want to make the same particle as before, we need to strike the remaining part of the skin in a very different way, with different forces at each point. Well, the same is true of the universe. If we introduce an event horizon, then we lose access to some momentum modes, while other modes behave very differently.
+
+26
+00:10:26,370 --> 00:10:42,140
+That means we have to reconfigure our old field operator, our infinite drumstick, in order to create and annihilate the same particles as we had in an infinite horizonless universe. We need to rejig the field operator for the laws of physics to be consistent.
+
+27
+00:10:42,250 --> 00:11:04,350
+Now, if you'll forgive a little QFT jargon, the new annihilation operator needs to be a mix of the old annihilation operator and the old creation operator. Now, when you use the new rejigged field operator to describe the vacuum, some momentum modes that once cancelled out no longer cancel out. What was once a vacuum now has particles.
+
+28
+00:11:04,420 --> 00:11:31,160
+So you can beat that horizon-to-drum skin to produce oscillations that are consistent with the infinite unhorizon skin. But doing so leaves additional oscillations. What does that look like? It looks like heat. The vacuum acquires a non-zero temperature. It appears to be bathed in thermal particles, particles that don't exist for an observer who doesn't see that horizon.
+
+29
+00:11:31,690 --> 00:11:54,360
+In some cases, changing the boundaries of spacetime actually reduces the number of particles. For example, in the Casimir effect. Now, we've already seen how this effect reduces the energy of the vacuum between conducting plates. In upcoming episodes, we'll apply these ideas to finally understand Unruh and Hawking radiation. So this year,
+
+30
+00:11:54,530 --> 00:12:15,450
+Keep your eye on the horizon, the event horizon, and the strange things it does to the quantum contents of spacetime. As always, thanks a million to all of our Patreon supporters. It's hard to be sure of anything in this relative universe, whether it's the existence of a particle or funds for a YouTube show.
+
+31
+00:12:15,620 --> 00:12:38,200
+But your regular support gives us some wonderful surety. And an extra huge thank you to Anton Lifshitz, whose support at the Big Bang level is really helping to keep the annihilation operators at bay. Last week, we talked about the sounds that stars make, the wonderful worlds of helio and astro seismology. You guys had some really good questions.
+
+32
+00:12:38,370 --> 00:13:05,910
+Loki and Alex asked whether seismic activity in neutron stars can be used to probe their interior properties. Well, actually, yes. Neutron stars certainly seem to experience star quakes, massive releases of energy as the star's iron crust cracks. These are observed as X-ray flares. Extremely large quakes can set the entire star ringing, which is observable in its effect on the extremely regular flashes of its pulsar jet.
+
+33
+00:13:06,250 --> 00:13:26,400
+Actually, this is really a whole episode worth of awesome, so I won't go on right now. Several of you asked where the sounds of stars we played at the end of the last episode came from. Well, first I want to apologize for not linking these immediately. They were a last-minute happy discovery the day before release, and we dropped the ball in our rush.
+
+34
+00:13:26,400 --> 00:13:55,700
+Now, these are from astroseismology simulations made by Manuel Perez de Lema Lopez. The frequency spectra for resonant oscillations of several stars were shifted to a range audible to human hearing. The results are eerie and amazing. Link in the description. No justice, no peace wonders whether stars may actually be speaking, considering Penrose's quantum brain hypothesis, which states that any sufficiently complex system creates consciousness.
+
+35
+00:13:55,700 --> 00:14:22,110
+Well, let me first say that I really like this idea for a sci-fi book. But my first objection would be regarding Penrose's idea that neurons perform a sort of quantum computation and that this is the source of consciousness. There's so little evidence that this either happens or is even needed to explain consciousness that it's hard to take it seriously. It feels like it's in the family of, we don't understand it, so it must be quantum mechanics.
+
+36
+00:14:22,250 --> 00:14:51,480
+Obviously, Roger Penrose is a genius, so there's more to it than that. But geniuses say a lot of stuff, and not all of it's right. Second, stars aren't complex in the sense that Penrose means. Complexity implies intricate structure like a neural network, things that are capable of organizing information. Stellar interiors are more simple and chaotic than they are complex and structured. All that said, I love the idea of stars twinkling meaningfully at each other from across the galaxy.

@@ -1,0 +1,714 @@
+{
+  "metadata": {
+    "video_id": "MXRS0V72J-E",
+    "url": "https://www.youtube.com/watch?v=MXRS0V72J-E",
+    "title": "Title: Probing Quantum gravity: From Cosmology to Fluids",
+    "channel": "Journal of Holography Applications in Physics",
+    "channel_id": "UCEoqpmtYWK4a6rnSLXqsh-Q",
+    "channel_url": "https://www.youtube.com/channel/UCEoqpmtYWK4a6rnSLXqsh-Q",
+    "duration_seconds": 3734,
+    "upload_date": "20240824",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 50.91,
+  "created_at": "2026-12-15T06:29:24.873863+00:00",
+  "text": "Hello there. You can hear me? Yes. How are you, Professor Lawrence Krauss? I'm fine. Thank you very much. I just finished preparing my talk about five minutes ago. Actually, we went a little bit quick and the others finished earlier. By that time, we shared your information to the participants. By the way, I'm sorry. I should have come. If you'd sent me a note, I would have come on earlier. It's okay. We were expecting that you will come on the time and this is what happened. Thank you very much that you are here. As I shared the information about you on the screen, you are one of the legends of the physicists currently in the literature and it's very obvious from your background and the prizes and the awards that you received. I am really excited to see you here again. And this is a hybrid conference, and there is also a face-to-face part in Canada. And if you check your WhatsApp, I share that there is a room that they will also watch this conference in that room as well. So welcome, first of all. Thank you. And let me, let me, yes. Is it possible to share your screen? Yeah, I was going to share. I cannot share why you're sharing. Okay, now I think I can. Okay, let me. And I want to share. I'm just going to share my keynote presentation, okay? Is that all right? Wait a minute. Let me just stop this. I think you can share now, am I right? Okay, I'll share in a second. Hold on. Okay, I'm going to try and share. Now I share. And here we go. Okay. Now you see sort of a blank screen more or less? Yeah, your screen is shared. Yeah. Okay. Good. Okay. Good. I'm screen sharing. Should I begin or should I wait until the exact time? Professor Brennan, what's your opinion about that? Yeah. Maybe we may wait five minutes. Yeah, sure. Okay. Well, at least that's on there so people can see that. No problem. We'll begin in five minutes. It's no worries. And it's nice to be there. I assume, I don't know where everyone is from. I assume... Worldwide. What was that? Worldwide. Yeah, but it'd be nice to know where people are from. There's only 15 people or so, so I could find out where people are from. But as I mentioned, some of the people are in the room in Canada because these, yeah. So they're watching over there, I'm sure. Oh, okay. Well, one of my collaborators is, I think, at the institution where the room in Canada is being done in my work on fluids. But gravity and fluids is there in British Columbia. Is that where it is in Canada? Mir Faisal. Yeah, okay. Yeah. Well, it's nice to see some people are here for this, which is good. And you're from, of course, from Cyprus. Thank you. And yeah, Uriah and Mert are also here. And Mert is from Iran, is that right? Yes. People from Iran. So we have people from Iran and Cyprus and Canada. Any other places? we had some chinese but i don't know whether they're here or not apparently yeah okay the whole conference has been essentially online is that correct can you could you repeat it again the conference has been online is that correct yeah online and uh as i said before there is a room in canada and actually it's that's the part of the face-to-face part And these people will watch you on screens that they prepared. If you check your WhatsApp, I shared the room that they sent us. Oh, I didn't. Most importantly, they were rating news. Now they were few, but it will be increased, I'm sure. Okay. It's on my WhatsApp? Yep. I will look for it right now. Look for it right now. Okay. Oh, I see. Okay, I got WhatsApp. Here we are. You were just saying hi to me, probably worried that I wasn't going to show up an hour ago. Oh, two hours, an hour ago. Okay, good. I see the, oh, I see the room. I see a picture of the room. Yeah, we have, that was the photo 50 minutes ago, which was sent to us. Okay, good. Okay. Well, looks like another two minutes, but. We should wait until exactly the right time. Thank you. How is Canada? I was worried that my timing was wrong because you had this being at something like 8.30 or 9.30 for me, but it's 12.30 here. I checked the GMT time and I figured that was the correct time. Thank you. We know that the time is not very good for Canada. It's hard to know. That's the biggest problem with all of these. meetings, international meetings that I often have in Zoom meetings is getting the time right. Because some people have daylight savings time and other people don't. And some people have an extra half hour. And yeah, so it's nice to see I actually showed up at the right time, which is a good thing. And how's the weather is fine here in Canada? I hope it's all good where you are. Here the weather is 40 degrees. Yeah, well, I remember from even when I left there, it's a little too hot for me. But currently it is hot for us. It's about 22 degrees here today. It's a little bit more. And in Iran, I don't know what the temperature is. What's the weather over there? he's not got his microphone on so yeah he was probably he's making some arrangements anyone is there anyone to tell us that the weather in iran now everyone says it's too hot very hot very hot very hot very hot okay well he says dumb one in night is very cool okay very hot night very cool well i hope it's um Good. Well, I hope we can get this done and then you can have a go somewhere. I hope it's air conditioned wherever you are. And yeah, I prepared the talk to be short with the time for a few questions and then as our invitation. So hopefully we'll go a half an hour or less. We'll see. It's a pleasure to be here. Really, truly, it's an honor to be invited and I'm happy to be part of it. to those of you in canada and those of you elsewhere thank you for being here um and um i guess i i guess it's 12 30 so i guess i can begin is that okay yes it's okay you can stop thank you very much okay well thank you for the nice slide beforehand showing some of my books and other things and a few awards and things. I was a little hesitant to accept an invitation to a conference on holography and its applications since I really haven't worked on holography directly in its applications. But I have worked on some areas that will be relevant, I think, to the issues that holography addresses, at least in the context of quantum gravity. And so I thought I would talk about that work that I've done, three different topics that will be relevant, I think, in the long run to potentially addressing some of the issues that we want to understand with holography, which is how to understand a full quantum theory of gravity. And so anyway, so there are three different topics, and we'll proceed. The first topic I wanted to do relates to two of the three topics that I'm going to talk about were actually work done with my junior colleague, Frank Wilczek, and not really my junior colleague, but different works that has been done over the years. And then the last one is, in fact, work that's been done more recently with colleagues, including some colleagues at the Institute where you're watching from. But the first one involves a key question, which is, we spend a lot of time worrying about quantum gravity, but we don't even know if gravity is a quantum theory, for sure. There's no evidence of that yet. How might we provide, is there any way, other than detecting gravitons, and Freeman Dyson has argued that you can't detect gravitons directly with a detector, I'll point out that the universe will allow us to detect gravitons. But it's hard to know, short of having either a theoretical full description of quantum gravity or some experimental detection of gravitons to know whether gravity is really not just a classical theory and perhaps that fundamental skills it's quantum gravity it's quantum mechanics that needs to be modified and not gravity as some people like my friend and others seem to think in any case i want to show you how the universe could if we're lucky provide us a way to actually find uh prove that gravity is a quantum theory It involves a little bit of cosmology, but since that is an area I work in, I thought I'd talk about it. And it involves one of the miracles of inflation that we don't talk about very often. And that is that in inflation, if inflation is true, then everything we see is really a manifestation of quantum fluctuations. In inflation, there is a... a potential. And as you know, and the universe in this case is in a false vacuum state. And eventually a phase transition happens to when it goes to the true vacuum state and the field reheats. And of course, in this state, which has a height, which is proportional to the square of the Hubble constant at the time, There are quantum fluctuations. There are always quantum fluctuations. And the magnitude of the fluctuations in this field is proportional to the energy scale of the field. Just by dimensional analysis, but it works out to be true. That the magnitude of fluctuations in this field is proportional to the height of this potential. The bigger the potential, the larger the fluctuations. That actually is a mechanism to produce everything we see in the universe today. Because what happens is that inflation ends, but because in different points in the universe, the field is at a different position on this flat plateau because of quantum fluctuations. In some regions of the universe, it's closer to the falloff, and in some regions of the universe, it's further from the falloff. And that means that different regions end inflation at different times. But those that have ended earlier begin to redshift. The energy density in those regions begins to redshift. Those that enters later, that energy density hasn't redshifted. So that means there's an energy density differential between the different regions that depends upon the time in which they left inflation. And that allows you to heuristically show that you'll produce fluctuations in energy or in matter. that are proportional to two things. First of all, the larger the scale of the potential, the larger the quantum fluctuations, and therefore the larger the time difference between different fields before they leave inflation. And then, that's in the numerator, and the denominator is the slope of the potential. If the potential was exactly flat, then it would be... a field that was over here and suddenly dropped off would leave an infinite amount of time earlier than a field over here. So fluctuations would be infinite. If the potential was extremely steep, then all fields would leave about the same time, regardless of when their small fluctuations were happening and the energy density fluctuations would be zero. So this is a heuristic understanding of why inflation gives energy density fluctuations that produce galaxies and stars and planets and people, including physicists. And this gives you an example of how you can understand this. Well, this is just one kind of fluctuation. All fields fluctuate into sitter space. And if gravity, well, that produces these, of course, this is the famous picture from, this is from Planck, I think. of the hot spots and cold spots in the microwave background. And inflation does a pretty good job of producing an initial spectrum of fluctuations that is Gaussian, as this looks like it is. And that is one of the reasons why inflation is a good candidate theory for the early universe. But if gravitational waves are also, if gravity is quantized, then there's the gravitational field. also exhibits fluctuations. Now, I reminded you that scalar fields have a fluctuation, their fluctuation of the square, their fluctuations, magnitude of fluctuations is proportional to the Hubble constant at the time. But there's a famous fact that if you look at gravitational waves, those two helicity states, follow an equation of state in the background expansion of the universe that looks just like a scalar field. Each helicity state of the gravitational wave follows an evolution that looks like a scalar field with, of course, something that gives you the right dimensions, the Planck mass and the scale factor. So that means if scalar fields fluctuate, then the two helicity modes of gravitational waves fluctuate, and in particular, the two gravitational modes of gravitons will fluctuate. And you'll get an amplitude of fluctuations in the gravitational field, which is proportional to H squared. And the cost of proportionality in order to have units right is proportional to Newton's constant. And that will be proportional to the scale of potential, or if you wish, the fourth power of the scale of inflation. So this tells you that gravitational waves themselves, gravitational field itself is fluctuating, and the higher the scale of inflation, the larger the fluctuations. So it tells you that during inflation, gravitational waves will be produced, and it's a generic prediction of inflation. And we hope, I was going to go in to explain how we look for it. Well, I guess I'll give you one. One example of how we look at this. But first, just let me tell you that I told you that scalar density perturbations, the density, depends upon the shape of the potential. But tensor perturbations, which are perturbations in the gravitational field itself, are independent upon scale. They just depend upon the overall, I'm sorry, they're independent of the shape of the potential. They just depend upon the scale of inflation. So it's really a generic prediction of inflation. If we're lucky and the scale of inflation is high enough, then the amplitude of gravitational waves will be high enough for us to detect it. Unlikely that we'll ever detect it directly with gravitational wave detectors, at least in our lifetime. But the universe is a gravitational wave detector because if you think about this, the causing microwave background is caused by radiation scattering off electrons. But if a large gravitational wave goes through this region, it squishes the size of the region in one direction and stretches it in another. That means the intensity of the radiation is higher coming from this direction than from this direction, and that produces That scattering, therefore, because the intensity is higher in this direction than this direction, produces a polarization in the outgoing waves. And by looking for polarization in the microwave background, we might, if we're lucky, detect a signal of gravitational waves. It's a very particular type of polarization, and I won't go into the details here. Once in, I think in 2015 or so, maybe 2014, we thought we discovered it. Not we, but an experiment called BICEP. thought they discovered this signal, and they hadn't. But if we're lucky, and that means we have to be very lucky, the scale of inflation will be high enough so that the remnant signal will be detected in polarization measurements that are causing microwave background. We'll see. Now, why am I talking about this here? I'm talking about this here because it will allow us to show that quantum gravities exist. Because as I said, gravitational waves for inflation arise as individual graviton fluctuations, at least in the calculation I described. But of course, classical effects can always be calculated quantum mechanically. Quantum mechanics is the fundamental underlying theory of the classical world. So the fact that you do a quantum calculation does not imply that the underlying phenomena relies on quantum mechanics. If it relied on quantum mechanics, it would vanish in the limit of h-bar going to zero. And the question is, does this effect go to zero and the limit of the h-bar goes to zero? And in fact, we can show that it does. And this is the work that Frank and I did by the simplest of possible arguments, a first-year physics argument using dimensional analysis. The energy density in gravitational waves produced by inflation scales as the one over the fourth power of the scale factor. because it's radiation. And radiation scales is one power, one over the fourth power of the scale factor, while things are inside the horizon. To get a dimensionless effect, we have to compensate and multiply things by the fourth power of the scale factor. And so this is a dimensionless quantity. And the energy density in gravitational waves has the units of energy over length cubed. of course, and then the scale factor has units of length to the fourth, and so you can show that since energy is equal to mc squared, this has units of ml cubed over t squared. So this quantity is based on these dimensional parameters, but the only variables that allow us to determine in inflation the gravitational waves are the gravitational constant, the scale factor, h-bar, and c. That's all that comes into the calculation of gravitational waves. So if we look at this and we allow these to have arbitrary powers, we can ask what power of these quantities will produce this dimensional result? And the answer is it has a unique solution. This is first order in the gravitational field, of course. It involves alpha equal two, beta equal two, and gamma equal minus four. But you see, because beta is two here, this effect goes as h-bar squared. And that means in the limit that h-bar goes to zero, there are no gravitational waves generated by inflation. And this means if we are lucky enough to detect gravitational waves from inflation and prove that they're from inflation and not from some other background mechanism. then we will know that gravity is a quantum theory. It's an amazing result. It would require us to be lucky, but it would be amazing we'd be able to prove that indeed gravity needs to be quantized. And it's not that quantum mechanics changes as we go to very small scales, but rather that gravity must be quantum theory. And that obviously is of great importance for those who are interested in holography when it comes to string theory or quantum theory of gravity. We don't have to worry about holography if classical general relativity is all we need. Well, we might. If we think about black holes, we still might want to try and understand the information loss paradox using holography, and I'll talk about that. Okay, that's the end of the first part of the talk. The second part involves something we might want to measure with holography, which is non-classical observables on black holes. A holographic picture of black holes suggests that all the information of what fell into black holes resides on the surface, on the event horizon, that postulate. Now, the question is, are there observables that are not classical? In general relativity, the no-hair theorem tells us that the only observables associated with black holes are their mass, their charge, and their angular momentum, because those are the only observables that are tied to long-range massless fields, gravity and electromagnetism. As Frank and I showed in a paper now over 30 years old, but it will become relevant again later. Actually, there are simple ways to imagine that black holes could have quantum properties that are not observable classically. And we imprinted something we call discrete gauge symmetry. And I'll describe it briefly here. It requires some thinking. So if you don't understand this when I talk about it, you can think about it. I have to admit that I'm not sure Frank and I even understood it when we wrote this paper. It's a subtle phenomenon. But imagine a U1 gauge theory with two scalar fields, eta and zeta. Now, eta carries a charge Pe, and zeta carries a charge E. Now, if the field that carries a larger charge condenses while the other does not, and it condenses at a very high mass scale, then something interesting will happen. Eta has condensed, and so it's broken the gauge theory, gauge symmetry. But the low energy theory, because zeta has a charge E, there'll be a residual remnant of the gauge symmetry, which will say that the low energy field zeta is invariant under what appears to be a global symmetry. Zeta goes to E to the 2 pi i over P times zeta, that global symmetry. And that's a consequence of the original gauge symmetry. The Higgs field can screen out charges that are of order PE, but not of charges of order E, and that charge of order E will have that residual symmetry. Now, it is a residual gauge symmetry, even though I want to just go back here for a second. Because the theory of eta condenses at high energy scales, if you're at low energy scales and you can't excite eta, and the gauge field itself gets an extremely high mass, there's no evidence at the low energy scale that you have anything but a theory of a complex scalar field which has a global symmetry. So at low energy scales, the entire theory is that of a complex scalar field with global symmetry because you can't see eta and you can't see the gauge fields. They have very large masses. But there's a fundamental difference. It's not a global symmetry. It's a residual discrete gauge symmetry. And the point is that nothing, including quantum gravity, can violate gauge symmetries. It's been well known that quantum gravitational effects, you could imagine, could violate global symmetries, could produce terms that violate global symmetries. But the point is, gauge symmetry is a very different kind of symmetry. A gauge symmetry tells you that... the variables of the theory are redundant. That themselves, they have no physical significance. The only significance are gauge invariant quantities. And therefore, the quantum gravity, because those variables are not physical, quantum gravity can't break that symmetry. At higher energies than M, the U1 symmetry is unbroken. So the Higgs field is there, but the Higgs field can only screen charges that are multiples of PE. So there exists at the high energy scale, and even at the low energy scale, a conserved charge. But when the theory is unbroken, there's a conserved charge modulo PE, just by Gauss's law. And that charge, it shouldn't be changed. That charge is associated with the observable. e to the 2i charge over pe. Now charge itself is not well defined because the Higgs field can screen the charge. But Gauss's law tells you you can rewrite that as a surface integral. e to the 2 pi i surface integral of e dot ds divided by modulo pe. Now, that isn't observable. The electric field isn't observable. The charge isn't, but e dot ds is a globally observable quantity that you can get by doing a global surface integral. And because it's a global quantity, and because it's a surface integral, it can't be affected by the gravitational collapse of what's inside. So if there's some charges inside, some zeta charges inside, they collapse. That charge cannot be hidden by the horizon of a black hole because the surface integral is measured before it collapses and the surface integral is the same after it collapses. It's intrinsic to the black hole. It's a charge that you can't measure because there are no long-range gauge fields. Remember the field that eta has broken the U1 symmetry? So there are no long-range gauge fields. Hair still exists, but it's purely quantum hair. There's no classical way that you can measure that. How could you measure that hair quantum mechanically? I don't know if someone's drawing on my... I didn't draw that. Anyway, someone drew on that, but that's okay. I can live with that. So how can we detect it? We can detect it by the ultimate Kedunkin experiment. This theory where Ada breaks down... breaks the gauge symmetry, supports stable strings that are threaded by a flux 2 pi over PE. And those strings can scatter. Actually, if we have zeta particles with charge E, they will scatter off those strings. And because they're charge E and not PE, they can get an Arnav-Bohm phase. So they can scatter off those strings. So let a zeta particle fall into a black hole and scatter a string from the black hole. You know, the scattering is going to be dominated by large times and distances and not relevant to the rise of the black hole. It will not depend on what crosses the horizon. And therefore, you could imagine, I mean, it's the ultimate Gedanken experiment. You can imagine that if you scattered a cosmic string off a black hole, and that's what I mean by the ultimate Gedanken experiment, you could get Arnav-Bohm scattering, which would produce a scattering of the string, which would be invisible classically, but it would tell you that there are zeta charges inside the black hole. So you could know that the black hole had quantum hair that wasn't observable classically. And this is just one kind of quantum hair. Other people have imagined other kinds of quantum hair. This may be relevant if we're trying to understand the information that falls into a black hole as encoded on the surface of the event horizon, because we may need to take, it could be that all information is related to the quantum hair on the surface of a black hole that you couldn't see classically. That's one possibility. It may not be right, but it's one possibility. Well, this is a Gedanken experiment, but I want to, in the last few minutes of the talk, talk about ways that we might produce quantum gravity with real experiments. And that's an area that's become quite exciting lately, which is producing analog gravitational systems with fluids. And what I want to talk about here is whether we might probe quantum gravity using these analog systems. And this involves a paper that I did with Sam Brownstein and Mir Fazal and Francesca Merian and Navad Shah that appeared in Nature Reviews of Physics last year. And another paper that just came out this year that follows up on that. It's been recognized for some time that classical and quantum inhomogeneous fluid flows can reproduce effective metrics that mimic black hole physics. That if you have phonon trajectories in a fluid and the fluid is moving, those phonon trajectories, which are, you know, they're moving at the local sound speed, if V is the velocity of the fluid, then those phonon trajectories are determined by this geodesic. But if the fluid is inhomogeneous, if it depends on X, then the phonons effectively experience a curved space time. And this allows you to create analog systems that mimic gravity. And numerous semi-classical analogs have been measured in laboratories with classical fluids and with Bose-Einstein condensate fluids. And the things that have been seen are horizons, unreal radiation, thermal phonon fluctuations with the temperature given by the surface gravity, as predicted by Hawking and Bekenstein, stimulated Hawking emission. Quantum correlations between ingoing and outgoing phonon pairs at the horizon. You know, if the fluid is moving faster than the sound speed, then you effectively get a horizon and you could try and measure these phenomena. And also Penrose super radiance. So a lot of classical and semi-classical phenomena have been observed in these systems. And what we wanted to talk, what we started to think about, could you probe quantum gravity itself with these systems? And I want to just talk about that. You know, we might be able to probe the black hole information paradox. How does information not disappear in these analog black holes? Look for gravitational back reactions and maybe the avoidance of singularities because, of course, these systems have shock waves, but there's no singularities. There are physical mechanisms that stop the singularities. Will those be relevant to the mechanisms that might stop quantum singularities in quantum gravity, quantum hair? And I had to use the word holography, and I'll end up with holography. So I want to talk about two things, because I want to talk about quantum hair, because these systems might actually, if you're lucky, provide a mechanism to see that things that were once thought of in that just Gedanken experiment that Frank and I thought of 34 years ago, 35 years ago now. In fluid experiments, quantum hair could be mimicked by fields of purely quantum origin. generated by topological defects or vortices in these systems, acting on phonomic collective excitations that have finite topological charge. So you can get collective excitations of phonons that have topological charge, and you can get vortices. And that gives you, in principle, if not in practice, the possibilities of observing Arnav-Bohm scatterings. such as the phase shift of a classical wave with finite topological charge interacting with a vortex. Those classical signatures of this phenomenon have been detected in water wave experiments. Classical phase shifts, but not yet quantum phase shifts. But what if you could? The detection of the same effect in superfluids at the level of quantum excitations has not yet been achieved. But more recent experiments have demonstrated the ability of imprinting on-demand vortex configurations in ultra-cold atomic systems and monitoring their interactions with phonons. In principle, therefore, it might be possible to search for quantum hair directly by studying the scattering between collective excitations or phonons with finite topological charge and an analog rotating black holes imprinted into the condensate. And that in principle would allow those good Duncan experiments to become real and allow us to look for quantum hair. Now quantum hair may not be the only thing we could use classical quantum fluids to try and understand. The last thing before I end this talk, and I'm happy to see I'm doing my half hour as planned, is holography. I thought I should at least mention the words since this is your meeting. Planar ADS black hole solutions can be exactly mimicked. using a non-relativistic Bose-Einstein condensated 2 plus 1 dimensions. An analog gravity system relating a fluid on the flat boundary of ADS spacetime to one in the volume has been investigated, the kind of things you're interested in if you're thinking about holography. The latter mimics the projection of the dynamics at the boundary and generates an effective metric that reproduces the asymptotic ADS geometry. Now, this is just an analogy, and to construct a complete analogy, you'd have to study the back reaction to show whether and under what conditions some type of gravitational phonon dynamics emerges. There's no gravitational phonon dynamics being understood here. It's just an analogy, but it gives hope that these proposals could, one possibility, could be generalizing these fluids and spacetimes to relativistic Bose-Einstein condensates. And there, the field equations for at least Nordstrom gravity have been shown to emerge. Such an extension could allow one to directly probe the relation between emergent gravitational physics and the quantum hydrodynamics of freedom at the boundary, hydrodynamical degrees of freedom at the boundary, and therefore probe what appears to be emerging gravitational dynamics in the fluid and the quantum degrees of freedom, and therefore explore holography itself. Now I put this up here because. You may, I'm assuming the organizers are going to want my slides. And I thought I'd give some references to, you know, the quantum hair scattering and fluids and also holographic arguments and ADS here, if you want to see that. But the bottom line is, to conclude in exactly 30 minutes, while the dynamics of these systems are not precisely the same as for real gravitational systems in every case, exploring how such phenomena as back reaction in parts on the revolution may provide important clues to investigating similar problems in quantum gravitational physics. These, you know, in liquids and other systems, these possibilities add motivation to continue to explore experimental phenomena, real accessible experimental phenomena, with the hope of providing empirical guidance into developing a consistent theory of quantum gravity and, of course, an understanding of holography. So the idea here is three different tools that might be useful in principle to understand quantum gravity. to test it experimentally, and to look for the dynamics that will allow us to get empirical guidance, which is probably going to be, I think, is likely to be essential to developing a true quantum theory of gravity and understanding onzoxes such as holography and how they may arise. So that's my talk. Thank you. Thank you, Professor Cross. It's really amazing. presentation. Okay, is there any question to Professor Rollins-Cross? There was a lot there in very different areas, so I don't expect many questions, but I did provide the references for you to think about, both to the papers I talked about and to the other papers. And the whole purpose of this is to motivate you to start thinking about ways that we might actually probe quantum gravity. I'm an old-fashioned physicist, and I kind of like experiments. And so, to me, if you can't have experiments, then it's not physics. Professor Fabiana has a question. Okay, please share your question, please. Yeah, I have a question. Thanks for your nice talk, Clarice. And it's very powerful and strong for us, and especially for me, because I am a young, vicious holographic. And you're talking about an interesting point for me, because... For example, the possibility of the residual gauge field, for example. This residual gauge field, in some sense, implies in our residual information or not? For example, using the holographic duality. It's possible structure and residual information for the black hole in terms of the entropy or not. Well, I'm not sure about this. I have to say it's all quite speculative. When Frank and I first realized that this involved quantum hair, there were later papers. We suggested that, in fact, perhaps the entire entropy of a black hole could be discovered in terms of quantum degrees of freedom. And maybe there was an infinite amount of quantum here. I think that speculation has not panned out. We had hoped that might be the case, that you might show that if you actually describe black holes as fully quantum objects, that they may have quantum numbers, that enough quantum numbers, that they would account for all of the entropy. But as far as I know, no one's ever shown how that could work. And it would be nice, but I think it's, well, as I said, no one knows how that could work right now. But it does suggest that at least, it does open the possibility that is exciting, that whereas classically everything becomes invisible, it falls in a black hole, that quantum mechanics does allow you probes that you wouldn't have otherwise. I suspect that that's not going to be the entire solution of the information loss paradox, but it does at least hold out hope. thank you thanks a lot for your beautiful explanation okay sure and thanks a lot for the opportunity to know you not in person but but but the the google meeting i am following your work and whereas i young i see the many documentaries and i i watch and and read many books of you and this is a good was a good motivation for me to follow in the physics career Well, thank you. That means more to me than you may realize, especially at current times. It really means a lot to me to know that I have an effect in my writing, and it motivates me to continue to write. So thank you. Thank you very much. Thank you. Yes, we have other questions. Christos? Hi. I just want to say I'm a big fan, and I love your work. And it's great to see you. I wish I could see you, but your camera is not working. I haven't done my hair today, so I'm a bit shy. But yeah, that's all. Sorry, I don't want to disturb the meeting. Well, I have to tell everyone here that I think if it weren't for Christos, I would not be here today. because Christos arranged through Christos because of events. I was able to visit kindly the university in Cyprus, Visette and others, and that caused that connection. And I think that's why I've been invited. So thank you, Christos. You're the grandfather, or maybe I should say godfather. Sure. Well, I need to say thank you in that case because I've been studying physics now since you've been here. I've made some connections with Huriye, who's in the call right now, and I've been learning physics. I'm not there yet to understand quantum hairs, but I'm still trying to understand why a ball falls down. But, you know, step by step. Well, there's, yeah, baby steps. And I'm glad you're learning. And maybe at the next of these conferences, you can give a lecture. Yeah, amazing. I'd love to. Okay, I'll be quiet. It's nice to hear from you, Christos. Okay, thank you, Christos. Ida, please share your question. Hello. Thank you for the very interesting talk. I just had a question that might not be directly related, but you mentioned that one could possibly measure Unruh effect or study Unruh effect using fluids. And I had a relevant question that... Do we expect that the only effects would back react to geometry? I guess the answer is no, but I was just curious. Well, I don't know. I mean, I think that's why you want to try and measure these things to see what you can learn about dynamics or whether it's purely kinematic. And I'm very happy to say I don't know the answer to your question. Thank you. I was just wondering, since if the UNRWA effect would back react to the geometry, it would lead to some contradictions because... Well, I mean, that's the key question. All of these semi-classical effects don't have a back reaction, right? Same with even with Hawking radiation. And it's that back reaction that ultimately is going to determine... how those effects manifest themselves in a true full quantum theory of gravity and not a semi-classical theory. It was gravity as a classical fixed background. And the answer is, well, I don't think anyone has the answer. If we did, I think we'd have a potential resolution of the black hole information loss paradox. But I know that I've done some work with a colleague, Tanmay Vachaspati and others. trying to do a fully self-consistent quantum calculation of gravitational collapse with some back reaction. And we, and in fact, we wrote a paper suggesting that black holes don't even form, that radiation is emitted before the event horizon forms. You can look at that paper. I think we're the only ones who believe it, although it has a lot of references, citations, I mean, but it... It could be that the back reaction means all of these questions that are so urgent to us and paradoxes that are so urgent to us aren't paradoxes at all. But I just I agree with you. It causes contradictions. And I don't think anyone has a resolution. Maybe you'll come up with one. Thank you. Just one last question. So is that what you mentioned about black hole radiating before the horizon shape, does it have to do with the fact that from the point of view of an asymptotic observer, the collapse process would take like an infinite amount of time if you want to? I mean, it does. And that's another interesting question that I raised it in a paper, another paper, which I still don't. fully understand the resolution of let me give you this paradox and some people my friends lenny's asking others claim it's not a paradox but to me i don't understand it um at asymptotically you're absolutely right no one you can't observe a black hole form because it things freeze on the horizon because the red shift is infinite at the horizon that uh as things fall into as the horizon forms OK, so that's well known. And that's why they're called frozen stars in Russian and not black holes. At least they used to be. I don't know what the new terminology is. Well, that's fine. But what about the but if you allow for Hawking radiation, then the black hole, as seen by an external observer, will radiate away in a finite time. And now you have this potential problem that you'll see a black hole disappear before it forms. And that to me is at least worth thinking about. I'm not sure it's a paradox, but it is an interesting one to me. Yes. Can we say that black hole forms once all the matter has collapsed to the, I mean, like close plank distance from the horizon? Well, I mean, you know, you're right. All of this happens, like everything in quantum gravity, like everything. It all depends on you being exponentially close to the horizon. Because if you're not at the horizon, then there's no infinite redshift. And so everything depends when you're within a Planck mass of the horizon. And of course, that's where all of the uncertainty and all of the discussion and speculation involves itself. Firewalls, everything, all of the interesting proposed phenomena that may or may not resolve a black hole information paradox are really related to Planck mass distances from the horizon, right? That where quantum phenomena are happening. so i mean even in that case that in your paper the radiation will happen fast i mean the black hole irradiated away before the horizon forms yeah yeah yeah you know and I don't know if it's a problem or not but but in our but in the paper with Vajra's body you can actually see Hawking-like radiation emitting it's a case of it's it's it's a case of essentially a scalar field but but you can see Hawking-like radiation that's not fully thermal being emitted as the system collapses and of course in a certain in the right coordinate system the horizon is an infinite distance away in those coordinates and yet this is radiating at a finite rate of course there's no back reaction there but no full back reaction but you could speculate that the whole the whole system radiates away before the event before it even reaches the horizon Now, that's a nice speculation, but there are huge problems with that, and I don't want to deny it. And they are, first of all, once again, this is a scene from the observer at a great distance, but locally you fall through the horizon in a short time. And so how you could... how you could understand that gradual emission for real black hole formation. It's an interesting question, but our paper raises more questions than it answers, in my opinion. But it does suggest that perhaps the canonical thinking might not be right. And I always like that because I've always been a heretic my entire life. Thank you. Thank you. Any other questions? Can I ask a question? sure sure whatever it is thank you for your talk great talk uh my question is related to temperature in gauge theory and in ads space time temperature is contemporary corresponds to gravity in ad space yeah i i i didn't quite understand that uh in gauge theory uh temperature uh corresponds to gravity in ADS space. I think that's right, yes. Yes. If we say, if we, how can I say, if there is such a kind of relation between gravity and temperatures, then what we can say are the forces. I think for other forces, for instance, weak force or electromagnetic force also have to be such kinds of features. Well, look, I have to tell you, you're dealing with there. One of the reasons why I'm happy to say, except for this paper, on quantum fluids where i mentioned the word ads to ads i've never written a paper on anti-desider space because while it's a while it's a hugely interesting phenomena in conformal field theory and string theory it's not um it's as far as i can see our world isn't anti-desider space and moreover um the things that matter to me including the weak force and the strong force on which I've spent a lot of my time as a physicist are in these, in these, these are not real world situations. They're not even generally three plus one dimensional. So if you're asking how the weak and strong force play into these, these, these scenarios in an artificial dimensions, I don't have an answer because I don't work on that area. Thank you. Okay. I shared one question to the chat board while I was listening to your seminar. Maybe you may see it over there, but it's related about the existence of quantum hair is influencing the spectrum of radiation. That's an interesting question. It could, in principle, it could. It could influence the correlations that happen, for example, in the radiation that come out and therefore affect the information loss products. In principle, because there's no long-range fields, it doesn't change the mass, the asymptotic mass of the black hole. and therefore the surface gravity of the black hole, and therefore doesn't affect its temperature. But it could certainly, it certainly could, it has to be, it has to be, give some encoding if you can find the right quantum observable. And this is the key point, because the effects are completely invisible classically. Now, the problem with Hawking radiation, if it's really true, and if it's really completely thermal, then there are no other signatures. But what this might suggest is that the information is not completely thermal, which is what everyone's suggesting about the solution of the information loss paradox. It's suggesting that there are correlations, entanglement, that somehow yield information so that the radiation isn't completely thermal. There are higher order correlations, which in purely thermal radiation vanish, right? Everything other than two-point correlation vanishes in terms of correlations in a thermal radiation. Namely, everything... All higher-order correlation functions are just products of lower-order correlation functions. But in the case of quantum information, you'd expect there to be correlations that are buried that are otherwise invisible. And the answer is, yeah, maybe. That was the hope. But we certainly never... So therefore, will the discrete gauge symmetry impose any constraint on the possible states or the information encoded in the Hoyton radiation? And do we expect any constraints? Well, we certainly expect this, that ultimately, I mean, what is absolutely true is when the black hole becomes small enough so its temperature exceeds the scale of symmetry breaking. then at that point, what's clear is that that charge can't disappear because it's conserved. So when the black hole evaporates, that charge can't disappear. So one of the things you know about the black hole is that it has to emit those charges. But of course, at the latter stages, the black hole evaporation, the temperature is high enough so the U1 symmetry is restored. And then at least on that scale, there are long range fields that are going to therefore, just like they would for a charged black hole. As you know, a regular charged black hole will stop evaporating, right? The temperature will go to zero at some point. Again, in this case, you'd imagine, I think, that once the black hole evaporated down to the point where the temperature was seated, the mass scale, so that the U1 symmetry was restored in the region of the black hole, that charge would be charged again. and that you might expect the temperature to go to zero. Very plausible. Thank you. Thank you very much. And maybe, and that's, and I hadn't actually, frankly, I hadn't thought of that before you asked the question, but it is interesting because it suggests you could have stable quantum black hole remnants. Yeah. And that might also, well, I don't know if it resolved the black hole paradox, but it would be interesting. Yeah. Thank you, Professor Krauss. Thank you. Thanks again. It was fun to have a chat. It's been a long time since I spoke at a physics meeting. Thank you very much. Please don't leave because we will have a mass photo. I think Professor Bergman will announce it. Most people don't have their cameras on. They should open it. Yes, Bergman. There he goes. There's Christos. Yes, Christos. How are you? There we go. Now everyone who's hiding before is coming out. Yes. Hurry up again. I don't know why people are hiding their cameras. Everyone looks so good. They shouldn't do that. Some people still... It's nice to be able to see the people who ask me questions, at least. Although, someone who asked me questions isn't there any longer, is she? Okay. Ida, I think her name. Okay. Well, nice to see you all. Some of you. Oh, there's Surya. And the rest of you aren't coming on. So I guess you're shy. Let's take a picture. Actually, I'm going to take a screen. Hold on. Don't go away. I'm going to take a screenshot. Don't go away. Yeah. There we go. I got that. Thank you. Oh, there's Christos and someone who's with him. Hold on. She's hiding her. Hello. It's Hannah. You met like when you were in Cyprus. Yes. Sure. You're missed here, by the way. We all miss you. Actually, I don't know what everyone is doing. Can I see a friend again? I couldn't see in the little picture before. Yeah. All right. Come say hi. I'm sorry. It's probably not relevant to the meeting. Well, there we go. Hello. Yes. Nice to see you. Okay. Anyway, thank you all. I hope to return to Cyprus. I'd love to be where every one of you. I'd love at some point to come to see the rest of you in your countries. I don't tend to speak much in the U.S. anymore, but I do. I'll be in Kazakhstan later in the week for anyone who wants to be there. And anyway. I'll come to work. I'll do it. I mean, no one else. Fly to Kazakhstan, Christos. I'll see you there. I'm there on Thursday, Friday, Saturday, and Sunday. Okay. Sounds good. And then I'm in London, and then I'm in Oslo, and then I'm in Stockholm. So come to one of them. Okay. Okay. Or text me. Okay. I will. I will. I actually will. The rest of you are also welcome. Anyway, it's nice to see you. I hope I had a wonderful time there. I hope to come back and be at your institution again. I'll say goodbye now, though. Okay. Bye-bye. Bye-bye. Bye. Yes, Benham. Thank you. Just do not leave the room. I should close the conference. by introducing the winner of Conference Prize, Conference and Statistics, just a few minutes.",
+  "segments": [
+    {
+      "start": 31.69,
+      "end": 63.74,
+      "text": "Hello there. You can hear me? Yes. How are you, Professor Lawrence Krauss? I'm fine. Thank you very much. I just finished preparing my talk about five minutes ago. Actually, we went a little bit quick and the others finished earlier. By that time, we shared your information to the participants. By the way, I'm sorry. I should have come. If you'd sent me a note, I would have come on earlier."
+    },
+    {
+      "start": 63.81,
+      "end": 91.74,
+      "text": "It's okay. We were expecting that you will come on the time and this is what happened. Thank you very much that you are here. As I shared the information about you on the screen, you are one of the legends of the physicists currently in the literature and it's very obvious from your background and the prizes and the awards that you received. I am really excited to see you here again."
+    },
+    {
+      "start": 91.91,
+      "end": 119.58,
+      "text": "And this is a hybrid conference, and there is also a face-to-face part in Canada. And if you check your WhatsApp, I share that there is a room that they will also watch this conference in that room as well. So welcome, first of all. Thank you. And let me, let me, yes."
+    },
+    {
+      "start": 119.85,
+      "end": 154.39,
+      "text": "Is it possible to share your screen? Yeah, I was going to share. I cannot share why you're sharing. Okay, now I think I can. Okay, let me. And I want to share. I'm just going to share my keynote presentation, okay? Is that all right? Wait a minute. Let me just stop this. I think you can share now, am I right? Okay, I'll share in a second. Hold on. Okay, I'm going to try and share. Now I share."
+    },
+    {
+      "start": 154.66,
+      "end": 191.26,
+      "text": "And here we go. Okay. Now you see sort of a blank screen more or less? Yeah, your screen is shared. Yeah. Okay. Good. Okay. Good. I'm screen sharing. Should I begin or should I wait until the exact time? Professor Brennan, what's your opinion about that? Yeah. Maybe we may wait five minutes. Yeah, sure. Okay. Well, at least that's on there so people can see that."
+    },
+    {
+      "start": 191.85,
+      "end": 217.98,
+      "text": "No problem. We'll begin in five minutes. It's no worries. And it's nice to be there. I assume, I don't know where everyone is from. I assume... Worldwide. What was that? Worldwide. Yeah, but it'd be nice to know where people are from. There's only 15 people or so, so I could find out where people are from."
+    },
+    {
+      "start": 219.01,
+      "end": 249.63,
+      "text": "But as I mentioned, some of the people are in the room in Canada because these, yeah. So they're watching over there, I'm sure. Oh, okay. Well, one of my collaborators is, I think, at the institution where the room in Canada is being done in my work on fluids. But gravity and fluids is there in British Columbia. Is that where it is in Canada? Mir Faisal. Yeah, okay. Yeah."
+    },
+    {
+      "start": 249.99,
+      "end": 279.32,
+      "text": "Well, it's nice to see some people are here for this, which is good. And you're from, of course, from Cyprus. Thank you. And yeah, Uriah and Mert are also here. And Mert is from Iran, is that right? Yes. People from Iran. So we have people from Iran and Cyprus and Canada. Any other places?"
+    },
+    {
+      "start": 281.57,
+      "end": 309.59,
+      "text": "we had some chinese but i don't know whether they're here or not apparently yeah okay the whole conference has been essentially online is that correct can you could you repeat it again the conference has been online is that correct yeah online and uh as i said before there is a room in canada and actually it's that's the part of the face-to-face part"
+    },
+    {
+      "start": 309.83,
+      "end": 353.59,
+      "text": "And these people will watch you on screens that they prepared. If you check your WhatsApp, I shared the room that they sent us. Oh, I didn't. Most importantly, they were rating news. Now they were few, but it will be increased, I'm sure. Okay. It's on my WhatsApp? Yep. I will look for it right now. Look for it right now. Okay."
+    },
+    {
+      "start": 356.77,
+      "end": 384.6,
+      "text": "Oh, I see. Okay, I got WhatsApp. Here we are. You were just saying hi to me, probably worried that I wasn't going to show up an hour ago. Oh, two hours, an hour ago. Okay, good. I see the, oh, I see the room. I see a picture of the room. Yeah, we have, that was the photo 50 minutes ago, which was sent to us. Okay, good. Okay. Well, looks like another two minutes, but."
+    },
+    {
+      "start": 384.68,
+      "end": 413.31,
+      "text": "We should wait until exactly the right time. Thank you. How is Canada? I was worried that my timing was wrong because you had this being at something like 8.30 or 9.30 for me, but it's 12.30 here. I checked the GMT time and I figured that was the correct time. Thank you. We know that the time is not very good for Canada. It's hard to know. That's the biggest problem with all of these."
+    },
+    {
+      "start": 413.41,
+      "end": 441.37,
+      "text": "meetings, international meetings that I often have in Zoom meetings is getting the time right. Because some people have daylight savings time and other people don't. And some people have an extra half hour. And yeah, so it's nice to see I actually showed up at the right time, which is a good thing. And how's the weather is fine here in Canada? I hope it's all good where you are."
+    },
+    {
+      "start": 441.45,
+      "end": 471.99,
+      "text": "Here the weather is 40 degrees. Yeah, well, I remember from even when I left there, it's a little too hot for me. But currently it is hot for us. It's about 22 degrees here today. It's a little bit more. And in Iran, I don't know what the temperature is. What's the weather over there?"
+    },
+    {
+      "start": 474.15,
+      "end": 511.67,
+      "text": "he's not got his microphone on so yeah he was probably he's making some arrangements anyone is there anyone to tell us that the weather in iran now everyone says it's too hot very hot very hot very hot very hot okay well he says dumb one in night is very cool okay very hot night very cool well i hope it's um"
+    },
+    {
+      "start": 512.23,
+      "end": 540.12,
+      "text": "Good. Well, I hope we can get this done and then you can have a go somewhere. I hope it's air conditioned wherever you are. And yeah, I prepared the talk to be short with the time for a few questions and then as our invitation. So hopefully we'll go a half an hour or less. We'll see. It's a pleasure to be here. Really, truly, it's an honor to be invited and I'm happy to be part of it."
+    },
+    {
+      "start": 540.74,
+      "end": 564.6,
+      "text": "to those of you in canada and those of you elsewhere thank you for being here um and um i guess i i guess it's 12 30 so i guess i can begin is that okay yes it's okay you can stop thank you very much okay well thank you for the nice slide beforehand showing"
+    },
+    {
+      "start": 564.93,
+      "end": 590.01,
+      "text": "some of my books and other things and a few awards and things. I was a little hesitant to accept an invitation to a conference on holography and its applications since I really haven't worked on holography directly in its applications. But I have worked on some areas that will be relevant, I think, to the issues that holography addresses, at least in the context of quantum gravity."
+    },
+    {
+      "start": 590.05,
+      "end": 617.69,
+      "text": "And so I thought I would talk about that work that I've done, three different topics that will be relevant, I think, in the long run to potentially addressing some of the issues that we want to understand with holography, which is how to understand a full quantum theory of gravity. And so anyway, so there are three different topics, and we'll proceed."
+    },
+    {
+      "start": 618.31,
+      "end": 645.82,
+      "text": "The first topic I wanted to do relates to two of the three topics that I'm going to talk about were actually work done with my junior colleague, Frank Wilczek, and not really my junior colleague, but different works that has been done over the years. And then the last one is, in fact, work that's been done more recently with colleagues, including some colleagues at the Institute where you're watching from."
+    },
+    {
+      "start": 646.12,
+      "end": 676.86,
+      "text": "But the first one involves a key question, which is, we spend a lot of time worrying about quantum gravity, but we don't even know if gravity is a quantum theory, for sure. There's no evidence of that yet. How might we provide, is there any way, other than detecting gravitons, and Freeman Dyson has argued that you can't detect gravitons directly with a detector, I'll point out that the universe will allow us to detect gravitons. But it's hard to know, short of having either a theoretical"
+    },
+    {
+      "start": 677.22,
+      "end": 706.33,
+      "text": "full description of quantum gravity or some experimental detection of gravitons to know whether gravity is really not just a classical theory and perhaps that fundamental skills it's quantum gravity it's quantum mechanics that needs to be modified and not gravity as some people like my friend and others seem to think in any case i want to show you how the universe could if we're lucky provide us a way to actually find uh prove that gravity is a quantum theory"
+    },
+    {
+      "start": 706.34,
+      "end": 730.11,
+      "text": "It involves a little bit of cosmology, but since that is an area I work in, I thought I'd talk about it. And it involves one of the miracles of inflation that we don't talk about very often. And that is that in inflation, if inflation is true, then everything we see is really a manifestation of quantum fluctuations. In inflation, there is a..."
+    },
+    {
+      "start": 730.34,
+      "end": 756.86,
+      "text": "a potential. And as you know, and the universe in this case is in a false vacuum state. And eventually a phase transition happens to when it goes to the true vacuum state and the field reheats. And of course, in this state, which has a height, which is proportional to the square of the Hubble constant at the time,"
+    },
+    {
+      "start": 756.97,
+      "end": 784.28,
+      "text": "There are quantum fluctuations. There are always quantum fluctuations. And the magnitude of the fluctuations in this field is proportional to the energy scale of the field. Just by dimensional analysis, but it works out to be true. That the magnitude of fluctuations in this field is proportional to the height of this potential. The bigger the potential, the larger the fluctuations. That actually is a mechanism to produce everything we see in the universe today."
+    },
+    {
+      "start": 784.49,
+      "end": 809.75,
+      "text": "Because what happens is that inflation ends, but because in different points in the universe, the field is at a different position on this flat plateau because of quantum fluctuations. In some regions of the universe, it's closer to the falloff, and in some regions of the universe, it's further from the falloff. And that means that different regions end inflation at different times."
+    },
+    {
+      "start": 810.44,
+      "end": 835.16,
+      "text": "But those that have ended earlier begin to redshift. The energy density in those regions begins to redshift. Those that enters later, that energy density hasn't redshifted. So that means there's an energy density differential between the different regions that depends upon the time in which they left inflation. And that allows you to heuristically show that you'll produce fluctuations in energy or in matter."
+    },
+    {
+      "start": 836.04,
+      "end": 863.71,
+      "text": "that are proportional to two things. First of all, the larger the scale of the potential, the larger the quantum fluctuations, and therefore the larger the time difference between different fields before they leave inflation. And then, that's in the numerator, and the denominator is the slope of the potential. If the potential was exactly flat, then it would be..."
+    },
+    {
+      "start": 863.88,
+      "end": 874.11,
+      "text": "a field that was over here and suddenly dropped off would leave an infinite amount of time earlier than a field over here. So fluctuations would be infinite."
+    },
+    {
+      "start": 874.18,
+      "end": 902.8,
+      "text": "If the potential was extremely steep, then all fields would leave about the same time, regardless of when their small fluctuations were happening and the energy density fluctuations would be zero. So this is a heuristic understanding of why inflation gives energy density fluctuations that produce galaxies and stars and planets and people, including physicists. And this gives you an example of how you can understand this."
+    },
+    {
+      "start": 902.8,
+      "end": 914.49,
+      "text": "Well, this is just one kind of fluctuation. All fields fluctuate into sitter space. And if gravity, well, that produces these, of course, this is the famous picture from, this is from Planck, I think."
+    },
+    {
+      "start": 914.57,
+      "end": 945.4,
+      "text": "of the hot spots and cold spots in the microwave background. And inflation does a pretty good job of producing an initial spectrum of fluctuations that is Gaussian, as this looks like it is. And that is one of the reasons why inflation is a good candidate theory for the early universe. But if gravitational waves are also, if gravity is quantized, then there's the gravitational field."
+    },
+    {
+      "start": 945.64,
+      "end": 968.31,
+      "text": "also exhibits fluctuations. Now, I reminded you that scalar fields have a fluctuation, their fluctuation of the square, their fluctuations, magnitude of fluctuations is proportional to the Hubble constant at the time. But there's a famous fact that if you look at gravitational waves, those two helicity states,"
+    },
+    {
+      "start": 968.42,
+      "end": 998.87,
+      "text": "follow an equation of state in the background expansion of the universe that looks just like a scalar field. Each helicity state of the gravitational wave follows an evolution that looks like a scalar field with, of course, something that gives you the right dimensions, the Planck mass and the scale factor. So that means if scalar fields fluctuate, then the two helicity modes of gravitational waves fluctuate, and in particular, the two gravitational modes of gravitons will fluctuate."
+    },
+    {
+      "start": 999.78,
+      "end": 1027.93,
+      "text": "And you'll get an amplitude of fluctuations in the gravitational field, which is proportional to H squared. And the cost of proportionality in order to have units right is proportional to Newton's constant. And that will be proportional to the scale of potential, or if you wish, the fourth power of the scale of inflation."
+    },
+    {
+      "start": 1028.55,
+      "end": 1054.43,
+      "text": "So this tells you that gravitational waves themselves, gravitational field itself is fluctuating, and the higher the scale of inflation, the larger the fluctuations. So it tells you that during inflation, gravitational waves will be produced, and it's a generic prediction of inflation. And we hope, I was going to go in to explain how we look for it. Well, I guess I'll give you one."
+    },
+    {
+      "start": 1055.3,
+      "end": 1085.88,
+      "text": "One example of how we look at this. But first, just let me tell you that I told you that scalar density perturbations, the density, depends upon the shape of the potential. But tensor perturbations, which are perturbations in the gravitational field itself, are independent upon scale. They just depend upon the overall, I'm sorry, they're independent of the shape of the potential. They just depend upon the scale of inflation. So it's really a generic prediction of inflation. If we're lucky and the scale of inflation is high enough,"
+    },
+    {
+      "start": 1086.02,
+      "end": 1108.28,
+      "text": "then the amplitude of gravitational waves will be high enough for us to detect it. Unlikely that we'll ever detect it directly with gravitational wave detectors, at least in our lifetime. But the universe is a gravitational wave detector because if you think about this, the causing microwave background is caused by radiation scattering off electrons."
+    },
+    {
+      "start": 1108.45,
+      "end": 1126.43,
+      "text": "But if a large gravitational wave goes through this region, it squishes the size of the region in one direction and stretches it in another. That means the intensity of the radiation is higher coming from this direction than from this direction, and that produces"
+    },
+    {
+      "start": 1126.66,
+      "end": 1157.31,
+      "text": "That scattering, therefore, because the intensity is higher in this direction than this direction, produces a polarization in the outgoing waves. And by looking for polarization in the microwave background, we might, if we're lucky, detect a signal of gravitational waves. It's a very particular type of polarization, and I won't go into the details here. Once in, I think in 2015 or so, maybe 2014, we thought we discovered it. Not we, but an experiment called BICEP."
+    },
+    {
+      "start": 1157.35,
+      "end": 1183.71,
+      "text": "thought they discovered this signal, and they hadn't. But if we're lucky, and that means we have to be very lucky, the scale of inflation will be high enough so that the remnant signal will be detected in polarization measurements that are causing microwave background. We'll see. Now, why am I talking about this here? I'm talking about this here because it will allow us to show that quantum gravities exist. Because as I said,"
+    },
+    {
+      "start": 1184.01,
+      "end": 1215.55,
+      "text": "gravitational waves for inflation arise as individual graviton fluctuations, at least in the calculation I described. But of course, classical effects can always be calculated quantum mechanically. Quantum mechanics is the fundamental underlying theory of the classical world. So the fact that you do a quantum calculation does not imply that the underlying phenomena relies on quantum mechanics. If it relied on quantum mechanics, it would vanish in the limit of h-bar going to zero."
+    },
+    {
+      "start": 1215.78,
+      "end": 1244.38,
+      "text": "And the question is, does this effect go to zero and the limit of the h-bar goes to zero? And in fact, we can show that it does. And this is the work that Frank and I did by the simplest of possible arguments, a first-year physics argument using dimensional analysis. The energy density in gravitational waves produced by inflation scales as the one over the fourth power of the scale factor."
+    },
+    {
+      "start": 1244.84,
+      "end": 1272.15,
+      "text": "because it's radiation. And radiation scales is one power, one over the fourth power of the scale factor, while things are inside the horizon. To get a dimensionless effect, we have to compensate and multiply things by the fourth power of the scale factor. And so this is a dimensionless quantity. And the energy density in gravitational waves has the units of energy over length cubed."
+    },
+    {
+      "start": 1272.29,
+      "end": 1302.23,
+      "text": "of course, and then the scale factor has units of length to the fourth, and so you can show that since energy is equal to mc squared, this has units of ml cubed over t squared. So this quantity is based on these dimensional parameters, but the only variables that allow us to determine in inflation the gravitational waves are"
+    },
+    {
+      "start": 1302.57,
+      "end": 1330.43,
+      "text": "the gravitational constant, the scale factor, h-bar, and c. That's all that comes into the calculation of gravitational waves. So if we look at this and we allow these to have arbitrary powers, we can ask what power of these quantities will produce this dimensional result? And the answer is it has a unique solution. This is first order in the gravitational field, of course."
+    },
+    {
+      "start": 1330.66,
+      "end": 1362.91,
+      "text": "It involves alpha equal two, beta equal two, and gamma equal minus four. But you see, because beta is two here, this effect goes as h-bar squared. And that means in the limit that h-bar goes to zero, there are no gravitational waves generated by inflation. And this means if we are lucky enough to detect gravitational waves from inflation and prove that they're from inflation and not from some other background mechanism."
+    },
+    {
+      "start": 1363.21,
+      "end": 1385.43,
+      "text": "then we will know that gravity is a quantum theory. It's an amazing result. It would require us to be lucky, but it would be amazing we'd be able to prove that indeed gravity needs to be quantized. And it's not that quantum mechanics changes as we go to very small scales, but rather that gravity must be quantum theory."
+    },
+    {
+      "start": 1385.64,
+      "end": 1413.37,
+      "text": "And that obviously is of great importance for those who are interested in holography when it comes to string theory or quantum theory of gravity. We don't have to worry about holography if classical general relativity is all we need. Well, we might. If we think about black holes, we still might want to try and understand the information loss paradox using holography, and I'll talk about that. Okay, that's the end of the first part of the talk."
+    },
+    {
+      "start": 1415.88,
+      "end": 1436.79,
+      "text": "The second part involves something we might want to measure with holography, which is non-classical observables on black holes. A holographic picture of black holes suggests that all the information of what fell into black holes resides on the surface, on the event horizon, that postulate."
+    },
+    {
+      "start": 1437.54,
+      "end": 1471.8,
+      "text": "Now, the question is, are there observables that are not classical? In general relativity, the no-hair theorem tells us that the only observables associated with black holes are their mass, their charge, and their angular momentum, because those are the only observables that are tied to long-range massless fields, gravity and electromagnetism. As Frank and I showed in a paper now over 30 years old,"
+    },
+    {
+      "start": 1471.94,
+      "end": 1502.43,
+      "text": "but it will become relevant again later. Actually, there are simple ways to imagine that black holes could have quantum properties that are not observable classically. And we imprinted something we call discrete gauge symmetry. And I'll describe it briefly here. It requires some thinking. So if you don't understand this when I talk about it, you can think about it. I have to admit that I'm not sure Frank and I even understood it when we wrote this paper. It's a subtle phenomenon."
+    },
+    {
+      "start": 1502.89,
+      "end": 1533.82,
+      "text": "But imagine a U1 gauge theory with two scalar fields, eta and zeta. Now, eta carries a charge Pe, and zeta carries a charge E. Now, if the field that carries a larger charge condenses while the other does not, and it condenses at a very high mass scale, then something interesting will happen. Eta has condensed, and so it's broken the gauge theory, gauge symmetry."
+    },
+    {
+      "start": 1534.89,
+      "end": 1562.81,
+      "text": "But the low energy theory, because zeta has a charge E, there'll be a residual remnant of the gauge symmetry, which will say that the low energy field zeta is invariant under what appears to be a global symmetry. Zeta goes to E to the 2 pi i over P times zeta, that global symmetry. And that's a consequence of the original gauge symmetry."
+    },
+    {
+      "start": 1563.33,
+      "end": 1591.23,
+      "text": "The Higgs field can screen out charges that are of order PE, but not of charges of order E, and that charge of order E will have that residual symmetry. Now, it is a residual gauge symmetry, even though I want to just go back here for a second. Because the theory of eta condenses at high energy scales, if you're at low energy scales and you can't excite eta,"
+    },
+    {
+      "start": 1591.33,
+      "end": 1617.85,
+      "text": "and the gauge field itself gets an extremely high mass, there's no evidence at the low energy scale that you have anything but a theory of a complex scalar field which has a global symmetry. So at low energy scales, the entire theory is that of a complex scalar field with global symmetry because you can't see eta and you can't see the gauge fields. They have very large masses."
+    },
+    {
+      "start": 1618.92,
+      "end": 1647.77,
+      "text": "But there's a fundamental difference. It's not a global symmetry. It's a residual discrete gauge symmetry. And the point is that nothing, including quantum gravity, can violate gauge symmetries. It's been well known that quantum gravitational effects, you could imagine, could violate global symmetries, could produce terms that violate global symmetries. But the point is, gauge symmetry is a very different kind of symmetry. A gauge symmetry tells you that..."
+    },
+    {
+      "start": 1648.93,
+      "end": 1673.24,
+      "text": "the variables of the theory are redundant. That themselves, they have no physical significance. The only significance are gauge invariant quantities. And therefore, the quantum gravity, because those variables are not physical, quantum gravity can't break that symmetry."
+    },
+    {
+      "start": 1674.05,
+      "end": 1701.18,
+      "text": "At higher energies than M, the U1 symmetry is unbroken. So the Higgs field is there, but the Higgs field can only screen charges that are multiples of PE. So there exists at the high energy scale, and even at the low energy scale, a conserved charge. But when the theory is unbroken, there's a conserved charge modulo PE, just by Gauss's law. And that charge, it shouldn't be changed. That charge is associated with the observable."
+    },
+    {
+      "start": 1701.45,
+      "end": 1722.07,
+      "text": "e to the 2i charge over pe. Now charge itself is not well defined because the Higgs field can screen the charge. But Gauss's law tells you you can rewrite that as a surface integral. e to the 2 pi i surface integral of e dot ds divided by modulo pe."
+    },
+    {
+      "start": 1722.76,
+      "end": 1755.39,
+      "text": "Now, that isn't observable. The electric field isn't observable. The charge isn't, but e dot ds is a globally observable quantity that you can get by doing a global surface integral. And because it's a global quantity, and because it's a surface integral, it can't be affected by the gravitational collapse of what's inside. So if there's some charges inside, some zeta charges inside, they collapse."
+    },
+    {
+      "start": 1755.65,
+      "end": 1783.99,
+      "text": "That charge cannot be hidden by the horizon of a black hole because the surface integral is measured before it collapses and the surface integral is the same after it collapses. It's intrinsic to the black hole. It's a charge that you can't measure because there are no long-range gauge fields. Remember the field that eta has broken the U1 symmetry? So there are no long-range gauge fields."
+    },
+    {
+      "start": 1784.1,
+      "end": 1818.71,
+      "text": "Hair still exists, but it's purely quantum hair. There's no classical way that you can measure that. How could you measure that hair quantum mechanically? I don't know if someone's drawing on my... I didn't draw that. Anyway, someone drew on that, but that's okay. I can live with that. So how can we detect it? We can detect it by the ultimate Kedunkin experiment. This theory where Ada breaks down..."
+    },
+    {
+      "start": 1818.82,
+      "end": 1847.93,
+      "text": "breaks the gauge symmetry, supports stable strings that are threaded by a flux 2 pi over PE. And those strings can scatter. Actually, if we have zeta particles with charge E, they will scatter off those strings. And because they're charge E and not PE, they can get an Arnav-Bohm phase. So they can scatter off those strings."
+    },
+    {
+      "start": 1849.19,
+      "end": 1876.31,
+      "text": "So let a zeta particle fall into a black hole and scatter a string from the black hole. You know, the scattering is going to be dominated by large times and distances and not relevant to the rise of the black hole. It will not depend on what crosses the horizon. And therefore, you could imagine, I mean, it's the ultimate Gedanken experiment. You can imagine that if you scattered a cosmic string off a black hole,"
+    },
+    {
+      "start": 1876.39,
+      "end": 1891.67,
+      "text": "and that's what I mean by the ultimate Gedanken experiment, you could get Arnav-Bohm scattering, which would produce a scattering of the string, which would be invisible classically, but it would tell you that there are zeta charges inside the black hole."
+    },
+    {
+      "start": 1891.81,
+      "end": 1920.47,
+      "text": "So you could know that the black hole had quantum hair that wasn't observable classically. And this is just one kind of quantum hair. Other people have imagined other kinds of quantum hair. This may be relevant if we're trying to understand the information that falls into a black hole as encoded on the surface of the event horizon, because we may need to take, it could be that all information is related to the quantum hair on the surface of a black hole that you couldn't see classically."
+    },
+    {
+      "start": 1920.52,
+      "end": 1942.2,
+      "text": "That's one possibility. It may not be right, but it's one possibility. Well, this is a Gedanken experiment, but I want to, in the last few minutes of the talk, talk about ways that we might produce quantum gravity with real experiments. And that's an area that's become quite exciting lately, which is producing analog gravitational systems with fluids."
+    },
+    {
+      "start": 1943.3,
+      "end": 1970.97,
+      "text": "And what I want to talk about here is whether we might probe quantum gravity using these analog systems. And this involves a paper that I did with Sam Brownstein and Mir Fazal and Francesca Merian and Navad Shah that appeared in Nature Reviews of Physics last year. And another paper that just came out this year that follows up on that."
+    },
+    {
+      "start": 1971.62,
+      "end": 1994.49,
+      "text": "It's been recognized for some time that classical and quantum inhomogeneous fluid flows can reproduce effective metrics that mimic black hole physics. That if you have phonon trajectories in a fluid and the fluid is moving, those phonon trajectories, which are, you know, they're moving at the local sound speed, if V is the velocity of the fluid, then those phonon trajectories are determined by this geodesic."
+    },
+    {
+      "start": 1996.1,
+      "end": 2010.23,
+      "text": "But if the fluid is inhomogeneous, if it depends on X, then the phonons effectively experience a curved space time. And this allows you to create analog systems that mimic gravity."
+    },
+    {
+      "start": 2011.53,
+      "end": 2033.88,
+      "text": "And numerous semi-classical analogs have been measured in laboratories with classical fluids and with Bose-Einstein condensate fluids. And the things that have been seen are horizons, unreal radiation, thermal phonon fluctuations with the temperature given by the surface gravity, as predicted by Hawking and Bekenstein, stimulated Hawking emission."
+    },
+    {
+      "start": 2034.02,
+      "end": 2064.31,
+      "text": "Quantum correlations between ingoing and outgoing phonon pairs at the horizon. You know, if the fluid is moving faster than the sound speed, then you effectively get a horizon and you could try and measure these phenomena. And also Penrose super radiance. So a lot of classical and semi-classical phenomena have been observed in these systems. And what we wanted to talk, what we started to think about, could you probe quantum gravity itself with these systems? And I want to just talk about that."
+    },
+    {
+      "start": 2064.77,
+      "end": 2093.27,
+      "text": "You know, we might be able to probe the black hole information paradox. How does information not disappear in these analog black holes? Look for gravitational back reactions and maybe the avoidance of singularities because, of course, these systems have shock waves, but there's no singularities. There are physical mechanisms that stop the singularities. Will those be relevant to the mechanisms that might stop quantum singularities in quantum gravity, quantum hair?"
+    },
+    {
+      "start": 2093.7,
+      "end": 2121.34,
+      "text": "And I had to use the word holography, and I'll end up with holography. So I want to talk about two things, because I want to talk about quantum hair, because these systems might actually, if you're lucky, provide a mechanism to see that things that were once thought of in that just Gedanken experiment that Frank and I thought of 34 years ago, 35 years ago now. In fluid experiments, quantum hair could be mimicked by fields of purely quantum origin."
+    },
+    {
+      "start": 2121.45,
+      "end": 2146.78,
+      "text": "generated by topological defects or vortices in these systems, acting on phonomic collective excitations that have finite topological charge. So you can get collective excitations of phonons that have topological charge, and you can get vortices. And that gives you, in principle, if not in practice, the possibilities of observing Arnav-Bohm scatterings."
+    },
+    {
+      "start": 2146.89,
+      "end": 2170.04,
+      "text": "such as the phase shift of a classical wave with finite topological charge interacting with a vortex. Those classical signatures of this phenomenon have been detected in water wave experiments. Classical phase shifts, but not yet quantum phase shifts. But what if you could? The detection of the same effect in superfluids at the level of quantum excitations has not yet been achieved."
+    },
+    {
+      "start": 2170.41,
+      "end": 2199.23,
+      "text": "But more recent experiments have demonstrated the ability of imprinting on-demand vortex configurations in ultra-cold atomic systems and monitoring their interactions with phonons. In principle, therefore, it might be possible to search for quantum hair directly by studying the scattering between collective excitations or phonons with finite topological charge and an analog rotating black holes imprinted into the condensate."
+    },
+    {
+      "start": 2199.33,
+      "end": 2228.95,
+      "text": "And that in principle would allow those good Duncan experiments to become real and allow us to look for quantum hair. Now quantum hair may not be the only thing we could use classical quantum fluids to try and understand. The last thing before I end this talk, and I'm happy to see I'm doing my half hour as planned, is holography. I thought I should at least mention the words since this is your meeting. Planar ADS black hole solutions can be exactly mimicked."
+    },
+    {
+      "start": 2229.03,
+      "end": 2257.34,
+      "text": "using a non-relativistic Bose-Einstein condensated 2 plus 1 dimensions. An analog gravity system relating a fluid on the flat boundary of ADS spacetime to one in the volume has been investigated, the kind of things you're interested in if you're thinking about holography. The latter mimics the projection of the dynamics at the boundary and generates an effective metric that reproduces the asymptotic ADS geometry."
+    },
+    {
+      "start": 2258.34,
+      "end": 2287.39,
+      "text": "Now, this is just an analogy, and to construct a complete analogy, you'd have to study the back reaction to show whether and under what conditions some type of gravitational phonon dynamics emerges. There's no gravitational phonon dynamics being understood here. It's just an analogy, but it gives hope that these proposals could, one possibility, could be generalizing these fluids and spacetimes to relativistic Bose-Einstein condensates."
+    },
+    {
+      "start": 2287.56,
+      "end": 2315.61,
+      "text": "And there, the field equations for at least Nordstrom gravity have been shown to emerge. Such an extension could allow one to directly probe the relation between emergent gravitational physics and the quantum hydrodynamics of freedom at the boundary, hydrodynamical degrees of freedom at the boundary, and therefore probe what appears to be emerging gravitational dynamics in the fluid and the quantum degrees of freedom, and therefore explore holography itself."
+    },
+    {
+      "start": 2315.78,
+      "end": 2318.46,
+      "text": "Now I put this up here because."
+    },
+    {
+      "start": 2319.01,
+      "end": 2347.92,
+      "text": "You may, I'm assuming the organizers are going to want my slides. And I thought I'd give some references to, you know, the quantum hair scattering and fluids and also holographic arguments and ADS here, if you want to see that. But the bottom line is, to conclude in exactly 30 minutes, while the dynamics of these systems are not precisely the same as for real gravitational systems in every case, exploring how such phenomena as back reaction in parts on the revolution"
+    },
+    {
+      "start": 2347.92,
+      "end": 2353.47,
+      "text": "may provide important clues to investigating similar problems in quantum gravitational physics."
+    },
+    {
+      "start": 2354.66,
+      "end": 2382.59,
+      "text": "These, you know, in liquids and other systems, these possibilities add motivation to continue to explore experimental phenomena, real accessible experimental phenomena, with the hope of providing empirical guidance into developing a consistent theory of quantum gravity and, of course, an understanding of holography. So the idea here is three different tools that might be useful in principle to understand quantum gravity."
+    },
+    {
+      "start": 2382.59,
+      "end": 2412.63,
+      "text": "to test it experimentally, and to look for the dynamics that will allow us to get empirical guidance, which is probably going to be, I think, is likely to be essential to developing a true quantum theory of gravity and understanding onzoxes such as holography and how they may arise. So that's my talk. Thank you. Thank you, Professor Cross. It's really amazing."
+    },
+    {
+      "start": 2412.9,
+      "end": 2442.33,
+      "text": "presentation. Okay, is there any question to Professor Rollins-Cross? There was a lot there in very different areas, so I don't expect many questions, but I did provide the references for you to think about, both to the papers I talked about and to the other papers. And the whole purpose of this is to motivate you to start thinking about ways that we might actually probe quantum gravity. I'm an old-fashioned physicist, and I kind of like experiments."
+    },
+    {
+      "start": 2442.57,
+      "end": 2474.78,
+      "text": "And so, to me, if you can't have experiments, then it's not physics. Professor Fabiana has a question. Okay, please share your question, please. Yeah, I have a question. Thanks for your nice talk, Clarice. And it's very powerful and strong for us, and especially for me, because I am a young, vicious holographic. And you're talking about an interesting point for me, because..."
+    },
+    {
+      "start": 2475.27,
+      "end": 2493.98,
+      "text": "For example, the possibility of the residual gauge field, for example. This residual gauge field, in some sense, implies in our residual information or not? For example, using the holographic duality."
+    },
+    {
+      "start": 2494.31,
+      "end": 2520.6,
+      "text": "It's possible structure and residual information for the black hole in terms of the entropy or not. Well, I'm not sure about this. I have to say it's all quite speculative. When Frank and I first realized that this involved quantum hair, there were later papers. We suggested that, in fact, perhaps the entire entropy of a black hole could be discovered in terms of quantum degrees of freedom."
+    },
+    {
+      "start": 2521.09,
+      "end": 2547.29,
+      "text": "And maybe there was an infinite amount of quantum here. I think that speculation has not panned out. We had hoped that might be the case, that you might show that if you actually describe black holes as fully quantum objects, that they may have quantum numbers, that enough quantum numbers, that they would account for all of the entropy. But as far as I know, no one's ever shown how that could work."
+    },
+    {
+      "start": 2547.37,
+      "end": 2576.19,
+      "text": "And it would be nice, but I think it's, well, as I said, no one knows how that could work right now. But it does suggest that at least, it does open the possibility that is exciting, that whereas classically everything becomes invisible, it falls in a black hole, that quantum mechanics does allow you probes that you wouldn't have otherwise."
+    },
+    {
+      "start": 2576.52,
+      "end": 2583.35,
+      "text": "I suspect that that's not going to be the entire solution of the information loss paradox, but it does at least hold out hope."
+    },
+    {
+      "start": 2585.83,
+      "end": 2613.6,
+      "text": "thank you thanks a lot for your beautiful explanation okay sure and thanks a lot for the opportunity to know you not in person but but but the the google meeting i am following your work and whereas i young i see the many documentaries and i i watch and and read many books of you and this is a good was a good motivation for me to follow in the physics career"
+    },
+    {
+      "start": 2613.6,
+      "end": 2638.36,
+      "text": "Well, thank you. That means more to me than you may realize, especially at current times. It really means a lot to me to know that I have an effect in my writing, and it motivates me to continue to write. So thank you. Thank you very much. Thank you. Yes, we have other questions. Christos? Hi. I just want to say I'm a big fan, and I love your work."
+    },
+    {
+      "start": 2638.73,
+      "end": 2660.06,
+      "text": "And it's great to see you. I wish I could see you, but your camera is not working. I haven't done my hair today, so I'm a bit shy. But yeah, that's all. Sorry, I don't want to disturb the meeting. Well, I have to tell everyone here that I think if it weren't for Christos, I would not be here today."
+    },
+    {
+      "start": 2660.23,
+      "end": 2687.07,
+      "text": "because Christos arranged through Christos because of events. I was able to visit kindly the university in Cyprus, Visette and others, and that caused that connection. And I think that's why I've been invited. So thank you, Christos. You're the grandfather, or maybe I should say godfather."
+    },
+    {
+      "start": 2687.59,
+      "end": 2717.27,
+      "text": "Sure. Well, I need to say thank you in that case because I've been studying physics now since you've been here. I've made some connections with Huriye, who's in the call right now, and I've been learning physics. I'm not there yet to understand quantum hairs, but I'm still trying to understand why a ball falls down. But, you know, step by step. Well, there's, yeah, baby steps. And I'm glad you're learning. And maybe at the next of these conferences, you can give a lecture."
+    },
+    {
+      "start": 2717.35,
+      "end": 2746.75,
+      "text": "Yeah, amazing. I'd love to. Okay, I'll be quiet. It's nice to hear from you, Christos. Okay, thank you, Christos. Ida, please share your question. Hello. Thank you for the very interesting talk. I just had a question that might not be directly related, but you mentioned that one could possibly measure Unruh effect or study Unruh effect using fluids. And I had a relevant question that..."
+    },
+    {
+      "start": 2747.49,
+      "end": 2770.78,
+      "text": "Do we expect that the only effects would back react to geometry? I guess the answer is no, but I was just curious. Well, I don't know. I mean, I think that's why you want to try and measure these things to see what you can learn about dynamics or whether it's purely kinematic. And I'm very happy to say I don't know the answer to your question."
+    },
+    {
+      "start": 2771.11,
+      "end": 2794.14,
+      "text": "Thank you. I was just wondering, since if the UNRWA effect would back react to the geometry, it would lead to some contradictions because... Well, I mean, that's the key question. All of these semi-classical effects don't have a back reaction, right? Same with even with Hawking radiation. And it's that back reaction that ultimately is going to determine..."
+    },
+    {
+      "start": 2794.73,
+      "end": 2823.8,
+      "text": "how those effects manifest themselves in a true full quantum theory of gravity and not a semi-classical theory. It was gravity as a classical fixed background. And the answer is, well, I don't think anyone has the answer. If we did, I think we'd have a potential resolution of the black hole information loss paradox. But I know that I've done some work with a colleague, Tanmay Vachaspati and others."
+    },
+    {
+      "start": 2824.65,
+      "end": 2852.57,
+      "text": "trying to do a fully self-consistent quantum calculation of gravitational collapse with some back reaction. And we, and in fact, we wrote a paper suggesting that black holes don't even form, that radiation is emitted before the event horizon forms. You can look at that paper. I think we're the only ones who believe it, although it has a lot of references, citations, I mean, but it..."
+    },
+    {
+      "start": 2853.06,
+      "end": 2873.15,
+      "text": "It could be that the back reaction means all of these questions that are so urgent to us and paradoxes that are so urgent to us aren't paradoxes at all. But I just I agree with you. It causes contradictions. And I don't think anyone has a resolution. Maybe you'll come up with one. Thank you."
+    },
+    {
+      "start": 2873.35,
+      "end": 2901.27,
+      "text": "Just one last question. So is that what you mentioned about black hole radiating before the horizon shape, does it have to do with the fact that from the point of view of an asymptotic observer, the collapse process would take like an infinite amount of time if you want to? I mean, it does. And that's another interesting question that I raised it in a paper, another paper, which I still don't."
+    },
+    {
+      "start": 2901.7,
+      "end": 2929.34,
+      "text": "fully understand the resolution of let me give you this paradox and some people my friends lenny's asking others claim it's not a paradox but to me i don't understand it um at asymptotically you're absolutely right no one you can't observe a black hole form because it things freeze on the horizon because the red shift is infinite at the horizon that uh as things fall into as the horizon forms"
+    },
+    {
+      "start": 2929.45,
+      "end": 2956.73,
+      "text": "OK, so that's well known. And that's why they're called frozen stars in Russian and not black holes. At least they used to be. I don't know what the new terminology is. Well, that's fine. But what about the but if you allow for Hawking radiation, then the black hole, as seen by an external observer, will radiate away in a finite time. And now you have this potential problem that you'll see a black hole disappear before it forms."
+    },
+    {
+      "start": 2957.77,
+      "end": 2987.46,
+      "text": "And that to me is at least worth thinking about. I'm not sure it's a paradox, but it is an interesting one to me. Yes. Can we say that black hole forms once all the matter has collapsed to the, I mean, like close plank distance from the horizon? Well, I mean, you know, you're right. All of this happens, like everything in quantum gravity, like everything. It all depends on you being exponentially close to the horizon. Because if you're not at the horizon, then there's no infinite redshift."
+    },
+    {
+      "start": 2987.46,
+      "end": 3015.19,
+      "text": "And so everything depends when you're within a Planck mass of the horizon. And of course, that's where all of the uncertainty and all of the discussion and speculation involves itself. Firewalls, everything, all of the interesting proposed phenomena that may or may not resolve a black hole information paradox are really related to Planck mass distances from the horizon, right? That where quantum phenomena are happening."
+    },
+    {
+      "start": 3016.13,
+      "end": 3024.95,
+      "text": "so i mean even in that case that in your paper the radiation will happen fast i mean the black hole irradiated away before"
+    },
+    {
+      "start": 3025.03,
+      "end": 3053.5,
+      "text": "the horizon forms yeah yeah yeah you know and I don't know if it's a problem or not but but in our but in the paper with Vajra's body you can actually see Hawking-like radiation emitting it's a case of it's it's it's a case of essentially a scalar field but but you can see Hawking-like radiation that's not fully thermal being emitted as the system collapses and of course in a certain in the right coordinate system the horizon"
+    },
+    {
+      "start": 3053.5,
+      "end": 3071.61,
+      "text": "is an infinite distance away in those coordinates and yet this is radiating at a finite rate of course there's no back reaction there but no full back reaction but you could speculate that the whole the whole system radiates away before the event before it even reaches the horizon"
+    },
+    {
+      "start": 3071.88,
+      "end": 3094.14,
+      "text": "Now, that's a nice speculation, but there are huge problems with that, and I don't want to deny it. And they are, first of all, once again, this is a scene from the observer at a great distance, but locally you fall through the horizon in a short time. And so how you could..."
+    },
+    {
+      "start": 3094.28,
+      "end": 3129.47,
+      "text": "how you could understand that gradual emission for real black hole formation. It's an interesting question, but our paper raises more questions than it answers, in my opinion. But it does suggest that perhaps the canonical thinking might not be right. And I always like that because I've always been a heretic my entire life. Thank you. Thank you. Any other questions? Can I ask a question?"
+    },
+    {
+      "start": 3129.93,
+      "end": 3161.18,
+      "text": "sure sure whatever it is thank you for your talk great talk uh my question is related to temperature in gauge theory and in ads space time temperature is contemporary corresponds to gravity in ad space yeah i i i didn't quite understand that uh in gauge theory uh temperature uh corresponds to gravity"
+    },
+    {
+      "start": 3161.29,
+      "end": 3184.09,
+      "text": "in ADS space. I think that's right, yes. Yes. If we say, if we, how can I say, if there is such a kind of relation between gravity and temperatures, then what we can say are the forces."
+    },
+    {
+      "start": 3185.25,
+      "end": 3213.91,
+      "text": "I think for other forces, for instance, weak force or electromagnetic force also have to be such kinds of features. Well, look, I have to tell you, you're dealing with there. One of the reasons why I'm happy to say, except for this paper,"
+    },
+    {
+      "start": 3213.99,
+      "end": 3235.77,
+      "text": "on quantum fluids where i mentioned the word ads to ads i've never written a paper on anti-desider space because while it's a while it's a hugely interesting phenomena in conformal field theory and string theory it's not um it's as far as i can see our world isn't anti-desider space and moreover um the things that matter to me"
+    },
+    {
+      "start": 3235.94,
+      "end": 3262.62,
+      "text": "including the weak force and the strong force on which I've spent a lot of my time as a physicist are in these, in these, these are not real world situations. They're not even generally three plus one dimensional. So if you're asking how the weak and strong force play into these, these, these scenarios in an artificial dimensions, I don't have an answer because I don't work on that area. Thank you. Okay."
+    },
+    {
+      "start": 3263.97,
+      "end": 3300.06,
+      "text": "I shared one question to the chat board while I was listening to your seminar. Maybe you may see it over there, but it's related about the existence of quantum hair is influencing the spectrum of radiation. That's an interesting question. It could, in principle, it could."
+    },
+    {
+      "start": 3301.35,
+      "end": 3325.47,
+      "text": "It could influence the correlations that happen, for example, in the radiation that come out and therefore affect the information loss products. In principle, because there's no long-range fields, it doesn't change the mass, the asymptotic mass of the black hole."
+    },
+    {
+      "start": 3326.37,
+      "end": 3357.56,
+      "text": "and therefore the surface gravity of the black hole, and therefore doesn't affect its temperature. But it could certainly, it certainly could, it has to be, it has to be, give some encoding if you can find the right quantum observable. And this is the key point, because the effects are completely invisible classically. Now, the problem with Hawking radiation, if it's really true, and if it's really completely thermal,"
+    },
+    {
+      "start": 3358.05,
+      "end": 3374.71,
+      "text": "then there are no other signatures. But what this might suggest is that the information is not completely thermal, which is what everyone's suggesting about the solution of the information loss paradox. It's suggesting that there are correlations, entanglement,"
+    },
+    {
+      "start": 3374.79,
+      "end": 3397.34,
+      "text": "that somehow yield information so that the radiation isn't completely thermal. There are higher order correlations, which in purely thermal radiation vanish, right? Everything other than two-point correlation vanishes in terms of correlations in a thermal radiation. Namely, everything..."
+    },
+    {
+      "start": 3397.48,
+      "end": 3417.37,
+      "text": "All higher-order correlation functions are just products of lower-order correlation functions. But in the case of quantum information, you'd expect there to be correlations that are buried that are otherwise invisible. And the answer is, yeah, maybe. That was the hope. But we certainly never..."
+    },
+    {
+      "start": 3418.85,
+      "end": 3447.23,
+      "text": "So therefore, will the discrete gauge symmetry impose any constraint on the possible states or the information encoded in the Hoyton radiation? And do we expect any constraints? Well, we certainly expect this, that ultimately, I mean, what is absolutely true is when the black hole becomes small enough so its temperature exceeds the scale of symmetry breaking."
+    },
+    {
+      "start": 3448.29,
+      "end": 3472.57,
+      "text": "then at that point, what's clear is that that charge can't disappear because it's conserved. So when the black hole evaporates, that charge can't disappear. So one of the things you know about the black hole is that it has to emit those charges. But of course, at the latter stages, the black hole evaporation, the temperature is high enough so the U1 symmetry is restored."
+    },
+    {
+      "start": 3473.03,
+      "end": 3502.61,
+      "text": "And then at least on that scale, there are long range fields that are going to therefore, just like they would for a charged black hole. As you know, a regular charged black hole will stop evaporating, right? The temperature will go to zero at some point. Again, in this case, you'd imagine, I think, that once the black hole evaporated down to the point where the temperature was seated, the mass scale, so that the U1 symmetry was restored in the region of the black hole, that charge would be charged again."
+    },
+    {
+      "start": 3502.61,
+      "end": 3533.79,
+      "text": "and that you might expect the temperature to go to zero. Very plausible. Thank you. Thank you very much. And maybe, and that's, and I hadn't actually, frankly, I hadn't thought of that before you asked the question, but it is interesting because it suggests you could have stable quantum black hole remnants. Yeah. And that might also, well, I don't know if it resolved the black hole paradox, but it would be interesting. Yeah. Thank you, Professor Krauss. Thank you."
+    },
+    {
+      "start": 3534.02,
+      "end": 3557.75,
+      "text": "Thanks again. It was fun to have a chat. It's been a long time since I spoke at a physics meeting. Thank you very much. Please don't leave because we will have a mass photo. I think Professor Bergman will announce it. Most people don't have their cameras on. They should open it. Yes, Bergman. There he goes. There's Christos. Yes, Christos. How are you?"
+    },
+    {
+      "start": 3557.96,
+      "end": 3589.79,
+      "text": "There we go. Now everyone who's hiding before is coming out. Yes. Hurry up again. I don't know why people are hiding their cameras. Everyone looks so good. They shouldn't do that. Some people still... It's nice to be able to see the people who ask me questions, at least. Although, someone who asked me questions isn't there any longer, is she?"
+    },
+    {
+      "start": 3590.5,
+      "end": 3615.07,
+      "text": "Okay. Ida, I think her name. Okay. Well, nice to see you all. Some of you. Oh, there's Surya. And the rest of you aren't coming on. So I guess you're shy. Let's take a picture. Actually, I'm going to take a screen. Hold on. Don't go away. I'm going to take a screenshot. Don't go away. Yeah. There we go. I got that. Thank you."
+    },
+    {
+      "start": 3615.62,
+      "end": 3647.93,
+      "text": "Oh, there's Christos and someone who's with him. Hold on. She's hiding her. Hello. It's Hannah. You met like when you were in Cyprus. Yes. Sure. You're missed here, by the way. We all miss you. Actually, I don't know what everyone is doing. Can I see a friend again? I couldn't see in the little picture before. Yeah."
+    },
+    {
+      "start": 3649.16,
+      "end": 3675.8,
+      "text": "All right. Come say hi. I'm sorry. It's probably not relevant to the meeting. Well, there we go. Hello. Yes. Nice to see you. Okay. Anyway, thank you all. I hope to return to Cyprus. I'd love to be where every one of you. I'd love at some point to come to see the rest of you in your countries. I don't tend to speak much in the U.S. anymore, but I do. I'll be in Kazakhstan later in the week for anyone who wants to be there. And anyway."
+    },
+    {
+      "start": 3675.88,
+      "end": 3691.35,
+      "text": "I'll come to work. I'll do it. I mean, no one else. Fly to Kazakhstan, Christos. I'll see you there. I'm there on Thursday, Friday, Saturday, and Sunday. Okay. Sounds good. And then I'm in London, and then I'm in Oslo, and then I'm in Stockholm. So come to one of them."
+    },
+    {
+      "start": 3691.46,
+      "end": 3721.98,
+      "text": "Okay. Okay. Or text me. Okay. I will. I will. I actually will. The rest of you are also welcome. Anyway, it's nice to see you. I hope I had a wonderful time there. I hope to come back and be at your institution again. I'll say goodbye now, though. Okay. Bye-bye. Bye-bye. Bye. Yes, Benham. Thank you. Just do not leave the room. I should close the conference."
+    },
+    {
+      "start": 3722.28,
+      "end": 3732.95,
+      "text": "by introducing the winner of Conference Prize, Conference and Statistics, just a few minutes."
+    }
+  ]
+}

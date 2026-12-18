@@ -1,7 +1,7 @@
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
 .DS_Store
 Thumbs.db
 .idea/
+claude_project_sync/

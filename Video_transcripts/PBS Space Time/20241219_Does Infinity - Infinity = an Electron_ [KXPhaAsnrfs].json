@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "video_id": "KXPhaAsnrfs",
+    "url": "https://www.youtube.com/watch?v=KXPhaAsnrfs",
+    "title": "Does Infinity - Infinity = an Electron?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1031,
+    "upload_date": "20241219",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 30.921,
+  "created_at": "2026-12-14T19:46:47.055002+00:00",
+  "text": "Thank you to RadioCode for supporting PBS. What do you get if you take something that's infinitely massive and combine it with something that's negatively infinitely massive? Well, you get a single electron. At least that's what it looks like in our most precise way of describing the quantum world. Today's episode is an introduction to one of the most important problems in physics. It's the hierarchy problem. And it's important because its solution is going to lead us beyond our current theories. The hierarchy problem, put simply, is that we don't understand why the mass of the Higgs boson is so small. From our understanding of quantum field theory and the standard model of particle physics, interactions between the Higgs and the quantum vacuum should drive its mass up to enormous values. That would be catastrophic for our universe, and so we should be grateful that the small Higgs mass is somehow protected. We just don't know how it's protected. But to fully appreciate why it's surprising that we haven't been able to find the mechanism for this protection, and why the capital H hierarchy problem is such a big deal, we're going to start with the small h hierarchy problem involving the electron. The electron hierarchy problem existed before quantum mechanics and was solved by quantum mechanics, once we understood that theory well enough. By giving you a sense of how the electron hierarchy problem was solved, I think you'll really appreciate why the Higgs hierarchy problem is so problematic, and what its solution might mean. We're building on our last episode here, pretty heavily really, so this is a rare time that I'll actually recommend you watching that first if you haven't already. In that episode we asked what an electron looks like if we zoom in all the way down. We discovered that it was ultimately impossible to say exactly where the electron's mass and charge lived. These properties appear distributed between the true or bare electron and the frantic activity in the quantum fields around it. Well, this activity not only makes it difficult to pin the electron down, it also makes it difficult to fix the mass and charge to the sensible small values that we've actually measured. Instead, this activity tends to blow these values up to unnatural levels. But this issue also exists in classical physics. We saw last time that the potential energy in an electron's classical electric field has a mass equivalent 20,000 times larger than the measured mass of the electron itself. And that's assuming that an electron is as large as it could possibly be according to our best measurements, at around 10 to the power of minus 17 meters. If the electron is really point-like, then the mass of the field is infinite. That can't be right. And the most obvious thing we did wrong is to assume that classical physics applies all the way down to such small distances. The correct description of the world on such small scales is quantum mechanics, in particular quantum field theory . In the case of the electron interacting with the electromagnetic field, the relevant version of QFT is quantum electrodynamics . We'll use QFT and QED for most of today's discussion, but even in the classical description we can get a glimpse of the solution to the enormous field mass, and also of the even bigger problem that follows this solution. Borrowing terms from QFT, let's call the true mass of the electron its bare mass, and the energy of its surrounding field the self-energy, and the self-energy mass for its E equals mc squared mass equivalent. When we measure the electron mass, we never measure the bare mass. We measure the sum of the bare and self energy masses. We'll call this the dressed mass, again from QFT, because the bare electron is dressed in quantum fluctuations. The measured 511 electron volts electron mass is its dressed mass. This equation equating the dressed to the bare plus self energy masses can work perfectly well. Even with a tiny dressed mass of 511 electron volts and an enormous or even infinite self-energy mass. All we need to do is give the electron a bare mass that's also huge and negative and just a hair smaller in magnitude than the self-energy mass. In fact, you could even fix an infinite self-energy mass with a negative infinite bare mass. Infinity minus infinity minus 1 equals 1. No problem. This process of adjusting the internal contributions towards a measured quantity to eliminate infinities is called renormalization. It was first applied in cases like the electron before quantum mechanics was even invented, though it's since become a key tool in quantum field theory in particular. This sounds a little hokey for a number of reasons. For one, it assumes that some mass, in this case the bare electron, is negative. But negative masses aren't supposed to exist. However, remember that this bare mass is not something that we ever see or measure. So let's pretend that this odd assumption is okay for now. Besides, we now have a bigger problem than negative bare masses. It's the fact that to get our tiny measured electron mass, the bare and self-energy masses have to be comparatively huge numbers that are very very nearly, but just not quite the same, deviating from each other by only one party in 20,000. If we take the soft energy mass to be for a 10 to the minus 17 meter electron. This doesn't seem natural somehow. It would require a type of fine-tuning for these seemingly very different sources of mass. I mean, it'd be one thing for them to be exactly equal, but to be only almost equal? This type of problem is generally called a naturalness or hierarchy problem. As I said, we're going to be able to solve it for the electron, but not for the Higgs boson. That'll be... An upcoming episode. For now, let's focus on saving our electron. And we can do that with quantum mechanics. Last episode, when we dove in real close to the electron, we saw that the classical electric field becomes the jittery quantum electromagnetic field. In quantum field theory, those jitters are represented mathematically as the sum of activity of countless virtual particles. The EM field itself is modeled as being made of virtual photons that communicate the EM force between charged particles. And the next most important effect is the interaction between the EM and electron fields, which QFT models as the very brief production of a virtual electron-positron pair. The extreme heft of the classical electric field is described in QFT as coming from the energy in this virtual activity. But how much self-energy mass does this quantum theory predict? In QFT, we use Feynman diagrams to represent the possible virtual processes that can be a part of any interaction. These diagrams are really shorthand representations of components of an interaction. For any combination of ingoing and outgoing particles for any interaction, we can calculate something called the Lagrangian of that interaction by adding up all possible scenarios that could have occurred in the interaction. This allows you to calculate things like the probabilities of various interactions occurring. We can also calculate the energy flowing through the various processes within that interaction. And this energy gives us the mass equivalence produced by the interaction. In the case of our free electron, the ingoing and outgoing particles are just the electron itself, and so we just consider interactions that leave the electron unchanged. But that still includes lots of activity. For example, emitting and absorbing one or more virtual photons. That's what the basic EM field is in this model. But those virtual photons may engage in all sorts of shenanigans with virtual electron-positron pairs prior to reabsorption. In order to calculate the self-energy and corresponding self-energy mass of the electron, Feynman tells us that we need to add up not only every possible interaction, but also Every way that each of those interactions can play out. For example, every energy and momentum that the intermediate virtual particles could have had. For simple cases where the electron emits and reabsorbs a photon, that's no big deal. The energy of the photon is strictly limited by the law of energy conservation. But for cases where there are entire loops of activity in the intermediate virtual space, The possible energies of these intermediate particles are not constrained by the energy of the electron. Quantum mechanics tells us they could be anything, and quantum field theory tells us that we must add up all possibilities. The result of summing all possible energies in all possible Feynman diagrams is infinite energy, which means contributing infinite self-energy mass. Something still seems off. Because of the Heisenberg uncertainty principle, high energy corresponds to measuring at short distances. So the choice to some energies up to some arbitrarily large numbers is equivalent to trying to observe the electron with infinite resolution. By this logic, a truly point-like electron should have infinite self-energy, so that's the same bad answer that we got from classical electromagnetism. But renormalization can also fix this issue. In the classical case, we imagine a negative bare mass to the electron. In QFT, we instead need to cancel the problematic Feynman diagrams one by one. This is done by essentially breaking these divergent diagrams into two parts, a regular term with its infinite contribution, and a counter term that cancels at infinity. This still sounds hokey, but don't worry. The founders of this approach, people like Richard Feynman, Julian Schwinger, and Freeman Dyson, also worried about that. But the results were stunningly successful. Quantum field theory, and in particular quantum electrodynamics, gave incredibly precise predictions of the quantum behavior of things like the electron. But the theory did not predict the actual mass of the electron. The reason QED works is that all of this hokey renormalization is grounded by the fact that we can measure the mass of the electron. So all of this cancelling that occurs under the hood is made concrete by calibrating it to reality. It's still been called sweeping the infinities under the rug, and it feels awkward. But renormalization was put into much more comfortable context by Ken Wilson, who pointed out that these infinities arose only because we tried to push quantum mechanics too far. Remember when we did the self-energy calculation with classical electromagnetism? The self-energy mass got out of hand when we started to apply Coulomb's law way beyond its validity into the quantum realm. Well, maybe something similar is happening here. Maybe all these convenient counterterms that cancel out our infinities represent real physics beyond the stuff directly described by our quantum field theory. Now, we know for sure that quantum mechanics also has its limits to validity. Quantum mechanics doesn't include gravity, so we know that it must be what we call an effective theory, emergent from some deeper theory, just as classical physics emerges from the quantum. We know for sure that any of our quantum field theories fail at the Planck scale, lengths smaller than around 10 to the power of minus 35 meters, or energies larger than 10 to the power of 28 electron volts. So what if we just stop adding energies when they reach a certain cutoff where we know that our theory is no longer valid? The process of doing that is called regularization. If we set the Planck scale as our cutoff and don't include energies above that, we do get a finite mass, but that mass is also at the Planck scale, now 10 to the power of 22 times larger than the measured electron mass. A universe with elementary particles this massive would have collapsed before it started expanding. We can still fix that crazy mass using renormalization after our regularization, but now we're asking Planck-scale physics to cancel out the positive self-energy of the electron all the way down to the electron scale. That means a near perfect cancelling to one party in 10 to the power of 22, and that is a much worse hierarchy problem than we figured with classical physics. In the case of the electron, we actually Don't have to go all the way to the Planck scale to find new physics to solve the electron's hierarchy problem. I mentioned last time that when we zoom in real close to the electron so that the energy in the EM field approaches the rest mass of the electron, a new quantum process becomes important. Virtual positrons are now able to annihilate with the real electron, causing the companion virtual electron to take that first electron's place as real. We saw how this leads to an apparent blurring of the location of the electron, which is annoying, but it also solves our hierarchy problem, which is great. It turns out that this particular interaction has a negative contribution to the self-energy of the electron, and this perfectly cancels the leading positive component of the self-energy, leaving behind only second-order contributions. That remaining uncancelled self-energy of the electron is much smaller than the cancelled part. In fact, it's similar in scale to the bare mass, and it scales linearly with the bare mass. We don't need any coincidental fine-tuning to do this cancelling. Because there's an inbuilt symmetry between the negative and positive energy components of the field. You could think of this symmetry as being the matter-antimatter symmetry. It's the fact that the electron has an antiparticle that protects it from being blown up to the Planck scale. More formally, its mass is protected by the chiral symmetry of the particle. So woohoo, we save the electron mass from being unnatural by finding some new physics to make its smallness not a complete fluke. Unlike the case with the Higgs boson, whose unnaturalness is yet to be understood, and very soon we'll get back to why that is such a big deal. We'll also come back to some of the tools we saw here, renormalization and regularization. These are actually pretty profound subjects in themselves, and teach us something about the emergence of effective theories from deeper layers and the connection between the energetic scales of spacetime. Thank you to RadioCode for supporting PBS. If you are passionate about the spirit of scientific exploration, RadioCode is a gadget that's made for all natural science enthusiasts. This is a portable radiation detector that collects data fast. Now you can not only quickly locate the source of radiation, but also identify which isotopes are present, such as cesium-137, thorium-232, radium-226 and many others. The multifunctional app. Included with the device works on iOS or Android and makes it easier to explore and research by allowing you to record radioactive GPS tracks on maps, keep a measurement log, analyze spectra, create charts, and build spectrograms. You can learn more about RadioCode by following the link in the description and the pinned comment below. Use the promo code PBS to get free shipping in addition to the exclusive pre-Christmas discounts. Hey everyone! Before I go, I just wanted to let you know there will be 15% off the whole merch store for all of December. All of this year's merch, including limited edition items, are back in the store. So if there's spacetime merch you've thought of picking up for yourself or someone else in your constellation, now's a great time. Just head over to pbsspacetime.com slash shop or click the links in the description.",
+  "segments": [
+    {
+      "start": 0.58,
+      "end": 20.99,
+      "text": "Thank you to RadioCode for supporting PBS. What do you get if you take something that's infinitely massive and combine it with something that's negatively infinitely massive? Well, you get a single electron. At least that's what it looks like in our most precise way of describing the quantum world."
+    },
+    {
+      "start": 27.27,
+      "end": 46.14,
+      "text": "Today's episode is an introduction to one of the most important problems in physics. It's the hierarchy problem. And it's important because its solution is going to lead us beyond our current theories. The hierarchy problem, put simply, is that we don't understand why the mass of the Higgs boson is so small."
+    },
+    {
+      "start": 46.18,
+      "end": 62.94,
+      "text": "From our understanding of quantum field theory and the standard model of particle physics, interactions between the Higgs and the quantum vacuum should drive its mass up to enormous values. That would be catastrophic for our universe, and so we should be grateful that the small Higgs mass is somehow protected."
+    },
+    {
+      "start": 63.01,
+      "end": 89.98,
+      "text": "We just don't know how it's protected. But to fully appreciate why it's surprising that we haven't been able to find the mechanism for this protection, and why the capital H hierarchy problem is such a big deal, we're going to start with the small h hierarchy problem involving the electron. The electron hierarchy problem existed before quantum mechanics and was solved by quantum mechanics, once we understood that theory well enough."
+    },
+    {
+      "start": 90.18,
+      "end": 113.85,
+      "text": "By giving you a sense of how the electron hierarchy problem was solved, I think you'll really appreciate why the Higgs hierarchy problem is so problematic, and what its solution might mean. We're building on our last episode here, pretty heavily really, so this is a rare time that I'll actually recommend you watching that first if you haven't already."
+    },
+    {
+      "start": 114.41,
+      "end": 143.8,
+      "text": "In that episode we asked what an electron looks like if we zoom in all the way down. We discovered that it was ultimately impossible to say exactly where the electron's mass and charge lived. These properties appear distributed between the true or bare electron and the frantic activity in the quantum fields around it. Well, this activity not only makes it difficult to pin the electron down, it also makes it difficult to fix the mass and charge to the sensible small values that we've actually measured."
+    },
+    {
+      "start": 143.88,
+      "end": 172.5,
+      "text": "Instead, this activity tends to blow these values up to unnatural levels. But this issue also exists in classical physics. We saw last time that the potential energy in an electron's classical electric field has a mass equivalent 20,000 times larger than the measured mass of the electron itself. And that's assuming that an electron is as large as it could possibly be according to our best measurements, at around 10 to the power of minus 17 meters."
+    },
+    {
+      "start": 172.5,
+      "end": 201.88,
+      "text": "If the electron is really point-like, then the mass of the field is infinite. That can't be right. And the most obvious thing we did wrong is to assume that classical physics applies all the way down to such small distances. The correct description of the world on such small scales is quantum mechanics, in particular quantum field theory . In the case of the electron interacting with the electromagnetic field, the relevant version of QFT is quantum electrodynamics ."
+    },
+    {
+      "start": 202.12,
+      "end": 231.55,
+      "text": "We'll use QFT and QED for most of today's discussion, but even in the classical description we can get a glimpse of the solution to the enormous field mass, and also of the even bigger problem that follows this solution. Borrowing terms from QFT, let's call the true mass of the electron its bare mass, and the energy of its surrounding field the self-energy, and the self-energy mass for its E equals mc squared mass equivalent."
+    },
+    {
+      "start": 231.72,
+      "end": 259.46,
+      "text": "When we measure the electron mass, we never measure the bare mass. We measure the sum of the bare and self energy masses. We'll call this the dressed mass, again from QFT, because the bare electron is dressed in quantum fluctuations. The measured 511 electron volts electron mass is its dressed mass. This equation equating the dressed to the bare plus self energy masses can work perfectly well."
+    },
+    {
+      "start": 259.46,
+      "end": 288.06,
+      "text": "Even with a tiny dressed mass of 511 electron volts and an enormous or even infinite self-energy mass. All we need to do is give the electron a bare mass that's also huge and negative and just a hair smaller in magnitude than the self-energy mass. In fact, you could even fix an infinite self-energy mass with a negative infinite bare mass. Infinity minus infinity minus 1 equals 1. No problem."
+    },
+    {
+      "start": 288.2,
+      "end": 317.08,
+      "text": "This process of adjusting the internal contributions towards a measured quantity to eliminate infinities is called renormalization. It was first applied in cases like the electron before quantum mechanics was even invented, though it's since become a key tool in quantum field theory in particular. This sounds a little hokey for a number of reasons. For one, it assumes that some mass, in this case the bare electron, is negative. But negative masses aren't supposed to exist."
+    },
+    {
+      "start": 317.25,
+      "end": 346.64,
+      "text": "However, remember that this bare mass is not something that we ever see or measure. So let's pretend that this odd assumption is okay for now. Besides, we now have a bigger problem than negative bare masses. It's the fact that to get our tiny measured electron mass, the bare and self-energy masses have to be comparatively huge numbers that are very very nearly, but just not quite the same, deviating from each other by only one party in 20,000."
+    },
+    {
+      "start": 346.64,
+      "end": 375.15,
+      "text": "If we take the soft energy mass to be for a 10 to the minus 17 meter electron. This doesn't seem natural somehow. It would require a type of fine-tuning for these seemingly very different sources of mass. I mean, it'd be one thing for them to be exactly equal, but to be only almost equal? This type of problem is generally called a naturalness or hierarchy problem. As I said, we're going to be able to solve it for the electron, but not for the Higgs boson. That'll be..."
+    },
+    {
+      "start": 375.15,
+      "end": 404.67,
+      "text": "An upcoming episode. For now, let's focus on saving our electron. And we can do that with quantum mechanics. Last episode, when we dove in real close to the electron, we saw that the classical electric field becomes the jittery quantum electromagnetic field. In quantum field theory, those jitters are represented mathematically as the sum of activity of countless virtual particles. The EM field itself is modeled as being made of virtual photons that communicate the EM force between charged particles."
+    },
+    {
+      "start": 404.67,
+      "end": 431.74,
+      "text": "And the next most important effect is the interaction between the EM and electron fields, which QFT models as the very brief production of a virtual electron-positron pair. The extreme heft of the classical electric field is described in QFT as coming from the energy in this virtual activity. But how much self-energy mass does this quantum theory predict?"
+    },
+    {
+      "start": 432.04,
+      "end": 445.75,
+      "text": "In QFT, we use Feynman diagrams to represent the possible virtual processes that can be a part of any interaction. These diagrams are really shorthand representations of components of an interaction."
+    },
+    {
+      "start": 445.99,
+      "end": 473.47,
+      "text": "For any combination of ingoing and outgoing particles for any interaction, we can calculate something called the Lagrangian of that interaction by adding up all possible scenarios that could have occurred in the interaction. This allows you to calculate things like the probabilities of various interactions occurring. We can also calculate the energy flowing through the various processes within that interaction. And this energy gives us the mass equivalence produced by the interaction."
+    },
+    {
+      "start": 473.7,
+      "end": 483.1,
+      "text": "In the case of our free electron, the ingoing and outgoing particles are just the electron itself, and so we just consider interactions that leave the electron unchanged."
+    },
+    {
+      "start": 483.33,
+      "end": 510.03,
+      "text": "But that still includes lots of activity. For example, emitting and absorbing one or more virtual photons. That's what the basic EM field is in this model. But those virtual photons may engage in all sorts of shenanigans with virtual electron-positron pairs prior to reabsorption. In order to calculate the self-energy and corresponding self-energy mass of the electron, Feynman tells us that we need to add up not only every possible interaction, but also"
+    },
+    {
+      "start": 510.03,
+      "end": 535.48,
+      "text": "Every way that each of those interactions can play out. For example, every energy and momentum that the intermediate virtual particles could have had. For simple cases where the electron emits and reabsorbs a photon, that's no big deal. The energy of the photon is strictly limited by the law of energy conservation. But for cases where there are entire loops of activity in the intermediate virtual space,"
+    },
+    {
+      "start": 535.48,
+      "end": 562.49,
+      "text": "The possible energies of these intermediate particles are not constrained by the energy of the electron. Quantum mechanics tells us they could be anything, and quantum field theory tells us that we must add up all possibilities. The result of summing all possible energies in all possible Feynman diagrams is infinite energy, which means contributing infinite self-energy mass. Something still seems off."
+    },
+    {
+      "start": 563.43,
+      "end": 589.21,
+      "text": "Because of the Heisenberg uncertainty principle, high energy corresponds to measuring at short distances. So the choice to some energies up to some arbitrarily large numbers is equivalent to trying to observe the electron with infinite resolution. By this logic, a truly point-like electron should have infinite self-energy, so that's the same bad answer that we got from classical electromagnetism."
+    },
+    {
+      "start": 589.32,
+      "end": 613.08,
+      "text": "But renormalization can also fix this issue. In the classical case, we imagine a negative bare mass to the electron. In QFT, we instead need to cancel the problematic Feynman diagrams one by one. This is done by essentially breaking these divergent diagrams into two parts, a regular term with its infinite contribution, and a counter term that cancels at infinity."
+    },
+    {
+      "start": 613.25,
+      "end": 633.08,
+      "text": "This still sounds hokey, but don't worry. The founders of this approach, people like Richard Feynman, Julian Schwinger, and Freeman Dyson, also worried about that. But the results were stunningly successful. Quantum field theory, and in particular quantum electrodynamics, gave incredibly precise predictions of the quantum behavior of things like the electron."
+    },
+    {
+      "start": 633.35,
+      "end": 659.26,
+      "text": "But the theory did not predict the actual mass of the electron. The reason QED works is that all of this hokey renormalization is grounded by the fact that we can measure the mass of the electron. So all of this cancelling that occurs under the hood is made concrete by calibrating it to reality. It's still been called sweeping the infinities under the rug, and it feels awkward."
+    },
+    {
+      "start": 659.3,
+      "end": 670.49,
+      "text": "But renormalization was put into much more comfortable context by Ken Wilson, who pointed out that these infinities arose only because we tried to push quantum mechanics too far."
+    },
+    {
+      "start": 670.89,
+      "end": 696.89,
+      "text": "Remember when we did the self-energy calculation with classical electromagnetism? The self-energy mass got out of hand when we started to apply Coulomb's law way beyond its validity into the quantum realm. Well, maybe something similar is happening here. Maybe all these convenient counterterms that cancel out our infinities represent real physics beyond the stuff directly described by our quantum field theory."
+    },
+    {
+      "start": 697.19,
+      "end": 725.88,
+      "text": "Now, we know for sure that quantum mechanics also has its limits to validity. Quantum mechanics doesn't include gravity, so we know that it must be what we call an effective theory, emergent from some deeper theory, just as classical physics emerges from the quantum. We know for sure that any of our quantum field theories fail at the Planck scale, lengths smaller than around 10 to the power of minus 35 meters, or energies larger than 10 to the power of 28 electron volts."
+    },
+    {
+      "start": 726.09,
+      "end": 751.29,
+      "text": "So what if we just stop adding energies when they reach a certain cutoff where we know that our theory is no longer valid? The process of doing that is called regularization. If we set the Planck scale as our cutoff and don't include energies above that, we do get a finite mass, but that mass is also at the Planck scale, now 10 to the power of 22 times larger than the measured electron mass."
+    },
+    {
+      "start": 751.46,
+      "end": 757.02,
+      "text": "A universe with elementary particles this massive would have collapsed before it started expanding."
+    },
+    {
+      "start": 757.45,
+      "end": 785.73,
+      "text": "We can still fix that crazy mass using renormalization after our regularization, but now we're asking Planck-scale physics to cancel out the positive self-energy of the electron all the way down to the electron scale. That means a near perfect cancelling to one party in 10 to the power of 22, and that is a much worse hierarchy problem than we figured with classical physics. In the case of the electron, we actually"
+    },
+    {
+      "start": 785.73,
+      "end": 813.69,
+      "text": "Don't have to go all the way to the Planck scale to find new physics to solve the electron's hierarchy problem. I mentioned last time that when we zoom in real close to the electron so that the energy in the EM field approaches the rest mass of the electron, a new quantum process becomes important. Virtual positrons are now able to annihilate with the real electron, causing the companion virtual electron to take that first electron's place as real."
+    },
+    {
+      "start": 814.05,
+      "end": 823.48,
+      "text": "We saw how this leads to an apparent blurring of the location of the electron, which is annoying, but it also solves our hierarchy problem, which is great."
+    },
+    {
+      "start": 823.69,
+      "end": 852.45,
+      "text": "It turns out that this particular interaction has a negative contribution to the self-energy of the electron, and this perfectly cancels the leading positive component of the self-energy, leaving behind only second-order contributions. That remaining uncancelled self-energy of the electron is much smaller than the cancelled part. In fact, it's similar in scale to the bare mass, and it scales linearly with the bare mass. We don't need any coincidental fine-tuning to do this cancelling."
+    },
+    {
+      "start": 852.45,
+      "end": 882.52,
+      "text": "Because there's an inbuilt symmetry between the negative and positive energy components of the field. You could think of this symmetry as being the matter-antimatter symmetry. It's the fact that the electron has an antiparticle that protects it from being blown up to the Planck scale. More formally, its mass is protected by the chiral symmetry of the particle. So woohoo, we save the electron mass from being unnatural by finding some new physics to make its smallness not a complete fluke."
+    },
+    {
+      "start": 883.01,
+      "end": 908.67,
+      "text": "Unlike the case with the Higgs boson, whose unnaturalness is yet to be understood, and very soon we'll get back to why that is such a big deal. We'll also come back to some of the tools we saw here, renormalization and regularization. These are actually pretty profound subjects in themselves, and teach us something about the emergence of effective theories from deeper layers and the connection between the energetic scales of spacetime."
+    },
+    {
+      "start": 909.19,
+      "end": 936.83,
+      "text": "Thank you to RadioCode for supporting PBS. If you are passionate about the spirit of scientific exploration, RadioCode is a gadget that's made for all natural science enthusiasts. This is a portable radiation detector that collects data fast. Now you can not only quickly locate the source of radiation, but also identify which isotopes are present, such as cesium-137, thorium-232, radium-226 and many others. The multifunctional app."
+    },
+    {
+      "start": 936.83,
+      "end": 965.88,
+      "text": "Included with the device works on iOS or Android and makes it easier to explore and research by allowing you to record radioactive GPS tracks on maps, keep a measurement log, analyze spectra, create charts, and build spectrograms. You can learn more about RadioCode by following the link in the description and the pinned comment below. Use the promo code PBS to get free shipping in addition to the exclusive pre-Christmas discounts."
+    },
+    {
+      "start": 966.12,
+      "end": 991.07,
+      "text": "Hey everyone! Before I go, I just wanted to let you know there will be 15% off the whole merch store for all of December. All of this year's merch, including limited edition items, are back in the store. So if there's spacetime merch you've thought of picking up for yourself or someone else in your constellation, now's a great time. Just head over to pbsspacetime.com slash shop or click the links in the description."
+    }
+  ]
+}

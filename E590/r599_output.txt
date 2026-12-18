@@ -1,0 +1,20 @@
+--- Idea 2: rate per Planck tick
+A_H/lP^2 = 9.063e+122  (grains per Planck tick if grain=lP^3);  S_H=A/4lP^2=2.266e+122 nats -> ratio 4, identity V_dot=A c
+per grain per tick: 3.532525976472152e-61  ; 1/sqrt(N4) with N4=(RH/lP)^4: 1.386526641605615e-122  rho_L/rho_P: 1.1566542600904082e-123
+rho_L=5.254e-10 J/m^3 ; l_L=(hbar c/rho)^(1/4)=88.1 um
+--- Idea 3: a0(z) = c H(z)/2pi vs const
+c H0/2pi = 1.042e-10
+z=0.5: E=1.32; a0(z)=1.38e-10; BTFR M_b(v) shift = -0.12 dex  (a0~H); 0 for const a0
+z=1: E=1.79; a0(z)=1.87e-10; BTFR M_b(v) shift = -0.25 dex  (a0~H); 0 for const a0
+z=2: E=3.03; a0(z)=3.16e-10; BTFR M_b(v) shift = -0.48 dex  (a0~H); 0 for const a0
+z=2.3: E=3.46; a0(z)=3.61e-10; BTFR M_b(v) shift = -0.54 dex  (a0~H); 0 for const a0
+--- Idea 1: electron
+ln(m_p/m_e)= 7.515426267189631
+ln(m_e/v_EW)= -13.084472503692933  ln(m_e/M_Pl)= -51.527927929776006
+GD133: k = -3.9 +- 6.8
+G29-38: k = -4.2 +- 2.7
+so |k|<~10-15 (2 sigma). Medium: k = (d/xi)*eps, eps = response of d/xi to potential (free).  d/xi=7.5 -> |eps|<~1.5-2;  13 -> <~1; 51.5 -> <~0.3
+--- Koide for neutrinos with measured splittings
+NO: Q range 0.333..0.581 (max at m1->0: 0.581); Q=2/3 reachable: False
+IO: Q range 0.333..0.498; reachable: False
+--- Idea 4: Maxwell count z=2D: D=3 <-> z=6 (input); fraction z/2D for D=4: 0.75

@@ -1,0 +1,63 @@
+
+
+==============================================================================
+L1. Everpresent Lambda realisations: how big is dark energy today?
+==============================================================================
+Lambda = alpha S / V, Var S = V.  Today = the moment the matter density reaches its measured value (a = 1).
+Omega_L = (Lambda/3) / H^2 today; matter density fixed by Omega_m h^2 (CMB), so H0 differs between histories.
+Check: in the radiation era V = 0.2394 t^4 (analytic, used as the start), so Omega_L ~ 2.7 alpha x (unit Gaussian).
+Normalisation: our alpha multiplies 1/sqrt(V) with V in Planck units of hbar G/c^3; ADGS/Das et al. count elements in
+units of the rationalised length sqrt(8 pi) lP, so alpha(ours) ~ 8 pi alpha(theirs) [guess]: their 0.01-0.02 ~ our 0.25-0.5.
+   alpha realisations recollapsed  median |Om_L|  P(0.65<Om_L<0.72)  P(Om_L<0)
+Closure: H^2 from the first Friedmann equation (as in ADGS).  Tested alternative: evolving H with the second (Raychaudhuri)
+equation is UNSTABLE here: with alpha = 0.05 the ratio Lambda/rho already spreads to +-1 by a = 8e-9 and half the histories
+run away (positive Lambda inflates for ever, negative recollapses), because Lambda's energy is not conserved.  Not used.
+   0.100        60000       0.001          0.122             0.0000      0.471
+         -> 0 realisations look like our universe today; 0 keep rho_DE > 0 back to z = 2.5
+   0.150        60000       0.257          0.180             0.0000      0.456
+         -> 2 realisations look like our universe today; 1 keep rho_DE > 0 back to z = 2.5
+   0.200        60000       0.907          0.239             0.0001      0.447
+         -> 7 realisations look like our universe today; 4 keep rho_DE > 0 back to z = 2.5
+
+Reading: the model gives dark energy of the right ORDER (Omega_L ~ 2.7 alpha) without tuning a vacuum energy; it is set by
+the 4-volume.  But in this simple closure landing on 0.69 is rare (~1e-4) and the recollapse fraction jumps from 0.1 % to
+91 % between alpha = 0.1 and 0.2: the 'first Friedmann only' model is fragile near the observed value.  Das et al. 2023
+report observed values as 'not typical but reachable' with their (more careful) models.  So the AMPLITUDE is not a sharp
+prediction; the WANDERING (next section) is, because its shape does not depend on alpha.
+
+==============================================================================
+L2. Effective (w0, wa) of the histories that look like today, vs DESI DR2
+==============================================================================
+  alpha = 0.1: 89 surviving histories with rho_DE > 0 for z < 2.5 (any Omega_L); 0 of them also have Omega_L = 0.65-0.72.
+  alpha = 0.100: median w0 = +0.29 (68 %: -0.39..+1.56), median wa = -0.75 (-3.69..+0.43); in DESI's quadrant (w0>-1, wa<0): 0.73;  within DESY5 2-sigma box: 0.000;  |w0+1| < 0.06 (LCDM-like at DESI precision): 0.00
+  alpha = 0.15: 116 surviving histories with rho_DE > 0 for z < 2.5 (any Omega_L); 1 of them also have Omega_L = 0.65-0.72.
+     Omega_L-matched fits (w0, wa): (-0.02, -0.36)
+  alpha = 0.150: median w0 = +0.16 (68 %: -0.48..+1.07), median wa = -0.69 (-2.57..+0.98); in DESI's quadrant (w0>-1, wa<0): 0.68;  within DESY5 2-sigma box: 0.000;  |w0+1| < 0.06 (LCDM-like at DESI precision): 0.03
+  alpha = 0.2: 126 surviving histories with rho_DE > 0 for z < 2.5 (any Omega_L); 4 of them also have Omega_L = 0.65-0.72.
+     Omega_L-matched fits (w0, wa): (-0.91, +2.25), (-0.62, +0.58), (+0.21, -1.01), (-0.72, +0.73)
+  alpha = 0.200: median w0 = +0.26 (68 %: -0.46..+1.28), median wa = -0.94 (-3.02..+0.73); in DESI's quadrant (w0>-1, wa<0): 0.70;  within DESY5 2-sigma box: 0.000;  |w0+1| < 0.06 (LCDM-like at DESI precision): 0.01
+
+Note on the box: DESI's w0-wa errors are strongly anti-correlated; the uncorrelated box is a crude stand-in.
+
+==============================================================================
+L3. How large is the wandering, compared with what surveys can measure?
+==============================================================================
+  alpha = 0.1: typical |w0 + 1| = 1.29.  DESI DR2 sigma(w0) = 0.057;  next-decade target ~0.02 [guess].
+  log10(prediction / current sensitivity) = +1.4  ->  the predicted wandering is AT or ABOVE
+  today's sensitivity.  So (B) is testable now: but it predicts a SPREAD, not a value, so a single universe can sit near
+  w = -1 by chance.  It is falsified only statistically: if dark energy stays at w = -1 to ~2 % with no drift, the
+  fraction of model histories that do so (|w0+1| < 0.02 and |wa| < 0.05) is 0.0000.
+
+Model-independent version (no positivity selection, no CPL fit): ratio of dark-energy density at z = 1 to today.
+  DESI DR2 (w0, wa) = (-0.752, -0.86) implies rho_DE(z=1)/rho_DE(0) = 0.5^(-3(1+w0+wa)) exp(-3 wa (1 - 0.5)) = 1.02;  LCDM: 1.  Either way constant to ~20-30 % back to z = 1.
+  alpha = 0.10, all surviving histories            ( 59931): median rho(z=1)/rho(0) = +1.01;  within 30 % of constant: 0.025;  sign flip since z = 1: 0.46
+  alpha = 0.10, histories with Omega_L > 0.4 today (   158): median rho(z=1)/rho(0) = +2.39;  within 30 % of constant: 0.089;  sign flip since z = 1: 0.15
+  alpha = 0.15, all surviving histories            ( 44607): median rho(z=1)/rho(0) = +1.19;  within 30 % of constant: 0.024;  sign flip since z = 1: 0.45
+  alpha = 0.15, histories with Omega_L > 0.4 today (  1465): median rho(z=1)/rho(0) = +2.33;  within 30 % of constant: 0.087;  sign flip since z = 1: 0.18
+  alpha = 0.20, all surviving histories            (  5557): median rho(z=1)/rho(0) = +1.17;  within 30 % of constant: 0.025;  sign flip since z = 1: 0.45
+  alpha = 0.20, histories with Omega_L > 0.4 today (   524): median rho(z=1)/rho(0) = +2.61;  within 30 % of constant: 0.063;  sign flip since z = 1: 0.21
+  => for a universe with substantial dark energy today, the model's dark energy was typically 2.4x denser at z = 1
+     (DESI: 1.0 +- ~0.25).  Only 9% of such histories (5-10 % over alpha) are as steady as observed:
+     everpresent Lambda in this simple form is DISFAVOURED by DESI at about the 1.5-2 sigma level, NOT ruled out.
+     It predicts dark energy that FADES with time (w > -1), the same direction DESI hints at, but faster than DESI sees.
+     Caveat: smoother versions (Das et al. model 2; spatially varying Lambda; a 'memory' kernel in S) change this number.

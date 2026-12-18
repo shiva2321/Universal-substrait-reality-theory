@@ -1,0 +1,40 @@
+
+==============================================================================
+1. Required f_GR for exclusion today and after limit improvement X
+==============================================================================
+E141 toy (B=53)              T today 3.0e-04   X=2: 1.5e-04   X=3: 1.0e-04   X=10: 3.0e-05
+E141 low                     T today 1.5e-04   X=2: 7.5e-05   X=3: 5.0e-05   X=10: 1.5e-05
+E141 high                    T today 6.0e-04   X=2: 3.0e-04   X=3: 2.0e-04   X=10: 6.0e-05
+Auger-calibrated B_max=30    T today 5.3e-04   X=2: 2.7e-04   X=3: 1.8e-04   X=10: 5.3e-05
+Auger-calibrated B_max=10    T today 1.6e-03   X=2: 8.0e-04   X=3: 5.3e-04   X=10: 1.6e-04
+
+==============================================================================
+2. f_GR = f_p * phi1 grid (excluded today if f_GR > 3e-4)
+==============================================================================
+f_p \ phi1     1e-04    1e-03    3e-03    1e-02    3e-02
+     0.00         ok       ok       ok       ok       ok
+     0.01         ok       ok       ok       ok       ok
+     0.03         ok       ok       ok       ok     EXCL
+     0.05         ok       ok       ok     EXCL     EXCL
+     0.10         ok       ok     EXCL     EXCL     EXCL
+     0.20         ok       ok     EXCL     EXCL     EXCL
+     0.31         ok     EXCL     EXCL     EXCL     EXCL
+Max f_p allowed by data (~0.10, Auger 2112.06773 sec 6): excluded only if phi1 > 3.0e-03
+Combined-fit f_p ~ 0.002 at the top: excluded only if phi1 > 1.5e-01 (> limit 1.6e-2: impossible)
+
+==============================================================================
+3. Monte Carlo with stated priors (my choice; not data)
+==============================================================================
+f_p 0.1-1% (combined fit), phi1 1e-3..1e-2              X=   1: P(A excluded) = 0.001
+f_p 0.1-1% (combined fit), phi1 1e-3..1e-2              X=   3: P(A excluded) = 0.023
+f_p 0.1-1% (combined fit), phi1 1e-3..1e-2              X=  10: P(A excluded) = 0.179
+f_p 0-10% (Xmax ceiling), phi1 1e-3..1e-2               X=   1: P(A excluded) = 0.250
+f_p 0-10% (Xmax ceiling), phi1 1e-3..1e-2               X=   3: P(A excluded) = 0.583
+f_p 0-10% (Xmax ceiling), phi1 1e-3..1e-2               X=  10: P(A excluded) = 0.852
+f_p 10-31% (Auger alternative), phi1 1e-3..1e-2         X=   1: P(A excluded) = 0.756
+f_p 10-31% (Auger alternative), phi1 1e-3..1e-2         X=   3: P(A excluded) = 0.965
+f_p 10-31% (Auger alternative), phi1 1e-3..1e-2         X=  10: P(A excluded) = 0.999
+
+With Auger-calibrated threshold (looser, T=5e-4..1.6e-3): 
+f_p 0-10%, phi1 1e-3..1e-2, T=1e-3                      X=   1: P(A excluded) = 0.038
+f_p 0-10%, phi1 1e-3..1e-2, T=1e-3                      X=   3: P(A excluded) = 0.224

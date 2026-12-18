@@ -1,0 +1,86 @@
+
+==============================================================================
+M1. A ring of free particles while a strain wave passes: displacement or velocity left behind?
+==============================================================================
+Geodesic deviation in TT gauge (valid to first order in h): d^2 xi^i/dt^2 = (1/2) d^2 h_ij/dt^2 xi^j.  Peak strain h0 = 1e-6 (the
+response is linear; displacements are reported in units of h0 x ring radius):  (a) an oscillating burst with no memory;  (b) the
+same burst plus a memory step that rises to Delta h = 0.3 h0 over the burst.  Integrated numerically for 16 particles on a ring.
+    burst, no memory  : final displacement of the particle on the x-axis = -0.00028 h0 (theory h_final/2 = +0.00000 h0);  max final speed 5.6e-05 h0
+    burst + memory    : final displacement of the particle on the x-axis = +0.14972 h0 (theory h_final/2 = +0.15000 h0);  max final speed 5.6e-05 h0
+    Result: after the wave has passed the particles are at rest again, but displaced by Delta h / 2 times their separation.
+    The record of the disturbance is a permanent change of DISTANCES (the substrate's texture), not a lasting flow or force.
+    (A 'velocity memory' exists only for special plane-wave set-ups; for waves from bounded sources it vanishes at this order.)
+
+==============================================================================
+M2. A core-collapse supernova at 10 kpc: neutrino memory and ejecta memory
+==============================================================================
+Neutrino memory (Epstein 1978; Mueller & Janka 1997):  h(t) = (2G / c^4 R) Int_{-inf}^{t} L_nu(t') alpha(t') dt'.
+alpha = anisotropy parameter of the neutrino emission (0 for a spherical burst).  Simulations give |alpha| ~ 1e-3 to 1e-2 [typed range,
+e.g. Mueller et al. 2012, Vartanyan & Burrows 2020].  L_nu(t): E_nu = 3e46 J [typed] radiated with an accretion phase (0.3 s) plus a
+cooling tail (tau = 3 s) [typed shape].
+    alpha = 1e-03:  final memory Delta h = 1.60e-21, 90% reached after 5.3 s  (frequency ~ 0.03 Hz)
+    alpha = 1e-02:  final memory Delta h = 1.60e-20, 90% reached after 5.3 s  (frequency ~ 0.03 Hz)
+    ejecta: E_kin = 1e44 J, quadrupolar asymmetry 0.1 [typed] -> Delta h ~ 2.1e-21 (rise over ~0.1-1 s)
+    Detectors: the step rises over 0.3-3 s, i.e. 0.05-0.5 Hz, below aLIGO's ~10 Hz seismic wall.  It is in the band of planned
+    deci-Hz detectors (DECIGO, ~1e-23 at 0.1-1 Hz [typed, Kawamura 2021]); a Galactic supernova's memory would be detectable there
+    (Mukhopadhyay, Cardona & Lunardini 2021 reach the same conclusion).  Not yet measured.
+
+==============================================================================
+M3. Mergers: nonlinear (Christodoulou) memory, sourced by the energy the waves carry away
+==============================================================================
+Leading order (Favata 2009, ApJL 696 L159): h_mem = (2 eta M x / R) sin^2(i)(17 + cos^2 i)/96, x = (G M omega/c^3)^(2/3).  The
+binding energy radiated up to x is E_rad = eta M c^2 x / 2, so h_mem = (4 G E_rad / c^4 R) sin^2(i)(17 + cos^2 i)/96.
+We insert the TOTAL radiated energy (including merger and ringdown) [approximation: assumes the (2,2) emission pattern throughout;
+good to a factor ~2 against numerical relativity].  i = inclination.
+    GW150914                      : Delta h_mem = 4.8e-23;  aLIGO-design SNR of the memory step 0.22-0.44 (rise time 5-20 GM/c^3)
+    GW170817 (inspiral in band)   : Delta h_mem = 9.4e-24;  aLIGO-design SNR of the memory step 0.12-0.12 (rise time 5-20 GM/c^3)
+    GW190521                      : Delta h_mem = 4.7e-23;  aLIGO-design SNR of the memory step 0.07-0.23 (rise time 5-20 GM/c^3)
+    GW150914-like, edge-on        : Delta h_mem = 2.4e-22;  aLIGO-design SNR of the memory step 1.12-2.23 (rise time 5-20 GM/c^3)
+    Stacking: SNR grows as sqrt(N); for 3 sigma with GW150914-like events need N ~ (3/0.44)^2 ~ 45
+    (Lasky et al. 2016 estimate ~ 35-90 events at aLIGO design; Huebner et al. 2020 and later LVK catalogues find no individual memory,
+    consistent with these numbers.)  Third-generation detectors and LISA are expected to see memory in single events.
+    Supermassive pair 1e9 + 1e9 M_sun at 100 Mpc, E_rad = 5% [typed]: Delta h ~ 2.4e-14.  Pulsar-timing memory-burst searches
+    (NANOGrav 15-yr, Agazie et al. 2023) set upper limits of order 1e-14 to 1e-13; no event found, consistent with such mergers being
+    rare (expected << 1 within 100 Mpc in a decade).
+
+==============================================================================
+M4. Fluid analogue: the Stokes drift left behind by a passing deep-water wave packet
+==============================================================================
+Linear deep-water packet: surface eta = a(x,t) cos(kx - omega t), omega^2 = g k, a(x,t) = a0 exp(-(x - c_g t)^2 / 2 sigma^2), c_g = omega/2k.
+Particle velocities u = a omega e^{kz} cos(kx - omega t), w = a omega e^{kz} sin(kx - omega t).  Track particles; measure the net
+displacement after the packet has gone.  Theory (second order): Delta x = omega k e^{2kz} Int a^2 dt = omega k e^{2kz} a0^2 sigma sqrt(pi)/c_g.
+    a0 = 0.02 m, depth 0 m:  net drift 0.0213 m  (theory 0.0213 m; ratio 1.001);  speed afterwards 9.6e-10 m/s
+    a0 = 0.02 m, depth 1 m:  net drift 0.0029 m  (theory 0.0029 m; ratio 1.000);  speed afterwards 3.5e-10 m/s
+    a0 = 0.04 m, depth 0 m:  net drift 0.0856 m  (theory 0.0851 m; ratio 1.006);  speed afterwards 2.0e-09 m/s
+    a0 = 0.04 m, depth 1 m:  net drift 0.0115 m  (theory 0.0115 m; ratio 1.001);  speed afterwards 7.1e-10 m/s
+    a0 = 0.08 m, depth 0 m:  net drift 0.3483 m  (theory 0.3403 m; ratio 1.023);  speed afterwards 4.4e-09 m/s
+    a0 = 0.08 m, depth 1 m:  net drift 0.0462 m  (theory 0.0461 m; ratio 1.003);  speed afterwards 1.4e-09 m/s
+    Same pattern as gravitational memory: (1) the displacement is SECOND order in the wave amplitude, i.e. set by the wave energy that
+    passed (Christodoulou memory is sourced by the GW energy flux); (2) afterwards the particles are at rest: a lasting change of
+    position, not of velocity.  [analogy, not identity: Stokes drift is a Lagrangian-mean effect in a real fluid, includes a return
+    flow for bounded packets (McIntyre 1981), and needs no curvature; GW memory is a change of the vacuum (BMS supertranslation).]
+
+==============================================================================
+M5. The accumulated imprint: every supernova in the Galaxy's history, and every black-hole merger in the universe
+==============================================================================
+Memory steps add with random signs and polarisations, so the accumulated strain is a random walk: h_acc = sqrt(sum h_i^2).
+    Galactic supernovae: N = 1.6e+08 over 1e10 yr; rms single step at the Sun 1.0e-20; accumulated h ~ 1.3e-16
+    Black-hole mergers out to 4 Gpc over 1e10 yr (rate 30 Gpc^-3 yr^-1, 3 M_sun radiated each) [rough, no cosmology]: h ~ 2.9e-16
+      (dominated by the most distant events: sum h_i^2 grows linearly with R_max)
+    Total permanent strain of 'our' patch of substrate from its recorded history: ~ 3e-16
+    Consequence for the solar system: the Earth-Sun distance is shifted by ~ h/2 x 1 AU = 23.94 micrometres in total,
+    against 1 AU = 1.5e11 m; a single Galactic supernova at 10 kpc shifts it by ~ 1.2 nm.
+    The history IS written into the substrate, permanently.  But the record is a change of relative positions of ~1e-16, not a flow
+    that drives motion today.  Present-day motion of the Sun and planets is set by present-day masses (constraint equations) and by
+    initial conditions inherited from the gas (E53, S2b).
+
+==============================================================================
+Summary
+==============================================================================
+  Yes: a passing disturbance leaves a permanent imprint on the substrate (GR's memory effect, established theory).  It is a change of
+  distances, second order in the wave and set by the energy that passed, like the Stokes drift of water.  Size: ~1e-21 to 1e-20 for a
+  Galactic supernova, ~1e-22 for GW150914, ~3e-16 accumulated over cosmic history (rough).  Not yet measured; deci-Hz
+  detectors (supernova), stacked LIGO events (~100), 3G detectors / LISA (single mergers) should see it.
+  No: the imprint is not a flow that keeps driving motion; free bodies end at rest, only displaced (velocity memory = 0 here).
+
+(run time 2 s)

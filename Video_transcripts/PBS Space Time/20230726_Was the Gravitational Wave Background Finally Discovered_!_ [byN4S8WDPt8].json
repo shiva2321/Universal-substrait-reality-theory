@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "video_id": "byN4S8WDPt8",
+    "url": "https://www.youtube.com/watch?v=byN4S8WDPt8",
+    "title": "Was the Gravitational Wave Background Finally Discovered?!?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1022,
+    "upload_date": "20230726",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 16.263,
+  "created_at": "2026-12-14T20:08:33.200530+00:00",
+  "text": "Thank you to Opera for supporting PBS. A few weeks ago, the world's gravitational wave astronomers announced something pretty wild. The moderately confident detection of pervasive ripples in the fabric of space-time that presumably fill the cosmos. Detected by watching for subtle connections between the signals from rapidly spinning cores of dead stars in our galactic neighbourhood. In other words, the gravitational wave background has probably been detected using a pulsar timing array. The likely detection of the gravitational wave background is huge. Several channels have gone to this news before us, but in our defence we did an episode on the slightly more tentative detection two years ago. Now the detection is on firmer footing and the basics have been thoroughly covered by ourselves and others so we can dig a little deeper. Today, I want to talk a bit about what it took to spot the gravitational wave background and then more about what it tells us about our universe. First up, let's take a moment to appreciate the awesomeness of this achievement. We started with a deceptively simple idea. And by we, I mean humanity, but specifically the incidence of humanity named Albert Einstein. The following thought popped into his head one day. For a man falling from the roof of a house, there is no gravitational field. This became the equivalence principle which basically states that the feeling of weightlessness you have while falling is the same as the weightlessness in the absence of gravity, and the feeling of heaviness when accelerating is the same as that when stationary in a gravitational field, at least as far as the laws of physics are concerned. From the equivalence principle and one more axiom that the speed of light is constant for all observers, an inevitable chain of reasoning led Einstein to the general theory of relativity, which explains gravity as being due to the warping of space and time. The equations of GR give us so much more than gravity. They predict that gravitational fields slow clocks and deflect light, reveal the inevitability of black holes, and also predict that the fabric of spacetime should carry waves. Gravitational waves were the last great prediction of general relativity to be experimentally verified, and that happened only in 2016 when LIGO spotted the spacetime ripples caused when a pair of black holes spiralled together and merged over a billion light years away. LIGO did this by measuring the literal stretchy and squishing of space using what amount to a pair of ultra-precised rulers a few kilometers in length, set at right angles to each other. In the eight years we've been doing this, we've observed the gravitational waves resulting from the final in-spiral of pairs of black holes and or neutron stars. These have masses from a few to a few tens times that of the Sun. Our Earth-based facilities were built to be sensitive to these because we knew there should be lots of these sources of gravitational waves. As waves, gravitational waves have wavelengths. An observatory will be sensitive to wavelengths that have a similar size to the detector arm, to its rulers. And in-spiralling stellar corpses generate wavelengths roughly equal to their orbital period times the speed of light, which is a few kilometres in the last seconds of that in-spiral. The larger the orbit, the longer the wavelength. The gravitational waves produced by binary stellar mass black holes when they're further apart should be visible to the laser interferometer space antenna, LISA, with its 2.5 million kilometer arms of its laser-connected spacecraft, at least after it launches. But there are also gravitational waves that stretch for light years, waves that no human-built device could hope to detect because we can't build galactic scale rulers. However, by happy chance, the galaxy has obliged and provided us with a network of natural rulers, the pulsars. Well, these are more clocks than rulers. Pulsars are rapidly rotating and processing neutron stars whose jets sweep past the Earth, resulting in blips of electromagnetic radiation that repeat with extreme regularity, sometimes several hundred times per second. Those ridiculously fast ones are called millisecond pulsars, and they are the most precise clocks in the universe, natural or unnatural. But we wanted a ruler, not a clock. However, with the conveniently constant speed of light, a clock becomes a ruler if we just measure the travel time of light. If a gravitational wave passes by the stream of incoming signals from a pulsar, it will stretch and compact the space between those pulses. Measuring the change in pulse arrival time measures the gravitational wave. This can, in principle, be used to spot individual gravitational waves. But that's not what this new result is. Several international collaborations have now been watching dozens of pulsars for over 15 years, using many of the largest radio telescopes on Earth. These pulsar timing arrays don't yet have a sure signal from a single gravitational wave, but essentially all of these teams agree that their data reveal something that's arguably even cooler. All of spacetime, across the pulsar network, but probably across the universe, is a bit wibbly-wobbly. They claim detection of the stochastic gravitational wave background, the jumbled overlap of many many very weak but very long wavelength gravitational waves that must originate from across the known universe. We don't know what creates the background yet. It could be echoes from the inflationary epoch, which kickstarted the Big Bang. Or it could be universe-wide phase transitions from right after that. It could be cosmic string collisions in which fissures in spacetime tangle and split. Or it could be the frolicking of galactic gigawales in galaxies far, far away. Well, probably not that, but we can hope. Most likely, however, this gravitational wave background results from binary black holes. Although in this case it's not from the individual tens of solar mass black holes seen by LIGO, we're probably seeing the reverberating tremors caused by binary pairs of behemoth supermassive black holes in the hearts of galaxies. These SMBHs with masses of millions to billions that of our sun are close to my own heart as a researcher, so I'm more than a little excited about what we can learn about them, and I'm going to spend some time talking about them today. But first, let's start with an analogy to get a better picture of all this craziness. Take the surface of a still lake and very rapidly stir it at one point with a pinpoint. The expanding ripples are like the gravitational radiation detected by LIGO. Now, instead of one pinpoint spiral, stir the surface of the lake with many, many, I don't know, tree trunks or something, but much more slowly. The entire lake is now covered in a jumble of very low frequency ripples that aren't distinguishable from each other. This is similar to what the stochastic gravitational wave background should look like if it's caused by binary supermassive black holes. LIGO is tiny compared to the resulting spacetime ripples. Both of its arms are affected to the same degree by these light years long oscillations and so it doesn't notice their passage. But the relative distances to pulsars are affected by these enormous waves, and so they should cause observable shifts in the timing of their pulses as we observe them. These ripples are messy, apparently random or stochastic. So how can we be sure that we're even seeing gravitational waves? After all, there are various reasons why the rate of a pulsar's signal may change. Pulsar rotation rates can slow down or speed up. And the travel time of their signals to us can be affected by more than gravitational waves, for example passing through a region of ionized gas slows the radio light. But all of these things should affect each pulsar individually, or at worst affect groups of pulsars that are in one particular direction. However, gravitational waves cause the pulse rates of pulsars across the galaxy to change in ways that are correlated with each other. Imagine signals travelling to us from different pairs of pulsars. Those signals could be travelling together if the pulsars are near each other on the sky, or they could be travelling to us from opposite directions on the sky, or the signals could be travelling at right angles to each other, or they could be situated in between those extreme cases. Any gravitational wave that makes up part of the gravitational wave background will also be travelling through the galaxy in some direction relative to both of those pulsar signals. In some cases, that relative direction will cause both pulse rates to be affected in the same way, correlated, and in some cases, they'll be affected in opposite ways, or anticorrelated. For example, you would get a correlated pulsar timing shift if both pulsar signals are surfing the same gravitational wave, or if 180-degree separated pulsar pairs encounter a gravitational wave moving at right angles to both of their signals. You'd get an anticorrelated shift if the pulsar signals are travelling at right angles to each other because of the way gravitational waves alternately stretch and squish space at 90 degrees as they pass. The correlation or anticorrelation due to a single gravitational wave is extremely difficult to pick out from all the sources of noise. However, if you look at enough pairs of pulsars for enough time, you expect to see a statistical correlation in what we call the pulsar timing residual. That's the amount of deviation from the very precise expected arrival time of these pulsars. This is the Hellings-Downs curve. It's the theoretical correlation between pulsar timing residuals for pairs of pulsars as a function of their separation on the sky. Pulsars with little separation should be highly correlated. Pulsars with 180-degree separation should be somewhat correlated. Pulsars with 90-degree separation should be anticorrelated. Okay, so how are the real pulsars behaving? Well, this is the result published by the Nanograv collaboration. This is for every combination of pairs for 67 pulsars observed over the last 15 years. And it's very consistent with our Hellings Down curve. Nanograv claims that this is from 3.5 to 4 sigma, depending on the statistical analysis used. That means it's not quite a slam dunk 5 sigma detection in that the apparent correlation could still have popped out of the random noise by a 1 in thousands chance, but it's looking increasingly likely that the correlations are real. The same results have been observed by other pulsar timing array experiments with varying degrees of confidence. Now we can start looking into what we can learn about the universe from this observation. But before we do that, let's pause for a moment to appreciate how crazy this achievement really is. Remember that we started with a simple thought experiment about The experience of someone falling off a roof. That what-if scenario led us all the way to actual observation of galactic scale spacetime ripples. But spacetime ripples from what? I've been talking about binary supermassive black holes because that's what the Nanograve team thinks this is. The type of timing correlation that was observed is what you'd expect from many, many sources of gravitational waves that are a. Powerful and low frequency, b. Randomly distributed across the cosmos, and c. Randomly polarized so no preferred direction for the stretching and squishing of space from any given wave. Any such population of sources should give you this characteristic curve. So why SMBHs? Well, they do potentially fit the requirements, but just as importantly, we know they should exist. We know that every galaxy contains a huge black hole at its centre, and we know that bigger galaxies are made from smaller galaxies combining, and that bigger galaxies have bigger black holes. It only stands to reason that there are a good number of binary supermassive black holes out there, even if we haven't directly detected them yet. Any other source of gravitational wave background like this is much more speculative, and we do talk about those in our previous episode. Okay, so what does this signal tell us about the giant black holes assuming they're the cause? The pulsar timing data contains more information than the Hellings-Downs correlation. We also learn about the frequencies of the underlying waves. For binary black holes, the frequency of the outgoing gravitational wave is basically the rate at which the monsters orbit each other. If we can see what different frequencies make up the jumbled mess of the gravitational wave background, we can learn something about those black hole orbits. In particular, we can learn how they spiral together and eventually merge. For example, if those binaries spend a lot of time orbiting each other at a great distance, then there should be a very strong low frequency signal. This is the nanograv frequency spectrum. Funny shapes represent the strength of each frequency observed in the gravitational wave background. The dashed line is what we expect from a simple model of how supermassive black holes grew and formed binary pairs over cosmic history. It's not inconsistent with the data, but there's a hint of difference compared to the simple model prediction. Perhaps there's too much high frequency signal, or too little low frequency signal. The Nanograv collaborations speculate that the latter could be due to the binary supermassive black holes interacting with the stars in their surrounding galaxies, causing them to spiral together quicker than without that interaction. There's also a hint that the gravitational wave background is a bit stronger than expected from the simple binary black hole model, which means that the SMBH pairs may be more massive than expected or there may be more of them. But this is all very loose, and there isn't enough data yet to make any truly conclusive statements. But that data is coming. With this spectacular result, you can be sure that our pulsar timing array projects will continue. Now the longer we watch, the larger these arrays get, both in size and number of pulsars. That's because gravitational waves will have time to traverse larger distances and affect the timing of more distant pulsars. For example, in Nanograb's 12 and a half year data release they included 47 pulsars while at 15 years they could include 67. As the pulsar timing array gets larger, and as we track the correlations between pulsar pairs for longer, we hope this detection of the gravitational wave background becomes rock solid. Then we can really start to pin down its origin and use our new galaxy-scale observatory to study those mysterious cosmic cataclysms that are sending tremors through the fabric of all space-time. Thank you to Opera for supporting PBS. One new way to explore complex topics in the world around us is with OperaOne, Opera's completely redesigned AI-integrated browser. OperaOne has a multitude of new functionalities, including ARIA, an artificial intelligence powered by OpenAI's GPT model. While browsing with ARIA, you'll have commands such as explain briefly, which provides a short explanation about a highlighted topic. Explore, which provides an overview of the context of highlighted text and suggests how to explore further by providing links and keywords. And Translate, which translates highlighted text into the detected browser language. Plus, you'll be able to do all this exploration with tab navigation that automatically builds collapsible groups of tabs arranged by context into dedicated tab islands. To learn more about OperaOne, there's a link in the description.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.71,
+      "text": "Thank you to Opera for supporting PBS. A few weeks ago, the world's gravitational wave astronomers announced something pretty wild. The moderately confident detection of pervasive ripples in the fabric of space-time that presumably fill the cosmos. Detected by watching for subtle connections between the signals from rapidly spinning cores of dead stars in our galactic neighbourhood. In other words, the gravitational wave background has probably been detected using a pulsar timing array."
+    },
+    {
+      "start": 33.29,
+      "end": 54.07,
+      "text": "The likely detection of the gravitational wave background is huge. Several channels have gone to this news before us, but in our defence we did an episode on the slightly more tentative detection two years ago. Now the detection is on firmer footing and the basics have been thoroughly covered by ourselves and others so we can dig a little deeper."
+    },
+    {
+      "start": 54.12,
+      "end": 81.59,
+      "text": "Today, I want to talk a bit about what it took to spot the gravitational wave background and then more about what it tells us about our universe. First up, let's take a moment to appreciate the awesomeness of this achievement. We started with a deceptively simple idea. And by we, I mean humanity, but specifically the incidence of humanity named Albert Einstein. The following thought popped into his head one day."
+    },
+    {
+      "start": 81.89,
+      "end": 105.85,
+      "text": "For a man falling from the roof of a house, there is no gravitational field. This became the equivalence principle which basically states that the feeling of weightlessness you have while falling is the same as the weightlessness in the absence of gravity, and the feeling of heaviness when accelerating is the same as that when stationary in a gravitational field, at least as far as the laws of physics are concerned."
+    },
+    {
+      "start": 106.57,
+      "end": 134.75,
+      "text": "From the equivalence principle and one more axiom that the speed of light is constant for all observers, an inevitable chain of reasoning led Einstein to the general theory of relativity, which explains gravity as being due to the warping of space and time. The equations of GR give us so much more than gravity. They predict that gravitational fields slow clocks and deflect light, reveal the inevitability of black holes, and also predict that the fabric of spacetime should carry waves."
+    },
+    {
+      "start": 134.85,
+      "end": 163.26,
+      "text": "Gravitational waves were the last great prediction of general relativity to be experimentally verified, and that happened only in 2016 when LIGO spotted the spacetime ripples caused when a pair of black holes spiralled together and merged over a billion light years away. LIGO did this by measuring the literal stretchy and squishing of space using what amount to a pair of ultra-precised rulers a few kilometers in length, set at right angles to each other."
+    },
+    {
+      "start": 163.88,
+      "end": 191.71,
+      "text": "In the eight years we've been doing this, we've observed the gravitational waves resulting from the final in-spiral of pairs of black holes and or neutron stars. These have masses from a few to a few tens times that of the Sun. Our Earth-based facilities were built to be sensitive to these because we knew there should be lots of these sources of gravitational waves. As waves, gravitational waves have wavelengths."
+    },
+    {
+      "start": 191.81,
+      "end": 211.96,
+      "text": "An observatory will be sensitive to wavelengths that have a similar size to the detector arm, to its rulers. And in-spiralling stellar corpses generate wavelengths roughly equal to their orbital period times the speed of light, which is a few kilometres in the last seconds of that in-spiral. The larger the orbit, the longer the wavelength."
+    },
+    {
+      "start": 212.2,
+      "end": 239.19,
+      "text": "The gravitational waves produced by binary stellar mass black holes when they're further apart should be visible to the laser interferometer space antenna, LISA, with its 2.5 million kilometer arms of its laser-connected spacecraft, at least after it launches. But there are also gravitational waves that stretch for light years, waves that no human-built device could hope to detect because we can't build galactic scale rulers."
+    },
+    {
+      "start": 239.62,
+      "end": 263.8,
+      "text": "However, by happy chance, the galaxy has obliged and provided us with a network of natural rulers, the pulsars. Well, these are more clocks than rulers. Pulsars are rapidly rotating and processing neutron stars whose jets sweep past the Earth, resulting in blips of electromagnetic radiation that repeat with extreme regularity, sometimes several hundred times per second."
+    },
+    {
+      "start": 264.01,
+      "end": 292.09,
+      "text": "Those ridiculously fast ones are called millisecond pulsars, and they are the most precise clocks in the universe, natural or unnatural. But we wanted a ruler, not a clock. However, with the conveniently constant speed of light, a clock becomes a ruler if we just measure the travel time of light. If a gravitational wave passes by the stream of incoming signals from a pulsar, it will stretch and compact the space between those pulses."
+    },
+    {
+      "start": 292.17,
+      "end": 313.27,
+      "text": "Measuring the change in pulse arrival time measures the gravitational wave. This can, in principle, be used to spot individual gravitational waves. But that's not what this new result is. Several international collaborations have now been watching dozens of pulsars for over 15 years, using many of the largest radio telescopes on Earth."
+    },
+    {
+      "start": 313.51,
+      "end": 333.72,
+      "text": "These pulsar timing arrays don't yet have a sure signal from a single gravitational wave, but essentially all of these teams agree that their data reveal something that's arguably even cooler. All of spacetime, across the pulsar network, but probably across the universe, is a bit wibbly-wobbly."
+    },
+    {
+      "start": 333.89,
+      "end": 353.75,
+      "text": "They claim detection of the stochastic gravitational wave background, the jumbled overlap of many many very weak but very long wavelength gravitational waves that must originate from across the known universe. We don't know what creates the background yet. It could be echoes from the inflationary epoch, which kickstarted the Big Bang."
+    },
+    {
+      "start": 353.89,
+      "end": 370.84,
+      "text": "Or it could be universe-wide phase transitions from right after that. It could be cosmic string collisions in which fissures in spacetime tangle and split. Or it could be the frolicking of galactic gigawales in galaxies far, far away. Well, probably not that, but we can hope."
+    },
+    {
+      "start": 371.24,
+      "end": 390.71,
+      "text": "Most likely, however, this gravitational wave background results from binary black holes. Although in this case it's not from the individual tens of solar mass black holes seen by LIGO, we're probably seeing the reverberating tremors caused by binary pairs of behemoth supermassive black holes in the hearts of galaxies."
+    },
+    {
+      "start": 391.05,
+      "end": 418.59,
+      "text": "These SMBHs with masses of millions to billions that of our sun are close to my own heart as a researcher, so I'm more than a little excited about what we can learn about them, and I'm going to spend some time talking about them today. But first, let's start with an analogy to get a better picture of all this craziness. Take the surface of a still lake and very rapidly stir it at one point with a pinpoint."
+    },
+    {
+      "start": 418.89,
+      "end": 446.71,
+      "text": "The expanding ripples are like the gravitational radiation detected by LIGO. Now, instead of one pinpoint spiral, stir the surface of the lake with many, many, I don't know, tree trunks or something, but much more slowly. The entire lake is now covered in a jumble of very low frequency ripples that aren't distinguishable from each other. This is similar to what the stochastic gravitational wave background should look like if it's caused by binary supermassive black holes."
+    },
+    {
+      "start": 447.21,
+      "end": 459.48,
+      "text": "LIGO is tiny compared to the resulting spacetime ripples. Both of its arms are affected to the same degree by these light years long oscillations and so it doesn't notice their passage."
+    },
+    {
+      "start": 459.91,
+      "end": 486.36,
+      "text": "But the relative distances to pulsars are affected by these enormous waves, and so they should cause observable shifts in the timing of their pulses as we observe them. These ripples are messy, apparently random or stochastic. So how can we be sure that we're even seeing gravitational waves? After all, there are various reasons why the rate of a pulsar's signal may change. Pulsar rotation rates can slow down or speed up."
+    },
+    {
+      "start": 486.41,
+      "end": 514.32,
+      "text": "And the travel time of their signals to us can be affected by more than gravitational waves, for example passing through a region of ionized gas slows the radio light. But all of these things should affect each pulsar individually, or at worst affect groups of pulsars that are in one particular direction. However, gravitational waves cause the pulse rates of pulsars across the galaxy to change in ways that are correlated with each other. Imagine signals travelling to us from different pairs of pulsars."
+    },
+    {
+      "start": 514.32,
+      "end": 540.19,
+      "text": "Those signals could be travelling together if the pulsars are near each other on the sky, or they could be travelling to us from opposite directions on the sky, or the signals could be travelling at right angles to each other, or they could be situated in between those extreme cases. Any gravitational wave that makes up part of the gravitational wave background will also be travelling through the galaxy in some direction relative to both of those pulsar signals."
+    },
+    {
+      "start": 540.42,
+      "end": 569.88,
+      "text": "In some cases, that relative direction will cause both pulse rates to be affected in the same way, correlated, and in some cases, they'll be affected in opposite ways, or anticorrelated. For example, you would get a correlated pulsar timing shift if both pulsar signals are surfing the same gravitational wave, or if 180-degree separated pulsar pairs encounter a gravitational wave moving at right angles to both of their signals."
+    },
+    {
+      "start": 570.15,
+      "end": 598.59,
+      "text": "You'd get an anticorrelated shift if the pulsar signals are travelling at right angles to each other because of the way gravitational waves alternately stretch and squish space at 90 degrees as they pass. The correlation or anticorrelation due to a single gravitational wave is extremely difficult to pick out from all the sources of noise. However, if you look at enough pairs of pulsars for enough time, you expect to see a statistical correlation in what we call the pulsar timing residual."
+    },
+    {
+      "start": 598.59,
+      "end": 619.32,
+      "text": "That's the amount of deviation from the very precise expected arrival time of these pulsars. This is the Hellings-Downs curve. It's the theoretical correlation between pulsar timing residuals for pairs of pulsars as a function of their separation on the sky. Pulsars with little separation should be highly correlated."
+    },
+    {
+      "start": 619.43,
+      "end": 643.48,
+      "text": "Pulsars with 180-degree separation should be somewhat correlated. Pulsars with 90-degree separation should be anticorrelated. Okay, so how are the real pulsars behaving? Well, this is the result published by the Nanograv collaboration. This is for every combination of pairs for 67 pulsars observed over the last 15 years. And it's very consistent with our Hellings Down curve."
+    },
+    {
+      "start": 643.72,
+      "end": 668.1,
+      "text": "Nanograv claims that this is from 3.5 to 4 sigma, depending on the statistical analysis used. That means it's not quite a slam dunk 5 sigma detection in that the apparent correlation could still have popped out of the random noise by a 1 in thousands chance, but it's looking increasingly likely that the correlations are real."
+    },
+    {
+      "start": 668.1,
+      "end": 690.97,
+      "text": "The same results have been observed by other pulsar timing array experiments with varying degrees of confidence. Now we can start looking into what we can learn about the universe from this observation. But before we do that, let's pause for a moment to appreciate how crazy this achievement really is. Remember that we started with a simple thought experiment about"
+    },
+    {
+      "start": 691.24,
+      "end": 711.0,
+      "text": "The experience of someone falling off a roof. That what-if scenario led us all the way to actual observation of galactic scale spacetime ripples. But spacetime ripples from what? I've been talking about binary supermassive black holes because that's what the Nanograve team thinks this is."
+    },
+    {
+      "start": 711.27,
+      "end": 738.78,
+      "text": "The type of timing correlation that was observed is what you'd expect from many, many sources of gravitational waves that are a. Powerful and low frequency, b. Randomly distributed across the cosmos, and c. Randomly polarized so no preferred direction for the stretching and squishing of space from any given wave. Any such population of sources should give you this characteristic curve. So why SMBHs?"
+    },
+    {
+      "start": 738.89,
+      "end": 764.95,
+      "text": "Well, they do potentially fit the requirements, but just as importantly, we know they should exist. We know that every galaxy contains a huge black hole at its centre, and we know that bigger galaxies are made from smaller galaxies combining, and that bigger galaxies have bigger black holes. It only stands to reason that there are a good number of binary supermassive black holes out there, even if we haven't directly detected them yet."
+    },
+    {
+      "start": 765.32,
+      "end": 796.51,
+      "text": "Any other source of gravitational wave background like this is much more speculative, and we do talk about those in our previous episode. Okay, so what does this signal tell us about the giant black holes assuming they're the cause? The pulsar timing data contains more information than the Hellings-Downs correlation. We also learn about the frequencies of the underlying waves. For binary black holes, the frequency of the outgoing gravitational wave is basically the rate at which the monsters orbit each other."
+    },
+    {
+      "start": 796.84,
+      "end": 823.07,
+      "text": "If we can see what different frequencies make up the jumbled mess of the gravitational wave background, we can learn something about those black hole orbits. In particular, we can learn how they spiral together and eventually merge. For example, if those binaries spend a lot of time orbiting each other at a great distance, then there should be a very strong low frequency signal. This is the nanograv frequency spectrum."
+    },
+    {
+      "start": 823.11,
+      "end": 850.36,
+      "text": "Funny shapes represent the strength of each frequency observed in the gravitational wave background. The dashed line is what we expect from a simple model of how supermassive black holes grew and formed binary pairs over cosmic history. It's not inconsistent with the data, but there's a hint of difference compared to the simple model prediction. Perhaps there's too much high frequency signal, or too little low frequency signal."
+    },
+    {
+      "start": 850.57,
+      "end": 877.11,
+      "text": "The Nanograv collaborations speculate that the latter could be due to the binary supermassive black holes interacting with the stars in their surrounding galaxies, causing them to spiral together quicker than without that interaction. There's also a hint that the gravitational wave background is a bit stronger than expected from the simple binary black hole model, which means that the SMBH pairs may be more massive than expected or there may be more of them."
+    },
+    {
+      "start": 877.61,
+      "end": 903.87,
+      "text": "But this is all very loose, and there isn't enough data yet to make any truly conclusive statements. But that data is coming. With this spectacular result, you can be sure that our pulsar timing array projects will continue. Now the longer we watch, the larger these arrays get, both in size and number of pulsars. That's because gravitational waves will have time to traverse larger distances and affect the timing of more distant pulsars."
+    },
+    {
+      "start": 904.1,
+      "end": 912.76,
+      "text": "For example, in Nanograb's 12 and a half year data release they included 47 pulsars while at 15 years they could include 67."
+    },
+    {
+      "start": 913.29,
+      "end": 940.05,
+      "text": "As the pulsar timing array gets larger, and as we track the correlations between pulsar pairs for longer, we hope this detection of the gravitational wave background becomes rock solid. Then we can really start to pin down its origin and use our new galaxy-scale observatory to study those mysterious cosmic cataclysms that are sending tremors through the fabric of all space-time. Thank you to Opera for supporting PBS."
+    },
+    {
+      "start": 940.05,
+      "end": 965.59,
+      "text": "One new way to explore complex topics in the world around us is with OperaOne, Opera's completely redesigned AI-integrated browser. OperaOne has a multitude of new functionalities, including ARIA, an artificial intelligence powered by OpenAI's GPT model. While browsing with ARIA, you'll have commands such as explain briefly, which provides a short explanation about a highlighted topic."
+    },
+    {
+      "start": 965.93,
+      "end": 994.04,
+      "text": "Explore, which provides an overview of the context of highlighted text and suggests how to explore further by providing links and keywords. And Translate, which translates highlighted text into the detected browser language. Plus, you'll be able to do all this exploration with tab navigation that automatically builds collapsible groups of tabs arranged by context into dedicated tab islands. To learn more about OperaOne, there's a link in the description."
+    }
+  ]
+}

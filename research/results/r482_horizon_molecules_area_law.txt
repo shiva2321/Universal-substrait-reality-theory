@@ -1,0 +1,20 @@
+Fitted exponent alpha in count ~ N^alpha (N = 200, 400, 800, 1600, 3200), flat diamond sprinklings, null plane u = t - x1 = 0
+area law (d-2)/d: d=2 -> 0, d=3 -> 0.333, d=4 -> 0.5;  hypersurface elements (d-1)/d: 0.5, 0.667, 0.75
+d = 2:   counts at N = (200, 400, 800, 1600, 3200)
+                 M1 max-in-E:       4.5,       5.5,       6.4,       7.2,       6.5   alpha = 0.146
+          M2 link max-E -> F:      12.8,      15.6,      19.4,      25.5,      18.0   alpha = 0.170
+          M3 link E -> min-F:      15.5,      18.1,      20.1,      24.2,      30.0   alpha = 0.233
+       M4 all crossing links:     131.8,     274.5,     536.6,    1107.8,    2173.0   alpha = 1.010
+      M5 link max-E -> min-F:       2.0,       1.9,       1.8,       1.0,       0.0   alpha = -6.270
+d = 3:   counts at N = (200, 400, 800, 1600, 3200)
+                 M1 max-in-E:      21.6,      35.6,      46.1,      59.0,     103.5   alpha = 0.525
+          M2 link max-E -> F:      79.9,     182.1,     267.2,     487.8,    1188.0   alpha = 0.921
+          M3 link E -> min-F:      84.4,     136.2,     328.9,     536.8,     858.5   alpha = 0.867
+       M4 all crossing links:     498.1,    1319.8,    3480.8,    9304.0,   24011.5   alpha = 1.400
+      M5 link max-E -> min-F:      10.4,      14.2,      23.9,      25.2,      29.0   alpha = 0.379
+d = 4:   counts at N = (200, 400, 800, 1600, 3200)
+                 M1 max-in-E:      49.4,      82.9,     121.1,     193.8,     302.5   alpha = 0.646
+          M2 link max-E -> F:     173.2,     388.4,     827.9,    1933.0,    3879.5   alpha = 1.129
+          M3 link E -> min-F:     156.4,     357.5,     772.6,    2215.0,    4316.5   alpha = 1.220
+       M4 all crossing links:     610.9,    1871.6,    6003.9,   17901.5,   53398.0   alpha = 1.616
+      M5 link max-E -> min-F:      25.1,      45.2,      56.5,     104.8,     117.5   alpha = 0.566

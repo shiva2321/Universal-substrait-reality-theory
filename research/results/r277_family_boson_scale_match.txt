@@ -1,0 +1,47 @@
+
+==============================================================================
+A. The target coupling
+==============================================================================
+  alpha(m_tau) = 1/133.93  (one-loop running with e, mu, tau and quarks, as in r266)
+  condition  alpha_F(g_F v_3) = 4 alpha(m_tau) = 0.02987  = 1/33.48;  g_F^2 = 0.3753, g_F = 0.6126
+  measured Q = 0.6666645 +- 5.1e-06;  E261 shift 1.15e-03;  f must be 1 within 0.44 %
+
+==============================================================================
+B. Where does the SM SU(2) coupling reach alpha_F, and how wide is the 0.44 % window in scale?
+==============================================================================
+  d(1/alpha_2)/d ln mu = 0.5040;  alpha_2 = alpha_F at mu* = 2.099e+05 GeV = 210 TeV
+  a 0.44 % window in alpha_F is a window of +-0.294 in ln mu, i.e. mu* x/ 1.34 (157 to 282 TeV)
+  The paper puts the U(3)/SU(2)_L unification at 1e2 to 1e3 TeV and says it must be tuned by a factor 3:  mu* is inside it.
+
+==============================================================================
+C. What that costs (log-uniform prior on the scale; bits = -log2 of the probability of landing in the window)
+==============================================================================
+  prior 1e2 .. 1e3 TeV (the paper's range)  : probability  25.5 %  = 2.0 bits
+  prior 1 .. 1e4 TeV                        : probability   6.4 %  = 4.0 bits
+  prior 1 TeV .. Planck (1.2e19 GeV)        : probability   1.6 %  = 6.0 bits
+  compare: a bare coupling tuned to 0.44 % on a linear prior of order 1 would be ~6.8 bits;
+  the running turns it into a few bits.  E261's reading ('an exact group-theory ratio is needed') was too pessimistic;
+  the cost is one scale matched to +-34 %, plus whatever fixes the group factor 4 and the Koide tree relation itself.
+  This does NOT remove the main cost: the tree-level relation (u^2 = 2, 16 bits, E266) is still an input here.
+
+==============================================================================
+D. Consistency check against the repository's own Sumino script
+==============================================================================
+  koide_anomaly/rg_flow/sumino_mechanism.py sets g_F^2 = 6 pi alpha  ->  alpha_F = 1.5 alpha = 0.01120
+  published condition                                    alpha_F = 4 alpha   = 0.02987;  ratio 2.67
+  The repository's value is 'by construction' (E261 said so).  The two may differ by a generator-normalisation
+  convention, but that has to be checked before any FCNC bound from the script is quoted.  FLAG, not resolved.
+  crude tree-level scale  M >= sqrt(g^2/(4 G_F sqrt(BR))): repo (alpha_F = 1.5 alpha)     SINDRUM mu->3e 1e-12  :     55 TeV   [crude; ignores mixing]
+  crude tree-level scale  M >= sqrt(g^2/(4 G_F sqrt(BR))): repo (alpha_F = 1.5 alpha)     Mu3e goal 1e-16       :    549 TeV   [crude; ignores mixing]
+  crude tree-level scale  M >= sqrt(g^2/(4 G_F sqrt(BR))): paper (alpha_F = 4 alpha)      SINDRUM mu->3e 1e-12  :     90 TeV   [crude; ignores mixing]
+  crude tree-level scale  M >= sqrt(g^2/(4 G_F sqrt(BR))): paper (alpha_F = 4 alpha)      Mu3e goal 1e-16       :    897 TeV   [crude; ignores mixing]
+
+==============================================================================
+E. Plain reading
+==============================================================================
+  1. The 'QED dressing of Koide' kill stands for a plain grain-scale Yukawa pattern (226 sigma).
+  2. A Sumino-type family sector revives it at a modest extra price: one scale matched to a factor 1.3, i.e. 2 to 6 bits,
+     and the matching scale (about 210 TeV for SU(2) alone) falls in the range the paper quotes.  It also needs the
+     family bosons to exist: tree-level flavour physics (mu -> e) sets their mass at tens to hundreds of TeV or more.
+  3. Nothing here derives the 4 in alpha = alpha_F/4 or the tree-level u^2 = 2.  It moves one coincidence (Koide at the
+     pole) into one matching condition (+ the tree relation), and the real one-loop check is still open.

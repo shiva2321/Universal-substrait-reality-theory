@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "video_id": "GKD1vDAPkFQ",
+    "url": "https://www.youtube.com/watch?v=GKD1vDAPkFQ",
+    "title": "How Does Gravity Warp the Flow of Time?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 764,
+    "upload_date": "20210210",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 13.23,
+  "created_at": "2026-12-15T02:36:50.806163+00:00",
+  "text": "Over the course of your life, your feet will age approximately one second more than your head due to gravitational time dilation. And that's assuming that your life is long and that you're quite tall. But that tiny difference in the flow of time may be what keeps you stuck to the planet at all. Albert Einstein really enjoyed imagining people falling off buildings. He said it himself. He described his happiest thought as the following. For an observer falling freely from the roof of a house, the gravitational field does not exist. We now know this as the equivalence principle. It states that there's no experiment that you can do to distinguish a frame of reference in freefall within a gravitational field from a frame of reference floating off in space in the absence of gravity. Provided, of course, that you're in a lab with no windows and there's no air resistance and you haven't hit the ground yet. But otherwise, as far as the universe is concerned, the sense of floating you feel in both circumstances is exactly the same. Likewise, the sense of weight that you feel stationary on the surface of the Earth is identical to the sense of weight that you would feel accelerating at 1g distant from any gravitational field, at least as far as the laws of physics are concerned. Einstein had this happy thought in 1907, a couple of years after he started his scientific revolution with the special theory of relativity. It took him another 8 years and a lot of help to grow this simple idea into his full theory of gravity, the general theory of relativity. General relativity, or GR, explains the force of gravity as being due to curvature in space and time. Mass and energy change the lengths of rulers and the speeds of clocks. And somehow those changes lead to objects being attracted to each other. John Archibald Wheeler put the notion the most pithily, space-time tells matter how to move, matter tells space-time how to curve. A common way to depict this is with the classic balls on rubber sheet analogy. Balls are constrained to move only on the sheet, and will move in straight lines if the sheet is flat, but if the sheet is curved due to some mass, then there are no straight lines. But the rubber sheet picture is at best a crude analogy. For one thing it implies that curvature in the fabric of space is the cause of gravitation But that's only half, actually less than half of the picture. Matter tells space and time how to curve. And it's the curvature of time that's mostly responsible for telling matter how to move. There's a deep connection between gravity and time. Gravitational fields seem to slow the pace of time in what we call gravitational time dilation. And today we'll explore the origin of this effect. And ultimately we'll use what we learned to understand how curvature in time, this gradient of time dilation, can be thought of as the true source of the force of gravity. It would actually be really helpful if you've already seen our recent video on paradoxes in special relativity. You could watch it now if you haven't. I would wait, but you know how the pause button works. We're going to start out by me totally convincing you that time must run slow in gravitational fields, an effect that we call gravitational time dilation. But to do that I need to give you a quick refresher on regular old time dilation, kinematic time dilation. Which tells us that moving clocks must appear to tick slowly. This concept is from special rather than general relativity, but even special relativity seems a near miraculous insight. Einstein also had help and built on prior and contemporary wisdom to develop it, but it's fair to say that relativity was discovered in his own imagination, in his brilliant thought or gedanken experiments. Einstein's thought laboratory, his gedanken lab, was filled with many incredible imaginary devices, but one of his favorites was the photon clock. This is a simple pair of perfectly reflective massless mirrors between which bounces a single photon of light. A counter ticks over every time the photon does a full cycle. The photon clock represents the simplest possible clock, and anything that we conclude for it also applies to any other clock, and in fact to any matter. Anything that can experience time, which in practice means anything with mass. We've talked about why this is the case previously. The amount of time taken for one tick of the photon clock is the distance the photon travels divided by its speed. So twice the separation of the mirrors divided by the speed of light. But let's say the Gedanken lab is moving at a constant velocity past a stationary physicist. They see the photon clock ticking, but the photon travels a longer path. How long does it take to execute that one tick? Here we have to invoke the great founding axiom of special relativity, that the speed of light is always measured to be the same for all observers, no matter their personal speed. From the stationary perspective, the photon seems to travel further, but it has to keep the same speed so it appears to take longer to complete a single up-down tick. Add an identical but stationary photon clock. It seems to tick more than once for a single tick of the moving clock. And this apparent slowing of time appears for everything in the moving lab. But the whole situation is symmetric. For an observer in the moving lab it appears that the stationary clock is ticking slow. That's because there's no preferred notion of stillness in relativity. They see the world as moving and themselves as stationary. Time dilation due to motion is inevitable if we accept the axiom of the constancy of the speed of light. To get gravitational time dilation all we need to do is add in the equivalence principle as our second axiom. It tells us that whatever we conclude about the passage of time in an accelerating frame must also be true in a gravitational field. To get an accelerating frame we could strap rockets to our Gedanken lab. And don't worry, we will. But first let's try this. Build our lab into a giant ring-shaped space station. If we set it rotating at the right speed, then centripetal acceleration leads to some nice artificial gravity. Let's also suit up a physicist and have them float in space at one spot as the space station turns. They're in a non-accelerating or inertial frame of reference. We also have a photon clock in the lab and an identical one with the stationary physicist. One tick of either clock is very short, which means that over that time interval the lab moves only a tiny arc of the full circle. So we can approximate its motion as a straight line. Over that brief interval we know perfectly well what the time difference is between the two frames of reference. Both observers see the other time has slowed. But after a full revolution, both observers ask each other how many times their clocks ticked. And it turns out that the stationary clock did tick more. Time slowed for the rotating case. This seems paradoxical, but the solution is the same as it is for the twin paradox from our previous episode. The summary is this. Two observers moving in straight lines do perceive each other as time dilated, slowed, but as soon as one of those observers changes direction, the symmetry is broken. In the twin paradox, the twin traveling to a nearby star and back has aged less even though both could see each other's clocks ticking slowly. We can see that when we use a spacetime diagram to show how the traveler tracks the passage of time back on Earth. Her perception of what is simultaneous to her current moment flips at the turnaround point so that she misses a bunch of the ticks of her brother's clock. Here's the spacetime diagram for our rotating lab. Now two dimensions of space instead of one. The spacetime path or world line of the lab is a helix and the lab's perception of now is this shifting plane. It's easier to see if we just take a slice out of this one dimension of space again. Now the world line is like a sine wave. The lines of constant time for the moving clock tilt back and forth and as that line tilts it fast forwards over the clock ticks of the stationary clock. The source of acceleration doesn't matter. You get the same result if you strap rockers to the Gedanken lab. The photon in the accelerating clock has to chase the upper mirror some, increasing the distance it needs to travel on the upward journey. On the way down, the lower mirror catches up to it, reducing the downtick distance, but overall the distance for a single up-down tick is larger in the linearly accelerating frame compared to the inertial frame. OK, so what does all of this have to do with gravity? The equivalence principle demands that there's no experiment that can distinguish between acceleration and gravity. Ergo, someone standing in a gravitational field must experience the same sense of weight and the same time dilation that you would get from being spun in a circle at the right radius and speed, or accelerated with linear acceleration equal to the gravitational acceleration. If both of our axioms are true, the constancy of the speed of light and the equivalence of acceleration and gravity, then time must run slow in gravitational fields. It kind of blows me away that you can calculate the difference of the flow of time between an inertial and an accelerating frame using pure special relativity with its kinematic time dilation plus shifting reference frames. Or you can use general relativity to calculate the gravitational time dilation for the equivalent gravitational acceleration. And you get the same answers. You do have to be careful to choose the right relative distances between observers. In the case of the twin paradox, gravitational time dilation gives you the right relative time flows if you consider the traveling twin to be in a gravitational well with a constant acceleration equal to her spaceship's acceleration. How deep in that well? Well, as deep as the distance back to Earth. Which is why the time dilation in this case is so huge, even if the acceleration is mild. Another note of caution. Be aware that circular orbital motion in a gravitational field is very different from our rotating space station. Then both gravitational time dilation and kinematic time dilation play separate roles. So is it some sort of cosmic coincidence that you get the same number with shifting reference frames as with artificial gravity? Well, no. It's telling us that the fundamental source of the time dilation is the same. Okay, this is all fine and good. We've reasoned our way to seeing that gravitational time dilation must be a thing if our axioms are right. But that doesn't feel entirely satisfying. It doesn't seem explanatory. What really is it about the gravitational fuel that's causing time to tick slow? Perhaps the photon, or whatever light speed quantum components make up matter, actually do have to travel further between mirrors or between the forces binding matter, so that photon clocks and matter do evolve more slowly in gravitational fields. Or is it that if you're inside a gravitational field, your sense of now is continually sweeping forward compared to regions further outside the gravitational field? Sure, both of these are valid. And there are even more ways to think about this, and no one of them is closer to reality. They are, in a sense, just our way to map math to our intuition. But ultimately asking why does gravity slow time is a bit backwards. A better question may be, why does slowed time cause gravity? The curvature of space by matter isn't nearly enough to give gravity at the strength that we feel it. You're held in your chair right now by the curvature in time. In short, you're held down because your butt is ticking faster than your head. And I'll show you exactly why that's true real soon, when we explore the tangled connections between time and gravity in a curved spacetime.",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 28.89,
+      "text": "Over the course of your life, your feet will age approximately one second more than your head due to gravitational time dilation. And that's assuming that your life is long and that you're quite tall. But that tiny difference in the flow of time may be what keeps you stuck to the planet at all. Albert Einstein really enjoyed imagining people falling off buildings. He said it himself. He described his happiest thought as the following."
+    },
+    {
+      "start": 28.97,
+      "end": 53.21,
+      "text": "For an observer falling freely from the roof of a house, the gravitational field does not exist. We now know this as the equivalence principle. It states that there's no experiment that you can do to distinguish a frame of reference in freefall within a gravitational field from a frame of reference floating off in space in the absence of gravity. Provided, of course, that you're in a lab with no windows and there's no air resistance and you haven't hit the ground yet."
+    },
+    {
+      "start": 53.41,
+      "end": 81.95,
+      "text": "But otherwise, as far as the universe is concerned, the sense of floating you feel in both circumstances is exactly the same. Likewise, the sense of weight that you feel stationary on the surface of the Earth is identical to the sense of weight that you would feel accelerating at 1g distant from any gravitational field, at least as far as the laws of physics are concerned. Einstein had this happy thought in 1907, a couple of years after he started his scientific revolution with the special theory of relativity."
+    },
+    {
+      "start": 81.95,
+      "end": 104.99,
+      "text": "It took him another 8 years and a lot of help to grow this simple idea into his full theory of gravity, the general theory of relativity. General relativity, or GR, explains the force of gravity as being due to curvature in space and time. Mass and energy change the lengths of rulers and the speeds of clocks. And somehow those changes lead to objects being attracted to each other."
+    },
+    {
+      "start": 105.16,
+      "end": 132.63,
+      "text": "John Archibald Wheeler put the notion the most pithily, space-time tells matter how to move, matter tells space-time how to curve. A common way to depict this is with the classic balls on rubber sheet analogy. Balls are constrained to move only on the sheet, and will move in straight lines if the sheet is flat, but if the sheet is curved due to some mass, then there are no straight lines. But the rubber sheet picture is at best a crude analogy."
+    },
+    {
+      "start": 132.68,
+      "end": 138.55,
+      "text": "For one thing it implies that curvature in the fabric of space is the cause of gravitation"
+    },
+    {
+      "start": 138.76,
+      "end": 163.64,
+      "text": "But that's only half, actually less than half of the picture. Matter tells space and time how to curve. And it's the curvature of time that's mostly responsible for telling matter how to move. There's a deep connection between gravity and time. Gravitational fields seem to slow the pace of time in what we call gravitational time dilation. And today we'll explore the origin of this effect."
+    },
+    {
+      "start": 163.65,
+      "end": 174.11,
+      "text": "And ultimately we'll use what we learned to understand how curvature in time, this gradient of time dilation, can be thought of as the true source of the force of gravity."
+    },
+    {
+      "start": 174.5,
+      "end": 204.26,
+      "text": "It would actually be really helpful if you've already seen our recent video on paradoxes in special relativity. You could watch it now if you haven't. I would wait, but you know how the pause button works. We're going to start out by me totally convincing you that time must run slow in gravitational fields, an effect that we call gravitational time dilation. But to do that I need to give you a quick refresher on regular old time dilation, kinematic time dilation."
+    },
+    {
+      "start": 204.26,
+      "end": 215.55,
+      "text": "Which tells us that moving clocks must appear to tick slowly. This concept is from special rather than general relativity, but even special relativity seems a near miraculous insight."
+    },
+    {
+      "start": 215.65,
+      "end": 243.74,
+      "text": "Einstein also had help and built on prior and contemporary wisdom to develop it, but it's fair to say that relativity was discovered in his own imagination, in his brilliant thought or gedanken experiments. Einstein's thought laboratory, his gedanken lab, was filled with many incredible imaginary devices, but one of his favorites was the photon clock. This is a simple pair of perfectly reflective massless mirrors between which bounces a single photon of light."
+    },
+    {
+      "start": 243.74,
+      "end": 273.31,
+      "text": "A counter ticks over every time the photon does a full cycle. The photon clock represents the simplest possible clock, and anything that we conclude for it also applies to any other clock, and in fact to any matter. Anything that can experience time, which in practice means anything with mass. We've talked about why this is the case previously. The amount of time taken for one tick of the photon clock is the distance the photon travels divided by its speed. So twice the separation of the mirrors divided by the speed of light."
+    },
+    {
+      "start": 273.48,
+      "end": 288.38,
+      "text": "But let's say the Gedanken lab is moving at a constant velocity past a stationary physicist. They see the photon clock ticking, but the photon travels a longer path. How long does it take to execute that one tick?"
+    },
+    {
+      "start": 288.52,
+      "end": 316.95,
+      "text": "Here we have to invoke the great founding axiom of special relativity, that the speed of light is always measured to be the same for all observers, no matter their personal speed. From the stationary perspective, the photon seems to travel further, but it has to keep the same speed so it appears to take longer to complete a single up-down tick. Add an identical but stationary photon clock. It seems to tick more than once for a single tick of the moving clock."
+    },
+    {
+      "start": 317.16,
+      "end": 344.73,
+      "text": "And this apparent slowing of time appears for everything in the moving lab. But the whole situation is symmetric. For an observer in the moving lab it appears that the stationary clock is ticking slow. That's because there's no preferred notion of stillness in relativity. They see the world as moving and themselves as stationary. Time dilation due to motion is inevitable if we accept the axiom of the constancy of the speed of light."
+    },
+    {
+      "start": 344.93,
+      "end": 371.45,
+      "text": "To get gravitational time dilation all we need to do is add in the equivalence principle as our second axiom. It tells us that whatever we conclude about the passage of time in an accelerating frame must also be true in a gravitational field. To get an accelerating frame we could strap rockets to our Gedanken lab. And don't worry, we will. But first let's try this. Build our lab into a giant ring-shaped space station."
+    },
+    {
+      "start": 371.59,
+      "end": 394.52,
+      "text": "If we set it rotating at the right speed, then centripetal acceleration leads to some nice artificial gravity. Let's also suit up a physicist and have them float in space at one spot as the space station turns. They're in a non-accelerating or inertial frame of reference. We also have a photon clock in the lab and an identical one with the stationary physicist."
+    },
+    {
+      "start": 394.73,
+      "end": 420.86,
+      "text": "One tick of either clock is very short, which means that over that time interval the lab moves only a tiny arc of the full circle. So we can approximate its motion as a straight line. Over that brief interval we know perfectly well what the time difference is between the two frames of reference. Both observers see the other time has slowed. But after a full revolution, both observers ask each other how many times their clocks ticked."
+    },
+    {
+      "start": 420.9,
+      "end": 427.0,
+      "text": "And it turns out that the stationary clock did tick more. Time slowed for the rotating case."
+    },
+    {
+      "start": 427.08,
+      "end": 455.61,
+      "text": "This seems paradoxical, but the solution is the same as it is for the twin paradox from our previous episode. The summary is this. Two observers moving in straight lines do perceive each other as time dilated, slowed, but as soon as one of those observers changes direction, the symmetry is broken. In the twin paradox, the twin traveling to a nearby star and back has aged less even though both could see each other's clocks ticking slowly."
+    },
+    {
+      "start": 455.85,
+      "end": 478.49,
+      "text": "We can see that when we use a spacetime diagram to show how the traveler tracks the passage of time back on Earth. Her perception of what is simultaneous to her current moment flips at the turnaround point so that she misses a bunch of the ticks of her brother's clock. Here's the spacetime diagram for our rotating lab. Now two dimensions of space instead of one."
+    },
+    {
+      "start": 478.63,
+      "end": 504.95,
+      "text": "The spacetime path or world line of the lab is a helix and the lab's perception of now is this shifting plane. It's easier to see if we just take a slice out of this one dimension of space again. Now the world line is like a sine wave. The lines of constant time for the moving clock tilt back and forth and as that line tilts it fast forwards over the clock ticks of the stationary clock."
+    },
+    {
+      "start": 505.03,
+      "end": 534.27,
+      "text": "The source of acceleration doesn't matter. You get the same result if you strap rockers to the Gedanken lab. The photon in the accelerating clock has to chase the upper mirror some, increasing the distance it needs to travel on the upward journey. On the way down, the lower mirror catches up to it, reducing the downtick distance, but overall the distance for a single up-down tick is larger in the linearly accelerating frame compared to the inertial frame. OK, so what does all of this have to do with gravity?"
+    },
+    {
+      "start": 534.37,
+      "end": 564.0,
+      "text": "The equivalence principle demands that there's no experiment that can distinguish between acceleration and gravity. Ergo, someone standing in a gravitational field must experience the same sense of weight and the same time dilation that you would get from being spun in a circle at the right radius and speed, or accelerated with linear acceleration equal to the gravitational acceleration. If both of our axioms are true, the constancy of the speed of light and the equivalence of acceleration and gravity, then time must run slow"
+    },
+    {
+      "start": 564.0,
+      "end": 589.02,
+      "text": "in gravitational fields. It kind of blows me away that you can calculate the difference of the flow of time between an inertial and an accelerating frame using pure special relativity with its kinematic time dilation plus shifting reference frames. Or you can use general relativity to calculate the gravitational time dilation for the equivalent gravitational acceleration. And you get the same answers."
+    },
+    {
+      "start": 589.19,
+      "end": 616.41,
+      "text": "You do have to be careful to choose the right relative distances between observers. In the case of the twin paradox, gravitational time dilation gives you the right relative time flows if you consider the traveling twin to be in a gravitational well with a constant acceleration equal to her spaceship's acceleration. How deep in that well? Well, as deep as the distance back to Earth. Which is why the time dilation in this case is so huge, even if the acceleration is mild."
+    },
+    {
+      "start": 616.58,
+      "end": 629.79,
+      "text": "Another note of caution. Be aware that circular orbital motion in a gravitational field is very different from our rotating space station. Then both gravitational time dilation and kinematic time dilation play separate roles."
+    },
+    {
+      "start": 630.15,
+      "end": 657.37,
+      "text": "So is it some sort of cosmic coincidence that you get the same number with shifting reference frames as with artificial gravity? Well, no. It's telling us that the fundamental source of the time dilation is the same. Okay, this is all fine and good. We've reasoned our way to seeing that gravitational time dilation must be a thing if our axioms are right. But that doesn't feel entirely satisfying. It doesn't seem explanatory."
+    },
+    {
+      "start": 657.73,
+      "end": 662.91,
+      "text": "What really is it about the gravitational fuel that's causing time to tick slow?"
+    },
+    {
+      "start": 663.72,
+      "end": 688.67,
+      "text": "Perhaps the photon, or whatever light speed quantum components make up matter, actually do have to travel further between mirrors or between the forces binding matter, so that photon clocks and matter do evolve more slowly in gravitational fields. Or is it that if you're inside a gravitational field, your sense of now is continually sweeping forward compared to regions further outside the gravitational field?"
+    },
+    {
+      "start": 689.06,
+      "end": 716.92,
+      "text": "Sure, both of these are valid. And there are even more ways to think about this, and no one of them is closer to reality. They are, in a sense, just our way to map math to our intuition. But ultimately asking why does gravity slow time is a bit backwards. A better question may be, why does slowed time cause gravity? The curvature of space by matter isn't nearly enough to give gravity at the strength that we feel it."
+    },
+    {
+      "start": 716.97,
+      "end": 734.17,
+      "text": "You're held in your chair right now by the curvature in time. In short, you're held down because your butt is ticking faster than your head. And I'll show you exactly why that's true real soon, when we explore the tangled connections between time and gravity in a curved spacetime."
+    }
+  ]
+}

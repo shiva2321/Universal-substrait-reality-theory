@@ -1,0 +1,1094 @@
+{
+  "metadata": {
+    "video_id": "3mhctWlXyV8",
+    "url": "https://www.youtube.com/watch?v=3mhctWlXyV8",
+    "title": "The Physicist Who Proved Entropy = Gravity",
+    "channel": "Curt Jaimungal",
+    "channel_id": "UCdWIQh9DGG6uhJk8eyIFl1w",
+    "channel_url": "https://www.youtube.com/channel/UCdWIQh9DGG6uhJk8eyIFl1w",
+    "duration_seconds": 6257,
+    "upload_date": "20250501",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 82.896,
+  "created_at": "2026-12-15T06:52:54.831528+00:00",
+  "text": "But that's crazy. That means that gravity somehow already knows about thermodynamics. Ordinary physics treats gravity as the curvature of space-time, something described by Einstein's field equations. In 1995, Professor Ted Jacobson uncovered a bizarre connection that explains or upends this view depending on your perspective. Jacobson demonstrated that Einstein's equations are actually related to quantum vacuum entanglement. My name's Kurt J. Mungle, and on this channel, I explore theories of everything primarily from a theoretical physics perspective, as well as a philosophical one and a mathematical one. However, today is not a theory. It's actually a derivational result where seemingly separate phenomena of black hole thermodynamics, quantum entanglement, and space-time geometry are linked. Today, we talk about Corvino gluing, which is about how identical exterior measurements hide different interior realities. This actually questions determinism. We also talk about information paradoxes. So is information ever truly lost? And what is information? Of course, we talk about entropy and we talk about quantum entanglement's role privileging quantum correlations rather than geometric structures. Professor, why don't you tell us about how you got started into physics? Did you think you were going to specialize in something else like math or perhaps something other than gravity? Yeah, I started as a kid. I liked math. I didn't know anything about physics until I got to my last year of high school. In fact, yeah, math was the homework I liked doing. As a kid, I would come home and do my homework and then my math homework and not do the rest of my homework. I'm similar. I was lucky to get a great physics teacher in my senior year. But before that, I had a chance to take physics and ask my older sister. Should I do it? What's physics? She said, I think it's something about balls rolling down inclined planes. And I thought that didn't sound very interesting, so I didn't take it. But later on, I ended up taking it. I had a fantastic teacher. When I learned about quantum mechanics in that class, it seemed kind of shocking, particularly the fact that something like angular momentum is quantized. But angular momentum is made up of mass, velocity, and distance. So how could angular momentum be quantized if mass, velocity, and distance are not quantized? A very naive kind of thought I had. But it sort of stuck with me that, you know, what is really quantization about and does it apply to space and time? So I went to college with that question in mind. And I was a physics major and a math major. I thought math was still easier for me in college than physics was. More natural for me to do math. But I felt physics was far more profound in its significance. So I decided to give physics a try in graduate school and figured if I couldn't hack it, I would switch to math maybe. So I ended up in physics grad school and still hadn't worked on gravity. I did take a class in general relativity. Maybe actually I just audited it even. I didn't even take it. John Archibald Wheeler was a professor at UT Austin when I was there. And I sat in one of his classes and had friends that were in that field. I worked on something in mathematical physics involving path integrals and spinning particles that obey the Dirac equation. But luckily I had met somebody at UC Santa Barbara when I was at a... research program there at the Institute for Theoretical Physics, who hired me as a postdoc. Back in those days, you didn't have to be so specialized. So you could be hired as a postdoc just for a general interest researcher, not in a programmatic way. But when I got there, I really learned general relativity effectively because my hosts were specialists in that area. And I ended up like segueing into that particular field. It's obviously a very natural field if your question is, What's the fundamental nature of space and time and how does quantum mechanics apply to them? So that's kind of how I got into gravity and physics together. Yeah, we're both similar in that we enjoyed math in high school and elementary school, maybe for you, for me as well. And then when I went to university, I did math and physics as a specialist joint degree. I'm more skilled mathematically, but I'm more interested in physics. Yeah, I mean, for me, physics, honestly, it's even a sort of, it's a spiritual thing. I'm not a religious person, but I'm a spiritual person. I feel like my connection with the universe gets deeper the more physics I learn. My appreciation for the mystery of the universe just gets enriched by the physics perspective. So it just, it felt like a meaningful life path. Whereas mathematics felt like a really great game. but a kind of sterile structure. I didn't know that you were a spiritual person. Well, I mean, not in any way that's related to an organized religion, but I don't see how you can't be spiritual when you stop and think about, I mean, what is the universe? What is life? What is consciousness? Did it come from somewhere? Will it go to somewhere? I mean, the huge cosmic questions leave you with a, I don't see how he could not relate to that on some kind of a spiritual level. My whole concept of the world and what the world is made of and what the world is and what it means for the world to exist versus not exist. You know, I mean, it's just the narrow confines of the language and conception of reality that we walk around with every day and talk to each other about. It's just it's just a very narrow perspective on the cosmos. And I like to try to open my eyes beyond that perspective. Thinking about the mysteries of physics and cosmology is a good way to do that. Did you set out to connect the laws of gravity with thermodynamics, or did that just occur serendipitously or on the route to something else? Not at all. No, I didn't. I guess, like everybody in my generation, you know, that came after black hole thermodynamics was discovered and Hawking radiation was discovered and the Unruh effect. It seemed quite striking and surprising and demanding of explanation of why. Why is there this relationship between gravity, which was just a classical phenomenon of curvature of space and time, nothing to do with quantum mechanics, nothing to do with thermodynamics, seemed to be so intricately enmeshed with thermodynamics to work perfectly in concert with it, as if it knew. It's almost as if classical gravity knew that it had to be prepared for Hawking radiation. Let me explain to you what I mean by that. It's a very specific thing. When a black hole evaporates, the horizon area shrinks. Bekenstein had proposed and supported with good arguments that the area of the black hole horizon is a measure of entropy. And yet the second law of thermodynamics says entropy can't decrease. So if a black hole is shrinking, then it must be that the entropy of everything else is growing by enough to counterbalance that. The Hawking radiation is carrying entropy away. But if you look at that balance sheet in the accounting, how is it that enough entropy comes out compared to the shrinking of the horizon so that overall the total entropy goes up? That involves the Einstein equation. Because you have like the outflux of Hawking radiation is accompanied by an influx of negative energy across the horizon. And the relation between the energy flux across the horizon and the change in the black hole area is governed by Einstein's equation. Only if Einstein's equation works the way it does, would the second law of thermodynamics be upheld. But that's crazy, it seems. That means that gravity somehow already knows about thermodynamics. Otherwise, why should it have even worked out that way? So that's what got me thinking about maybe, you know, maybe the reason it knows about it is that it already is part of thermodynamics. But to make that, to realize that idea, I had to go from the thermodynamics of black holes, which are just special things out there every once in a while, there's a black hole somewhere that formed. Right. But gravity's everywhere. So it had to be that everywhere could be like a black hole. So I invented this idea of a local Rindler horizon. Basically, it's a perspective by which you can, at any point in space-time, you have the light cone that governs the limits of causality, and you have light-like surfaces that look like little pieces of event horizons of black holes. So I constructed a... framework where I could view any point in spacetime as if it were sitting on the horizon of a black hole and then apply the same relation between entropy and energy that works for black hole thermodynamics and require that it works for this point and that point and that point and every possible horizon. Because that way I could see if indeed the Einstein equations were a consequence of the thermodynamic relation and that worked. It worked, you know, I wish I don't know how much you want to get into my reservations about it working, but it worked modulo some, let's say, interpretive fuzziness, I think, and foundations of what exactly I was doing with that. We can talk about that more. Sure. I want to talk about the Rindler horizon. In order for you to have a Rindler horizon, don't you need to be accelerating uniformly? Not really. So Rindler, let's see how to approach the explanation of this. What is it that's accelerating when you ask that question? You're thinking about a particular observer or a particular world line in space-time. But I'm actually talking about a region of space-time bounded by a horizon. So if you just take flat space-time with no gravity, Minkowski space, and you pick a point, let's reduce to one dimension of space and one of time. The other two dimensions of space are perpendicular, and they play no role in what I'm saying right now. So then at this point in space-time, we've got light rays going that way and light rays going that way. And they form a kind of cross like this, which is the light cone intersecting this plane. The region, this carves up the space-time into four regions, wedges. One of those wedges has a symmetry that is a subgroup of the Lorentz group, which is boosts. Lorentz boosts take you from, let's see, here's that wedge. They rotate in the wedge. They're hyperbolic rotations. So that's really what the, if you pick one particular whirl line and you apply that boost to it, it'll form a uniformly accelerated whirl line. If you pick a different point further away, it'll also make a uniformly accelerated whirl line, but it'll be a lower acceleration. And if you go really close to the corner, again, it will be a uniformly accelerated whirl line with a very high acceleration. But all of that collection of accelerated world lines with different accelerations all get packaged together into just a flow, a symmetry flow of this wedge of space-time. And that's called a killing flow, or the boost killing flow to be specific. Boost referring to Lorentz boost. So the proper, the key facts, let's see, this is a good time to mention this maybe. There's a link, so where does thermodynamics come into the whole story? Why is the vacuum thermodynamical in some sense? It sounds kind of paradoxical because the vacuum of a quantum system or the ground state of a quantum system is the lowest energy state. And just a moment, it's important that the vacuum is a quantum vacuum and not just an Einsteinian regular space-time vacuum. Yeah, well, right. So let's see, I kind of, I threw in a concept. Let's back up a second. Okay. So there's two sides to this Hawking radiation black hole thermodynamic spacetime coin. One is the gravity side. That's described by the spacetime metric, which can be curved, can have a black hole, etc. The other side of the coin is quantum fields. The thing that gets radiated in Hawking radiation is quanta of a quantum field. Spacetime in the vacuum is filled with two independent things, which I find very... Pregnant comment. So the metric of space-time exists everywhere in space and time, and the vacuum of quantum fields exists everywhere in space and time, and there's an intimate connection between them. So right now I start talking about where does the thermal nature of the vacuum come from, and I'm referring to the quantum field side of the coin. But it has to be somehow compatible with the metric side of the coin. So the quantum field side of the coin has the following amazing property. This is related to the Unruh effect and what's called the Bissignano-Vickman theorem in quantum field theory. If you just take the ground state of a quantum field, relativistic quantum field theory, and you restrict it to that wedge here between the two light cones, you restrict it to a part of space bounded by a boundary. then that state is no longer looks like a ground state. It looks like a thermal state. A thermal state was discovered in like the 19th century. I think it's called a Gibbs state now because Gibbs formalized it in terms of the Hamiltonian. Also Boltzmann was involved in that. So it's a state in which different, it's an uncertain state. Different levels of energy are occupied with different probabilities. And the probability is exponential. It's equal to e to the minus energy divided by temperature. But what is energy? Energy in physics is the conserved quantity that comes about because of time translation symmetry. But this is a different kind of energy that we're talking about because the symmetry here is not time translation, which would go, time translation would go like this, up straight. But this boost symmetry, it's like a hyperbolic rotation. It's also a symmetry. And it also has conserved quantity associated with it. And that's called the boost energy. And the Hamiltonian that is the generator of the boost symmetry is the Hamiltonian with respect to which the vacuum is thermal inside this wedge. So let me try to say that in a simple way in summary. You take any plane in space and you chop space in half in the vacuum state of quantum fields. And you just look at observables restricted to one side of that plane. That state can be described as a thermal state. Now, what does that have to do with the Unruh effect? You asked me about acceleration. Well, it's true that if in this wedge, I'm localized to a particular worldline and I follow that symmetry flow on my own uniformly accelerated hyperbola, then I will perceive a particular temperature that's proportional to my acceleration. But I'll see a different temperature if I have a different acceleration, follow a different symmetry flow. But there's a way to combine all of those viewpoints into one global statement, which is that The whole state is a thermal state with respect to not a Hamiltonian that generates a time flow, like along my world line, but that generates this hyperbolic angle flow, this boost flow in space-time. This is a little bit non-intuitive for somebody who's not used to thinking about hyperbolic angle as a form of time. But you can see that it would be because if time is going this way and space is going that way. and I'm looking at rotating a surface like that, well, if I sit at, let's say, this midpoint of that surface, and I go on that trajectory, actually, that's not a good way to show it. If I follow an orbit, a symmetry orbit of that hyperbolic rotation, I'll be following a time-like world line. And the time on my world line will be proportional to the hyperbolic angle, the proportionality factor being one over the acceleration. So there's an intimate connection between the temperature that a particular accelerated observer sees and the global structure of the state. And I think it's a better way to think of it to think about the latter, because it doesn't depend on choosing one particular observer. So do the quantum field virtual particles have anything to do with this thermal state? They have everything to do with it, yeah. So does that mean virtual is a misnomer and they should be considered as real? Just a moment. Don't go anywhere. Hey, I see you inching away. Don't be like the economy. Instead, read The Economist. I thought all The Economist was was something that CEOs read to stay up to date on world trends. And that's true, but that's not only true. What I found more than useful for myself personally is their coverage of math, physics, philosophy, and AI, especially how something is perceived by other countries and how it may impact markets. For instance, The Economist had an interview with some of the people behind DeepSeek, the weak. DeepSeek was launched. No one else had that. Another example is The Economist has this fantastic article on the recent dark energy data, which surpasses even Scientific American's coverage, in my opinion. They also have the chart of everything. It's like the chart version of this channel. It's something which is a pleasure to scroll through and learn from. Links to all of these will be in the description, of course. Now, The Economist's commitment to rigorous journalism means that you get a clear picture of the world's most significant developments. I am personally interested in the more scientific ones, like this one on extending life via mitochondrial transplants, which creates actually a new field of medicine, something that would make Michael Levin proud. The Economist also covers culture, finance and economics, business, international affairs, Britain, Europe, the Middle East, Africa, China, Asia, the Americas, and of course, the USA. Whether it's the latest in scientific innovation or the shifting landscape of global politics, The Economist provides comprehensive coverage, and it goes far beyond just headlines. Look, if you're passionate about expanding your knowledge and gaining a new understanding, a deeper one, of the forces that shape our world, then I highly recommend subscribing to The Economist. I subscribe to them, and it's an investment into my, into your intellectual growth. It's one that you won't regret. Thanks for tuning in. And now let's get back to the exploration of the mysteries of our universe. Again, that's economist.com slash toe. So does that mean virtual is a misnomer and they should be considered as real? Let's see. Well, the fluctuations, you have to remember we're talking about quantum mechanics here. So what is real in quantum mechanics? If you have a quantum state that's a superposition of many possibilities, do you call those possibilities virtual or real? The system could manifest itself in any one of those possibilities. I would say that makes it real. On the other hand, before it actually manifests itself in one particular way, you may want to call it virtual. Call all the rest of them virtual, let's say. See what I'm saying? There's a language problem, I think. There's a particular connection with quantum mechanics in this thermal statement. Let me also emphasize that. The quantum vacuum of fields is a pure quantum state. That means it's described by a single vector in Hilbert's base. The state is definite in the sense of being a single vector in Hilbert space. But the degrees of freedom on different sides of my imaginary wall are entangled with each other. So if I have access only to one side of my wall, then those entangled degrees of freedom are no longer in a pure state taken by themselves. They become in a mixed state. And that mixed state has a thermal character. A thermal state is a state with some randomness in it. Right. As opposed to being a pure state, which is a definite state. Now, it's important here that this wall is not a physical wall. It's an artifact of your coordinates or what? Yeah, an artifact of my choice to carve up space into two halves. So then, like, to the layperson who's listening or watching, does that mean that they think of carving up space in a certain way? They just imagine it, and then all of a sudden they see a thermal bath? Because that doesn't seem right. It's right. If they restrict their, yeah, right. So if they restrict their observations, its causality is another key element here. So once again, here's our wedge. If I restrict observations to this part of space-time, I can't be influenced by something on the other side of this horizon. So I could just choose to leave across the horizon. But if I don't, and I just restrict attention to observables in this wedge, then they are described by a thermal state. So it has to do with restricting attention to a subset of all the possible observables. Let me give you another simple example that's often brought up to explain the key idea of entanglement, which is a spin state of two spins that's a singlet state. It's a completely rotationally invariant state of two spin one-half degrees of freedom. And they're opposite to each other completely in the singlet state, but which direction each one of them is in by itself is completely indeterminate. And if I can only observe this spin... and I measure it, I'll find it completely random what direction its spin is. And if I measure only this spin, I'll find it completely random what direction it is. But if I measure both of them or if somebody else measures, we'll find that they're always exactly opposite to each other. So if we measure along the same axis. So they're correlated in an inextricable way in a pure state. But when we restrict attention to one of them, that has a random state. That's a good analogy. So let's say one is spin up, then if you measure, sorry, let's say you measure it and one is spin up, then it must be that the other spin down. Okay, now for the virtual particle pairs, what property is it that's entangled? Like what you just gave was the spin properties entangled. Oh, that's a great question. It's the occupation number of the mode. Can I explain that? Sure. Let's see. Right. So in quantum field theory, we can break up all the field. The field is a function of space, so it's a continuous function, right? But we can decompose it into modes, which are like waves of a definite wavelength, let's say. But in quantum mechanics, each mode is like a harmonic oscillator. It's a quantum system which can be in its ground state, first excited state, second, third, fourth, etc. And in this thermal state, what we find is that there's a certain probability of it being in each level. The probability goes down as the level goes up in a way determined by the temperature. But on the other side of my imaginary wall that we just carved space into two halves of, I have a partner oscillator mode. Uh-huh. Okay, now this one by itself could be in any one of its levels. This could be in any one of its levels. But there's a correlation between which level this is in and which level this is in. And that's the nature of the entanglement. Now, in that case, it wouldn't be an anti-correlation because then you'd have negative energy? Yeah, let's see. It is an anti-correlation in terms of a globally defined boost Hamiltonian. Yeah. So what would it mean then? Let's say you're in your first excited state outside the area. If there's the ground state, what's lower than the ground state? Yeah, it can't be below it. Yeah, no, I think that's... The question is, are you taking the time flow to be... Up on both sides of the wall or up on one side and down on the other side. So because we take it down on one side, we count this as negative energy, but it's actually locally measured as positive. So this is that Wheeler interpretation that it's an antiparticle? Like when you go backward in time, then it's an antiparticle? Yeah, I would say it's related to that because it's the thing that, like say we're talking about an electron-positron field. The thing an electron here is correlated to on the other side of the horizon is a positron. And if you think of a positron as an electron going backwards in time, then it's correlated to an electron going backwards in time. But I think that's a confusing perspective to try to take. So let's see if I got this correct. Quantum fields are constantly popping in and out of existence these pairs, these particle, antiparticle pairs in this example. Now, these pairs are entangled, as you mentioned, and you can imagine a boundary where the pair is straddling it. And so you have one partner on each side. Correct. And if you only observe one side, then you've lost information about the other partner. Exactly. Now, it makes it appear... random and thermal like it has temperature and this lost information entropy depends on the boundary area we haven't gotten to that point but yeah right i've gone through your work so i'm summarizing a bit further but why don't you get to the boundary area now right so how much it has to do with how much entanglement there is and what does that have to do with entropy so going back to the example of just the two spins one half which is the simplest example we can construct in quantum mechanics How much entropy is there in this singlet state, this perfectly correlated state that looks totally random when you restrict to one of them? It's exactly one bit of entropy. This is an information theoretic interpretation of entropy. It's a logarithm of two, because there are two alternatives and they're both equally probable. So if you want to know, well, how much entropy is there associated with this quantum field randomness that we just described? has some amount of entropy associated with it. But there are an infinite number of modes of the field, and they're packed into the infinite, like the divergence in the density of modes that we have to count up if we're trying to account for all of this entanglement entropy, it's called, is packed up very close to the corner of that wedge, right up next to the horizon. In the context of a black hole, that has to do with the infinite redshift at the horizon of the black hole. But in standard quantum field theory, there's no shortest wavelength of modes. The field can fluctuate on any scale, no matter how small. And that's required by Lorentz symmetry, as far as we know, by relativistic symmetry. So because there's an infinite number of them, it looks like there's an infinite entanglement entropy. Infinite. is like a problem if you're thinking the entanglement entropy has something to do with the Bekenstein-Hawking entropy, because the Bekenstein-Hawking entropy is finite. It's the area divided by four times the Planck length squared. So that's finite. But the idea physically is that, okay, we're missing some physics. If we just try to use quantum field theory to count up this entropy and ignore gravity when we're doing the counting, we're going to get infinity, which is the wrong answer. If we take into account the effect of gravity, how is that going to change the story I just told? Well, remember, you just mentioned the energy of these fluctuations. That's crucial. So the ones that are leading to the infinite entropy have higher and higher and higher energy because they're localized at smaller and smaller and smaller distances from each other and from the horizon. And according to quantum mechanics, if you localize something smaller and smaller, it has a bigger and bigger uncertainty in its energy. Now, if we turn on gravity, we take into account the fact that everything is affected by gravity. That energy is a source of gravity, and gravity causes the spacetime to be curved. So the picture I was just using for counting up the entropy initially was just a nice smooth spacetime. We plunked our quantum fields into it, and they're doing their fluctuating virtual thing. But now we have to take into account, if you're going down to the shortest distance scale... you better take into account that gravity is acting very strongly at that scale on these fluctuations. And you can actually anticipate that once the fluctuation and its partner get so close together that the gravitational fluctuation they create engulfs them both in like a miniature horizon, then it's not any more possible to separate them. So this picture of the imaginary wall that I described initially, at the very shortest scale, it becomes fuzzy in a way that we can't control who's on which side of the wall. It just becomes meaningless. So it has to cut itself off because of gravity. And the place it cuts itself off is, you can argue in a hand-waving way, is at the right scale to match the Bekenstein-Hawking entropy. I heard you say that the Einstein field equations were the equation of state of the quantum vacuum. And I wasn't sure if you meant the equation of state or a equation of state. Like, is there just a single equation of state that emerges and it's the Einstein field equations? Or like, what conditions are you placing on it in order to call it the? Or was that just a verbal error? I might say it's the equation of state. But of what? So an equation of state describes the state parameters of a thermodynamic system and how they relate to each other and to the temperature. Example being the ideal gas law. The pressure, the volume, and temperature, a number of particles, and a gas are all related by an equation. That's the equation of state. So you have to say what system you're talking about before you can say you're talking about the equation of state of that system. So in my case, what I meant was I'm referring to that system on one side of my imaginary wall. And then the entropy of that system is governed by the horizon area, or at least that's the main contribution to it. And the equation of state is the relation between that horizon area and the energy that's in the space-time flowing across, for example, the horizon, flowing across that boundary. So the equation of state governs how the gravitational field is related to the boost energy flux across the boundary of the system and the area of the horizon. In that sense, it seems analogous. The ingredients that go into deriving an equation of state For the ideal gas, I can point to you how they're analogous in the gravity case. So for the gas, I would need to know, okay, how does the entropy of the gas depend on the total amount of energy in the gas and the volume of the gas, let's say. Then I also need to know that energy is conserved. It's part of the derivation. And I need to know what's called the Clausius relation, which says, how much does the entropy change by if a given amount of heat energy goes into the system or comes out of the system at a given temperature? And putting those pieces together, you can derive the ideal gas law PV equals n kt. So I was emulating that by saying, okay, my system is the world on one side of this local Rindler horizon. The entropy is the area times some fundamental constant. I'm going to apply energy conservation by demanding that the stress-energy tensor is divergence-free, which is an expression of local conservation of energy of matter, energy and momentum. And I'm going to apply the Clausius relation that relates the amount of heat that goes into the system to the amount of entropy change. Now, I used the word heat. What did I mean by heat? I meant the energy, not what we normally mean by energy, but the boost energy that we just talked about earlier. It's the energy that is relevant. It's the energy in terms of which the system on one side of the horizon is thermal. It's the energy whose states are populated according to the Boltzmann distribution. So just putting the pieces together in parallel to how you would have done it to derive the ideal gas law, I found that the area of the horizon must evolve in a way consistent with or determined by Einstein's equation. When we started this conversation, you said you went into graduate school because you wanted to understand the quantization of maybe space-time itself. Like, how far does this quantization principle go? It doesn't sound like anything here implies space-time is not continuous. It doesn't sound like space-time is discrete. It still sounds like you're assuming a continuum. Yes, you're right. Initially, when I first confronted the finiteness of black hole entropy... Why isn't it infinite, given that there seems to be an infinite entanglement? I thought perhaps the answer was that there's some discreteness and there's some shortest cutoff. But I just gave you a different way of trying to answer that, which was that, no, no, no, it's because at very short scales, the gravitational interaction is so strong that space-time is very curved, and I can't even distinguish which side of my imaginary boundary my degrees of freedom are living on. And that doesn't require discreteness, it looks like. So I think, yeah, this line of thinking led me away from the idea of discrete space and time, at least for the moment. I think in the long run, it will lead back to that. But this relates to some other questions that you teed up to ask me, which is about like, what is the relation between emergent... gravity and space-time and the problem of quantum gravity. Like, where are we on the path? What is the role that thermodynamic reasoning and accounting of the Einstein equation as an equation of a state could play in leading us to better understanding of quantum gravity? And I do have an answer I'll give you for that. I think of it as analogous to the role that thermodynamics played in the history of physics so far. So think about when... Carnot initially was trying to account for a theory of the efficiency of heat engines. He had the concept of caloric, which turned out to be an incorrect version of the concept of heat. But it was sort of right, and he actually got a correct thing. That's why we call it a Carnot cycle. He inferred that there's a maximum possible efficiency of a heat engine. which is attained by a reversible heat engine. But then other physicists came along after him, like Clausius and Kelvin, and refined it and said, no, actually, that was a good idea, but. But actually, there's no such thing as caloric. Caloric is really just a form of microscopic energy of two degrees of freedom, like kinetic energy and potential energy. And moreover, unlike what Carnot thought, caloric is not conserved because... It's heat, and heat is not conserved. Heat can do work, for example, and you can lose the heat and turn it into work, partly. Or you can create heat when you didn't have it to begin with, like by friction or something. But nevertheless, the process of figuring out, well, why was Carnot getting something right but not everything right led physicists to a better understanding of what is the nature of heat? And that led into also what is the nature of statistical mechanics? Like what is, how do we account for the gases in a heat engine from a microscopic viewpoint using statistical mechanics? So, and then another example is with quantum mechanics. Late in the 19th century, Max Planck is trying to understand How can we apply this thermodynamics, which seems to work great for gases, to electromagnetic radiation? What if I have an oven in thermal equilibrium full of radiation? Let me try to count its entropy and account for the distribution of energy among its frequencies or wavelengths. And that was actually impossible to do with the physics that he had at the time. But he found a formula that worked perfectly, the Planck distribution. Then he tried to account for... okay, I better find a theoretical explanation. Why is this the right formula? And he tried to do it with the physics he had, and he couldn't, because physics needed a new idea, which is quantum mechanics, in order for that to make any sense. So the effort, see, here's the deal. Thermodynamics is a very, I call it, fault-tolerant theory. It can get some things right without actually having the correct foundational microscopic picture. And in fact, you can even have fundamental mistakes. Like Carnot had the mistake, he thought that caloric was fundamental and that it was conserved. And it wasn't. But he still got the right answer for the maximum efficiency of a heat engine. Interesting. That it's a universal maximal efficiency determined by the temperature of operation and the temperature of the reservoir that it flows to, that the heat flows to. That's amazing. Similarly, I think of what I'm doing in that kind of a way. I'm using robust thermodynamic concepts that are probably going to be correct no matter what the right microscopic picture of space-time and quantum gravity is. And some of what I'm trying to do is probably nonsense the way Carnot, some of what he was doing was nonsense. But it's pushing us into the right place, asking the right questions, confronting us against the right problems. that hopefully can lead to a refined understanding. Now, whether that refined understanding will require space and time to be discrete, ultimately, I don't know. I suspect it will, but that's pretty much purely a bias based on almost philosophy. You know, if you ask, what is non-discrete space-time? What is the continuum? What is a real number? You say that I was treating space, general relativity and all of physics today uses real numbers to coordinate space and time. What is a real number? If you think about it, it's a very idealized extrapolation of a notion of counting. And I think it's most likely that it's not an idealization upon which the world is built. Do you see what I mean? At its fundamental level. It's just a convenient idealization so far in physics. But that's a side question of whether we'll ever get there to a discrete understanding. Well, what sort of discretization of space-time do you imagine? Because it can't be, well, I don't imagine it could be a naive one where you just discretize space because then you would break some of the other symmetries that are important. Exactly. Absolutely. And you also can't, for similar reasons, you can't discretize time just naively. It can't be like a lattice. Moreover, it actually has to be non-local in some sense. I actually thought about this in... Relation to another question that you sent me, which is, if space-time emerges, what does it emerge from? Right. So this is related to the question we're talking about. So there's a very interesting observation by Don Marolf of UCSB about a constraint on possible emergence of gravity. He made a pretty cogent argument that gravity cannot emerge. Gravity, I would say, in space-time also. from a system which has locally defined observables that can be simultaneously precise at space-like separation. So technically what he's saying is it can't be described by commuting operators. Sometimes people try to make up an analogy between spacetime and condensed matter systems. And there's even papers about emergent gravity and condensed matter systems. And it is possible to actually have emergent spin-to effective field theories, but they are not gravitational. Merrill made the observation that if something really behaves like general relativity emerges that way, the Hamiltonian that governs its time translation has to be a flux integral at the boundary, let's say a large spatial boundary. And then he inferred from that that no system with that property can emerge if its starting point is based on local kinematics with observables that commute with each other at space-like separation. This is a bunch of technical words, but the concept of it is that there must be a non-locality built into the very structure from which space, time, and gravity are emerging. So, like you said, it can't be something naive or simple-minded. It's not just discretizing. I don't know what it is, frankly. I think it's sort of beyond my... conceptual horizon at this point to be able to do it. Although I must admit, I play around with ideas sometimes on the side. Yes. Like sort of what if, what would be the simplest discrete thing I could build a universe out of? And I try things out. On the side, but not published. No, although I'm thinking of publishing something soon on an idea. But I don't see a direct connection between that idea and the physics we know well. So it's really kind of a flaky idea, and that's respect. In one of your talks, you had mentioned that Lorentz and Poincaré, they were trying to make sense of the infinite energy of the electron, the self-energy. And so they said, OK, maybe the electron has some extent, but then they need to study the structure of the electron. And then Einstein came about and said, just forget about all of that and just start to study and stipulate the Lorentz symmetry. And we'll concern ourselves with the structure of the electron later. And that turned out to be the correct move. And that some problems shouldn't be solved right now. So do you think the nature of my question of what does space-time emerge from, if it emerges, is a question that shouldn't be tackled right now? I only know one way to... I wouldn't say that, because we do know actually one insight that kind of is along that direction, which goes by the name of holographic duality or gauge-gravity duality, ADS-CFT. So we've learned from... It actually emerged from string theory. although the idea doesn't really require string theory to be part of the story, that there is a pretty concrete framework in terms of which we account for physics in space and time by using a spacetime of one less dimension with no gravity. And that's the ADS-CFT duality. And in that context, spacetime in the bulk emerges in a kind of fuzzy way from a sharp spacetime on the boundary. So that's a pretty significant, I think, insight and step forward in our path towards understanding quantum gravity. It's a kind of strange step that bothers me because in that framework, one has reduced everything to what's called a conformal field theory on a fixed conformal geometry with no gravity. Gravity is just an effective thing that emerges from higher level description of phenomena of that. But then you have to ask, okay, well, wait a minute, where did this conformal geometry on which this lower dimensional theory lives come from? And why is it just sitting there rigid? It's like, you know, we made a big step in going from... from Newtonian gravity and non-relativistic physics to general relativity, when Einstein realized that the inertial structure of space-time is not fixed, you know, once and for all laid down by God or whatever, but it's part of the dynamics of everything that's going on. But in ADS-CFT duality, the conformal geometry on which this conformal field theory lives is just fixed at the beginning. So I think probably most people have the idea that that feature of this duality is probably not fundamental. Like if the duality is leading us to something that's truly fundamental about the nature of space, time and gravity, that picture is just a stepping stone towards it because it still relies on a sharply defined, rigid, conformal geometry. Two quick questions about this. So some people say that you could start with the bulk and recover the CFT, and you can go from the CFT to the bulk. So they're dual to one another. If that's the case, why would we say that gravity emerges from CFT, not the other way around? If they're dual, it doesn't sound like you can privilege one over the other. Right. I think they're not really dual. I think the relationship is not really symmetrical in the sense of a duality of two completely equivalent things. One side of this duality is very sharply defined, and in fact completely understood from the viewpoint of contemporary mathematical physics and quantum field theory. The other side is kind of fuzzy, and its full nature is not understood, and the concepts we use to describe it are approximate. So in that sense, I think it's not a symmetrical duality. I mean, to be more concrete, like, you know, what is it that's dual to the CFT? Is it just certain quantum fields and gravity? No, we have to include strings. Okay, is it just strings, quantum fields, and gravity? No, we actually have to include D-brains. Okay, so is it just D-brain strings and quantum fields? Well, then which D-brains and in which topology and which, you know, it's just complete. There's a kind of, I think the answer to all those is, well, it depends on the state of the conformal field theory. There isn't like a single bulk description, and there isn't a sharp bulk description. That's my interpretation of it. So it's not CFT-ADS duality. It's CFT-ADS plus strings plus dbrains plus so-and-so plus dot dot dot unknown question mark duality. That's good, in my opinion. Then my other question was going to be, if you want the dynamics on the CFT to not be fixed, in terms of the the space time then wouldn't that just be saying cft plus gravity is dual to something that's gravity like why would you want that isn't the whole point to recover gravity yeah for sure well gravity and other things space you know i'm not i'm not saying we should add gravity into it i'm just saying maybe there's too much in it to begin with uh-huh um it has too much rigidity to it it seems to me to be like absolutely fundamental It also has complete arbitrariness, like which quantum field theory do we plunk on this conformal geometry? Well, in one of the cases, it's a four-dimensional super Yang-Mills theory with a group S-U-N and certain field representations, right? I mean, it's a particular quantum field theory. So I think I'll just say again that it's just, it's a stepping stone, but it can't be. anything like a fundamental description. Brian Greene suggested that space-time is fundamentally woven with wormholes that connect and tangle quantum degrees of freedom. Have you heard of this? It's an extension of ER equals EPR. Right. Yeah, I have heard of it. What do you make of it? So ER equals EPR. That's Einstein-Rosen equals Einstein-Podolsky-Rosen. Einstein-Rosen refers to the... maximal extension of the Schwarzschild solution, black hole solution of general relativity. It's a kind of weird space-time that has, as you go in towards the black hole, you go through a throat and come out the other side, and there's a whole other side of the universe. And the throat that connects the two sides is called the Einstein-Rosen bridge. And in the context of ADS-CFT, what is the dual conformal field theory to this kind of a configuration? The answer was it's actually two CFTs. So we actually have a CFT that's kind of associated with the asymptotic region on one side of spacetime and one on the other side. Right. But then in what sense are they connected to each other? You could imagine they're completely independent quantum field theories that have nothing to do with each other. Then they couldn't be dual to a single spacetime which is connected one side to the other. And the answer is that in the context of ADS-CFT, if the quantum state of the two conformal field theories is correlated in an entangled way, so it's basically some giant Einstein-Podolsky-Rosen pair of CFTs that are extremely entangled with each other, then the space-time that's dual to that has this Einstein-Rosen bridge connecting the two sides. That's where the idea of ER equals EPR came from initially, I think. Now you could say, okay, but is it only a property of that very special situation or can we generalize it? And Suskind and Maldesena, I think coined the ER equals ZPR term to suggest that this connection is not just a property of that one very special situation, but it's actually a very general thing. And in fact, this kind of entanglement applies even in a single ADS space. So if you, let's see, can I explain this? Yeah, it gets pretty technical to explain this, but let me try to boil down to the essential thing. Remember we talked earlier about the entanglement of the vacuum of quantum fields when we chop space in half by an imaginary division, right? But every place you chop space has this huge amount of entanglement between the two halves in the vacuum state. And you might say, well, what's special about the vacuum? Well, nothing is special. If I add a bunch of particles, let's say I add everything in this room. The state is still very close to the vacuum state. And at very short scales, I still have the same entanglement that I would have had in the actual vacuum state. Wait, why is it if you added everything in the room that the state is close to the vacuum? Because everything in the room is operating on a scale of order of centimeters and meters and millimeters, or even of atoms on a scale of angstroms. But the lion's share of the entanglement is happening at much smaller scales. Like way down to the Planck scale, which is where it's cut off somehow. So essentially all this enormous amount of entanglement exists no matter what state we're in when we divide space in half. So the idea is that that's what it even means to have two sides of a boundary of space. Suppose I did the following thought experiment. I take the vacuum of space, I put my imaginary boundary, which has a huge amount of entanglement on the two sides, okay? And then I remove... All of that entanglement by modifying the state on this side and modifying the state on this side and disentangling it until I've got it completely separated so that the state here is totally uncorrelated to the state here. What would happen then? Would I still have a space that's connected between there? Actually, I would have an infinite negative energy density. I would have a state whose gravitational back reaction is so big that it probably sort of cleaves. space into two halves. The idea is to take this maximally extended black hole space time that I started talking about with the two CFTs being entangled and that being dual to the Einstein-Rosen bridge and realize that that relationship between entanglement and connectivity of space is actually a general one. The fact that space in this room is connected from this side of my imaginary boundary to this side has something to do with the fact that empty space is full of entangled vacuum fluctuations. Another side of this story has to do with the metric. So, so far, I've been only talking about the quantum field fluctuations, right? But I think I mentioned earlier that there are two things that fill empty space always, the metric and the vacuum of the quantum fields. I suspect that this is a passing stage in the history of physics, that we treat those two things separately, that there isn't really a separate metric. degree of freedom. In fact, if you just show me the vacuum fluctuations, I can measure the metric in the behavior of the vacuum fluctuations. The metric is encoded in the nature of the correlations of the vacuum fluctuations. So the metric is kind of superfluous and redundant in the description if I just knew the vacuum fluctuations now or the vacuum state. That gives rise to the idea that maybe we should try to rewrite quantum field theory and get rid of the metric. And just express anywhere that when you write your quantum field theory down where you need a metric, just put in the metric that you extract from the quantum field state itself. And that way get a self-consistent scheme where the metric is strictly emergent from the quantum fields. That's also something I've thought about and even worked on a little bit. But I suspect in the future we'll find that the metric is... needs to go as a fundamental ingredient in the recipe. How have others taken your entropic idea of gravity in ways that you either agree with or disagree with? So one small technical extension of it has to do with can we go beyond general relativity adding higher curvature terms to the field equations? I've worked on that and so have other people. I sort of agree with it, but I actually think it might be all wrong because... To resolve the contribution of the higher curvature terms, I think might require working on such a small scale that the idealizations that I made in my original derivation don't apply anymore. I don't have a good enough control of the definition of the heat in the Clausius relation. I don't have a good enough definition of the local Rindler horizon because I have to take curvature into account. So I'm not convinced yet that there's a meaningful way to include higher curvature terms. But I don't think that's really what you have in mind because that's just a sort of a slight technical extension of what I did, if it worked at all. There's a bunch of other ideas out there that related to the relation between thermodynamics and gravity. And to be honest, what I've seen looks not very closely related to what I've done and also not as conceptually clear from what I can tell. On the other hand, I took it in a different direction in a paper in 2015, 10 years ago, which I think was a significant improvement of what I did back in 1995, which was to focus not on local Rindler horizons, but to focus on regions of space that are ball-shaped. And I formulated this maximal vacuum entanglement. hypothesis, which seems to be a different way of inferring the Einstein equations, and probably a better way to understand the relation between the horizon entropy and boost energy. I don't know how much you want to go into it, but it's a more statistical approach to this relation as opposed to thermodynamic one. Well, before I get into that, I'm confused about something you said earlier. So let's say you have this boundary and then you have some entanglement across it. You were saying something like if you want to disentangle this, like cut the threads, it's as if you're putting in what? Information or energy? You would have to put in a huge energy to cut the threads, and that energy would have a huge gravitational effect. And then you said that it would cleave them apart as if they were separate. But isn't it the case that when you have gravity, it would push, it would pull together? So I wasn't sure about the metaphor here. It's like, I know, maybe it's not a metaphor, but you're putting in information or energy, and then why are they going to move apart? Yeah, I don't. I didn't mean that they will move apart. I meant that any physical connection, I won't be able to pass through them from one side to the other like I could normally. I see. What exactly would happen, I'm not sure. It's related to this idea you might have heard come up a few years ago of the firewall. There was an idea that to explain the black hole information paradox, we had to invoke the concept that actually a black hole horizon is a... is not a smooth place in space-time, but it's actually got quote-unquote firewall due to an infinite energy density there that kind of separates the inside from the outside. And there again, it wasn't talking about separating, like literally peeling them apart and moving them away from each other, but it was like putting a boundary in which regular space-time doesn't even exist, so you couldn't hope to go from one side to the other as you normally do. Now, it's an interesting question, what would happen? Like, could I calculate? Using general relativity, if I put in a planar boundary with an infinite energy density and the correct pressure to correspond to the state I would get by clip-snipping all those entanglements and removing them, that would be some extremely excited state of the quantum field. It would have a huge fluctuating energy momentum tensor. Can I describe the space-time that gravity would bring about in the presence of that stress-energy tensor? I'd like to know the answer to that. I once started trying to figure that out. I never finished. I never got anywhere with it. But I think it's perhaps possible to get somewhere in the nature of the curvature singularity that would appear there. You know, is it that space would just close off on each side? And in that sense, it would be cleaved? I don't know. But what I do know is it would be a situation where you simply couldn't pass through unscathed from one side to the other of the wall. Something we haven't talked about was how observables on the boundary must stay on the boundary, referencing Marolf's work and how that's connected to diffeomorphism invariants. And then there was something else I wanted to talk about, about the gluing. I forgot what it's called, Karunov or Karnova, Karnova or Korova gluing. Oh, yeah. Let's see, what was the name of that guy again? It's a mathematical relativist who showed that you could create solutions to Einstein's equation that—is that what you're talking about? Yeah. Yes, yeah. That outside of some region, they're indistinguishable. But they're actually very different on the inside. Yes, yes, exactly. Why don't you explain at two levels, one for a layman and then one for a graduate student or a physics researcher or what have you, about diffeomorphism and variance, what that has to do with that observable's on a boundary, what the heck that has to do with the black hole information paradox and Merolff's work. By joining, you'll directly be supporting my work. and helping keep these conversations at the cutting edge. So click the link on screen here, hit subscribe, and let's keep pushing the boundaries of knowledge together. Thank you and enjoy the show. Just so you know, if you're listening, it's C-U-R-T-J-A-I-M-U-N-G-A-L.org, KurtJayMungel.org. Yeah, well, this is all Merrill's idea that I embraced. I mean, I thought it was a great idea and kind of compelling, although the conclusion I drew from it is not endorsed by Merrill himself. So you should interview him too. But yeah, so the key thing is that as a consequence of what is diffeomorphism in variance? Okay. In general relativity, the symmetry is so huge that the way we coordinate space and time, the numbers we assign to label points in space and time are completely meaningless. And that led to a lot of confusion, even on Einstein's part, even when he's the one that figured out the theory. But it's a key property of the theory. And one consequence it has is that the dynamics of everything inside a bulk of space-time is generated in this mathematical sense by the Hamiltonian operator that actually is a surface integral at the boundary. Maroff calls it the gravitational flux integral. It's sort of analogous to the way, and it measures the total energy inside the system. So you might be familiar with the fact that you can measure the total electric charge in a region of space by surrounding that region with a big surface and measuring the flux of the electric field through the surface, and that'll tell you how much charge is inside there. Similarly, in gravity, if you measure the flux of this quantity very far away that includes everything in space, you'll know how much energy is in the space. But energy is the quantity that is conserved because of time translation symmetry and in quantum mechanics, the operator that describes energy is the generator of time evolution. And so Merrill's point is, since we know that in a generally covariant theory, or diffeomorphism invariant theory, the Hamiltonian is a boundary term, then we know that any observables that we measure at the boundary, when we try to evolve them forward in time, we would take quantum commutators of those observables with this boundary Hamiltonian. So everything we would be calculating would be taking place within the algebra of boundary observables. So if that algebra is closed, meaning when you take a commutator of two things in it, the result is another thing in the same algebra, then the observables at the boundary would evolve into themselves over time, over any amount of time. And that means that any information you had about those observables at a given moment of time, some initial time, you would also have access to that same information at any other time. Because the relation between the observables at one time and another is completely governed by the algebra at the boundary. That was Merrill's point. And he called that boundary unitarity. That has implications for the black hole information paradox, which is... Suppose I throw some stuff into the space-time from the boundary and I aim it so it collapses and forms a black hole, let's say. The black hole emits Hawking radiation and evaporates. And quantum field theory makes it look like, well, what's coming out of the evaporating black hole is completely random and information is being lost. Whatever information about this, whatever I sent in to form the black hole, that information is wiped out and lost because all I get coming out of the black hole is random Hawking radiation. And that's kind of the nature of, that leads to the black hole information paradox. It seems like the information I had initially about what formed the black hole got lost. Actually, there's even more information that got lost because the entanglement we were talking about earlier between a quantum fluctuation of a field and its partner behind the horizon, that correlation also gets lost when Hawking radiation happens. So it looks like when you just think about quantum field theory locally, You are losing a lot of information. But Marolf says, oh, but it can't be that way. Any information you had initially, you'll never lose at the boundary. So that's good. But then what about the argument that says we lost all that information? Right. But think about that argument. It used the concepts of local quantum field theory. Like it said, oh, but if I go down near the horizon of a black hole, I have these entangled pairs. I'm now losing that entanglement. But that information is not described by a local observable in general relativity. This is where your earlier question about how do you get rid of paradoxes by realizing that the question you're asking is not meaningful. So you're asking, what happened to the entanglement between the fluctuation and its partner behind the horizon? Didn't I lose it? Haven't I lost unitarity? But the thing is, in a diffeomorphism invariant theory, that entanglement between a quantum fluctuation and its partner is not a meaningful observable. Of course, it's meaningful approximately. If I just jump into the black hole and I set up a little laboratory as I'm falling across the horizon, I could measure that. But that's a different question than the kind of fine-grained question that's being asked in the black hole information paradox. which is what about all of the entanglement of everything, of every degree of freedom? So my resolution of the paradox would be to say, you didn't have any right to say that you lost that information in the first place, that kind of localized information, because it's actually meaningless. Strictly speaking, if you're trying to make an accounting that keeps track of every epsilon of entanglement, and that's what's needed to address the black hole information paradox. then you better not use these approximate notions of observables, which don't really apply in a dipheomorphism invariant theory. You have to take into account what's called the gravitational dressing of all of your observables. You have to localize where you were in space-time when you measured that correlation. What was it you measured? How do I know what point on the horizon at what time that particular correlation existed? You could say, well, I jumped in. You know, at 10 o'clock, my clock passed a certain amount of time. You have to refer everything to a reference system and take into account the gravitational effects of your reference system. And what Merrill's argument says in a nutshell is, okay, if we just stay at the boundary where we have a well-defined reference system and we only talk about well-defined observables at the boundary, then we're never going to lose any information about those observables. And therefore, there's no paradox because we're not asking the wrong questions. Now, the viewer may be wondering, what paradox question was I talking about? Just so you know, we cut out the question because it wasn't the right time. It took us off course, but I'll just restate that question now for the audience. The question was about paradoxes. And at some point... Well, not at some point. You want to resolve paradoxes. How do you resolve them? What are the different methods? In one of your lectures, which I'll put on screen, you suggested that the way that we've historically resolved some paradoxes in physics, like the twin problem paradox from relativity. was to change what is a meaningful question. Right. So that's what you were referring to. Yes. And well, so do you want me to articulate that in the case of the black hole information paradox? Well, I would like you to talk about some of the previous paradoxes in physics and then how they were changed or resolved by saying, well, such and such is not meaningful, but this is meaningful. And then talk about the black hole paradox. Right. So we'll, for example, let's say the twin paradox in special relativity. If you have two. Two twins that are the same age, but then they separate from each other and they go through different life paths. One might accelerate far away and then come back and they come back together. A different amount of time has elapsed for the two of them. So that seems paradoxical if we have the idea that actually there's a common time that everything experiences in the universe and we could just look at the cosmic clock that's ticking for both of us. And it's ticked the same amount for me as it has for my twin. So when we come back together, we must have aged the same amount, right? And the answer is wrong. Because what is the nature of time is not a cosmic clock. It's actually a property of a particular path through space and time. Time is like the length along a curve in space-time. It's the time along a curve in space-time. It doesn't have any global meaning. So we deny the meaningfulness. of the premise that made it seem paradoxical in the first place. Another example I gave, I think, in that talk was the Gibbs paradox of entropy of mixing. And, well, that's a technical situation to describe, but the resolution of it was that things that you thought were, it was meaningful to distinguish from each other, to count as separate, actually are completely indistinguishable. So it was meaningless to count them as separate in the first place, to count them as distinct in the first place. Okay, so now use that to talk about the black hole paradox. We seem to have a paradox because on the one hand, when you just look at quantum field theory as a description of something happening in a space-time, it looks like the formation and evaporation of a black hole is destroying information. That is, the accessible information, once the process is complete of formation and evaporation, We have random stuff that came out and we can't reconstruct from it what went in. And that's paradoxical because there are other reasons to think that we can't possibly lose information because quantum mechanics says everything evolves unitarily. That means it's a mathematical term that has the implication that all information is perfectly preserved at all times. It's transformed from one form to another, but it's never lost. No new randomness is introduced according to quantum mechanics that could destroy this information. So that's why it's considered a paradox, because there are two things that people think both seem correct, local quantum field theory, unitarity of quantum mechanics, and yet they seem incompatible when a black hole forms and evaporates. And my take on the paradox... which I get from Marolf's boundary unitarity argument, is that actually one half of that argument is just wrong. The local quantum field theory analysis is concerned with quantities that aren't even well defined sharply enough to formulate the paradox. That is, the idea of the information in entanglement across the horizon of a black hole somewhere, or the information that we sent in as it fell across the horizon. It's not consistent. It's not an observable in general relativity because we haven't pinned down the location in space and time and the quantities that we're talking about measuring sharply enough for it to be a well-defined observable. Make that more concrete. So how do you decide whether or not the information has been destroyed when a black hole forms and evaporates? Let's say you could gather up all of the Hawking radiation that came up afterwards. You're supposed to put that in your laboratory and make the most refined, precise quantum measurement of the state of that radiation and all of its correlations with its different parts with essentially like infinite precision. And to check whether or not you've lost the information, you have to measure it extremely precisely, okay? But the thing is, you have to measure it more precisely than we've even accounted for the information loss in the first place. Because when we tried to make the argument that there was a paradox involving loss of information and entanglement and so forth, we weren't really talking about precisely defined observables. Diffomorphism invariance introduces a challenge when you try to define an observable that doesn't exist in non-gravitational theories. In quantum field theory without gravity, you could say, I want to know the value of, let's say, the electric field squared at this point in space at exactly this time. Yes. And that should have some value. Well, it's a quantum operator, but it has some matrix elements and some expectation value. It's a well-defined thing in the theory. Maybe I should actually smear it over a little region to make it really well-defined. Sure. But I don't have to worry about saying, well, where was the point in time that I did it? I just say, well, it's, you know, it's like 10 centimeters from the edge of my desk at 3 o'clock in the afternoon, etc. And everybody just accepts that's defined what I'm talking about, where and when and what I'm measuring. But with general relativity, that doesn't work. Because there's no, I can't just refer to coordinates. The coordinates become meaningless in general relativity. To say where it is, I have to actually talk about the desk, that it's near. And then the desk has a gravitational field, and that affects the geometry itself. And actually, of course, I can't just talk about the desk, because where's the desk relative to the space outside? And where's the Earth relative to the sun? And where's the Milky Way relative to everything else in the universe? To pin down what you mean, in general relativity, you have to introduce the whole system and then make a kind of self-consistent description of what it is you've measured. Now, obviously, for practical purposes, you can often completely ignore that. But that's because there's a pretty stable building that I'm working in every day. So if I tell somebody, come to room 3151 at 2 o'clock. The quantum gravitational corrections to the meaning of that statement or the fuzziness is not practically relevant because we live in a pretty stable world on the timescale of my lifetime or something, right? Or at least of my week. Yeah, speak for yourself. Right. But the point is that when you're asking a question like the galactal information paradox, you're requiring almost infinite precision. on measurable quantities, and therefore those practical purposes definitions of observables become inadequate to the task. Marolf's viewpoint said, okay, let's just take the big view out at the boundary, where we kind of turn off gravity because we're at the asymptotic region where gravitational fluctuations are not relevant, and we only allow ourselves to talk about observables there. Then can we formulate the paradox just in terms of those? And it seems to me what Marov told us is, no, we can't. There's no paradox then. Everything evolves unitarily. When you were giving the analogy of the sphere for the electric charge and you're looking at the flux on the sphere, that's a spatial boundary that we're putting. And it's not even the full boundary. It's just a spatial circle or sphere. Sphere, yeah. Now for this boundary, is it the boundary of space-time, not just a spatial boundary? Yeah. Yes, of space-time in the sense that it's a spatial boundary that's extending through time as well. Okay. So it's persisting in time at some large radius. Does Meroff's argument rely on it being a compact space, like the spacetime must be compact, or does it matter? No, it doesn't. The sharpest version of his argument works with an asymptotically anti-desider geometry of spacetime, but he did argue that it could also apply in an asymptotically flat spacetime. Where it would not apply is in a compact space, like our universe might actually be compact without any boundary. And in that case, we couldn't formulate his argument the way he has done. I find it, even though I don't think the universe we live in does not have an asymptotically anti-desider region, presumably, I still think it's highly useful as a kind of theoretical laboratory to just restrict attention to those spacetimes that do have that kind of an asymptotic boundary, just to make a sharp formulation. of some theoretical statement we have control over. We're not asymptotically desider? Anti-desider. Yeah, we're not asymptotically anti-desider, but we are asymptotically desider. Well, we don't know. You mean in the future? We might be, but we don't know yet. Actually, there's new evidence, remember, from some new observations that the dark energy might actually be decaying. It's not constant in time. There's a great economist article on that, on the DESE results, and I'll place that on screen and in the description. Great. Yeah, so it might be that we don't. But in any case, that would have been a time boundary, not a space boundary. Okay, so but there's an interesting problem with our issue that Merrill's explanation raises, which I should mention because I make it sound a little bit easier than it is. to understand how he gives, what the nature of his answer would be. Well, the answer that I extract from his statement. Namely, it's one thing to say that you never lose any information in this boundary algebra. It's another thing to say, okay, what am I supposed to measure to recover the information? Like, where is it stored? In what sort of measurements? And I think we don't really know that. I think my interpretation of it is that it's in the, like multiple moments of the gravitational field and their quantum correlations with each other. There's very interesting work by Suvrat Raju and his collaborators have a lot of interesting work trying to characterize what you would have to measure at the boundary to pick up on this information, like to recover the information. And they're very complicated observables involving very high products of operators at very small scales. But I don't think that invalidates the idea. I think it actually helps the idea to identify something about the kind of observables you'd have to measure to extract the information. What is it exactly about black hole physics that the black hole solutions to general relativity provide some insight into GR more so than other metric solutions? So, first of all, they have singularities inside them, which means that space and time break down somewhere inside the black hole. And there are zillions of black holes in the universe, and new ones are formed all the time. And every time that happens, space and time as we know it end somewhere inside. Tell me more about that. Space is normally, you can think of it as a series of nested spheres, if we pick an origin. expanding of larger and larger radius that fill up space. But inside a black hole, instead of them, spheres getting bigger and bigger area, they have like the same area, but there's still a distance between them. Their area is not increasing. Space gets stretched out like that. The spheres get smaller and smaller. The length gets longer and longer until space is literally like stretched and squeezed into a filament. And then it just maybe ends. So it's a fundamental breakdown of their basic concept of space and time inside black holes. That's one thing. Also, of course, black holes led us to black hole entropy and Hawking radiation and the whole idea of the vacuum being thermal when you restrict to one side of a boundary. Also, the attempt to understand black hole entropy is what actually led Maldesena to his ADS-CFT. conjecture, which now people think is a pretty solid thing. So the ADS-CFT, it's string-inspired but not string-contingent. Now this whole entropy from black holes, you have found that this entropy is not just something that characterizes black hole, but is a property of spacetime itself. So that implies to me it's black hole-inspired but not black hole-contingent. Right. Yeah, absolutely. But I think you were asking me, like, what did we learn from black holes or why did black holes play an important role? Right, right. In other words, what is it about black holes? In the same way, string theory has plenty that's string-inspired but not string-contingent. It seems to me like there's plenty that's black hole-inspired but then turns out to not be black hole-contingent. What is it about black holes that allows for that? I also have the same question for string theory. What is it about string theory? Let's imagine it's not the actual theory of everything. Well, then what would it be about string theory that's giving such insight? Why would it be? But that's a question for a string theorist. Note, I have a three-hour presentation on an overview of the current state of string theory at the graduate level. Link on screen and in the description. I think this has more to do with just how does physics evolve in general. I mean, why did heat engines lead to thermodynamics and statistical mechanics and ultimately quantum mechanics? Well, it was just some place to focus our attention where fundamental principles were at play and they led physicists down a path of discovery. So black holes are exotic objects that lead us into strange situations to think about and try to understand. And that means that we're going to put our theories to the test and run into things we don't know how to explain. thereby hopefully extend our knowledge. So tell us about how your work compares to Eric Verlindes. I don't know. I haven't been able to really understand in detail what Eric's ideas are. How about Ramsdonk, if I'm pronouncing that correctly? Ramsdonk, von Ramsdonk? How does your work compare to his? The thing we've discussed so far that... Relates to what he emphasized was this ER equals EPR idea and the role of entanglement in the vacuum, in the structure of space, in the connectedness of space. So I think we see eye to eye on that. In the context of ADS-CFT, Mark and others also managed to derive Einstein's equation in a kind of statistical way using the concept of entropy. and equilibrium. And that actually is what inspired me in my 2015 paper to try to localize what they did without using ADS-CFT. So there's a quite close link between those two things. This gets us into the Ryutaki and AGI entropy. So there's a connection in ADS-CFT between entropy in the conformal field theory. across a boundary of a region and geometry in the bulk space-time that's dual to that region. And the specific geometry that it's linked to is the area of the surface, the minimal surface area that ends on the boundary at the boundary of the boundary region. Let me give the simplest example I can think of of this. Let's say we have a boundary that's like a sphere and we decompose it into two hemispheres. Okay. Then in the boundary theory, between the two hemispheres, there's a circle. And there's entanglement entropy across that circular boundary between the two halves. But in the bulk space-time, that circle is the boundary of a big disk. And the area of that disk is supposed to be divided by 4g, g being Newton's constant. the area of that disk divided by 4G. In other words, the Bekenstein-Hawking entropy associated with the area that divides the space is supposed to be dual to or equivalent to the entanglement entropy in the conformal field theory between the two halves of the two hemispheres. That sets up a direct link between entanglement entropy in the conformal field theory and geometry in the bulk. Then you can imagine the work of Mark van Remsenk and other people on the that sort of related to what I did is they said, well, okay, suppose instead of just considering one state, we look at all different states of the boundary theory. They have different amounts of energy in them. The geometry in the bulk is varied. The area varies in a certain way. We know something about the relationship in the boundary theory between entropy variation and energy variation, not to do with gravity, just the relation between entropy and energy variation. What does that imply about the gravity in the bulk? Could we derive the Einstein equation? And they did manage to derive first just the linearized Einstein equation for very small changes of the state. And Mark and Brian Swingle had an argument that they could extend that even to nonlinear changes of the state. And when I saw that work... is when I thought of trying to basically emulate that line of reasoning, but without using the CFT boundary, but just choosing my own local region in space with its own local boundary. And I found that I also was able to infer the Einstein equation from an assumption of maximal entanglement in the vacuum. Is there anything about your approach that rules out classes of string theory or loop quantum gravity or any of the other approaches to quantum gravity? I don't think so because I'm just looking at things. Remember I mentioned earlier how thermodynamics is fault tolerant and doesn't require you to know about the microscopics? Yes. So in that sense, I think we're working like the level I'm thinking about with this thermodynamic reasoning or even the statistical one using quantum field theory is kind of immune or blind to the fundamental substructure. So what are you thinking about these days? Well, one thing is I'm thinking again about the principles that went into my prior work that we've been talking about, trying to rethink some things. One thing about my 2015 paper that I found extremely striking was that when I said that I assumed the entropy is maximized, I had to say maximum with something held fixed. So what did I hold fixed? If I'm talking about a ball-shaped region, I could have held the radius of the ball fixed, or its area, or its volume. And it turned out I had to hold the spatial volume of the ball fixed in order for the Einstein equation I inferred to have the correct relationship between the gravitational constant and the Bekenstein-Hawking entropy of the boundary. I find that really striking because... It means that there's something special about holding the volume fixed. And I have no idea why I should hold it fixed compared to, say, the radius or some other quantity. I mean, it's a natural quantity to hold fixed. But it's a very specific conclusion. I would have gotten an inconsistent Einstein equation in the sense that the gravitational constant in my derived Einstein equation wouldn't have the right value for the area entropy to be area divided by four times that constant. It would have been some other numerical factor. And from the physics we know already from Bekenstein and Hawking, that would have been wrong. So the fact that there was some choice that worked correctly impresses me, and the fact that that choice was the volume requires explanation, and I don't have the explanation. Would graviton loop corrections shift the entropy's density relation to G, the alpha? I think they would renormalize G. And when we talk about like the Peckinstein-Hawking entropy, we're always talking about the gravitational coupling measured at large distance scales. So all those loop corrections are already subsumed into the value of the gravitational constant that we're referring to. If we could probe at smaller and smaller scales so we could start to see the running of the gravitational coupling strength, then we would see some change. Right. Do you imagine gravitons exist, or is there something about either your theory or your hunches that suggests it doesn't? I suspect they have to exist at some effective level, but I definitely don't think, I don't even think space-time and the metric is fundamental, so I certainly don't think they're absolutely fundamental. But I used to think, when I first did my 95 work, that maybe this thermodynamic perspective suggests that, you know, gravity isn't... governed by quantum mechanics at all. And I think that can't be right, because we know that quantum fields interact in a perfectly respectable and respectful way with gravity, and quantum mechanics is a kind of universal theory. It wouldn't make sense for two interacting things to be such that one of them is subject to the laws of quantum mechanics and the other thing is not. I mean, just completely not. So I think at some approximate level, it must be that gravity is subject to, at the effective level, to quantum mechanics, and therefore gravitons at some level exist. The analogy I like to bring up is a Bose-Einstein condensate. You know what that is? It's a quantum fluid made of a bunch of atoms. Microscopically, it's just a bunch of atoms cooled together to an extremely low temperature. They interact with each other, and they form a kind of fluid. And that fluid, or you could call it a quantum gas also, it supports sound waves, okay? You could say, okay, are those sound waves quantized? Are there phonons in a Bose-Einstein condensate? And the answer is yes. At some level of description, yes, there certainly are. But if you try to look at a sound wave with too high a frequency or too short a wavelength, It just disappears and you just see atoms. There is no such thing fundamentally as a sound wave. The ingredients of the condensate are just individual atoms altogether. That's a good analogy. Kind of think of it the same in space-time. If you don't probe it too closely, yeah, some effective gravitons must exist. Professor, it's been a blast. Thank you for spending so much of your time with me. All right, you're welcome. Of course you hit everything. You're a professional. Thank you. I've received several messages, emails, and comments from professors saying that they recommend theories of everything to their students, and that's fantastic. If you're a professor or a lecturer, and there's a particular standout episode that your students can benefit from, please do share. And as always, feel free to contact me. New update. Started a substack. Writings on there are currently about language and ill-defined concepts, as well as some other mathematical details. Much more being written there. This is content that isn't anywhere else. It's not on Theories of Everything. It's not on Patreon. Also, full transcripts will be placed there at some point in the future. Several people ask me, hey Kurt, you've spoken to so many people in the fields of theoretical physics, philosophy, and consciousness. What are your thoughts? While I remain impartial in interviews, this substack is a way to peer into my present deliberations on these topics. Also, thank you to our partner, The Economist. Firstly, thank you for watching. Thank you for listening. If you haven't subscribed or clicked that like button, now is the time to do so. Why? Because each subscribe, each like helps YouTube push this content to more people like yourself. Plus, it helps out Kurt directly, aka me. I also found out last year that external links count plenty toward the algorithm, which means that whenever you share on Twitter, say on Facebook or even on Reddit, etc., it shows YouTube, hey, people are talking about this content outside of YouTube, which in turn greatly aids the distribution on YouTube. Thirdly, you should know this podcast is on iTunes, it's on Spotify, it's on... all of the audio platforms. All you have to do is type in theories of everything and you'll find it. Personally, I gain from re-watching lectures and podcasts. I also read in the comments that, hey, toll listeners also gain from replaying. So how about instead you re-listen? on those platforms like iTunes, Spotify, Google Podcasts, whichever podcast catcher you use. And finally, if you'd like to support more conversations like this, more content like this, then do consider visiting patreon.com slash Kurt J. Mungle and donating with whatever you like. There's also PayPal. There's also crypto. There's also just joining on YouTube. Again, keep in mind it's support from the sponsors and you. that allow me to work on tow full-time. You also get early access to ad-free episodes, whether it's audio or video. It's audio in the case of Patreon, video in the case of YouTube. For instance, this episode that you're listening to right now was released a few days earlier. Every dollar helps far more than you think. Either way, your viewership is generosity enough. Thank you so much.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.72,
+      "text": "But that's crazy. That means that gravity somehow already knows about thermodynamics. Ordinary physics treats gravity as the curvature of space-time, something described by Einstein's field equations. In 1995, Professor Ted Jacobson uncovered a bizarre connection that explains or upends this view depending on your perspective. Jacobson demonstrated that Einstein's equations are actually related to quantum vacuum entanglement."
+    },
+    {
+      "start": 28.72,
+      "end": 57.81,
+      "text": "My name's Kurt J. Mungle, and on this channel, I explore theories of everything primarily from a theoretical physics perspective, as well as a philosophical one and a mathematical one. However, today is not a theory. It's actually a derivational result where seemingly separate phenomena of black hole thermodynamics, quantum entanglement, and space-time geometry are linked. Today, we talk about Corvino gluing, which is about how identical exterior measurements hide different interior realities. This actually questions determinism."
+    },
+    {
+      "start": 57.81,
+      "end": 81.43,
+      "text": "We also talk about information paradoxes. So is information ever truly lost? And what is information? Of course, we talk about entropy and we talk about quantum entanglement's role privileging quantum correlations rather than geometric structures. Professor, why don't you tell us about how you got started into physics? Did you think you were going to specialize in something else like math or perhaps something other than gravity?"
+    },
+    {
+      "start": 81.54,
+      "end": 109.24,
+      "text": "Yeah, I started as a kid. I liked math. I didn't know anything about physics until I got to my last year of high school. In fact, yeah, math was the homework I liked doing. As a kid, I would come home and do my homework and then my math homework and not do the rest of my homework. I'm similar. I was lucky to get a great physics teacher in my senior year. But before that, I had a chance to take physics and ask my older sister."
+    },
+    {
+      "start": 110.09,
+      "end": 139.64,
+      "text": "Should I do it? What's physics? She said, I think it's something about balls rolling down inclined planes. And I thought that didn't sound very interesting, so I didn't take it. But later on, I ended up taking it. I had a fantastic teacher. When I learned about quantum mechanics in that class, it seemed kind of shocking, particularly the fact that something like angular momentum is quantized. But angular momentum is made up of mass, velocity, and distance."
+    },
+    {
+      "start": 139.88,
+      "end": 169.82,
+      "text": "So how could angular momentum be quantized if mass, velocity, and distance are not quantized? A very naive kind of thought I had. But it sort of stuck with me that, you know, what is really quantization about and does it apply to space and time? So I went to college with that question in mind. And I was a physics major and a math major. I thought math was still easier for me in college than physics was. More natural for me to do math."
+    },
+    {
+      "start": 169.86,
+      "end": 192.99,
+      "text": "But I felt physics was far more profound in its significance. So I decided to give physics a try in graduate school and figured if I couldn't hack it, I would switch to math maybe. So I ended up in physics grad school and still hadn't worked on gravity. I did take a class in general relativity."
+    },
+    {
+      "start": 193.09,
+      "end": 222.3,
+      "text": "Maybe actually I just audited it even. I didn't even take it. John Archibald Wheeler was a professor at UT Austin when I was there. And I sat in one of his classes and had friends that were in that field. I worked on something in mathematical physics involving path integrals and spinning particles that obey the Dirac equation. But luckily I had met somebody at UC Santa Barbara when I was at a..."
+    },
+    {
+      "start": 222.85,
+      "end": 254.14,
+      "text": "research program there at the Institute for Theoretical Physics, who hired me as a postdoc. Back in those days, you didn't have to be so specialized. So you could be hired as a postdoc just for a general interest researcher, not in a programmatic way. But when I got there, I really learned general relativity effectively because my hosts were specialists in that area. And I ended up like segueing into that particular field. It's obviously a very natural field if your question is,"
+    },
+    {
+      "start": 254.37,
+      "end": 282.49,
+      "text": "What's the fundamental nature of space and time and how does quantum mechanics apply to them? So that's kind of how I got into gravity and physics together. Yeah, we're both similar in that we enjoyed math in high school and elementary school, maybe for you, for me as well. And then when I went to university, I did math and physics as a specialist joint degree. I'm more skilled mathematically, but I'm more interested in physics."
+    },
+    {
+      "start": 283.33,
+      "end": 312.92,
+      "text": "Yeah, I mean, for me, physics, honestly, it's even a sort of, it's a spiritual thing. I'm not a religious person, but I'm a spiritual person. I feel like my connection with the universe gets deeper the more physics I learn. My appreciation for the mystery of the universe just gets enriched by the physics perspective. So it just, it felt like a meaningful life path. Whereas mathematics felt like a really great game."
+    },
+    {
+      "start": 313.19,
+      "end": 351.71,
+      "text": "but a kind of sterile structure. I didn't know that you were a spiritual person. Well, I mean, not in any way that's related to an organized religion, but I don't see how you can't be spiritual when you stop and think about, I mean, what is the universe? What is life? What is consciousness? Did it come from somewhere? Will it go to somewhere? I mean, the huge cosmic questions leave you with a, I don't see how he could not relate to that on some kind of a spiritual level."
+    },
+    {
+      "start": 351.94,
+      "end": 382.17,
+      "text": "My whole concept of the world and what the world is made of and what the world is and what it means for the world to exist versus not exist. You know, I mean, it's just the narrow confines of the language and conception of reality that we walk around with every day and talk to each other about. It's just it's just a very narrow perspective on the cosmos. And I like to try to open my eyes beyond that perspective."
+    },
+    {
+      "start": 382.73,
+      "end": 414.36,
+      "text": "Thinking about the mysteries of physics and cosmology is a good way to do that. Did you set out to connect the laws of gravity with thermodynamics, or did that just occur serendipitously or on the route to something else? Not at all. No, I didn't. I guess, like everybody in my generation, you know, that came after black hole thermodynamics was discovered and Hawking radiation was discovered and the Unruh effect."
+    },
+    {
+      "start": 415.33,
+      "end": 444.35,
+      "text": "It seemed quite striking and surprising and demanding of explanation of why. Why is there this relationship between gravity, which was just a classical phenomenon of curvature of space and time, nothing to do with quantum mechanics, nothing to do with thermodynamics, seemed to be so intricately enmeshed with thermodynamics to work perfectly in concert with it, as if it knew."
+    },
+    {
+      "start": 445.13,
+      "end": 471.39,
+      "text": "It's almost as if classical gravity knew that it had to be prepared for Hawking radiation. Let me explain to you what I mean by that. It's a very specific thing. When a black hole evaporates, the horizon area shrinks. Bekenstein had proposed and supported with good arguments that the area of the black hole horizon is a measure of entropy."
+    },
+    {
+      "start": 472.01,
+      "end": 499.96,
+      "text": "And yet the second law of thermodynamics says entropy can't decrease. So if a black hole is shrinking, then it must be that the entropy of everything else is growing by enough to counterbalance that. The Hawking radiation is carrying entropy away. But if you look at that balance sheet in the accounting, how is it that enough entropy comes out compared to the shrinking of the horizon so that overall the total entropy goes up? That involves the Einstein equation."
+    },
+    {
+      "start": 500.29,
+      "end": 529.59,
+      "text": "Because you have like the outflux of Hawking radiation is accompanied by an influx of negative energy across the horizon. And the relation between the energy flux across the horizon and the change in the black hole area is governed by Einstein's equation. Only if Einstein's equation works the way it does, would the second law of thermodynamics be upheld. But that's crazy, it seems. That means that gravity somehow already knows about thermodynamics."
+    },
+    {
+      "start": 530.21,
+      "end": 558.36,
+      "text": "Otherwise, why should it have even worked out that way? So that's what got me thinking about maybe, you know, maybe the reason it knows about it is that it already is part of thermodynamics. But to make that, to realize that idea, I had to go from the thermodynamics of black holes, which are just special things out there every once in a while, there's a black hole somewhere that formed. Right. But gravity's everywhere."
+    },
+    {
+      "start": 558.41,
+      "end": 586.62,
+      "text": "So it had to be that everywhere could be like a black hole. So I invented this idea of a local Rindler horizon. Basically, it's a perspective by which you can, at any point in space-time, you have the light cone that governs the limits of causality, and you have light-like surfaces that look like little pieces of event horizons of black holes. So I constructed a..."
+    },
+    {
+      "start": 586.89,
+      "end": 614.81,
+      "text": "framework where I could view any point in spacetime as if it were sitting on the horizon of a black hole and then apply the same relation between entropy and energy that works for black hole thermodynamics and require that it works for this point and that point and that point and every possible horizon. Because that way I could see if indeed the Einstein equations were a consequence of the thermodynamic relation and that worked."
+    },
+    {
+      "start": 615.33,
+      "end": 646.59,
+      "text": "It worked, you know, I wish I don't know how much you want to get into my reservations about it working, but it worked modulo some, let's say, interpretive fuzziness, I think, and foundations of what exactly I was doing with that. We can talk about that more. Sure. I want to talk about the Rindler horizon. In order for you to have a Rindler horizon, don't you need to be accelerating uniformly? Not really. So Rindler, let's see how to approach the explanation of this."
+    },
+    {
+      "start": 651.17,
+      "end": 679.0,
+      "text": "What is it that's accelerating when you ask that question? You're thinking about a particular observer or a particular world line in space-time. But I'm actually talking about a region of space-time bounded by a horizon. So if you just take flat space-time with no gravity, Minkowski space, and you pick a point, let's reduce to one dimension of space and one of time. The other two dimensions of space are perpendicular, and they play no role in what I'm saying right now."
+    },
+    {
+      "start": 680.39,
+      "end": 711.03,
+      "text": "So then at this point in space-time, we've got light rays going that way and light rays going that way. And they form a kind of cross like this, which is the light cone intersecting this plane. The region, this carves up the space-time into four regions, wedges. One of those wedges has a symmetry that is a subgroup of the Lorentz group, which is boosts. Lorentz boosts take you from, let's see, here's that wedge."
+    },
+    {
+      "start": 711.21,
+      "end": 739.16,
+      "text": "They rotate in the wedge. They're hyperbolic rotations. So that's really what the, if you pick one particular whirl line and you apply that boost to it, it'll form a uniformly accelerated whirl line. If you pick a different point further away, it'll also make a uniformly accelerated whirl line, but it'll be a lower acceleration. And if you go really close to the corner, again, it will be a uniformly accelerated whirl line with a very high acceleration."
+    },
+    {
+      "start": 739.88,
+      "end": 771.99,
+      "text": "But all of that collection of accelerated world lines with different accelerations all get packaged together into just a flow, a symmetry flow of this wedge of space-time. And that's called a killing flow, or the boost killing flow to be specific. Boost referring to Lorentz boost. So the proper, the key facts, let's see, this is a good time to mention this maybe. There's a link, so where does thermodynamics come into the whole story?"
+    },
+    {
+      "start": 772.39,
+      "end": 800.83,
+      "text": "Why is the vacuum thermodynamical in some sense? It sounds kind of paradoxical because the vacuum of a quantum system or the ground state of a quantum system is the lowest energy state. And just a moment, it's important that the vacuum is a quantum vacuum and not just an Einsteinian regular space-time vacuum. Yeah, well, right. So let's see, I kind of, I threw in a concept. Let's back up a second. Okay."
+    },
+    {
+      "start": 801.0,
+      "end": 832.15,
+      "text": "So there's two sides to this Hawking radiation black hole thermodynamic spacetime coin. One is the gravity side. That's described by the spacetime metric, which can be curved, can have a black hole, etc. The other side of the coin is quantum fields. The thing that gets radiated in Hawking radiation is quanta of a quantum field. Spacetime in the vacuum is filled with two independent things, which I find very..."
+    },
+    {
+      "start": 832.45,
+      "end": 858.55,
+      "text": "Pregnant comment. So the metric of space-time exists everywhere in space and time, and the vacuum of quantum fields exists everywhere in space and time, and there's an intimate connection between them. So right now I start talking about where does the thermal nature of the vacuum come from, and I'm referring to the quantum field side of the coin. But it has to be somehow compatible with the metric side of the coin."
+    },
+    {
+      "start": 859.17,
+      "end": 887.55,
+      "text": "So the quantum field side of the coin has the following amazing property. This is related to the Unruh effect and what's called the Bissignano-Vickman theorem in quantum field theory. If you just take the ground state of a quantum field, relativistic quantum field theory, and you restrict it to that wedge here between the two light cones, you restrict it to a part of space bounded by a boundary."
+    },
+    {
+      "start": 888.61,
+      "end": 920.28,
+      "text": "then that state is no longer looks like a ground state. It looks like a thermal state. A thermal state was discovered in like the 19th century. I think it's called a Gibbs state now because Gibbs formalized it in terms of the Hamiltonian. Also Boltzmann was involved in that. So it's a state in which different, it's an uncertain state. Different levels of energy are occupied with different probabilities. And the probability is exponential. It's equal to e to the minus energy divided by temperature."
+    },
+    {
+      "start": 920.77,
+      "end": 950.78,
+      "text": "But what is energy? Energy in physics is the conserved quantity that comes about because of time translation symmetry. But this is a different kind of energy that we're talking about because the symmetry here is not time translation, which would go, time translation would go like this, up straight. But this boost symmetry, it's like a hyperbolic rotation. It's also a symmetry. And it also has conserved quantity associated with it. And that's called the boost energy."
+    },
+    {
+      "start": 951.81,
+      "end": 984.19,
+      "text": "And the Hamiltonian that is the generator of the boost symmetry is the Hamiltonian with respect to which the vacuum is thermal inside this wedge. So let me try to say that in a simple way in summary. You take any plane in space and you chop space in half in the vacuum state of quantum fields. And you just look at observables restricted to one side of that plane. That state can be described as a thermal state."
+    },
+    {
+      "start": 984.65,
+      "end": 1018.36,
+      "text": "Now, what does that have to do with the Unruh effect? You asked me about acceleration. Well, it's true that if in this wedge, I'm localized to a particular worldline and I follow that symmetry flow on my own uniformly accelerated hyperbola, then I will perceive a particular temperature that's proportional to my acceleration. But I'll see a different temperature if I have a different acceleration, follow a different symmetry flow. But there's a way to combine all of those viewpoints into one global statement, which is that"
+    },
+    {
+      "start": 1018.44,
+      "end": 1048.73,
+      "text": "The whole state is a thermal state with respect to not a Hamiltonian that generates a time flow, like along my world line, but that generates this hyperbolic angle flow, this boost flow in space-time. This is a little bit non-intuitive for somebody who's not used to thinking about hyperbolic angle as a form of time. But you can see that it would be because if time is going this way and space is going that way."
+    },
+    {
+      "start": 1049.09,
+      "end": 1078.71,
+      "text": "and I'm looking at rotating a surface like that, well, if I sit at, let's say, this midpoint of that surface, and I go on that trajectory, actually, that's not a good way to show it. If I follow an orbit, a symmetry orbit of that hyperbolic rotation, I'll be following a time-like world line. And the time on my world line will be proportional to the hyperbolic angle, the proportionality factor being one over the acceleration."
+    },
+    {
+      "start": 1079.49,
+      "end": 1108.67,
+      "text": "So there's an intimate connection between the temperature that a particular accelerated observer sees and the global structure of the state. And I think it's a better way to think of it to think about the latter, because it doesn't depend on choosing one particular observer. So do the quantum field virtual particles have anything to do with this thermal state? They have everything to do with it, yeah. So does that mean virtual is a misnomer and they should be considered as real?"
+    },
+    {
+      "start": 1110.18,
+      "end": 1114.3,
+      "text": "Just a moment. Don't go anywhere. Hey, I see you inching away."
+    },
+    {
+      "start": 1114.44,
+      "end": 1143.09,
+      "text": "Don't be like the economy. Instead, read The Economist. I thought all The Economist was was something that CEOs read to stay up to date on world trends. And that's true, but that's not only true. What I found more than useful for myself personally is their coverage of math, physics, philosophy, and AI, especially how something is perceived by other countries and how it may impact markets. For instance, The Economist had an interview with some of the people behind DeepSeek, the weak."
+    },
+    {
+      "start": 1143.09,
+      "end": 1170.98,
+      "text": "DeepSeek was launched. No one else had that. Another example is The Economist has this fantastic article on the recent dark energy data, which surpasses even Scientific American's coverage, in my opinion. They also have the chart of everything. It's like the chart version of this channel. It's something which is a pleasure to scroll through and learn from. Links to all of these will be in the description, of course. Now, The Economist's commitment to rigorous journalism means that you get a clear picture of the world's most significant developments."
+    },
+    {
+      "start": 1170.98,
+      "end": 1194.03,
+      "text": "I am personally interested in the more scientific ones, like this one on extending life via mitochondrial transplants, which creates actually a new field of medicine, something that would make Michael Levin proud. The Economist also covers culture, finance and economics, business, international affairs, Britain, Europe, the Middle East, Africa, China, Asia, the Americas, and of course, the USA."
+    },
+    {
+      "start": 1194.03,
+      "end": 1220.67,
+      "text": "Whether it's the latest in scientific innovation or the shifting landscape of global politics, The Economist provides comprehensive coverage, and it goes far beyond just headlines. Look, if you're passionate about expanding your knowledge and gaining a new understanding, a deeper one, of the forces that shape our world, then I highly recommend subscribing to The Economist. I subscribe to them, and it's an investment into my, into your intellectual growth. It's one that you won't regret."
+    },
+    {
+      "start": 1220.67,
+      "end": 1246.07,
+      "text": "Thanks for tuning in. And now let's get back to the exploration of the mysteries of our universe. Again, that's economist.com slash toe."
+    },
+    {
+      "start": 1246.92,
+      "end": 1292.35,
+      "text": "So does that mean virtual is a misnomer and they should be considered as real? Let's see. Well, the fluctuations, you have to remember we're talking about quantum mechanics here. So what is real in quantum mechanics? If you have a quantum state that's a superposition of many possibilities, do you call those possibilities virtual or real? The system could manifest itself in any one of those possibilities."
+    },
+    {
+      "start": 1293.09,
+      "end": 1325.56,
+      "text": "I would say that makes it real. On the other hand, before it actually manifests itself in one particular way, you may want to call it virtual. Call all the rest of them virtual, let's say. See what I'm saying? There's a language problem, I think. There's a particular connection with quantum mechanics in this thermal statement. Let me also emphasize that. The quantum vacuum of fields is a pure quantum state. That means it's described by a single vector in Hilbert's base."
+    },
+    {
+      "start": 1325.93,
+      "end": 1355.9,
+      "text": "The state is definite in the sense of being a single vector in Hilbert space. But the degrees of freedom on different sides of my imaginary wall are entangled with each other. So if I have access only to one side of my wall, then those entangled degrees of freedom are no longer in a pure state taken by themselves. They become in a mixed state. And that mixed state has a thermal character. A thermal state is a state with some randomness in it."
+    },
+    {
+      "start": 1356.1,
+      "end": 1373.27,
+      "text": "Right. As opposed to being a pure state, which is a definite state. Now, it's important here that this wall is not a physical wall. It's an artifact of your coordinates or what? Yeah, an artifact of my choice to carve up space into two halves."
+    },
+    {
+      "start": 1374.63,
+      "end": 1397.75,
+      "text": "So then, like, to the layperson who's listening or watching, does that mean that they think of carving up space in a certain way? They just imagine it, and then all of a sudden they see a thermal bath? Because that doesn't seem right. It's right. If they restrict their, yeah, right. So if they restrict their observations, its causality is another key element here. So once again, here's our wedge."
+    },
+    {
+      "start": 1398.25,
+      "end": 1428.99,
+      "text": "If I restrict observations to this part of space-time, I can't be influenced by something on the other side of this horizon. So I could just choose to leave across the horizon. But if I don't, and I just restrict attention to observables in this wedge, then they are described by a thermal state. So it has to do with restricting attention to a subset of all the possible observables."
+    },
+    {
+      "start": 1430.41,
+      "end": 1460.76,
+      "text": "Let me give you another simple example that's often brought up to explain the key idea of entanglement, which is a spin state of two spins that's a singlet state. It's a completely rotationally invariant state of two spin one-half degrees of freedom. And they're opposite to each other completely in the singlet state, but which direction each one of them is in by itself is completely indeterminate. And if I can only observe this spin..."
+    },
+    {
+      "start": 1460.9,
+      "end": 1492.03,
+      "text": "and I measure it, I'll find it completely random what direction its spin is. And if I measure only this spin, I'll find it completely random what direction it is. But if I measure both of them or if somebody else measures, we'll find that they're always exactly opposite to each other. So if we measure along the same axis. So they're correlated in an inextricable way in a pure state. But when we restrict attention to one of them, that has a random state. That's a good analogy."
+    },
+    {
+      "start": 1493.32,
+      "end": 1517.85,
+      "text": "So let's say one is spin up, then if you measure, sorry, let's say you measure it and one is spin up, then it must be that the other spin down. Okay, now for the virtual particle pairs, what property is it that's entangled? Like what you just gave was the spin properties entangled. Oh, that's a great question. It's the occupation number of the mode. Can I explain that? Sure. Let's see."
+    },
+    {
+      "start": 1518.44,
+      "end": 1545.08,
+      "text": "Right. So in quantum field theory, we can break up all the field. The field is a function of space, so it's a continuous function, right? But we can decompose it into modes, which are like waves of a definite wavelength, let's say. But in quantum mechanics, each mode is like a harmonic oscillator. It's a quantum system which can be in its ground state, first excited state, second, third, fourth, etc. And in this thermal state,"
+    },
+    {
+      "start": 1545.32,
+      "end": 1576.99,
+      "text": "what we find is that there's a certain probability of it being in each level. The probability goes down as the level goes up in a way determined by the temperature. But on the other side of my imaginary wall that we just carved space into two halves of, I have a partner oscillator mode. Uh-huh. Okay, now this one by itself could be in any one of its levels. This could be in any one of its levels. But there's a correlation between which level this is in and which level this is in."
+    },
+    {
+      "start": 1577.29,
+      "end": 1608.12,
+      "text": "And that's the nature of the entanglement. Now, in that case, it wouldn't be an anti-correlation because then you'd have negative energy? Yeah, let's see. It is an anti-correlation in terms of a globally defined boost Hamiltonian. Yeah. So what would it mean then? Let's say you're in your first excited state outside the area. If there's the ground state, what's lower than the ground state? Yeah, it can't be below it. Yeah, no, I think that's... The question is, are you taking the time flow to be..."
+    },
+    {
+      "start": 1608.2,
+      "end": 1636.95,
+      "text": "Up on both sides of the wall or up on one side and down on the other side. So because we take it down on one side, we count this as negative energy, but it's actually locally measured as positive. So this is that Wheeler interpretation that it's an antiparticle? Like when you go backward in time, then it's an antiparticle? Yeah, I would say it's related to that because it's the thing that, like say we're talking about an electron-positron field."
+    },
+    {
+      "start": 1637.41,
+      "end": 1660.28,
+      "text": "The thing an electron here is correlated to on the other side of the horizon is a positron. And if you think of a positron as an electron going backwards in time, then it's correlated to an electron going backwards in time. But I think that's a confusing perspective to try to take. So let's see if I got this correct."
+    },
+    {
+      "start": 1660.42,
+      "end": 1686.78,
+      "text": "Quantum fields are constantly popping in and out of existence these pairs, these particle, antiparticle pairs in this example. Now, these pairs are entangled, as you mentioned, and you can imagine a boundary where the pair is straddling it. And so you have one partner on each side. Correct. And if you only observe one side, then you've lost information about the other partner. Exactly. Now, it makes it appear..."
+    },
+    {
+      "start": 1686.82,
+      "end": 1717.75,
+      "text": "random and thermal like it has temperature and this lost information entropy depends on the boundary area we haven't gotten to that point but yeah right i've gone through your work so i'm summarizing a bit further but why don't you get to the boundary area now right so how much it has to do with how much entanglement there is and what does that have to do with entropy so going back to the example of just the two spins one half which is the simplest example we can construct in quantum mechanics"
+    },
+    {
+      "start": 1718.15,
+      "end": 1750.39,
+      "text": "How much entropy is there in this singlet state, this perfectly correlated state that looks totally random when you restrict to one of them? It's exactly one bit of entropy. This is an information theoretic interpretation of entropy. It's a logarithm of two, because there are two alternatives and they're both equally probable. So if you want to know, well, how much entropy is there associated with this quantum field randomness that we just described?"
+    },
+    {
+      "start": 1751.17,
+      "end": 1782.94,
+      "text": "has some amount of entropy associated with it. But there are an infinite number of modes of the field, and they're packed into the infinite, like the divergence in the density of modes that we have to count up if we're trying to account for all of this entanglement entropy, it's called, is packed up very close to the corner of that wedge, right up next to the horizon. In the context of a black hole, that has to do with the infinite redshift at the horizon of the black hole."
+    },
+    {
+      "start": 1783.24,
+      "end": 1810.14,
+      "text": "But in standard quantum field theory, there's no shortest wavelength of modes. The field can fluctuate on any scale, no matter how small. And that's required by Lorentz symmetry, as far as we know, by relativistic symmetry. So because there's an infinite number of them, it looks like there's an infinite entanglement entropy. Infinite."
+    },
+    {
+      "start": 1810.82,
+      "end": 1843.74,
+      "text": "is like a problem if you're thinking the entanglement entropy has something to do with the Bekenstein-Hawking entropy, because the Bekenstein-Hawking entropy is finite. It's the area divided by four times the Planck length squared. So that's finite. But the idea physically is that, okay, we're missing some physics. If we just try to use quantum field theory to count up this entropy and ignore gravity when we're doing the counting, we're going to get infinity, which is the wrong answer."
+    },
+    {
+      "start": 1844.55,
+      "end": 1875.93,
+      "text": "If we take into account the effect of gravity, how is that going to change the story I just told? Well, remember, you just mentioned the energy of these fluctuations. That's crucial. So the ones that are leading to the infinite entropy have higher and higher and higher energy because they're localized at smaller and smaller and smaller distances from each other and from the horizon. And according to quantum mechanics, if you localize something smaller and smaller, it has a bigger and bigger uncertainty in its energy."
+    },
+    {
+      "start": 1877.67,
+      "end": 1905.31,
+      "text": "Now, if we turn on gravity, we take into account the fact that everything is affected by gravity. That energy is a source of gravity, and gravity causes the spacetime to be curved. So the picture I was just using for counting up the entropy initially was just a nice smooth spacetime. We plunked our quantum fields into it, and they're doing their fluctuating virtual thing. But now we have to take into account, if you're going down to the shortest distance scale..."
+    },
+    {
+      "start": 1905.35,
+      "end": 1932.44,
+      "text": "you better take into account that gravity is acting very strongly at that scale on these fluctuations. And you can actually anticipate that once the fluctuation and its partner get so close together that the gravitational fluctuation they create engulfs them both in like a miniature horizon, then it's not any more possible to separate them."
+    },
+    {
+      "start": 1932.65,
+      "end": 1960.19,
+      "text": "So this picture of the imaginary wall that I described initially, at the very shortest scale, it becomes fuzzy in a way that we can't control who's on which side of the wall. It just becomes meaningless. So it has to cut itself off because of gravity. And the place it cuts itself off is, you can argue in a hand-waving way, is at the right scale to match the Bekenstein-Hawking entropy."
+    },
+    {
+      "start": 1961.96,
+      "end": 1988.47,
+      "text": "I heard you say that the Einstein field equations were the equation of state of the quantum vacuum. And I wasn't sure if you meant the equation of state or a equation of state. Like, is there just a single equation of state that emerges and it's the Einstein field equations? Or like, what conditions are you placing on it in order to call it the? Or was that just a verbal error? I might say it's the equation of state."
+    },
+    {
+      "start": 1988.81,
+      "end": 2010.62,
+      "text": "But of what? So an equation of state describes the state parameters of a thermodynamic system and how they relate to each other and to the temperature. Example being the ideal gas law. The pressure, the volume, and temperature, a number of particles, and a gas are all related by an equation. That's the equation of state."
+    },
+    {
+      "start": 2012.01,
+      "end": 2038.36,
+      "text": "So you have to say what system you're talking about before you can say you're talking about the equation of state of that system. So in my case, what I meant was I'm referring to that system on one side of my imaginary wall. And then the entropy of that system is governed by the horizon area, or at least that's the main contribution to it. And the equation of state is the relation between"
+    },
+    {
+      "start": 2038.79,
+      "end": 2065.79,
+      "text": "that horizon area and the energy that's in the space-time flowing across, for example, the horizon, flowing across that boundary. So the equation of state governs how the gravitational field is related to the boost energy flux across the boundary of the system and the area of the horizon. In that sense, it seems analogous. The ingredients that go into deriving an equation of state"
+    },
+    {
+      "start": 2067.78,
+      "end": 2099.13,
+      "text": "For the ideal gas, I can point to you how they're analogous in the gravity case. So for the gas, I would need to know, okay, how does the entropy of the gas depend on the total amount of energy in the gas and the volume of the gas, let's say. Then I also need to know that energy is conserved. It's part of the derivation. And I need to know what's called the Clausius relation, which says, how much does the entropy change by if a given amount of heat energy goes into the system or comes out of the system at a given temperature?"
+    },
+    {
+      "start": 2099.65,
+      "end": 2131.58,
+      "text": "And putting those pieces together, you can derive the ideal gas law PV equals n kt. So I was emulating that by saying, okay, my system is the world on one side of this local Rindler horizon. The entropy is the area times some fundamental constant. I'm going to apply energy conservation by demanding that the stress-energy tensor is divergence-free, which is an expression of local conservation of energy of matter, energy and momentum."
+    },
+    {
+      "start": 2132.45,
+      "end": 2159.51,
+      "text": "And I'm going to apply the Clausius relation that relates the amount of heat that goes into the system to the amount of entropy change. Now, I used the word heat. What did I mean by heat? I meant the energy, not what we normally mean by energy, but the boost energy that we just talked about earlier. It's the energy that is relevant. It's the energy in terms of which the system on one side of the horizon is thermal."
+    },
+    {
+      "start": 2160.68,
+      "end": 2181.66,
+      "text": "It's the energy whose states are populated according to the Boltzmann distribution. So just putting the pieces together in parallel to how you would have done it to derive the ideal gas law, I found that the area of the horizon must evolve in a way consistent with or determined by Einstein's equation."
+    },
+    {
+      "start": 2184.17,
+      "end": 2211.77,
+      "text": "When we started this conversation, you said you went into graduate school because you wanted to understand the quantization of maybe space-time itself. Like, how far does this quantization principle go? It doesn't sound like anything here implies space-time is not continuous. It doesn't sound like space-time is discrete. It still sounds like you're assuming a continuum. Yes, you're right. Initially, when I first confronted the finiteness of black hole entropy..."
+    },
+    {
+      "start": 2211.85,
+      "end": 2241.21,
+      "text": "Why isn't it infinite, given that there seems to be an infinite entanglement? I thought perhaps the answer was that there's some discreteness and there's some shortest cutoff. But I just gave you a different way of trying to answer that, which was that, no, no, no, it's because at very short scales, the gravitational interaction is so strong that space-time is very curved, and I can't even distinguish which side of my imaginary boundary my degrees of freedom are living on."
+    },
+    {
+      "start": 2241.64,
+      "end": 2267.26,
+      "text": "And that doesn't require discreteness, it looks like. So I think, yeah, this line of thinking led me away from the idea of discrete space and time, at least for the moment. I think in the long run, it will lead back to that. But this relates to some other questions that you teed up to ask me, which is about like, what is the relation between emergent..."
+    },
+    {
+      "start": 2267.75,
+      "end": 2299.23,
+      "text": "gravity and space-time and the problem of quantum gravity. Like, where are we on the path? What is the role that thermodynamic reasoning and accounting of the Einstein equation as an equation of a state could play in leading us to better understanding of quantum gravity? And I do have an answer I'll give you for that. I think of it as analogous to the role that thermodynamics played in the history of physics so far. So think about when..."
+    },
+    {
+      "start": 2299.59,
+      "end": 2329.85,
+      "text": "Carnot initially was trying to account for a theory of the efficiency of heat engines. He had the concept of caloric, which turned out to be an incorrect version of the concept of heat. But it was sort of right, and he actually got a correct thing. That's why we call it a Carnot cycle. He inferred that there's a maximum possible efficiency of a heat engine."
+    },
+    {
+      "start": 2329.96,
+      "end": 2357.95,
+      "text": "which is attained by a reversible heat engine. But then other physicists came along after him, like Clausius and Kelvin, and refined it and said, no, actually, that was a good idea, but. But actually, there's no such thing as caloric. Caloric is really just a form of microscopic energy of two degrees of freedom, like kinetic energy and potential energy. And moreover, unlike what Carnot thought, caloric is not conserved because..."
+    },
+    {
+      "start": 2357.99,
+      "end": 2386.71,
+      "text": "It's heat, and heat is not conserved. Heat can do work, for example, and you can lose the heat and turn it into work, partly. Or you can create heat when you didn't have it to begin with, like by friction or something. But nevertheless, the process of figuring out, well, why was Carnot getting something right but not everything right led physicists to a better understanding of what is the nature of heat?"
+    },
+    {
+      "start": 2387.27,
+      "end": 2408.06,
+      "text": "And that led into also what is the nature of statistical mechanics? Like what is, how do we account for the gases in a heat engine from a microscopic viewpoint using statistical mechanics? So, and then another example is with quantum mechanics. Late in the 19th century, Max Planck is trying to understand"
+    },
+    {
+      "start": 2408.13,
+      "end": 2437.79,
+      "text": "How can we apply this thermodynamics, which seems to work great for gases, to electromagnetic radiation? What if I have an oven in thermal equilibrium full of radiation? Let me try to count its entropy and account for the distribution of energy among its frequencies or wavelengths. And that was actually impossible to do with the physics that he had at the time. But he found a formula that worked perfectly, the Planck distribution. Then he tried to account for..."
+    },
+    {
+      "start": 2437.96,
+      "end": 2468.6,
+      "text": "okay, I better find a theoretical explanation. Why is this the right formula? And he tried to do it with the physics he had, and he couldn't, because physics needed a new idea, which is quantum mechanics, in order for that to make any sense. So the effort, see, here's the deal. Thermodynamics is a very, I call it, fault-tolerant theory. It can get some things right without actually having the correct foundational microscopic picture."
+    },
+    {
+      "start": 2468.97,
+      "end": 2496.09,
+      "text": "And in fact, you can even have fundamental mistakes. Like Carnot had the mistake, he thought that caloric was fundamental and that it was conserved. And it wasn't. But he still got the right answer for the maximum efficiency of a heat engine. Interesting. That it's a universal maximal efficiency determined by the temperature of operation and the temperature of the reservoir that it flows to, that the heat flows to. That's amazing."
+    },
+    {
+      "start": 2496.26,
+      "end": 2525.95,
+      "text": "Similarly, I think of what I'm doing in that kind of a way. I'm using robust thermodynamic concepts that are probably going to be correct no matter what the right microscopic picture of space-time and quantum gravity is. And some of what I'm trying to do is probably nonsense the way Carnot, some of what he was doing was nonsense. But it's pushing us into the right place, asking the right questions, confronting us against the right problems."
+    },
+    {
+      "start": 2526.12,
+      "end": 2559.39,
+      "text": "that hopefully can lead to a refined understanding. Now, whether that refined understanding will require space and time to be discrete, ultimately, I don't know. I suspect it will, but that's pretty much purely a bias based on almost philosophy. You know, if you ask, what is non-discrete space-time? What is the continuum? What is a real number? You say that I was treating space, general relativity and all of physics today uses real numbers to coordinate space and time."
+    },
+    {
+      "start": 2559.62,
+      "end": 2592.35,
+      "text": "What is a real number? If you think about it, it's a very idealized extrapolation of a notion of counting. And I think it's most likely that it's not an idealization upon which the world is built. Do you see what I mean? At its fundamental level. It's just a convenient idealization so far in physics. But that's a side question of whether we'll ever get there to a discrete understanding."
+    },
+    {
+      "start": 2593.64,
+      "end": 2624.44,
+      "text": "Well, what sort of discretization of space-time do you imagine? Because it can't be, well, I don't imagine it could be a naive one where you just discretize space because then you would break some of the other symmetries that are important. Exactly. Absolutely. And you also can't, for similar reasons, you can't discretize time just naively. It can't be like a lattice. Moreover, it actually has to be non-local in some sense. I actually thought about this in..."
+    },
+    {
+      "start": 2625.06,
+      "end": 2658.39,
+      "text": "Relation to another question that you sent me, which is, if space-time emerges, what does it emerge from? Right. So this is related to the question we're talking about. So there's a very interesting observation by Don Marolf of UCSB about a constraint on possible emergence of gravity. He made a pretty cogent argument that gravity cannot emerge. Gravity, I would say, in space-time also."
+    },
+    {
+      "start": 2658.6,
+      "end": 2690.27,
+      "text": "from a system which has locally defined observables that can be simultaneously precise at space-like separation. So technically what he's saying is it can't be described by commuting operators. Sometimes people try to make up an analogy between spacetime and condensed matter systems. And there's even papers about emergent gravity and condensed matter systems. And it is possible to actually have emergent spin-to"
+    },
+    {
+      "start": 2691.11,
+      "end": 2725.95,
+      "text": "effective field theories, but they are not gravitational. Merrill made the observation that if something really behaves like general relativity emerges that way, the Hamiltonian that governs its time translation has to be a flux integral at the boundary, let's say a large spatial boundary. And then he inferred from that that no system with that property can emerge if its starting point"
+    },
+    {
+      "start": 2726.12,
+      "end": 2758.36,
+      "text": "is based on local kinematics with observables that commute with each other at space-like separation. This is a bunch of technical words, but the concept of it is that there must be a non-locality built into the very structure from which space, time, and gravity are emerging. So, like you said, it can't be something naive or simple-minded. It's not just discretizing. I don't know what it is, frankly. I think it's sort of beyond my..."
+    },
+    {
+      "start": 2759.27,
+      "end": 2788.89,
+      "text": "conceptual horizon at this point to be able to do it. Although I must admit, I play around with ideas sometimes on the side. Yes. Like sort of what if, what would be the simplest discrete thing I could build a universe out of? And I try things out. On the side, but not published. No, although I'm thinking of publishing something soon on an idea. But I don't see a direct connection between that idea and the physics we know well."
+    },
+    {
+      "start": 2788.97,
+      "end": 2792.7,
+      "text": "So it's really kind of a flaky idea, and that's respect."
+    },
+    {
+      "start": 2793.83,
+      "end": 2822.43,
+      "text": "In one of your talks, you had mentioned that Lorentz and Poincaré, they were trying to make sense of the infinite energy of the electron, the self-energy. And so they said, OK, maybe the electron has some extent, but then they need to study the structure of the electron. And then Einstein came about and said, just forget about all of that and just start to study and stipulate the Lorentz symmetry. And we'll concern ourselves with the structure of the electron later. And that turned out to be the correct move. And that some problems shouldn't be solved right now."
+    },
+    {
+      "start": 2822.85,
+      "end": 2857.5,
+      "text": "So do you think the nature of my question of what does space-time emerge from, if it emerges, is a question that shouldn't be tackled right now? I only know one way to... I wouldn't say that, because we do know actually one insight that kind of is along that direction, which goes by the name of holographic duality or gauge-gravity duality, ADS-CFT. So we've learned from... It actually emerged from string theory."
+    },
+    {
+      "start": 2857.8,
+      "end": 2890.78,
+      "text": "although the idea doesn't really require string theory to be part of the story, that there is a pretty concrete framework in terms of which we account for physics in space and time by using a spacetime of one less dimension with no gravity. And that's the ADS-CFT duality. And in that context, spacetime in the bulk emerges in a kind of fuzzy way from a sharp spacetime on the boundary."
+    },
+    {
+      "start": 2892.04,
+      "end": 2923.39,
+      "text": "So that's a pretty significant, I think, insight and step forward in our path towards understanding quantum gravity. It's a kind of strange step that bothers me because in that framework, one has reduced everything to what's called a conformal field theory on a fixed conformal geometry with no gravity. Gravity is just an effective thing that emerges from higher level description of phenomena of that."
+    },
+    {
+      "start": 2924.55,
+      "end": 2940.38,
+      "text": "But then you have to ask, okay, well, wait a minute, where did this conformal geometry on which this lower dimensional theory lives come from? And why is it just sitting there rigid? It's like, you know, we made a big step in going from..."
+    },
+    {
+      "start": 2941.48,
+      "end": 2968.06,
+      "text": "from Newtonian gravity and non-relativistic physics to general relativity, when Einstein realized that the inertial structure of space-time is not fixed, you know, once and for all laid down by God or whatever, but it's part of the dynamics of everything that's going on. But in ADS-CFT duality, the conformal geometry on which this conformal field theory lives is just fixed at the beginning."
+    },
+    {
+      "start": 2968.65,
+      "end": 2994.49,
+      "text": "So I think probably most people have the idea that that feature of this duality is probably not fundamental. Like if the duality is leading us to something that's truly fundamental about the nature of space, time and gravity, that picture is just a stepping stone towards it because it still relies on a sharply defined, rigid, conformal geometry."
+    },
+    {
+      "start": 2995.59,
+      "end": 3023.67,
+      "text": "Two quick questions about this. So some people say that you could start with the bulk and recover the CFT, and you can go from the CFT to the bulk. So they're dual to one another. If that's the case, why would we say that gravity emerges from CFT, not the other way around? If they're dual, it doesn't sound like you can privilege one over the other. Right. I think they're not really dual. I think the relationship is not really symmetrical in the sense of a duality of two completely equivalent things."
+    },
+    {
+      "start": 3024.17,
+      "end": 3053.66,
+      "text": "One side of this duality is very sharply defined, and in fact completely understood from the viewpoint of contemporary mathematical physics and quantum field theory. The other side is kind of fuzzy, and its full nature is not understood, and the concepts we use to describe it are approximate. So in that sense, I think it's not a symmetrical duality."
+    },
+    {
+      "start": 3056.58,
+      "end": 3087.19,
+      "text": "I mean, to be more concrete, like, you know, what is it that's dual to the CFT? Is it just certain quantum fields and gravity? No, we have to include strings. Okay, is it just strings, quantum fields, and gravity? No, we actually have to include D-brains. Okay, so is it just D-brain strings and quantum fields? Well, then which D-brains and in which topology and which, you know, it's just complete. There's a kind of, I think the answer to all those is, well, it depends on the state of the conformal field theory."
+    },
+    {
+      "start": 3087.56,
+      "end": 3114.91,
+      "text": "There isn't like a single bulk description, and there isn't a sharp bulk description. That's my interpretation of it. So it's not CFT-ADS duality. It's CFT-ADS plus strings plus dbrains plus so-and-so plus dot dot dot unknown question mark duality. That's good, in my opinion. Then my other question was going to be, if you want the dynamics on the CFT to not be fixed,"
+    },
+    {
+      "start": 3115.4,
+      "end": 3148.09,
+      "text": "in terms of the the space time then wouldn't that just be saying cft plus gravity is dual to something that's gravity like why would you want that isn't the whole point to recover gravity yeah for sure well gravity and other things space you know i'm not i'm not saying we should add gravity into it i'm just saying maybe there's too much in it to begin with uh-huh um it has too much rigidity to it it seems to me to be like absolutely fundamental"
+    },
+    {
+      "start": 3148.68,
+      "end": 3181.75,
+      "text": "It also has complete arbitrariness, like which quantum field theory do we plunk on this conformal geometry? Well, in one of the cases, it's a four-dimensional super Yang-Mills theory with a group S-U-N and certain field representations, right? I mean, it's a particular quantum field theory. So I think I'll just say again that it's just, it's a stepping stone, but it can't be."
+    },
+    {
+      "start": 3182.25,
+      "end": 3211.93,
+      "text": "anything like a fundamental description. Brian Greene suggested that space-time is fundamentally woven with wormholes that connect and tangle quantum degrees of freedom. Have you heard of this? It's an extension of ER equals EPR. Right. Yeah, I have heard of it. What do you make of it? So ER equals EPR. That's Einstein-Rosen equals Einstein-Podolsky-Rosen. Einstein-Rosen refers to the..."
+    },
+    {
+      "start": 3211.97,
+      "end": 3244.28,
+      "text": "maximal extension of the Schwarzschild solution, black hole solution of general relativity. It's a kind of weird space-time that has, as you go in towards the black hole, you go through a throat and come out the other side, and there's a whole other side of the universe. And the throat that connects the two sides is called the Einstein-Rosen bridge. And in the context of ADS-CFT, what is the dual conformal field theory to this kind of a configuration?"
+    },
+    {
+      "start": 3244.36,
+      "end": 3274.49,
+      "text": "The answer was it's actually two CFTs. So we actually have a CFT that's kind of associated with the asymptotic region on one side of spacetime and one on the other side. Right. But then in what sense are they connected to each other? You could imagine they're completely independent quantum field theories that have nothing to do with each other. Then they couldn't be dual to a single spacetime which is connected one side to the other."
+    },
+    {
+      "start": 3274.92,
+      "end": 3306.68,
+      "text": "And the answer is that in the context of ADS-CFT, if the quantum state of the two conformal field theories is correlated in an entangled way, so it's basically some giant Einstein-Podolsky-Rosen pair of CFTs that are extremely entangled with each other, then the space-time that's dual to that has this Einstein-Rosen bridge connecting the two sides. That's where the idea of ER equals EPR came from initially, I think."
+    },
+    {
+      "start": 3307.49,
+      "end": 3341.02,
+      "text": "Now you could say, okay, but is it only a property of that very special situation or can we generalize it? And Suskind and Maldesena, I think coined the ER equals ZPR term to suggest that this connection is not just a property of that one very special situation, but it's actually a very general thing. And in fact, this kind of entanglement applies even in a single ADS space. So if you, let's see, can I explain this?"
+    },
+    {
+      "start": 3341.77,
+      "end": 3371.9,
+      "text": "Yeah, it gets pretty technical to explain this, but let me try to boil down to the essential thing. Remember we talked earlier about the entanglement of the vacuum of quantum fields when we chop space in half by an imaginary division, right? But every place you chop space has this huge amount of entanglement between the two halves in the vacuum state. And you might say, well, what's special about the vacuum? Well, nothing is special. If I add a bunch of particles, let's say I add everything in this room."
+    },
+    {
+      "start": 3371.94,
+      "end": 3402.01,
+      "text": "The state is still very close to the vacuum state. And at very short scales, I still have the same entanglement that I would have had in the actual vacuum state. Wait, why is it if you added everything in the room that the state is close to the vacuum? Because everything in the room is operating on a scale of order of centimeters and meters and millimeters, or even of atoms on a scale of angstroms. But the lion's share of the entanglement is happening at much smaller scales. Like way down to the Planck scale, which is where it's cut off somehow."
+    },
+    {
+      "start": 3402.28,
+      "end": 3431.03,
+      "text": "So essentially all this enormous amount of entanglement exists no matter what state we're in when we divide space in half. So the idea is that that's what it even means to have two sides of a boundary of space. Suppose I did the following thought experiment. I take the vacuum of space, I put my imaginary boundary, which has a huge amount of entanglement on the two sides, okay? And then I remove..."
+    },
+    {
+      "start": 3431.14,
+      "end": 3460.09,
+      "text": "All of that entanglement by modifying the state on this side and modifying the state on this side and disentangling it until I've got it completely separated so that the state here is totally uncorrelated to the state here. What would happen then? Would I still have a space that's connected between there? Actually, I would have an infinite negative energy density. I would have a state whose gravitational back reaction is so big that it probably sort of cleaves."
+    },
+    {
+      "start": 3460.29,
+      "end": 3490.65,
+      "text": "space into two halves. The idea is to take this maximally extended black hole space time that I started talking about with the two CFTs being entangled and that being dual to the Einstein-Rosen bridge and realize that that relationship between entanglement and connectivity of space is actually a general one. The fact that space in this room is connected from this side of my imaginary boundary to this side has something to do with the fact that"
+    },
+    {
+      "start": 3491.3,
+      "end": 3527.87,
+      "text": "empty space is full of entangled vacuum fluctuations. Another side of this story has to do with the metric. So, so far, I've been only talking about the quantum field fluctuations, right? But I think I mentioned earlier that there are two things that fill empty space always, the metric and the vacuum of the quantum fields. I suspect that this is a passing stage in the history of physics, that we treat those two things separately, that there isn't really a separate metric."
+    },
+    {
+      "start": 3528.71,
+      "end": 3557.11,
+      "text": "degree of freedom. In fact, if you just show me the vacuum fluctuations, I can measure the metric in the behavior of the vacuum fluctuations. The metric is encoded in the nature of the correlations of the vacuum fluctuations. So the metric is kind of superfluous and redundant in the description if I just knew the vacuum fluctuations now or the vacuum state."
+    },
+    {
+      "start": 3558.98,
+      "end": 3590.91,
+      "text": "That gives rise to the idea that maybe we should try to rewrite quantum field theory and get rid of the metric. And just express anywhere that when you write your quantum field theory down where you need a metric, just put in the metric that you extract from the quantum field state itself. And that way get a self-consistent scheme where the metric is strictly emergent from the quantum fields. That's also something I've thought about and even worked on a little bit. But I suspect in the future we'll find that the metric is..."
+    },
+    {
+      "start": 3591.08,
+      "end": 3626.43,
+      "text": "needs to go as a fundamental ingredient in the recipe. How have others taken your entropic idea of gravity in ways that you either agree with or disagree with? So one small technical extension of it has to do with can we go beyond general relativity adding higher curvature terms to the field equations? I've worked on that and so have other people. I sort of agree with it, but I actually think it might be all wrong because..."
+    },
+    {
+      "start": 3626.79,
+      "end": 3660.25,
+      "text": "To resolve the contribution of the higher curvature terms, I think might require working on such a small scale that the idealizations that I made in my original derivation don't apply anymore. I don't have a good enough control of the definition of the heat in the Clausius relation. I don't have a good enough definition of the local Rindler horizon because I have to take curvature into account."
+    },
+    {
+      "start": 3660.87,
+      "end": 3695.39,
+      "text": "So I'm not convinced yet that there's a meaningful way to include higher curvature terms. But I don't think that's really what you have in mind because that's just a sort of a slight technical extension of what I did, if it worked at all. There's a bunch of other ideas out there that related to the relation between thermodynamics and gravity. And to be honest, what I've seen looks not very closely related to what I've done and also not as conceptually clear from what I can tell."
+    },
+    {
+      "start": 3698.6,
+      "end": 3722.14,
+      "text": "On the other hand, I took it in a different direction in a paper in 2015, 10 years ago, which I think was a significant improvement of what I did back in 1995, which was to focus not on local Rindler horizons, but to focus on regions of space that are ball-shaped. And I formulated this maximal vacuum entanglement."
+    },
+    {
+      "start": 3722.31,
+      "end": 3744.99,
+      "text": "hypothesis, which seems to be a different way of inferring the Einstein equations, and probably a better way to understand the relation between the horizon entropy and boost energy. I don't know how much you want to go into it, but it's a more statistical approach to this relation as opposed to thermodynamic one."
+    },
+    {
+      "start": 3745.54,
+      "end": 3760.09,
+      "text": "Well, before I get into that, I'm confused about something you said earlier. So let's say you have this boundary and then you have some entanglement across it. You were saying something like if you want to disentangle this, like cut the threads, it's as if you're putting in what? Information or energy?"
+    },
+    {
+      "start": 3761.7,
+      "end": 3787.48,
+      "text": "You would have to put in a huge energy to cut the threads, and that energy would have a huge gravitational effect. And then you said that it would cleave them apart as if they were separate. But isn't it the case that when you have gravity, it would push, it would pull together? So I wasn't sure about the metaphor here. It's like, I know, maybe it's not a metaphor, but you're putting in information or energy, and then why are they going to move apart? Yeah, I don't."
+    },
+    {
+      "start": 3787.53,
+      "end": 3817.43,
+      "text": "I didn't mean that they will move apart. I meant that any physical connection, I won't be able to pass through them from one side to the other like I could normally. I see. What exactly would happen, I'm not sure. It's related to this idea you might have heard come up a few years ago of the firewall. There was an idea that to explain the black hole information paradox, we had to invoke the concept that actually a black hole horizon is a..."
+    },
+    {
+      "start": 3817.57,
+      "end": 3849.31,
+      "text": "is not a smooth place in space-time, but it's actually got quote-unquote firewall due to an infinite energy density there that kind of separates the inside from the outside. And there again, it wasn't talking about separating, like literally peeling them apart and moving them away from each other, but it was like putting a boundary in which regular space-time doesn't even exist, so you couldn't hope to go from one side to the other as you normally do. Now, it's an interesting question, what would happen? Like, could I calculate?"
+    },
+    {
+      "start": 3850.02,
+      "end": 3875.9,
+      "text": "Using general relativity, if I put in a planar boundary with an infinite energy density and the correct pressure to correspond to the state I would get by clip-snipping all those entanglements and removing them, that would be some extremely excited state of the quantum field. It would have a huge fluctuating energy momentum tensor."
+    },
+    {
+      "start": 3876.01,
+      "end": 3905.47,
+      "text": "Can I describe the space-time that gravity would bring about in the presence of that stress-energy tensor? I'd like to know the answer to that. I once started trying to figure that out. I never finished. I never got anywhere with it. But I think it's perhaps possible to get somewhere in the nature of the curvature singularity that would appear there. You know, is it that space would just close off on each side? And in that sense, it would be cleaved? I don't know."
+    },
+    {
+      "start": 3906.02,
+      "end": 3934.17,
+      "text": "But what I do know is it would be a situation where you simply couldn't pass through unscathed from one side to the other of the wall. Something we haven't talked about was how observables on the boundary must stay on the boundary, referencing Marolf's work and how that's connected to diffeomorphism invariants. And then there was something else I wanted to talk about, about the gluing. I forgot what it's called, Karunov or Karnova, Karnova or Korova gluing. Oh, yeah."
+    },
+    {
+      "start": 3934.31,
+      "end": 3950.17,
+      "text": "Let's see, what was the name of that guy again? It's a mathematical relativist who showed that you could create solutions to Einstein's equation that—is that what you're talking about? Yeah. Yes, yeah. That outside of some region, they're indistinguishable."
+    },
+    {
+      "start": 3950.25,
+      "end": 3969.59,
+      "text": "But they're actually very different on the inside. Yes, yes, exactly. Why don't you explain at two levels, one for a layman and then one for a graduate student or a physics researcher or what have you, about diffeomorphism and variance, what that has to do with that observable's on a boundary, what the heck that has to do with the black hole information paradox and Merolff's work."
+    },
+    {
+      "start": 3969.93,
+      "end": 3994.08,
+      "text": "By joining, you'll directly be supporting my work."
+    },
+    {
+      "start": 3994.08,
+      "end": 4024.38,
+      "text": "and helping keep these conversations at the cutting edge. So click the link on screen here, hit subscribe, and let's keep pushing the boundaries of knowledge together. Thank you and enjoy the show. Just so you know, if you're listening, it's C-U-R-T-J-A-I-M-U-N-G-A-L.org, KurtJayMungel.org. Yeah, well, this is all Merrill's idea that I embraced. I mean, I thought it was a great idea and kind of compelling, although the conclusion I drew from it is not endorsed by Merrill himself."
+    },
+    {
+      "start": 4024.55,
+      "end": 4052.89,
+      "text": "So you should interview him too. But yeah, so the key thing is that as a consequence of what is diffeomorphism in variance? Okay. In general relativity, the symmetry is so huge that the way we coordinate space and time, the numbers we assign to label points in space and time are completely meaningless."
+    },
+    {
+      "start": 4053.67,
+      "end": 4082.68,
+      "text": "And that led to a lot of confusion, even on Einstein's part, even when he's the one that figured out the theory. But it's a key property of the theory. And one consequence it has is that the dynamics of everything inside a bulk of space-time is generated in this mathematical sense by the Hamiltonian operator that actually is a surface integral at the boundary. Maroff calls it the gravitational flux integral."
+    },
+    {
+      "start": 4085.0,
+      "end": 4115.61,
+      "text": "It's sort of analogous to the way, and it measures the total energy inside the system. So you might be familiar with the fact that you can measure the total electric charge in a region of space by surrounding that region with a big surface and measuring the flux of the electric field through the surface, and that'll tell you how much charge is inside there. Similarly, in gravity, if you measure the flux of this quantity very far away that includes everything in space, you'll know how much energy is in the space."
+    },
+    {
+      "start": 4116.29,
+      "end": 4149.37,
+      "text": "But energy is the quantity that is conserved because of time translation symmetry and in quantum mechanics, the operator that describes energy is the generator of time evolution. And so Merrill's point is, since we know that in a generally covariant theory, or diffeomorphism invariant theory, the Hamiltonian is a boundary term, then we know that any observables that we measure at the boundary, when we try to evolve them forward in time,"
+    },
+    {
+      "start": 4149.93,
+      "end": 4180.22,
+      "text": "we would take quantum commutators of those observables with this boundary Hamiltonian. So everything we would be calculating would be taking place within the algebra of boundary observables. So if that algebra is closed, meaning when you take a commutator of two things in it, the result is another thing in the same algebra, then the observables at the boundary would evolve into themselves over time, over any amount of time."
+    },
+    {
+      "start": 4180.58,
+      "end": 4216.12,
+      "text": "And that means that any information you had about those observables at a given moment of time, some initial time, you would also have access to that same information at any other time. Because the relation between the observables at one time and another is completely governed by the algebra at the boundary. That was Merrill's point. And he called that boundary unitarity. That has implications for the black hole information paradox, which is..."
+    },
+    {
+      "start": 4216.65,
+      "end": 4247.74,
+      "text": "Suppose I throw some stuff into the space-time from the boundary and I aim it so it collapses and forms a black hole, let's say. The black hole emits Hawking radiation and evaporates. And quantum field theory makes it look like, well, what's coming out of the evaporating black hole is completely random and information is being lost. Whatever information about this, whatever I sent in to form the black hole, that information is wiped out and lost because all I get coming out of the black hole is random Hawking radiation."
+    },
+    {
+      "start": 4248.13,
+      "end": 4281.18,
+      "text": "And that's kind of the nature of, that leads to the black hole information paradox. It seems like the information I had initially about what formed the black hole got lost. Actually, there's even more information that got lost because the entanglement we were talking about earlier between a quantum fluctuation of a field and its partner behind the horizon, that correlation also gets lost when Hawking radiation happens. So it looks like when you just think about quantum field theory locally,"
+    },
+    {
+      "start": 4281.73,
+      "end": 4311.58,
+      "text": "You are losing a lot of information. But Marolf says, oh, but it can't be that way. Any information you had initially, you'll never lose at the boundary. So that's good. But then what about the argument that says we lost all that information? Right. But think about that argument. It used the concepts of local quantum field theory. Like it said, oh, but if I go down near the horizon of a black hole, I have these entangled pairs."
+    },
+    {
+      "start": 4312.13,
+      "end": 4343.29,
+      "text": "I'm now losing that entanglement. But that information is not described by a local observable in general relativity. This is where your earlier question about how do you get rid of paradoxes by realizing that the question you're asking is not meaningful. So you're asking, what happened to the entanglement between the fluctuation and its partner behind the horizon? Didn't I lose it? Haven't I lost unitarity?"
+    },
+    {
+      "start": 4343.56,
+      "end": 4373.21,
+      "text": "But the thing is, in a diffeomorphism invariant theory, that entanglement between a quantum fluctuation and its partner is not a meaningful observable. Of course, it's meaningful approximately. If I just jump into the black hole and I set up a little laboratory as I'm falling across the horizon, I could measure that. But that's a different question than the kind of fine-grained question that's being asked in the black hole information paradox."
+    },
+    {
+      "start": 4373.93,
+      "end": 4405.98,
+      "text": "which is what about all of the entanglement of everything, of every degree of freedom? So my resolution of the paradox would be to say, you didn't have any right to say that you lost that information in the first place, that kind of localized information, because it's actually meaningless. Strictly speaking, if you're trying to make an accounting that keeps track of every epsilon of entanglement, and that's what's needed to address the black hole information paradox."
+    },
+    {
+      "start": 4406.12,
+      "end": 4433.21,
+      "text": "then you better not use these approximate notions of observables, which don't really apply in a dipheomorphism invariant theory. You have to take into account what's called the gravitational dressing of all of your observables. You have to localize where you were in space-time when you measured that correlation. What was it you measured? How do I know what point on the horizon at what time that particular correlation existed? You could say, well, I jumped in."
+    },
+    {
+      "start": 4433.35,
+      "end": 4464.51,
+      "text": "You know, at 10 o'clock, my clock passed a certain amount of time. You have to refer everything to a reference system and take into account the gravitational effects of your reference system. And what Merrill's argument says in a nutshell is, okay, if we just stay at the boundary where we have a well-defined reference system and we only talk about well-defined observables at the boundary, then we're never going to lose any information about those observables."
+    },
+    {
+      "start": 4465.67,
+      "end": 4488.86,
+      "text": "And therefore, there's no paradox because we're not asking the wrong questions. Now, the viewer may be wondering, what paradox question was I talking about? Just so you know, we cut out the question because it wasn't the right time. It took us off course, but I'll just restate that question now for the audience. The question was about paradoxes. And at some point..."
+    },
+    {
+      "start": 4489.13,
+      "end": 4504.38,
+      "text": "Well, not at some point. You want to resolve paradoxes. How do you resolve them? What are the different methods? In one of your lectures, which I'll put on screen, you suggested that the way that we've historically resolved some paradoxes in physics, like the twin problem paradox from relativity."
+    },
+    {
+      "start": 4504.52,
+      "end": 4537.24,
+      "text": "was to change what is a meaningful question. Right. So that's what you were referring to. Yes. And well, so do you want me to articulate that in the case of the black hole information paradox? Well, I would like you to talk about some of the previous paradoxes in physics and then how they were changed or resolved by saying, well, such and such is not meaningful, but this is meaningful. And then talk about the black hole paradox. Right. So we'll, for example, let's say the twin paradox in special relativity. If you have two."
+    },
+    {
+      "start": 4538.05,
+      "end": 4567.07,
+      "text": "Two twins that are the same age, but then they separate from each other and they go through different life paths. One might accelerate far away and then come back and they come back together. A different amount of time has elapsed for the two of them. So that seems paradoxical if we have the idea that actually there's a common time that everything experiences in the universe and we could just look at the cosmic clock that's ticking for both of us."
+    },
+    {
+      "start": 4567.27,
+      "end": 4596.44,
+      "text": "And it's ticked the same amount for me as it has for my twin. So when we come back together, we must have aged the same amount, right? And the answer is wrong. Because what is the nature of time is not a cosmic clock. It's actually a property of a particular path through space and time. Time is like the length along a curve in space-time. It's the time along a curve in space-time. It doesn't have any global meaning. So we deny the meaningfulness."
+    },
+    {
+      "start": 4596.44,
+      "end": 4623.48,
+      "text": "of the premise that made it seem paradoxical in the first place. Another example I gave, I think, in that talk was the Gibbs paradox of entropy of mixing. And, well, that's a technical situation to describe, but the resolution of it was that things that you thought were, it was meaningful to distinguish from each other, to count as separate, actually are completely indistinguishable."
+    },
+    {
+      "start": 4623.94,
+      "end": 4654.23,
+      "text": "So it was meaningless to count them as separate in the first place, to count them as distinct in the first place. Okay, so now use that to talk about the black hole paradox. We seem to have a paradox because on the one hand, when you just look at quantum field theory as a description of something happening in a space-time, it looks like the formation and evaporation of a black hole is destroying information. That is, the accessible information, once the process is complete of formation and evaporation,"
+    },
+    {
+      "start": 4654.37,
+      "end": 4685.31,
+      "text": "We have random stuff that came out and we can't reconstruct from it what went in. And that's paradoxical because there are other reasons to think that we can't possibly lose information because quantum mechanics says everything evolves unitarily. That means it's a mathematical term that has the implication that all information is perfectly preserved at all times. It's transformed from one form to another, but it's never lost."
+    },
+    {
+      "start": 4685.57,
+      "end": 4711.32,
+      "text": "No new randomness is introduced according to quantum mechanics that could destroy this information. So that's why it's considered a paradox, because there are two things that people think both seem correct, local quantum field theory, unitarity of quantum mechanics, and yet they seem incompatible when a black hole forms and evaporates. And my take on the paradox..."
+    },
+    {
+      "start": 4711.94,
+      "end": 4746.07,
+      "text": "which I get from Marolf's boundary unitarity argument, is that actually one half of that argument is just wrong. The local quantum field theory analysis is concerned with quantities that aren't even well defined sharply enough to formulate the paradox. That is, the idea of the information in entanglement across the horizon of a black hole somewhere, or the information that we sent in as it fell across the horizon."
+    },
+    {
+      "start": 4746.82,
+      "end": 4776.7,
+      "text": "It's not consistent. It's not an observable in general relativity because we haven't pinned down the location in space and time and the quantities that we're talking about measuring sharply enough for it to be a well-defined observable. Make that more concrete. So how do you decide whether or not the information has been destroyed when a black hole forms and evaporates?"
+    },
+    {
+      "start": 4776.9,
+      "end": 4803.42,
+      "text": "Let's say you could gather up all of the Hawking radiation that came up afterwards. You're supposed to put that in your laboratory and make the most refined, precise quantum measurement of the state of that radiation and all of its correlations with its different parts with essentially like infinite precision. And to check whether or not you've lost the information, you have to measure it extremely precisely, okay?"
+    },
+    {
+      "start": 4804.29,
+      "end": 4834.62,
+      "text": "But the thing is, you have to measure it more precisely than we've even accounted for the information loss in the first place. Because when we tried to make the argument that there was a paradox involving loss of information and entanglement and so forth, we weren't really talking about precisely defined observables. Diffomorphism invariance introduces a challenge when you try to define an observable that doesn't exist in non-gravitational theories."
+    },
+    {
+      "start": 4835.14,
+      "end": 4860.22,
+      "text": "In quantum field theory without gravity, you could say, I want to know the value of, let's say, the electric field squared at this point in space at exactly this time. Yes. And that should have some value. Well, it's a quantum operator, but it has some matrix elements and some expectation value. It's a well-defined thing in the theory. Maybe I should actually smear it over a little region to make it really well-defined. Sure."
+    },
+    {
+      "start": 4860.36,
+      "end": 4881.18,
+      "text": "But I don't have to worry about saying, well, where was the point in time that I did it? I just say, well, it's, you know, it's like 10 centimeters from the edge of my desk at 3 o'clock in the afternoon, etc. And everybody just accepts that's defined what I'm talking about, where and when and what I'm measuring. But with general relativity, that doesn't work."
+    },
+    {
+      "start": 4881.29,
+      "end": 4909.95,
+      "text": "Because there's no, I can't just refer to coordinates. The coordinates become meaningless in general relativity. To say where it is, I have to actually talk about the desk, that it's near. And then the desk has a gravitational field, and that affects the geometry itself. And actually, of course, I can't just talk about the desk, because where's the desk relative to the space outside? And where's the Earth relative to the sun? And where's the Milky Way relative to everything else in the universe?"
+    },
+    {
+      "start": 4910.05,
+      "end": 4936.51,
+      "text": "To pin down what you mean, in general relativity, you have to introduce the whole system and then make a kind of self-consistent description of what it is you've measured. Now, obviously, for practical purposes, you can often completely ignore that. But that's because there's a pretty stable building that I'm working in every day. So if I tell somebody, come to room 3151 at 2 o'clock."
+    },
+    {
+      "start": 4938.12,
+      "end": 4963.26,
+      "text": "The quantum gravitational corrections to the meaning of that statement or the fuzziness is not practically relevant because we live in a pretty stable world on the timescale of my lifetime or something, right? Or at least of my week. Yeah, speak for yourself. Right. But the point is that when you're asking a question like the galactal information paradox, you're requiring almost infinite precision."
+    },
+    {
+      "start": 4964.13,
+      "end": 4995.55,
+      "text": "on measurable quantities, and therefore those practical purposes definitions of observables become inadequate to the task. Marolf's viewpoint said, okay, let's just take the big view out at the boundary, where we kind of turn off gravity because we're at the asymptotic region where gravitational fluctuations are not relevant, and we only allow ourselves to talk about observables there. Then can we formulate the paradox just in terms of those?"
+    },
+    {
+      "start": 4995.75,
+      "end": 5027.51,
+      "text": "And it seems to me what Marov told us is, no, we can't. There's no paradox then. Everything evolves unitarily. When you were giving the analogy of the sphere for the electric charge and you're looking at the flux on the sphere, that's a spatial boundary that we're putting. And it's not even the full boundary. It's just a spatial circle or sphere. Sphere, yeah. Now for this boundary, is it the boundary of space-time, not just a spatial boundary? Yeah."
+    },
+    {
+      "start": 5027.85,
+      "end": 5038.46,
+      "text": "Yes, of space-time in the sense that it's a spatial boundary that's extending through time as well. Okay. So it's persisting in time at some large radius."
+    },
+    {
+      "start": 5038.6,
+      "end": 5065.02,
+      "text": "Does Meroff's argument rely on it being a compact space, like the spacetime must be compact, or does it matter? No, it doesn't. The sharpest version of his argument works with an asymptotically anti-desider geometry of spacetime, but he did argue that it could also apply in an asymptotically flat spacetime. Where it would not apply is in a compact space, like our universe might actually be compact without any boundary."
+    },
+    {
+      "start": 5065.29,
+      "end": 5094.75,
+      "text": "And in that case, we couldn't formulate his argument the way he has done. I find it, even though I don't think the universe we live in does not have an asymptotically anti-desider region, presumably, I still think it's highly useful as a kind of theoretical laboratory to just restrict attention to those spacetimes that do have that kind of an asymptotic boundary, just to make a sharp formulation."
+    },
+    {
+      "start": 5094.82,
+      "end": 5126.87,
+      "text": "of some theoretical statement we have control over. We're not asymptotically desider? Anti-desider. Yeah, we're not asymptotically anti-desider, but we are asymptotically desider. Well, we don't know. You mean in the future? We might be, but we don't know yet. Actually, there's new evidence, remember, from some new observations that the dark energy might actually be decaying. It's not constant in time."
+    },
+    {
+      "start": 5127.59,
+      "end": 5153.5,
+      "text": "There's a great economist article on that, on the DESE results, and I'll place that on screen and in the description. Great. Yeah, so it might be that we don't. But in any case, that would have been a time boundary, not a space boundary. Okay, so but there's an interesting problem with our issue that Merrill's explanation raises, which I should mention because I make it sound a little bit easier than it is."
+    },
+    {
+      "start": 5153.64,
+      "end": 5191.64,
+      "text": "to understand how he gives, what the nature of his answer would be. Well, the answer that I extract from his statement. Namely, it's one thing to say that you never lose any information in this boundary algebra. It's another thing to say, okay, what am I supposed to measure to recover the information? Like, where is it stored? In what sort of measurements? And I think we don't really know that. I think my interpretation of it is that it's in the,"
+    },
+    {
+      "start": 5191.81,
+      "end": 5226.14,
+      "text": "like multiple moments of the gravitational field and their quantum correlations with each other. There's very interesting work by Suvrat Raju and his collaborators have a lot of interesting work trying to characterize what you would have to measure at the boundary to pick up on this information, like to recover the information. And they're very complicated observables involving very high products of operators at very small scales."
+    },
+    {
+      "start": 5226.34,
+      "end": 5251.99,
+      "text": "But I don't think that invalidates the idea. I think it actually helps the idea to identify something about the kind of observables you'd have to measure to extract the information. What is it exactly about black hole physics that the black hole solutions to general relativity provide some insight into GR more so than other metric solutions?"
+    },
+    {
+      "start": 5254.09,
+      "end": 5285.27,
+      "text": "So, first of all, they have singularities inside them, which means that space and time break down somewhere inside the black hole. And there are zillions of black holes in the universe, and new ones are formed all the time. And every time that happens, space and time as we know it end somewhere inside. Tell me more about that. Space is normally, you can think of it as a series of nested spheres, if we pick an origin."
+    },
+    {
+      "start": 5285.99,
+      "end": 5317.27,
+      "text": "expanding of larger and larger radius that fill up space. But inside a black hole, instead of them, spheres getting bigger and bigger area, they have like the same area, but there's still a distance between them. Their area is not increasing. Space gets stretched out like that. The spheres get smaller and smaller. The length gets longer and longer until space is literally like stretched and squeezed into a filament. And then it just maybe ends."
+    },
+    {
+      "start": 5317.96,
+      "end": 5351.39,
+      "text": "So it's a fundamental breakdown of their basic concept of space and time inside black holes. That's one thing. Also, of course, black holes led us to black hole entropy and Hawking radiation and the whole idea of the vacuum being thermal when you restrict to one side of a boundary. Also, the attempt to understand black hole entropy is what actually led Maldesena to his ADS-CFT."
+    },
+    {
+      "start": 5352.26,
+      "end": 5376.38,
+      "text": "conjecture, which now people think is a pretty solid thing. So the ADS-CFT, it's string-inspired but not string-contingent. Now this whole entropy from black holes, you have found that this entropy is not just something that characterizes black hole, but is a property of spacetime itself. So that implies to me it's black hole-inspired but not black hole-contingent."
+    },
+    {
+      "start": 5378.76,
+      "end": 5401.26,
+      "text": "Right. Yeah, absolutely. But I think you were asking me, like, what did we learn from black holes or why did black holes play an important role? Right, right. In other words, what is it about black holes? In the same way, string theory has plenty that's string-inspired but not string-contingent. It seems to me like there's plenty that's black hole-inspired but then turns out to not be black hole-contingent. What is it about black holes that allows for that?"
+    },
+    {
+      "start": 5401.26,
+      "end": 5427.71,
+      "text": "I also have the same question for string theory. What is it about string theory? Let's imagine it's not the actual theory of everything. Well, then what would it be about string theory that's giving such insight? Why would it be? But that's a question for a string theorist. Note, I have a three-hour presentation on an overview of the current state of string theory at the graduate level. Link on screen and in the description. I think this has more to do with just how does physics evolve in general."
+    },
+    {
+      "start": 5427.94,
+      "end": 5459.61,
+      "text": "I mean, why did heat engines lead to thermodynamics and statistical mechanics and ultimately quantum mechanics? Well, it was just some place to focus our attention where fundamental principles were at play and they led physicists down a path of discovery. So black holes are exotic objects that lead us into strange situations to think about and try to understand. And that means that we're going to put our theories to the test and run into things we don't know how to explain."
+    },
+    {
+      "start": 5459.72,
+      "end": 5493.21,
+      "text": "thereby hopefully extend our knowledge. So tell us about how your work compares to Eric Verlindes. I don't know. I haven't been able to really understand in detail what Eric's ideas are. How about Ramsdonk, if I'm pronouncing that correctly? Ramsdonk, von Ramsdonk? How does your work compare to his? The thing we've discussed so far that..."
+    },
+    {
+      "start": 5493.83,
+      "end": 5526.04,
+      "text": "Relates to what he emphasized was this ER equals EPR idea and the role of entanglement in the vacuum, in the structure of space, in the connectedness of space. So I think we see eye to eye on that. In the context of ADS-CFT, Mark and others also managed to derive Einstein's equation in a kind of statistical way using the concept of entropy."
+    },
+    {
+      "start": 5526.5,
+      "end": 5559.32,
+      "text": "and equilibrium. And that actually is what inspired me in my 2015 paper to try to localize what they did without using ADS-CFT. So there's a quite close link between those two things. This gets us into the Ryutaki and AGI entropy. So there's a connection in ADS-CFT between entropy in the conformal field theory."
+    },
+    {
+      "start": 5559.94,
+      "end": 5591.26,
+      "text": "across a boundary of a region and geometry in the bulk space-time that's dual to that region. And the specific geometry that it's linked to is the area of the surface, the minimal surface area that ends on the boundary at the boundary of the boundary region. Let me give the simplest example I can think of of this. Let's say we have a boundary that's like a sphere and we decompose it into two hemispheres. Okay."
+    },
+    {
+      "start": 5591.53,
+      "end": 5617.4,
+      "text": "Then in the boundary theory, between the two hemispheres, there's a circle. And there's entanglement entropy across that circular boundary between the two halves. But in the bulk space-time, that circle is the boundary of a big disk. And the area of that disk is supposed to be divided by 4g, g being Newton's constant."
+    },
+    {
+      "start": 5617.61,
+      "end": 5649.69,
+      "text": "the area of that disk divided by 4G. In other words, the Bekenstein-Hawking entropy associated with the area that divides the space is supposed to be dual to or equivalent to the entanglement entropy in the conformal field theory between the two halves of the two hemispheres. That sets up a direct link between entanglement entropy in the conformal field theory and geometry in the bulk. Then you can imagine the work of Mark van Remsenk and other people on the"
+    },
+    {
+      "start": 5650.02,
+      "end": 5680.09,
+      "text": "that sort of related to what I did is they said, well, okay, suppose instead of just considering one state, we look at all different states of the boundary theory. They have different amounts of energy in them. The geometry in the bulk is varied. The area varies in a certain way. We know something about the relationship in the boundary theory between entropy variation and energy variation, not to do with gravity, just the relation between entropy and energy variation."
+    },
+    {
+      "start": 5680.26,
+      "end": 5705.27,
+      "text": "What does that imply about the gravity in the bulk? Could we derive the Einstein equation? And they did manage to derive first just the linearized Einstein equation for very small changes of the state. And Mark and Brian Swingle had an argument that they could extend that even to nonlinear changes of the state. And when I saw that work..."
+    },
+    {
+      "start": 5705.32,
+      "end": 5739.32,
+      "text": "is when I thought of trying to basically emulate that line of reasoning, but without using the CFT boundary, but just choosing my own local region in space with its own local boundary. And I found that I also was able to infer the Einstein equation from an assumption of maximal entanglement in the vacuum. Is there anything about your approach that rules out classes of string theory or loop quantum gravity or any of the other approaches to quantum gravity?"
+    },
+    {
+      "start": 5740.77,
+      "end": 5770.81,
+      "text": "I don't think so because I'm just looking at things. Remember I mentioned earlier how thermodynamics is fault tolerant and doesn't require you to know about the microscopics? Yes. So in that sense, I think we're working like the level I'm thinking about with this thermodynamic reasoning or even the statistical one using quantum field theory is kind of immune or blind to the fundamental substructure. So what are you thinking about these days?"
+    },
+    {
+      "start": 5773.03,
+      "end": 5797.95,
+      "text": "Well, one thing is I'm thinking again about the principles that went into my prior work that we've been talking about, trying to rethink some things. One thing about my 2015 paper that I found extremely striking was that when I said that I assumed the entropy is maximized, I had to say maximum with something held fixed."
+    },
+    {
+      "start": 5798.21,
+      "end": 5831.61,
+      "text": "So what did I hold fixed? If I'm talking about a ball-shaped region, I could have held the radius of the ball fixed, or its area, or its volume. And it turned out I had to hold the spatial volume of the ball fixed in order for the Einstein equation I inferred to have the correct relationship between the gravitational constant and the Bekenstein-Hawking entropy of the boundary. I find that really striking because..."
+    },
+    {
+      "start": 5833.0,
+      "end": 5865.95,
+      "text": "It means that there's something special about holding the volume fixed. And I have no idea why I should hold it fixed compared to, say, the radius or some other quantity. I mean, it's a natural quantity to hold fixed. But it's a very specific conclusion. I would have gotten an inconsistent Einstein equation in the sense that the gravitational constant in my derived Einstein equation wouldn't have the right value for the area entropy to be area divided by four times that constant."
+    },
+    {
+      "start": 5866.21,
+      "end": 5898.71,
+      "text": "It would have been some other numerical factor. And from the physics we know already from Bekenstein and Hawking, that would have been wrong. So the fact that there was some choice that worked correctly impresses me, and the fact that that choice was the volume requires explanation, and I don't have the explanation. Would graviton loop corrections shift the entropy's density relation to G, the alpha? I think they would renormalize G."
+    },
+    {
+      "start": 5900.33,
+      "end": 5929.72,
+      "text": "And when we talk about like the Peckinstein-Hawking entropy, we're always talking about the gravitational coupling measured at large distance scales. So all those loop corrections are already subsumed into the value of the gravitational constant that we're referring to. If we could probe at smaller and smaller scales so we could start to see the running of the gravitational coupling strength, then we would see some change. Right."
+    },
+    {
+      "start": 5930.21,
+      "end": 5961.85,
+      "text": "Do you imagine gravitons exist, or is there something about either your theory or your hunches that suggests it doesn't? I suspect they have to exist at some effective level, but I definitely don't think, I don't even think space-time and the metric is fundamental, so I certainly don't think they're absolutely fundamental. But I used to think, when I first did my 95 work, that maybe this thermodynamic perspective suggests that, you know, gravity isn't..."
+    },
+    {
+      "start": 5962.5,
+      "end": 5995.32,
+      "text": "governed by quantum mechanics at all. And I think that can't be right, because we know that quantum fields interact in a perfectly respectable and respectful way with gravity, and quantum mechanics is a kind of universal theory. It wouldn't make sense for two interacting things to be such that one of them is subject to the laws of quantum mechanics and the other thing is not. I mean, just completely not."
+    },
+    {
+      "start": 5995.72,
+      "end": 6025.11,
+      "text": "So I think at some approximate level, it must be that gravity is subject to, at the effective level, to quantum mechanics, and therefore gravitons at some level exist. The analogy I like to bring up is a Bose-Einstein condensate. You know what that is? It's a quantum fluid made of a bunch of atoms. Microscopically, it's just a bunch of atoms cooled together to an extremely low temperature. They interact with each other, and they form a kind of fluid."
+    },
+    {
+      "start": 6025.29,
+      "end": 6052.57,
+      "text": "And that fluid, or you could call it a quantum gas also, it supports sound waves, okay? You could say, okay, are those sound waves quantized? Are there phonons in a Bose-Einstein condensate? And the answer is yes. At some level of description, yes, there certainly are. But if you try to look at a sound wave with too high a frequency or too short a wavelength,"
+    },
+    {
+      "start": 6053.06,
+      "end": 6085.47,
+      "text": "It just disappears and you just see atoms. There is no such thing fundamentally as a sound wave. The ingredients of the condensate are just individual atoms altogether. That's a good analogy. Kind of think of it the same in space-time. If you don't probe it too closely, yeah, some effective gravitons must exist. Professor, it's been a blast. Thank you for spending so much of your time with me. All right, you're welcome. Of course you hit everything. You're a professional. Thank you."
+    },
+    {
+      "start": 6087.33,
+      "end": 6114.05,
+      "text": "I've received several messages, emails, and comments from professors saying that they recommend theories of everything to their students, and that's fantastic. If you're a professor or a lecturer, and there's a particular standout episode that your students can benefit from, please do share. And as always, feel free to contact me. New update. Started a substack. Writings on there are currently about language and ill-defined concepts, as well as some other mathematical details. Much more being written there."
+    },
+    {
+      "start": 6114.05,
+      "end": 6143.42,
+      "text": "This is content that isn't anywhere else. It's not on Theories of Everything. It's not on Patreon. Also, full transcripts will be placed there at some point in the future. Several people ask me, hey Kurt, you've spoken to so many people in the fields of theoretical physics, philosophy, and consciousness. What are your thoughts? While I remain impartial in interviews, this substack is a way to peer into my present deliberations on these topics. Also, thank you to our partner, The Economist."
+    },
+    {
+      "start": 6145.32,
+      "end": 6163.89,
+      "text": "Firstly, thank you for watching. Thank you for listening. If you haven't subscribed or clicked that like button, now is the time to do so. Why? Because each subscribe, each like helps YouTube push this content to more people like yourself. Plus, it helps out Kurt directly, aka me."
+    },
+    {
+      "start": 6163.89,
+      "end": 6185.65,
+      "text": "I also found out last year that external links count plenty toward the algorithm, which means that whenever you share on Twitter, say on Facebook or even on Reddit, etc., it shows YouTube, hey, people are talking about this content outside of YouTube, which in turn greatly aids the distribution on YouTube. Thirdly, you should know this podcast is on iTunes, it's on Spotify, it's on..."
+    },
+    {
+      "start": 6185.65,
+      "end": 6200.11,
+      "text": "all of the audio platforms. All you have to do is type in theories of everything and you'll find it. Personally, I gain from re-watching lectures and podcasts. I also read in the comments that, hey, toll listeners also gain from replaying. So how about instead you re-listen?"
+    },
+    {
+      "start": 6200.11,
+      "end": 6223.9,
+      "text": "on those platforms like iTunes, Spotify, Google Podcasts, whichever podcast catcher you use. And finally, if you'd like to support more conversations like this, more content like this, then do consider visiting patreon.com slash Kurt J. Mungle and donating with whatever you like. There's also PayPal. There's also crypto. There's also just joining on YouTube. Again, keep in mind it's support from the sponsors and you."
+    },
+    {
+      "start": 6223.9,
+      "end": 6244.09,
+      "text": "that allow me to work on tow full-time. You also get early access to ad-free episodes, whether it's audio or video. It's audio in the case of Patreon, video in the case of YouTube. For instance, this episode that you're listening to right now was released a few days earlier. Every dollar helps far more than you think. Either way, your viewership is generosity enough. Thank you so much."
+    }
+  ]
+}

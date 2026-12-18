@@ -1,0 +1,78 @@
+
+==============================================================================
+A. The three exponents and how well each must be known
+==============================================================================
+  M_ref = Planck mass 1.2209e22 MeV   x_e, x_mu, x_tau =  51.5278  46.1962  43.3738
+  M_ref = GUT 1e16 GeV                x_e, x_mu, x_tau =  44.4205  39.0889  36.2665
+  M_ref = Higgs vev 246.22 GeV        x_e, x_mu, x_tau =  13.0854   7.7538   4.9313
+  M_ref = m_tau                       x_e, x_mu, x_tau =   8.1540   2.8224   0.0000
+  differences (independent of M_ref): ln(m_mu/m_e) = 5.331599 +- 2.2e-08,  ln(m_tau/m_mu) = 2.822431 +- 5.1e-05
+  ratio R = 1.88901
+  Amplification: m = M exp(-x) -> d m / m = dx.  With x ~ 50 (Planck), a geometric parameter must be known to
+     6e-12 (e), 5e-10 (mu), 1e-06 (tau) of itself to reproduce the measured masses;
+     with an exponent quadratic in a distance (Gaussian overlap) twice as sharply.  Any 'natural' symmetric geometry gives
+     simple numbers; the measured differences 5.33160 and 2.82243 are not simple (16/3 = 5.33333 is 1.7e-03 off = 8e+04 sigma).
+
+==============================================================================
+B. Law and site-pattern census: one ratio R is all that the exponent picture can test
+==============================================================================
+  menu: 168 (law, sites) combinations; leptons R = 1.8890
+  best matches (law, sites n_e,n_mu,n_tau, predicted R, miss):
+    WKB sqrt(n)   sites (5, 2, 1)  R = 1.9841  miss 5.04%
+    linear n      sites (3, 1, 0)  R = 2.0000  miss 5.88%
+    linear n      sites (7, 3, 1)  R = 2.0000  miss 5.88%
+    linear n      sites (6, 2, 0)  R = 2.0000  miss 5.88%
+    linear n      sites (6, 4, 3)  R = 2.0000  miss 5.88%
+    linear n      sites (7, 5, 4)  R = 2.0000  miss 5.88%
+    linear n      sites (5, 3, 2)  R = 2.0000  miss 5.88%
+    linear n      sites (4, 2, 1)  R = 2.0000  miss 5.88%
+  -> best miss 5.04% while the masses fix R to 2e-05: a fit this loose says nothing
+  random log-uniform mass triples (200,000): 79.9% fit the menu at least as well as the leptons do (leptons are typical)
+    fraction fitted within 1%: 35.40%   (menu of 168: look-elsewhere factor ~18x single-pattern)
+    fraction fitted within 0.1%: 4.11%   (menu of 168: look-elsewhere factor ~21x single-pattern)
+    fraction fitted within 0.01%: 0.43%   (menu of 168: look-elsewhere factor ~22x single-pattern)
+  (E222: x = kappa Q^p with integers Q <= 300 gave 0.4-1.8% -- same conclusion with a bigger menu here.)
+
+==============================================================================
+C. Do the exponents themselves form a strain/Brannen triple with a nice amplitude or phase?
+==============================================================================
+  exponent x_k = c (1 + u cos(phi + 2 pi k/3))^pw ;  y = x^(1/pw) is Brannen with amplitude u and phase phi
+  pw = 1 (linear), 2 (Gaussian-type: y = sqrt x), 1/2 (y = x^2), 3:
+    M_ref = Planck mass 1.2209e22 MeV  pw = 0.5:  u^2 =   0.04199   phi = 0.10380 pi  (cos 3phi = +0.5585)
+    M_ref = Planck mass 1.2209e22 MeV  pw =   1:  u^2 =   0.01034   phi = 0.11070 pi  (cos 3phi = +0.5034)
+    M_ref = Planck mass 1.2209e22 MeV  pw =   2:  u^2 =   0.00256   phi = 0.11422 pi  (cos 3phi = +0.4744)
+    M_ref = Planck mass 1.2209e22 MeV  pw =   3:  u^2 =   0.00113   phi = 0.11541 pi  (cos 3phi = +0.4645)
+    M_ref = GUT 1e16 GeV               pw = 0.5:  u^2 =   0.05831   phi = 0.10259 pi  (cos 3phi = +0.5679)
+    M_ref = GUT 1e16 GeV               pw =   1:  u^2 =   0.01434   phi = 0.11070 pi  (cos 3phi = +0.5034)
+    M_ref = GUT 1e16 GeV               pw =   2:  u^2 =   0.00355   phi = 0.11486 pi  (cos 3phi = +0.4691)
+    M_ref = GUT 1e16 GeV               pw =   3:  u^2 =   0.00157   phi = 0.11625 pi  (cos 3phi = +0.4574)
+    M_ref = Higgs vev 246.22 GeV       pw = 0.5:  u^2 =   1.07729   phi = 0.07508 pi  (cos 3phi = +0.7599)
+    M_ref = Higgs vev 246.22 GeV       pw =   1:  u^2 =   0.30983   phi = 0.11070 pi  (cos 3phi = +0.5034)
+    M_ref = Higgs vev 246.22 GeV       pw =   2:  u^2 =   0.07969   phi = 0.13143 pi  (cos 3phi = +0.3260)
+    M_ref = Higgs vev 246.22 GeV       pw =   3:  u^2 =   0.03551   phi = 0.13864 pi  (cos 3phi = +0.2611)
+  -> u^2 runs from 0.001 to 1.1 depending on the reference scale and law; none sits at 1/2, 1 or 2.  For pw = 1 the phase does not
+     depend on M_ref (a shift of all x leaves the deviator unchanged): phi = 0.11070 pi, which is 0.37% from
+     pi/9, against a measurement error of ~1e-5: no match.  The exponent triple has no Koide-type structure of its own
+     (Koide is a property of sqrt m, not of ln m).
+
+==============================================================================
+D. Scorecard: Shivam's whole picture (r272-r274) versus what it explains
+==============================================================================
+  1  electron = point defect, mass = stressed cloud
+      needs orientation stiffness 1e-46 of gravity's, i.e. hierarchy moved into K; spin 1/2 point defect not available (pi_2(SO(3)) = 0)
+      -> no number predicted
+  2  e, mu, tau = one defect at different vibration levels
+      dense forest of levels (2e7 below the muon in 3-D); needs radiative suppression 1e-17..1e-28; equal rungs miss muon by 5e4 sigma
+      -> ruled out as vibration, label only
+  3  3x3 strain triple, 45 degrees
+      Brannen form is an identity for any strain matrix; isotropic energy up to degree 5 gives only 1 or 2 distinct values; 45 degrees is a 5e-6 window (6e-5 given the hierarchy), no lock
+      -> no lock; Koide stays an input
+  4  hard cutoff after mode three
+      exactly 3 bound states = 3.4-3.6 bits of tuning; the 3 levels do not give 207 and 17 (best miss 1.5-2.3 e-folds)
+      -> 3 is an integer input
+  5  ratios from tunnelling / overlap
+      any exponent law fits the one testable ratio R only to ~5%, which ~80% of random triples also do; exponents have no Koide structure
+      -> no better than random triples
+
+  Inputs of the combined picture: scale, u^2 (or the 45-degree lock), Lode angle, stiffness K (46 orders), cutoff 3.
+  Outputs: m_e, m_mu, m_tau and Koide.  Net: three masses from three numbers plus one tuned hierarchy; no new prediction.

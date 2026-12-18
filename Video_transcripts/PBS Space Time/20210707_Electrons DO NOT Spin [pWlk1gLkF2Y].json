@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "video_id": "pWlk1gLkF2Y",
+    "url": "https://www.youtube.com/watch?v=pWlk1gLkF2Y",
+    "title": "Electrons DO NOT Spin",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1089,
+    "upload_date": "20210707",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 19.196,
+  "created_at": "2026-12-15T02:32:48.522720+00:00",
+  "text": "Quantum mechanics has lots of weird stuff, but there's one thing that everyone agrees that no one understands. I'm talking about quantum spin. Let's find out how chasing this elusive little behavior of the electron led us to some of the deepest insights into the nature of the quantum world. There's a classic demonstration done in undergraduate physics courses. The physics professor sits on a swivel stool and holds a spinning bicycle wheel. They flip the wheel over and suddenly begin to rotate on the stool. It's a demonstration of the conservation of angular momentum. The angular momentum of the wheel is changed in one direction, so the angular momentum of the professor has to increase in the other direction to leave the total angular momentum the same. Believe it or not, this is basically the same experiment. Suspend a cylinder of iron from a thread and switch on a vertical magnetic field. The cylinder immediately starts rotating with a constant speed. At first glance this appears to violate conservation of angular momentum because there was nothing spinning to start with. Except there was. Or at least there sort of was. The external magnetic field magnetized the iron, causing the electrons in the iron's outer shells to align their spins. Those electrons are acting like tiny bicycle wheels, and the shifted angular momenta is compensated by rotating the cylinder. That explanation makes sense if we imagine the electrons like spinning bicycle wheels, or like spinning anything, which might sound fine because electrons do have this property that we call spin. But there's a huge problem. Electrons are definitely not spinning like bicycle wheels, and yet they do seem to possess a very strange type of angular momentum that somehow exists without classical rotation. In fact, the spin of the electron is far more fundamental than simple rotation. It's a quantum property of particles, like mass or the various charges. But it doesn't just cause magnets to move in funny ways. It turns out that quantum spin is a manifestation of a much deeper property of particles, a property that is responsible for the structure of all matter. We'll unravel all of that over a couple of episodes, but today I want to talk about what spin really is and get a little closer to understanding this weird property of nature. The experiment with the iron cylinder is called the Einstein-De Haas effect, first performed by, well, Einstein and De Haas in 1915. It wasn't the first indication of the spin-like properties of electrons. That came from looking at the specific wavelengths of photons emitted when electrons jump between energy levels and atoms. Peter Zeeman, working with the great Heinrich Lorenz in the Netherlands, found that these energy levels tend to split when atoms are put in an external magnetic field. This Zeeman effect was explained by Lorentz himself with the ideas of classical physics. If you think of an electron as a ball of charge moving in a circle around the atom, that motion leads to a magnetic moment, a dipole magnetic field like a tiny bar magnet. The different alignments of that orbital magnetic field relative to the external field turns one energy level into three. Sounds reasonable, but then came the anomalous Zeeman effect. In some cases the magnetic field causes energy levels to split even further, for reasons that were at the time a complete mystery. One explanation that sort of works is to say that each electron has its own magnetic moment. By itself it acts like a tiny bar magnet. So you have the alignment of both the orbital magnetic moment and the electron's internal moment contributing new energy levels. But for that to make sense we really need to think of electrons as balls of spinning charge. But that has huge problems. For example, in order to produce the observed magnetic moment they'd need to be spinning faster than the speed of light. This was first pointed out by the Austrian physicist Wolfgang Pauli. He showed that if you assume electrons have the maximum possible size given by the best measurements of the day, then their surfaces would have to be moving faster than light to give the required angular momentum. And that's assuming the electrons even have a size. As far as we know, they are point-like. They have zero size, which would make the idea of classical angular momentum Even more nonsensical, Pauli rejected the idea of associating such a classical property like rotation to the electron, instead insisting on calling it classically nondescribable two-valuedness. Okay. So electrons aren't spinning, but somehow they act like they have angular momentum. And this is how we think about quantum spin now. It's an intrinsic angular momentum that plays into the conservation of angular momentum like in the Einstein-DeHaas effect. And it also gives electrons a magnetic field. An electron's spin is an entirely quantum mechanical property, and has all the weirdness you'd expect from the weirdest of theories. But before we dive into that weirdness, Let me give you one more experiment that reveals the magnetic properties that result from spin. This is the Stern-Gerlach experiment, proposed by Otto Stern in 1921 and performed by Walter Gerlach a year later. In it, silver atoms are fired through a magnetic field with a gradient. In this example, stronger towards the north pole above and getting weaker going down. A lone electron in the outer shell of the silver atoms grants those atoms a magnetic moment. That means the external magnetic field induces a force on the atoms that depends on the directions that these little magnetic moments are pointing relative to that field. Those that are perfectly aligned with the field will be deflected by the most, either up or down. If these were classical dipole fields like actual tiny bar magnets, then the ones that were only partially aligned with the external field should be deflected by less. So a stream of silver atoms with randomly aligned magnetic moments is sent through the magnetic field. You might expect a blur of points where the silver atoms hit the detector screen, some deflected up or down by the maximum, but most deflected somewhere in between due to all the random orientations. But that is not what's observed. Instead, the atoms hit the screen in only two spots, corresponding to the most extreme deflections. Let's keep going. What if we remove the screen and bring the beam of atoms back together? Now we know that the electrons have to be aligned only up or down. Let's send them through a second set of Stern-Gerlach magnets, but now they're oriented horizontally. Classical dipoles that are at 90 degrees to the field would experience no force whatsoever. But if we put our detector screen we see that the atoms again land in two spots, now also oriented horizontally. So not only do electrons have this magnetic moment without rotation, but the direction of the underlying magnetic moment is fundamentally quantum. The direction of this spin property is quantized. It can only take on specific values, and that direction depends on the direction in which you choose to measure it. Here we see an example of Pauli's two-valuedness manifesting as something like the direction of a rotation axis or the north-south pole of the magnetic dipole. But actually, this two-valuedness is far deeper than that. To understand why, we need to see how spin is described in quantum mechanics. It was again Pauli who had the first big success here. By the mid-1920s physicists were very excited about a brand new tool they'd been given, the Schrodinger equation. This equation describes how quantum objects behave as evolving distributions of probability, as wave functions. It was proving amazingly successful at describing some aspects of the subatomic world, but the equation as Schrodinger first conceived it did not include spin. Pauli managed to fix this by forcing the wavefunction to have two components, motivated by this ambiguous two-valuedness of electrons. The wavefunction became a very strange mathematical object called a spinor, which had just been invented a decade prior. And just one year after Pauli's discovery, Paul Dirac found his own even more complete fix of the Schrodinger equation, in this case to make it work with Einstein's special theory of relativity, something we've discussed before. Dirac wasn't even trying to incorporate spin, but the only way the equation could be derived was using spinners. Now spinners are exceptionally weird and cool, and really deserve their own episode. But let me say a couple of things to give you a taste. They describe particles that have very strange rotation properties. For familiar objects, a rotation of 360 degrees gets it back to its starting point. That's also true of vectors, which are just arrows pointing in some space. But for a spinner, you need to rotate it twice, or 720 degrees, to get it back to its starting state. Here's an example of spinner-like behavior. If I rotate this mug without letting go, my arm gets in a twist. We can also visualize this with a cube attached to nearby walls by ribbons. If we rotate the cube by 360 degrees, the cube itself is back to the starting point, but the ribbons have a twist compared to how they started. Amazingly, if we rotate another 360, not backwards but in the same direction, we get the whole system back to the original state. Another thing to notice is that the cube can rotate any number of times with any number of ribbons attached, and it never gets tangled. So think of electrons as being connected to all other points in the universe by invisible strands. One rotation causes a twist, two brings it back to normal. To get a little more technical, the spin-off wave function has a phase that changes with orientation angle, and a 360-degree rotation Pulls it out of phase compared to the starting point. To get some insight into what spin really is, think for a second not about angular momentum, but about regular or linear momentum. A particle's momentum is fundamentally connected to its position. By Noter's theorem, the invariance of the laws of motion to changes in coordinate location gives us the law of conservation of momentum. For related reasons, in quantum mechanics position and momentum are conjugate variables, meaning you can represent a particle wave function in terms of either of these properties. And by Heisenberg's uncertainty principle, increasing your knowledge of one means increasing the unknowability of the other. If position is the companion variable of momentum, what's the companion of angular momentum? Well, it's angular position. In other words, the orientation of the particle. One way to think about the angular momentum of an electron is not from classical rotation, but rather from the fact that they have a rotational degree of freedom which leads to a conserved quantity associated with that. They have undefined orientations, but perfectly defined angular momenta. Some physicists think that spin is more physical than this. Hans Ohanian, author of one of the most used quantum textbooks, has shown that you can derive the right values of the electron's spin angular momentum and magnetic moment by looking at the energy and charge currents in the so-called Dirac field. That's the quantum field surrounding the Dirac spinor, aka the electron. Implying that even if the electron is point-like, its angular momentum can arise from an extended, although still tiny, region. However you explain it. We have an excellent working description of how spin works. We say that particles described by spinors have spin quantum numbers that are half integers. Half, three-on-two, five-on-two, etc. The electron itself has spin half. So does the proton and the neutron. Their intrinsic angular momenta can only be observed as plus or minus a half times the reduced Planck constant projected onto whichever direction you try to measure it. We call these particles fermions. Particles that have integer spin are called bosons and include the force carrying particles like the photon, the gluon, etc. These are not described by spinors, but instead by vectors, and behave more intuitively. A 360 degree rotation brings them back to their original state. This difference in the rotational properties of fermions and bosons results in profound differences in their behavior. It defines how they interact with each other. Bosons, for example, are able to pile up in the same quantum states. While fermions can never occupy the same state. This antisocial behavior of fermions manifests as the Pauli exclusion principle, and is responsible for us having a periodic table, for electrons living in their own energy levels, and for matter actually having structure. It's the reason you don't fall through the floor right now. But why should this obscure rotational property lead to such fundamental behavior? Well this is all part of what we call the spin statistics theorem, which we'll come back to in an episode very soon. Electrons aren't spinning. They're doing something far more interesting. The thing we call spin is a clue to the structure of matter, and maybe to the structure of reality itself. Through these things that we call spinners, strange little knots in the subatomic fabric of spacetime. Last time we talked about the connection between quantum entanglement and entropy. This was a heady topic to say the least, but you guys had such incredibly insightful comments and questions. Joseph Paul Duffy asks whether entropy is an illusion created by our observation of isolated components within a larger entangled system. Well the answer is that entropy is sort of relative. It's high or low, depending on context. The air in a room may be perfectly mixed and so considered high entropy, but if that room is warm compared to a cold environment outside, then the total room plus environment is at a relatively low entropy. Compared to the maximum if you open the doors and let the temperature equalize. Von Neumann entropy is different to thermodynamic entropy in that it represents the information contained in the system and extractable in principle, versus information that's lost to the system by entanglement with the environment. On the other hand, classical or thermodynamic entropy represents information that is hidden beneath the crude properties of the system that may in principle be extracted. And yet, von Neumann entropy has a similar contextual nature. If your system has no entanglement with the environment then its von Neumann entropy is zero, but if you consider a subsystem within that system then the entropy rises. Randomated asks the following. If entropy only increases over time, which implies it was at its minimum at the Big Bang, does that mean there was no quantum entanglement at the Big Bang? Well, to answer this we need to know why entropy is so low at the big bang, and that's one of the central mysteries of the universe. But I'll give it a shot anyway. So we can't really talk about the t equals zero beginning of time because that moment is lost in our ignorance about quantum gravity and inflation and whatever other crazy theory we haven't figured out yet. But what we do know is that at some very very small amount of time after t equals zero the universe was extremely compact, which meant hot and dense, and was also extremely smooth. The compact part is where the low entropy comes from. The gravitational degrees of freedom were almost entirely unoccupied. On the other hand, the extreme smoothness meant that the entropy associated with matter was extremely high. Energy was spread out, as it could get, between all the particles and the different ways they could move. The low gravitational entropy massively outweighed the matter entropy, so entropy was low. That smoothness, though, seems to suggest that the particles of the early universe were already entangled. Otherwise, how did they spread out their energy? Chris Hansen makes the same point, asking if the conditions of the Big Bang meant everything started out entangled. You'd think so, but that's not necessarily the case. Remember that von Neumann entropy is relative to the system you're talking about, and so is entanglement. Let's say you have a bunch of particles that are not entangled with each other, but are entangled with another bunch of particles somewhere else. If you ignore those other particles, then it seems like there's no entanglement in the particles of the first system. And yet those particles may have correlated thermodynamic properties due to their mutual connection to the outside. may have permanently separated entangled regions, but left those regions with internal thermal equilibrium which does not require maximal entanglement within those regions themselves. In other words, the universe or our patch of it may have started out unentangled and at low entropy even if it was at thermal equilibrium. Lincoln Wangi also dropped some knowledge, informing us that the cloud is actually named after Dr. Shannon, the founder of the field of information theory. Now as with many of these things, the word has been corrupted over time and is now routinely mispronounced. This is very disrespectful, and I intend to write a series of op-eds to correct the matter right after we upload this video to the Claude.",
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 17.15,
+      "text": "Quantum mechanics has lots of weird stuff, but there's one thing that everyone agrees that no one understands. I'm talking about quantum spin. Let's find out how chasing this elusive little behavior of the electron led us to some of the deepest insights into the nature of the quantum world."
+    },
+    {
+      "start": 22.02,
+      "end": 50.83,
+      "text": "There's a classic demonstration done in undergraduate physics courses. The physics professor sits on a swivel stool and holds a spinning bicycle wheel. They flip the wheel over and suddenly begin to rotate on the stool. It's a demonstration of the conservation of angular momentum. The angular momentum of the wheel is changed in one direction, so the angular momentum of the professor has to increase in the other direction to leave the total angular momentum the same. Believe it or not, this is basically the same experiment."
+    },
+    {
+      "start": 50.83,
+      "end": 70.17,
+      "text": "Suspend a cylinder of iron from a thread and switch on a vertical magnetic field. The cylinder immediately starts rotating with a constant speed. At first glance this appears to violate conservation of angular momentum because there was nothing spinning to start with. Except there was. Or at least there sort of was."
+    },
+    {
+      "start": 70.28,
+      "end": 98.71,
+      "text": "The external magnetic field magnetized the iron, causing the electrons in the iron's outer shells to align their spins. Those electrons are acting like tiny bicycle wheels, and the shifted angular momenta is compensated by rotating the cylinder. That explanation makes sense if we imagine the electrons like spinning bicycle wheels, or like spinning anything, which might sound fine because electrons do have this property that we call spin."
+    },
+    {
+      "start": 98.82,
+      "end": 128.14,
+      "text": "But there's a huge problem. Electrons are definitely not spinning like bicycle wheels, and yet they do seem to possess a very strange type of angular momentum that somehow exists without classical rotation. In fact, the spin of the electron is far more fundamental than simple rotation. It's a quantum property of particles, like mass or the various charges. But it doesn't just cause magnets to move in funny ways. It turns out that quantum spin is a manifestation"
+    },
+    {
+      "start": 128.14,
+      "end": 144.83,
+      "text": "of a much deeper property of particles, a property that is responsible for the structure of all matter. We'll unravel all of that over a couple of episodes, but today I want to talk about what spin really is and get a little closer to understanding this weird property of nature."
+    },
+    {
+      "start": 145.48,
+      "end": 174.86,
+      "text": "The experiment with the iron cylinder is called the Einstein-De Haas effect, first performed by, well, Einstein and De Haas in 1915. It wasn't the first indication of the spin-like properties of electrons. That came from looking at the specific wavelengths of photons emitted when electrons jump between energy levels and atoms. Peter Zeeman, working with the great Heinrich Lorenz in the Netherlands, found that these energy levels tend to split when atoms are put in an external magnetic field."
+    },
+    {
+      "start": 174.86,
+      "end": 204.76,
+      "text": "This Zeeman effect was explained by Lorentz himself with the ideas of classical physics. If you think of an electron as a ball of charge moving in a circle around the atom, that motion leads to a magnetic moment, a dipole magnetic field like a tiny bar magnet. The different alignments of that orbital magnetic field relative to the external field turns one energy level into three. Sounds reasonable, but then came the anomalous Zeeman effect."
+    },
+    {
+      "start": 204.84,
+      "end": 212.79,
+      "text": "In some cases the magnetic field causes energy levels to split even further, for reasons that were at the time a complete mystery."
+    },
+    {
+      "start": 213.0,
+      "end": 241.74,
+      "text": "One explanation that sort of works is to say that each electron has its own magnetic moment. By itself it acts like a tiny bar magnet. So you have the alignment of both the orbital magnetic moment and the electron's internal moment contributing new energy levels. But for that to make sense we really need to think of electrons as balls of spinning charge. But that has huge problems. For example, in order to produce the observed magnetic moment they'd need to be spinning faster than the speed of light."
+    },
+    {
+      "start": 241.74,
+      "end": 266.59,
+      "text": "This was first pointed out by the Austrian physicist Wolfgang Pauli. He showed that if you assume electrons have the maximum possible size given by the best measurements of the day, then their surfaces would have to be moving faster than light to give the required angular momentum. And that's assuming the electrons even have a size. As far as we know, they are point-like. They have zero size, which would make the idea of classical angular momentum"
+    },
+    {
+      "start": 266.63,
+      "end": 281.24,
+      "text": "Even more nonsensical, Pauli rejected the idea of associating such a classical property like rotation to the electron, instead insisting on calling it classically nondescribable two-valuedness. Okay."
+    },
+    {
+      "start": 281.35,
+      "end": 309.73,
+      "text": "So electrons aren't spinning, but somehow they act like they have angular momentum. And this is how we think about quantum spin now. It's an intrinsic angular momentum that plays into the conservation of angular momentum like in the Einstein-DeHaas effect. And it also gives electrons a magnetic field. An electron's spin is an entirely quantum mechanical property, and has all the weirdness you'd expect from the weirdest of theories. But before we dive into that weirdness,"
+    },
+    {
+      "start": 309.73,
+      "end": 331.23,
+      "text": "Let me give you one more experiment that reveals the magnetic properties that result from spin. This is the Stern-Gerlach experiment, proposed by Otto Stern in 1921 and performed by Walter Gerlach a year later. In it, silver atoms are fired through a magnetic field with a gradient. In this example, stronger towards the north pole above and getting weaker going down."
+    },
+    {
+      "start": 331.3,
+      "end": 352.76,
+      "text": "A lone electron in the outer shell of the silver atoms grants those atoms a magnetic moment. That means the external magnetic field induces a force on the atoms that depends on the directions that these little magnetic moments are pointing relative to that field. Those that are perfectly aligned with the field will be deflected by the most, either up or down."
+    },
+    {
+      "start": 353.19,
+      "end": 381.69,
+      "text": "If these were classical dipole fields like actual tiny bar magnets, then the ones that were only partially aligned with the external field should be deflected by less. So a stream of silver atoms with randomly aligned magnetic moments is sent through the magnetic field. You might expect a blur of points where the silver atoms hit the detector screen, some deflected up or down by the maximum, but most deflected somewhere in between due to all the random orientations."
+    },
+    {
+      "start": 381.77,
+      "end": 407.32,
+      "text": "But that is not what's observed. Instead, the atoms hit the screen in only two spots, corresponding to the most extreme deflections. Let's keep going. What if we remove the screen and bring the beam of atoms back together? Now we know that the electrons have to be aligned only up or down. Let's send them through a second set of Stern-Gerlach magnets, but now they're oriented horizontally."
+    },
+    {
+      "start": 407.85,
+      "end": 414.33,
+      "text": "Classical dipoles that are at 90 degrees to the field would experience no force whatsoever."
+    },
+    {
+      "start": 414.53,
+      "end": 440.51,
+      "text": "But if we put our detector screen we see that the atoms again land in two spots, now also oriented horizontally. So not only do electrons have this magnetic moment without rotation, but the direction of the underlying magnetic moment is fundamentally quantum. The direction of this spin property is quantized. It can only take on specific values, and that direction depends on the direction in which you choose to measure it."
+    },
+    {
+      "start": 440.65,
+      "end": 464.99,
+      "text": "Here we see an example of Pauli's two-valuedness manifesting as something like the direction of a rotation axis or the north-south pole of the magnetic dipole. But actually, this two-valuedness is far deeper than that. To understand why, we need to see how spin is described in quantum mechanics. It was again Pauli who had the first big success here."
+    },
+    {
+      "start": 465.25,
+      "end": 490.75,
+      "text": "By the mid-1920s physicists were very excited about a brand new tool they'd been given, the Schrodinger equation. This equation describes how quantum objects behave as evolving distributions of probability, as wave functions. It was proving amazingly successful at describing some aspects of the subatomic world, but the equation as Schrodinger first conceived it did not include spin."
+    },
+    {
+      "start": 490.92,
+      "end": 508.41,
+      "text": "Pauli managed to fix this by forcing the wavefunction to have two components, motivated by this ambiguous two-valuedness of electrons. The wavefunction became a very strange mathematical object called a spinor, which had just been invented a decade prior."
+    },
+    {
+      "start": 508.77,
+      "end": 530.04,
+      "text": "And just one year after Pauli's discovery, Paul Dirac found his own even more complete fix of the Schrodinger equation, in this case to make it work with Einstein's special theory of relativity, something we've discussed before. Dirac wasn't even trying to incorporate spin, but the only way the equation could be derived was using spinners."
+    },
+    {
+      "start": 530.6,
+      "end": 539.77,
+      "text": "Now spinners are exceptionally weird and cool, and really deserve their own episode. But let me say a couple of things to give you a taste."
+    },
+    {
+      "start": 539.88,
+      "end": 568.83,
+      "text": "They describe particles that have very strange rotation properties. For familiar objects, a rotation of 360 degrees gets it back to its starting point. That's also true of vectors, which are just arrows pointing in some space. But for a spinner, you need to rotate it twice, or 720 degrees, to get it back to its starting state. Here's an example of spinner-like behavior. If I rotate this mug without letting go, my arm gets in a twist."
+    },
+    {
+      "start": 568.83,
+      "end": 591.35,
+      "text": "We can also visualize this with a cube attached to nearby walls by ribbons. If we rotate the cube by 360 degrees, the cube itself is back to the starting point, but the ribbons have a twist compared to how they started. Amazingly, if we rotate another 360, not backwards but in the same direction, we get the whole system back to the original state."
+    },
+    {
+      "start": 591.53,
+      "end": 619.78,
+      "text": "Another thing to notice is that the cube can rotate any number of times with any number of ribbons attached, and it never gets tangled. So think of electrons as being connected to all other points in the universe by invisible strands. One rotation causes a twist, two brings it back to normal. To get a little more technical, the spin-off wave function has a phase that changes with orientation angle, and a 360-degree rotation"
+    },
+    {
+      "start": 619.78,
+      "end": 642.14,
+      "text": "Pulls it out of phase compared to the starting point. To get some insight into what spin really is, think for a second not about angular momentum, but about regular or linear momentum. A particle's momentum is fundamentally connected to its position. By Noter's theorem, the invariance of the laws of motion to changes in coordinate location gives us the law of conservation of momentum."
+    },
+    {
+      "start": 642.21,
+      "end": 669.87,
+      "text": "For related reasons, in quantum mechanics position and momentum are conjugate variables, meaning you can represent a particle wave function in terms of either of these properties. And by Heisenberg's uncertainty principle, increasing your knowledge of one means increasing the unknowability of the other. If position is the companion variable of momentum, what's the companion of angular momentum? Well, it's angular position. In other words, the orientation of the particle."
+    },
+    {
+      "start": 669.87,
+      "end": 690.43,
+      "text": "One way to think about the angular momentum of an electron is not from classical rotation, but rather from the fact that they have a rotational degree of freedom which leads to a conserved quantity associated with that. They have undefined orientations, but perfectly defined angular momenta. Some physicists think that spin is more physical than this."
+    },
+    {
+      "start": 690.76,
+      "end": 718.48,
+      "text": "Hans Ohanian, author of one of the most used quantum textbooks, has shown that you can derive the right values of the electron's spin angular momentum and magnetic moment by looking at the energy and charge currents in the so-called Dirac field. That's the quantum field surrounding the Dirac spinor, aka the electron. Implying that even if the electron is point-like, its angular momentum can arise from an extended, although still tiny, region. However you explain it."
+    },
+    {
+      "start": 718.48,
+      "end": 746.49,
+      "text": "We have an excellent working description of how spin works. We say that particles described by spinors have spin quantum numbers that are half integers. Half, three-on-two, five-on-two, etc. The electron itself has spin half. So does the proton and the neutron. Their intrinsic angular momenta can only be observed as plus or minus a half times the reduced Planck constant projected onto whichever direction you try to measure it. We call these particles fermions."
+    },
+    {
+      "start": 746.57,
+      "end": 754.59,
+      "text": "Particles that have integer spin are called bosons and include the force carrying particles like the photon, the gluon, etc."
+    },
+    {
+      "start": 754.95,
+      "end": 778.08,
+      "text": "These are not described by spinors, but instead by vectors, and behave more intuitively. A 360 degree rotation brings them back to their original state. This difference in the rotational properties of fermions and bosons results in profound differences in their behavior. It defines how they interact with each other. Bosons, for example, are able to pile up in the same quantum states."
+    },
+    {
+      "start": 778.08,
+      "end": 796.89,
+      "text": "While fermions can never occupy the same state. This antisocial behavior of fermions manifests as the Pauli exclusion principle, and is responsible for us having a periodic table, for electrons living in their own energy levels, and for matter actually having structure. It's the reason you don't fall through the floor right now."
+    },
+    {
+      "start": 797.32,
+      "end": 821.43,
+      "text": "But why should this obscure rotational property lead to such fundamental behavior? Well this is all part of what we call the spin statistics theorem, which we'll come back to in an episode very soon. Electrons aren't spinning. They're doing something far more interesting. The thing we call spin is a clue to the structure of matter, and maybe to the structure of reality itself."
+    },
+    {
+      "start": 821.51,
+      "end": 839.61,
+      "text": "Through these things that we call spinners, strange little knots in the subatomic fabric of spacetime. Last time we talked about the connection between quantum entanglement and entropy. This was a heady topic to say the least, but you guys had such incredibly insightful comments and questions."
+    },
+    {
+      "start": 839.81,
+      "end": 868.03,
+      "text": "Joseph Paul Duffy asks whether entropy is an illusion created by our observation of isolated components within a larger entangled system. Well the answer is that entropy is sort of relative. It's high or low, depending on context. The air in a room may be perfectly mixed and so considered high entropy, but if that room is warm compared to a cold environment outside, then the total room plus environment is at a relatively low entropy."
+    },
+    {
+      "start": 868.03,
+      "end": 872.12,
+      "text": "Compared to the maximum if you open the doors and let the temperature equalize."
+    },
+    {
+      "start": 872.58,
+      "end": 899.29,
+      "text": "Von Neumann entropy is different to thermodynamic entropy in that it represents the information contained in the system and extractable in principle, versus information that's lost to the system by entanglement with the environment. On the other hand, classical or thermodynamic entropy represents information that is hidden beneath the crude properties of the system that may in principle be extracted. And yet, von Neumann entropy has a similar contextual nature."
+    },
+    {
+      "start": 899.3,
+      "end": 921.21,
+      "text": "If your system has no entanglement with the environment then its von Neumann entropy is zero, but if you consider a subsystem within that system then the entropy rises. Randomated asks the following. If entropy only increases over time, which implies it was at its minimum at the Big Bang, does that mean there was no quantum entanglement at the Big Bang?"
+    },
+    {
+      "start": 921.48,
+      "end": 941.08,
+      "text": "Well, to answer this we need to know why entropy is so low at the big bang, and that's one of the central mysteries of the universe. But I'll give it a shot anyway. So we can't really talk about the t equals zero beginning of time because that moment is lost in our ignorance about quantum gravity and inflation and whatever other crazy theory we haven't figured out yet."
+    },
+    {
+      "start": 941.29,
+      "end": 951.9,
+      "text": "But what we do know is that at some very very small amount of time after t equals zero the universe was extremely compact, which meant hot and dense, and was also extremely smooth."
+    },
+    {
+      "start": 952.17,
+      "end": 978.59,
+      "text": "The compact part is where the low entropy comes from. The gravitational degrees of freedom were almost entirely unoccupied. On the other hand, the extreme smoothness meant that the entropy associated with matter was extremely high. Energy was spread out, as it could get, between all the particles and the different ways they could move. The low gravitational entropy massively outweighed the matter entropy, so entropy was low."
+    },
+    {
+      "start": 978.59,
+      "end": 999.35,
+      "text": "That smoothness, though, seems to suggest that the particles of the early universe were already entangled. Otherwise, how did they spread out their energy? Chris Hansen makes the same point, asking if the conditions of the Big Bang meant everything started out entangled. You'd think so, but that's not necessarily the case."
+    },
+    {
+      "start": 999.43,
+      "end": 1028.53,
+      "text": "Remember that von Neumann entropy is relative to the system you're talking about, and so is entanglement. Let's say you have a bunch of particles that are not entangled with each other, but are entangled with another bunch of particles somewhere else. If you ignore those other particles, then it seems like there's no entanglement in the particles of the first system. And yet those particles may have correlated thermodynamic properties due to their mutual connection to the outside."
+    },
+    {
+      "start": 1028.53,
+      "end": 1049.72,
+      "text": "may have permanently separated entangled regions, but left those regions with internal thermal equilibrium which does not require maximal entanglement within those regions themselves. In other words, the universe or our patch of it may have started out unentangled and at low entropy even if it was at thermal equilibrium."
+    },
+    {
+      "start": 1049.72,
+      "end": 1073.08,
+      "text": "Lincoln Wangi also dropped some knowledge, informing us that the cloud is actually named after Dr. Shannon, the founder of the field of information theory. Now as with many of these things, the word has been corrupted over time and is now routinely mispronounced. This is very disrespectful, and I intend to write a series of op-eds to correct the matter right after we upload this video to the Claude."
+    }
+  ]
+}

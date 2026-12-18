@@ -1,0 +1,40 @@
+
+==============================================================================
+1. Quark masses on the lepton rung a = 0.31361 ?
+==============================================================================
+ud: ln ratio   0.771 =   2.46 rungs;  frac distance 0.46 rung;  1-sigma 0.591 rung
+us: ln ratio   3.767 =  12.01 rungs;  frac distance 0.01 rung;  1-sigma 0.583 rung
+uc: ln ratio   6.377 =  20.33 rungs;  frac distance 0.33 rung;  1-sigma 0.549 rung
+ub: ln ratio   7.568 =  24.13 rungs;  frac distance 0.13 rung;  1-sigma 0.547 rung
+ut: ln ratio  11.228 =  35.80 rungs;  frac distance 0.20 rung;  1-sigma 0.548 rung
+ds: ln ratio   2.996 =   9.55 rungs;  frac distance 0.45 rung;  1-sigma 0.305 rung
+dc: ln ratio   5.606 =  17.87 rungs;  frac distance 0.13 rung;  1-sigma 0.231 rung   <- informative
+db: ln ratio   6.797 =  21.67 rungs;  frac distance 0.33 rung;  1-sigma 0.226 rung   <- informative
+dt: ln ratio  10.457 =  33.34 rungs;  frac distance 0.34 rung;  1-sigma 0.229 rung   <- informative
+sc: ln ratio   2.610 =   8.32 rungs;  frac distance 0.32 rung;  1-sigma 0.211 rung   <- informative
+sb: ln ratio   3.801 =  12.12 rungs;  frac distance 0.12 rung;  1-sigma 0.206 rung   <- informative
+st: ln ratio   7.462 =  23.79 rungs;  frac distance 0.21 rung;  1-sigma 0.209 rung   <- informative
+cb: ln ratio   1.191 =   3.80 rungs;  frac distance 0.20 rung;  1-sigma 0.054 rung   <- informative
+ct: ln ratio   4.852 =  15.47 rungs;  frac distance 0.47 rung;  1-sigma 0.065 rung   <- informative
+bt: ln ratio   3.660 =  11.67 rungs;  frac distance 0.33 rung;  1-sigma 0.045 rung   <- informative
+pairs informative (sigma < a/4): 9; within 1 sigma of an integer rung at the lepton a: 3
+same count for random a in [0.2,0.5]: mean 2.10, P(>= 3) = 0.39
+Reading: only a few quark pairs are informative (c, b, t have 1-2 % masses; u, d, s are too uncertain). Chance level is the comparison.
+The quarks use their own scale/definition ambiguity (MSbar vs pole shifts ln m by 0.05-0.3 = 0.2-1 rung), so even a 'hit' would be weak.
+
+==============================================================================
+2. Topological-insulator slab: surface-state hybridisation gap vs thickness (kx=ky=0)
+==============================================================================
+N=  4 layers: lowest |E| = 1.391e-01  ln =   -1.973
+N=  6 layers: lowest |E| = 1.784e-02  ln =   -4.026
+N=  8 layers: lowest |E| = 1.113e-02  ln =   -4.498
+N= 10 layers: lowest |E| = 4.454e-03  ln =   -5.414
+N= 12 layers: lowest |E| = 2.465e-04  ln =   -8.308
+N= 14 layers: lowest |E| = 5.497e-04  ln =   -7.506
+N= 16 layers: lowest |E| = 9.476e-05  ln =   -9.264
+N= 20 layers: lowest |E| = 1.942e-05  ln =  -10.849
+N= 24 layers: lowest |E| = 2.187e-06  ln =  -13.033
+fit: ln gap = -0.533 N + -0.46  -> xi = 1.877 layers
+electron-size gap e^-51.5 needs N = 97 layers, muon 87, tau 81: three slab thicknesses (differences 10.0 and 5.3 layers)
+With integer layers the spacing in ln m is xi^-1 per layer: lepton differences are integer layers only if 5.332 xi and 2.822 xi are integers (xi = 1.88 here).
+Reading: a slab gap is the same exponential protection as the Kitaev chain (E435), with the same open question: why three thicknesses.

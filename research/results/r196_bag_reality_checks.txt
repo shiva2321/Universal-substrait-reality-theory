@@ -1,0 +1,69 @@
+r196 / E191 -- reality checks for 'mass = trapped energy under the medium's pressure'
+
+==============================================================================
+A. Protons: the rigid bag with M_p as the only input (3 massless quarks in 1s1/2)
+==============================================================================
+  quark density of the 1s1/2 mode: rms radius = 0.7290 R
+  Z0 = 0.00: R = 1.718 fm, rms quark radius = 1.253 fm, B^(1/4) = 96.0 MeV, B = 11.0 MeV/fm^3 = 1.77e+33 Pa
+            central mean pressure = 8 MeV/fm^3 = 1.27e+33 Pa;  pressure turns negative at r = 1.296 fm (0.75 R)
+  Z0 = 1.84: R = 1.203 fm, rms quark radius = 0.877 fm, B^(1/4) = 125.4 MeV, B = 32.2 MeV/fm^3 = 5.16e+33 Pa
+            central mean pressure = 47 MeV/fm^3 = 7.50e+33 Pa;  pressure turns negative at r = 1.160 fm (0.96 R)
+  Measured / extracted: proton charge radius 0.84 fm (rms; PDG-level);  Burkert, Elouadrhiri & Girod (Nature 557, 396, 2018):
+  central pressure about 1e35 Pa, repulsive out to about 0.6 fm, binding beyond; derived from deeply virtual Compton
+  scattering with model assumptions, later criticised, so treat the profile as indicative.
+  Verdict: with one input the bag gets the physics and the size right (rms 0.88 fm against 0.84 fm if the zero-point term
+  Z0 = 1.84 is used; 1.25 fm without it, so the size depends on a fitted constant) and the same sign pattern (push outward
+  in the core, pull inward at the edge, total exactly zero).  Quantitatively it is 1-2 orders off in the pressure map: the
+  central pressure is 7.5e33 Pa against ~1e35 Pa extracted (13x low), and the rigid bag turns the pressure negative only at
+  its wall (1.2 fm) against 0.6 fm extracted.  Real QCD has gluon fields that spread the confinement; the bag has none.
+  Mass budget: u,u,d quark masses add to 9.0 MeV = 1.0 % of the proton mass;
+  the other 99 % is trapped energy plus the vacuum's bag energy (E = 3/4 wave + 1/4 medium in the bag).
+  Electrons add only m_e/m_p = 0.054 % per proton, so ~99.9 % of everyday mass is a pressure-balanced trap.
+
+==============================================================================
+B. Leptons: the size theorem against point-like limits
+==============================================================================
+  Theorem (any trapped massless wave, any B):  M R = (4/3) N x >= (4/3)(2.043) = 2.72 hbar c  (E190, part A/C);
+  in terms of the rms radius of the wave's density (the quantity form-factor limits constrain): M R_rms >= 1.99 hbar c.
+  Limit used: electron radius < 2.8e-19 m (95 % CL, LEP Bhabha, from arXiv:2506.02450 as retrieved);
+  contact-interaction scale Lambda > 21 TeV for the same data (same source).  For mu and tau the same size is assumed
+  (similar limits exist from LEP2 e+e- -> mu mu, tau tau; not independently checked here).
+  electron M =     0.511 MeV: bag rms radius = 0.729 (4/3) x hbar c / M = 7.67e-13 m;  limit 2.8e-19 m  -> too big by 2.7e+06;  a bag of limit size would weigh 1.40 TeV
+  muon     M =   105.658 MeV: bag rms radius = 0.729 (4/3) x hbar c / M = 3.71e-15 m;  limit 2.8e-19 m  -> too big by 1.3e+04;  a bag of limit size would weigh 1.40 TeV
+  tau      M =  1776.930 MeV: bag rms radius = 0.729 (4/3) x hbar c / M = 2.20e-16 m;  limit 2.8e-19 m  -> too big by 7.9e+02;  a bag of limit size would weigh 1.40 TeV
+  So 'the electron is a bag whose energy is its mass' is excluded by a factor 2.7e+06 in size (6-7 orders),
+  the muon by 1.3e+04, the tau by 7.9e+02 (if the same size limit holds for them).
+  To keep a point-like particle light, the confinement energy (>= 1.40 TeV for the limit size) must be cancelled by
+  negative terms to 1 part in 2.7e+06 (e), 1.3e+04 (mu), 7.9e+02 (tau): either a
+  tuned cancellation or a mass that is not trapped kinetic energy at all (for example a protected zero mode whose
+  small mass comes from an exponentially small overlap, as in E70/E71, with the energy of the wall carried elsewhere).
+  Hadrons have M R of order 4-8 hbar c: sizes of about a femtometre: they pass.
+  proton: M R_rms = 3.99 hbar c with the measured rms radius 0.84 fm (bag: 4.2 with Z0 = 1.84, 6.0 without).
+
+==============================================================================
+C. Mass ratios inside the bag family
+==============================================================================
+  Same medium (same B):  M = (4/3)(N x)^(3/4) (4 pi B)^(1/4).  A ratio of masses needs a ratio of N x:
+     muon/electron  mass ratio    206.77  ->  needs (N x) ratio       1223   [self-consistent solution of E190 has local slope ~0.70, i.e. ratio^(1/0.70) =      2032]
+     tau/electron   mass ratio   3477.37  ->  needs (N x) ratio      52683   [self-consistent solution of E190 has local slope ~0.70, i.e. ratio^(1/0.70) =    114533]
+     tau/muon       mass ratio     16.82  ->  needs (N x) ratio         43   [self-consistent solution of E190 has local slope ~0.70, i.e. ratio^(1/0.70) =        56]
+  Excited modes give 1.4-2.1 (E190, A).  Different N means a different conserved number of quanta, so a muon would be a
+  1230-quantum state of the electron's bag: it could not decay into one electron and neutrinos without a rule that
+  converts the number, and it would carry 1230 units of whatever number N counts.  Not a generation structure.
+  Three different B (three media pressures): B^(1/4) ratios of
+     206.8 and 3477 : three inputs for three masses, no prediction.
+  Scorecard line for E175:  pressure-balanced bag, 3 inputs (one B each), 0 predictions, excluded by size anyway.
+
+==============================================================================
+D. Scale coincidence: a bag whose B is the dark-energy density
+==============================================================================
+  rho_Lambda = 5.253e-10 J/m^3 = (2.24 meV)^4  (Planck 2018: H0 = 67.4, Omega_L = 0.685)
+  one spin-1/2 quantum in a bag with B = rho_Lambda: M = 9.61 meV, R = 56 micrometres
+  Neutrino scales: sqrt(dm2_sol) = 8.7 meV, sqrt(dm2_atm) = 50 meV (oscillation data, from memory); cosmic sum < ~0.07-0.12 eV.
+  M_bag / 8.7 meV = 1.10.  Looks like a hit.  How surprising?
+  chance that a random scale drawn log-uniformly over 1 meV - 1 eV lands within 10 % of 8.7 or 50 meV: 0.058
+  chance that a random scale drawn log-uniformly over 1 meV - 1 TeV lands within 10 % of 8.7 or 50 meV: 0.012
+  Also: a particle of 56 micrometres is 2e+14 times the 2.8e-19 m size limit (assuming that limit applies to neutrinos, not verified): not point-like.
+  And B is the difference of vacuum energies of two states of the medium, not the measured dark-energy density, so
+  nothing ties the two.  It is the known dimensional coincidence rho_Lambda^(1/4) ~ m_nu, not a prediction.
+  It does not extend: electron/neutrino = 5e7 would need B^(1/4) ratio 5e7, and so on for every species.

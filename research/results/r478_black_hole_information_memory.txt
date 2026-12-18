@@ -1,0 +1,58 @@
+==============================================================================
+A. Page curve of a unitary evaporator
+==============================================================================
+   total qubits n = 40; radiated k:  S_rad (bits, Page)  vs  Hawking (thermal, no return) = k
+   k =  5: Page   5.00 bits,  no-return   5.0
+   k = 10: Page  10.00 bits,  no-return  10.0
+   k = 15: Page  15.00 bits,  no-return  15.0
+   k = 19: Page  18.82 bits,  no-return  19.0
+   k = 20: Page  19.28 bits,  no-return  20.0
+   k = 21: Page  18.82 bits,  no-return  21.0
+   k = 25: Page  15.00 bits,  no-return  25.0
+   k = 30: Page  10.00 bits,  no-return  30.0
+   k = 35: Page   5.00 bits,  no-return  35.0
+   k = 40: Page   0.00 bits,  no-return  40.0
+   Page time / evaporation time for S_rad = 1.33 |dS_BH| (black body): 0.568
+   Page time / evaporation time for S_rad = 1.48 |dS_BH| (Page 1976 photon grey-body): 0.539
+   (the turn-over comes when HALF the Bekenstein-Hawking entropy is gone, i.e. 0.7 of the mass left: M_Page/M0 = 0.772)
+
+==============================================================================
+B. How much can the medium remember?  capacity vs the black hole's entropy (solar-mass hole)
+==============================================================================
+   Schwarzschild radius 2.954e+03 m;  S_BH = 1.05e+77 nats (1.51e+77 bits)
+   volume medium, one bit per Planck volume inside the hole: 2.56e+115 bits = 1.7e+38 x S_BH
+   A hidden volume-law memory that big would raise the Page peak to its own size: the radiation entropy would keep
+   RISING to ~S_rad,total = 1.5 S_BH and not turn over by the end of the evaporation: no Page curve (information in
+   the memory, not in the radiation) unless the extra memory is NOT scrambled with the horizon.
+   Measured area-law check for a causal set: links that cross a null plane, flat sprinklings (diamond), mean of reps:
+      d=2 N=  200: exterior->future-wedge links      62.2   (all links crossing the plane     132.5)
+      d=2 N=  400: exterior->future-wedge links     133.5   (all links crossing the plane     267.8)
+      d=2 N=  800: exterior->future-wedge links     270.3   (all links crossing the plane     530.5)
+      d=2 N= 1600: exterior->future-wedge links     568.3   (all links crossing the plane    1130.0)
+      d=2: exterior->behind links ~ N^1.060   (Dou-Sorkin area law would give (d-2)/d = 0.000)
+      d=3 N=  200: exterior->future-wedge links     198.5   (all links crossing the plane     502.8)
+      d=3 N=  400: exterior->future-wedge links     493.7   (all links crossing the plane    1331.2)
+      d=3 N=  800: exterior->future-wedge links    1325.7   (all links crossing the plane    3506.0)
+      d=3 N= 1600: exterior->future-wedge links    3674.0   (all links crossing the plane    9315.0)
+      d=3: exterior->behind links ~ N^1.406   (Dou-Sorkin area law would give (d-2)/d = 0.333)
+      d=4 N=  200: exterior->future-wedge links     152.8   (all links crossing the plane     607.7)
+      d=4 N=  400: exterior->future-wedge links     569.3   (all links crossing the plane    1910.2)
+      d=4 N=  800: exterior->future-wedge links    1698.5   (all links crossing the plane    5779.5)
+      d=4 N= 1600: exterior->future-wedge links    5695.3   (all links crossing the plane   18443.7)
+      d=4: exterior->behind links ~ N^1.724   (Dou-Sorkin area law would give (d-2)/d = 0.500)
+   RESULT: the naive link counts grow FASTER than N (exponents above 1): Lorentzian links are not local (a link can be
+   arbitrarily long along a null direction), so a plain 'links across the horizon' count is not an area law.  The
+   Dou-Sorkin 'horizon molecule' count needs an extra restriction that I did NOT reproduce.  So an area-law capacity
+   for B is a literature claim here, NOT confirmed by this check [not delivered].  A medium with one degree of freedom
+   per grain has volume capacity unless a holographic limit is added; neither A nor B has one proved.
+
+==============================================================================
+C. What memory has the medium actually been shown to keep?
+==============================================================================
+   E120: a gravitational-wave burst leaves a permanent strain step dh ~ 5e-23 (GW150914) -- classical, a few numbers per
+   event.  Information capacity of that record: bits ~ ln(range/resolution) per mode ~ tens, against S_BH ~ 1e77 bits.
+   one 30-solar-mass merger: S_BH ~ 1.4e+80 bits; GW memory 'signal' carries <~ 100 bits.
+   So the memory the medium is KNOWN to have is 1e75 times too small to be the Page curve's carrier; it records that a
+   thing happened, not what fell in.  A Page curve needs the medium to be a unitary quantum system (as any quantum
+   gravity), not extra 'memory' on top of GR.
+

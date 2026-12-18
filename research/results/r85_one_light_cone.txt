@@ -1,0 +1,62 @@
+
+==============================================================================
+P0. Measured limits on speed differences between species (all relative to light)
+==============================================================================
+    protons vs light (vacuum Cherenkov, 1e20 eV cosmic rays)       |delta c / c| < 1e-23   [Coleman & Glashow 1999]
+    matter vs light, any preferred frame (atomic spectroscopy)     |delta c / c| < 6e-22   [Coleman & Glashow 1999, quoting Lamoreaux et al.]
+    gravitational waves vs light (GW170817 + GRB 170817A)          |delta c / c| < 1e-15   [LIGO/Virgo/Fermi 2017]
+
+==============================================================================
+P1. Substrate with a rest frame, no symmetry: do two species' speeds converge by themselves?
+==============================================================================
+    r52's exact one-loop flow (a fermion of speed v and a gauge field of speed c_g, ratio x = c_g/v), from the substrate scale
+    down 65 e-folds (Planck -> 1 eV).  Leftover fraction R = (x_final - 1)/(x_0 - 1) for a small starting mismatch:
+    alpha_0 =  0.0073  x_0 =  1.001  ->  x_final = 1.000750  (alpha_final = 0.0066),  leftover fraction R = 0.750
+    alpha_0 =  0.0073  x_0 =  2.000  ->  x_final = 1.804538  (alpha_final = 0.0062),  leftover fraction R = 0.805
+    alpha_0 =  0.1000  x_0 =  1.001  ->  x_final = 1.000074  (alpha_final = 0.0420),  leftover fraction R = 0.074
+    alpha_0 =  0.1000  x_0 =  2.000  ->  x_final = 1.149530  (alpha_final = 0.0332),  leftover fraction R = 0.150
+    alpha_0 =  1.0000  x_0 =  1.001  ->  x_final = 1.000000  (alpha_final = 0.0676),  leftover fraction R = 0.000
+    alpha_0 =  1.0000  x_0 =  2.000  ->  x_final = 1.001438  (alpha_final = 0.0630),  leftover fraction R = 0.001
+    With QED-size coupling 75 % of any mismatch survives.  To meet the proton bound the substrate must start
+    with |x_0 - 1| < 1.3e-23: a tuning of about 1 part in 10^23.  Strong coupling flows
+    the coupling itself to small values (infrared freedom), so it does not help for long (E49).
+    RESULT: a substrate with a rest frame and no protecting symmetry needs its species speeds tuned equal to ~1e-23.
+
+==============================================================================
+P2. Rescue by scale separation: only gravity sees the substrate (Pospelov & Shang 2010)
+==============================================================================
+    Leak into the matter sector: Delta c ~ Lambda^2 / (pi^2 M_Pl^2), with Lambda the substrate (Horava) scale.
+    protons vs light (vacuum Cherenkov, 1e20 eV cosmic rays)       -> Lambda < 1.2e+08 GeV  (length > 1.6e-24 m)
+    matter vs light, any preferred frame (atomic spectroscopy)     -> Lambda < 9.4e+08 GeV  (length > 2.1e-25 m)
+    gravitational waves vs light (GW170817 + GRB 170817A)          -> Lambda < 1.2e+12 GeV  (length > 1.6e-28 m)
+    So the substrate's own graininess would sit at <= 1e8 GeV, far below the Planck scale.
+    Gravity-sector checks: GW dispersion appears only at Lambda (LIGO frequencies are ~1e-13 eV, no constraint); matter
+    dispersion is then suppressed by k^2/M_Pl^2, below the LHAASO limit E_QG,2 > 6e-8 E_P (E57).  Consistent.
+    BUT the rescue needs matter that is Lorentz invariant on its own, i.e. matter NOT made of the substrate's waves.
+    E61/E70 make matter out of trapped substrate waves; then matter sees the substrate directly and the (Lambda/M_Pl)^2
+    protection is lost.  RESULT: scale separation and 'matter = substrate waves' are incompatible.
+
+==============================================================================
+P3. A substrate without a rest frame: random points in spacetime (1+1 D) versus a lattice in space and time
+==============================================================================
+    Spacetime sprinkle: 196159 points, density 10; base points 24877; pairs with proper time 1.0-1.25: 346894
+      pairs per base point 13.94 (exact Lorentz-invariant expectation rho * area = 14.06)
+      rapidity histogram flat?  chi^2 = 21.6 for 24 dof, p = 0.61
+    Space-time lattice (same density): pairs 249640;  chi^2 = 6.24e+05 for 24 dof, p = 0.0e+00
+    A boost by rapidity b shifts every pair's rapidity by b.  A flat histogram is unchanged by that shift (no frame can be
+    singled out); the lattice's spikes move, so its rest frame is visible.
+    In a causal set the cone is the causal ORDER itself, which every field living on it uses to propagate: one light
+    cone for all species by construction, with no tuning.  The mean wave operator is exactly Lorentz invariant (E25, r19).
+    Known costs (not computed here): the wave operator must be non-local over a scale l_k >> l_P (Sorkin 2007), and
+    particles 'swerve' (Lorentz-invariant momentum diffusion; Dowker, Henson & Sorkin 2004), bounded by observations.
+    The E57 Crab-photon scattering kill was for a SPATIAL random substrate; the spacetime version is not yet tested.
+
+==============================================================================
+P4. What this means for the 'medium' picture
+==============================================================================
+    E55 P2 said a medium whose flow tilts cones must have a rest frame.  E60 showed the flow is GR's shift, a constraint
+    field and a choice of description, not a physical stream.  So the substrate does NOT need a rest frame, and P1-P2 show
+    a rest frame is very costly.  The cheapest consistent version: a substrate with no rest frame (spacetime-random), with
+    the 'flow' and 'clock rate' as the medium description of its geometry.
+
+Runtime 13.9 s

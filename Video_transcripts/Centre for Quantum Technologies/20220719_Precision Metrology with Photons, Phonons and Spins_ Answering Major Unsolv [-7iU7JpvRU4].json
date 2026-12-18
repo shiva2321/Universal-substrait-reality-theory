@@ -1,0 +1,634 @@
+{
+  "metadata": {
+    "video_id": "-7iU7JpvRU4",
+    "url": "https://www.youtube.com/watch?v=-7iU7JpvRU4",
+    "title": "Precision Metrology with Photons, Phonons and Spins: Answering Major Unsolved Problems in Physics...",
+    "channel": "Centre for Quantum Technologies",
+    "channel_id": "UCPhLx9zU8BCdZuG0wIa_S3Q",
+    "channel_url": "https://www.youtube.com/channel/UCPhLx9zU8BCdZuG0wIa_S3Q",
+    "duration_seconds": 3017,
+    "upload_date": "20220719",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 48.459,
+  "created_at": "2026-12-15T15:38:29.357545+00:00",
+  "text": "it's a pleasure to be here in singapore when i was an undergraduate at monash university i grew up in victoria and went to monash there was a lot of i had a lot of friends from singapore malaysia india and i'd come out here to visit them every now and again my biggest memory is going to a deep purple concert here that was great i couldn't believe it i came here and saw deep purple anyway so younger people might know that band but So today it's great to be here and I'm going to talk, I'm talking on behalf of the IEEE as well, who it's ultrasonic, ferroelectric and frequency control. We're into that group does high precision measurements and frequency standards. So this is the team, and as was said, we're part of two ARC Centres of Excellence, and our lab is the Quantum Technologies and Dark Matter Research Laboratory, and here's a sort of summary of the team. And we have a web page, and you can actually do a virtual tour if you're interested. We have three dilution refrigerators and a lot of different cryogenic capability of going to low temperature. So this talk, I'm going to first talk about precision technology using photons, phonons and spins and the type of technology that can come out from that. And the second part, I'm talking about testing fundamental physics and solving some major unsolved problems in physics, like what is dark matter? And does relativity and quantum mechanics break down? And is there a theory of quantum gravity? These are the sort of experiments that we've been involved with in the past. So first I will say I like this statement. Physics is an experimental science. It's experiment which guides physics. And it's good to see lots of experimental labs. I'm very impressed with the labs here. It's very interesting. And there was this... Statement. One accurate measurement is worth a thousand expert opinions by Grace Hopper. Does anyone know who Grace Hopper is? Silence. Well, as you can see, she's wearing a navy hat. She invented cobalt. Have you heard of cobalt? It's not so ancient. And here's a computer. So she's a computer scientist. and some of you might be if you know about the new quantum computers and writing software in the end it's the measurement that guides us right it's the physics and that's what i like about this quality of a person making this statement and that's sort of what's been guiding my career precision measurement so when we do a precision measurement we generally we could do phase frequency energy time we have to pick an observable to measure it could be voltage as well or something like that And what we developed in our lab is this high-Q technology. In other words, systems of very narrow line widths in frequency. And to get low noise, usually most techniques are classical when you're fighting in the lab, but when you beat all these classical effects, you end up with this quantum effects. And that's all the buzz these days. We get down to this quantum limit and we can put quantum in it and get funding. And with these, we can do new tests of fundamental physics. Rather than have a high-energy collider, we can do precision measurement and see new physics. But this same technology has application into sensors, clock, radar, and this is very important for communications, military, and a lot of applications. And really, throughout my career, I found... Making headway in this area also leads to headway here. And there's a synergy. And I guess the story of my career has been taking advantage of these translational outcomes as well. But my heart is here. But I think we have a moral obligation to do this. And you can license technology to companies and not, if you're not, that's... Or you might be the sort of, you have all sorts of students. Some people want to make money, invent new things. And so this is a good discipline because there's a broad range of things for everyone. And generally, this feeds back into new technology. From the applications, you feed back into new technology and new ideas. So over my career, I've got about 12 patents in radar, gradiometer, sensing and oscillators. And we also have done some of the best tests on dark matter, quantum gravity and relativity. So first, there's precision measurement technology. There's a whole range of different sort of sectors you can use. It could be the photon sector, where in the low frequency will be an LC circuit. At sort of intermediates, it might be some sort of, you know, strip line cavity or some resonator up to optics. So we work in this area. We have microwave RF. We do a little bit of optics. And then phonons, we have worked in building low-loss mechanical systems for precision measurement as well. They could be structures of bulk acoustic waves and spins. So, for example, there's a big effort into magnons, spin waves. We've worked in that era, an ensemble of spins in materials. And, of course, there's all the atoms, but that's not our area of expertise. There's other people like here who have that expertise. But there's a range of things you can use. And sort of my career started out with this technology. It's called a HiQ Sapphire Resonator. It's a bulk piece of sapphire that you'll get fairly pure. And this is what we call a crystal dielectric resonator. We can excite microwaves in these resonators. And generally, they're very low loss. The crystal, a lot of crystals are anisotropic. So the permittivity in one direction will be different to the other direction and have a high quality factor and a narrow line width. the permittivity of sapphire is on the order of 10 and therefore if you don't want your photons to leak you have to have a fairly high order mode and they're called whispering gallery modes some of you might have heard of whispering gallery modes i were working on them since the 90s in sapphire at microwave frequencies and here's a range of different crystals we've looked at over the years that makes a nice photo so i can talk about this sapphire resonator We make oscillators out of these resonators and we generate a precision frequency or phase or timing standard. And basically we house this resonator into a cavity. And then we have to control everything. When you're doing something precision, it becomes control systems, and you have to control the temperature, we have to cool to low temperatures, etc. So what happens when we do that? We have two probes which transmit microwaves, which then start to oscillate around this sapphire, and we measure a transmission line with a certain bandwidth, and the Q is just the ratio of the bandwidth to the frequency. And in Sapphire, we get cues on the order of 10 to the 9 at 10 gigahertz. And you can get higher than this. We can approach 10 to the 10. So you're looking at 10 gigahertz with 10 to 1 hertz line width in these resonators. So the extremely narrow line width. And so this is a greater than a billion microwave frequencies. so here's some examples of the oscillators we built now we used to use liquid helium now they use cryo cooled system this is from cryomech and you can see the microwaves here and inside there's one of those resonators and they um i joined um a while ago we have some papers, which review papers, which describe this technology. But in the end, you can get quite easily parts in 10 to the 16 in frequency stability. This is what we call alum deviation, which is a two-sample variance. But no matter how you measure your stability over a certain averaging time, from one second to now, this has even been dragged out longer. It's very, very good. um so back in those days it generated a lot of interest and you can buy these products there's a there was a company which i'll which i'll talk a bit about in perth uh in freemantle now there's another company with my colleague andre has moved to adelaide and started selling these as well plus we're working with this company to build other products so that's what i mean if you're the academic type you don't have to do that you can just license technology and get some benefit So these oscillators, so one of our oscillators forms the heart of the Paris Observatory Clock Ensemble. So back in the year 2000, we transferred a cryogenic sapphire oscillator operating at 12 gigahertz. And there's this thing called the DICAFET. When you're sampling atoms, you get aylosing. So if the phase noise of your oscillator is not good enough, you won't get the timing, accuracy or frequency stability that you want out of your clock. So, and it's basically alicing because you're not measuring all the time, you're just sampling. So this was very important because the normal quartz oscillators weren't good enough to get to the quantum projection noise limit. So, and now this is the same, this is true of qubits now too. Qubits have exactly the same problem. We are working with a group in Sydney, Mike Bierczyk, which uses these trapped ions, and they use a cryogenic SAPPA oscillator to generate their pulse for their qubits. It's not as simple as a pulse in here for a clock, it's more complicated, but it's still basically the same. So we're trying to build, we looked at their synthesis and we could easily improve that, so we're working with them. in this center of excellence to help them improve. And this is going to be a big thing for quantum technologies. They all need low phase noise oscillators. So there's a sort of resurgence. It came for clocks and now for qubits. So these will need them and other systems will too. And where did this start? I started my PhD trying to measure gravity waves with a big acoustic detector, which would then interact with a parametric transducer. This was... Quantum Optomechanics before it had the name. And we even did the post-resolve sideband cooling of the mechanical system before the name was out. We just called it... We called it cold damping in the regime where you could do quantum non-demolition, but that's actually what you call resolve sideband cooling. The atom guys were using that terminology, but the acoustic guys weren't. That came later, the new wave of this stuff. But back in the 90s, my PhD was working on this huge optoelectronic system, and we did some bursts that weren't properly recognised because in those days it was just classical. That was my PhD 89 to 93. And if I just go back, one of the most important things of this readout, and we knew then, was the phase noise of the pump. There's a motion transducer here, which is a re-entrant cavity, and as these acoustic oscillators oscillate, it puts side bands onto your microwaves. So... We had to build a low noise oscillator and we had to build a low noise readout system. And both of these became technology in low phase noise oscillators, which I'll explain. This was basic research just to measure out vibrations at a really small level. So the oscillator work that I was doing is based on this model called Leeson's model where you get positive feedback into a resonator and you get noise from an amplifier which is integrated within the bandwidth, but just the amplifier noise outside. So that's easy to model. It's called Leeson's model. I won't get into that. But it depends on the amplifier phase noise and the cavity Q. So you want a low noise amplifier and you want a high Q. So my PhD supervisor used to say to me, high Q, good, low Q, bad. So that was... So anyway, so the oscillator phase noise spectrum has these power laws. So you look at the spectral density of phase fluctuations as a function of Fourier frequency. And within the bandwidth of the resonator, it's amplified. And outside, you get just the amplifier noise. That's basically the physics. So we started looking how to cancel the noise inside the bandwidth. So we simply just reflect off a resonator, use a mixer. In optics, you don't have a mixer, which is unfortunate. So you can just split it, and this becomes a phase detector. And then you do a low-pass filter back to a phase shifter in your oscillator feedback, and you can cancel the noise. You can measure it and cancel it. So this is what happens. You cancel the noise here. And so we started working in that area because we started working on low noise oscillators and we came up with this idea. It's called a carrier suppression interferometer, which we developed. in in 93 and it if designed properly only depended on thermal noise in your system even though you had a large signal and this was licensed to poseidon scientific instruments in freemantle and they started selling these all over the world because when we first turned on this system we measured a phase noise 1000 times lower than what has ever was ever done before so we're in the lab we turn it on there was myself eugene and a pa eugene and a phd student richard we turned it on at work straight away it was a little bit of a fluke because there was a few complications but and we saw in front of our eyes phase noise on an oscillator 1000 times lower than ever before and of course we got out the champagne and the way it worked this is the we couldn't publish to 1998 because the company wouldn't let us So that was five years later. And the reason why we could publish, because someone at NIST worked out what we did and was thinking they'd done something new when we'd been doing it for five years. So then the guy said, OK, get your publication out. But this is what it looks like. You have an oscillator, you split it. If I want to measure the phase noise of this device under test, what we have is a carrier suppression interferometer here where we've got a bright port and a dark port. And in the dark port, you have the phase noise sidebands, but no carrier. And when you have no carrier going into an amplifier, Amplifiers, if you put high power in there, they've got flicker noise. If you put no power in there, they're just limited by their noise temperature. So here we have an amplifier, which has got the side bands of the device under test, the phase side bands, but no carrier. So this is operating like an amplifier with nothing going in. So that's noise temperature. Then we go into the mixer, and basically you reduce the noise floor of this mixer by the gain of this amplifier. And this was the technology that we patented and gave us the advantage. And so we measured such low phase noise that had never been measured before, and we've been working on this ever since, and we're still working on it. Now we're doing cryogenic systems, and we've still got good ideas in this domain. The phase detector itself was the same phase sensitivity as LIGO. LIGO is on about, if you look at it as a phase detector, it's about this. And these systems are about the same. And that's because they're pretty much like each other. It's just an interferometer. So without feeding back to the oscillator, we can just look at this as a microwave interferometer with very low noise, with your low noise amplifier and your high phase sensitivity. And the best we did was with WaveGuide. We got down to really low phase noise in these phase detectors. So then this company started producing these really low noise oscillators and they became very popular around the world. And sometimes they would, whoever their source was, need to buy them again because they would destroy them. So you could guess what the application was. But anyway, the idea was to make them very compact and have rack mounted ones for researchers and compact ones for other applications. But now this company in Adelaide is trying to reproduce these oscillators because in the end, what happened is that Raytheon was in all of Raytheon's defense radar had this technology. In Raytheon, all of it has this. So they bought the company out and took the technology and stopped selling the devices. So you couldn't buy them anymore. So they just kept it for themselves. And I've seen talks by Raytheon, and it's still in all their radar systems, defense radar systems. But the patents have run out, so now you can build them, and this company in Adelaide is trying to build them again. And now there's a resurgence in low noise due to qubits. So these oscillators can be important again if you want to excite qubits at a certain frequency with low noise and not have all these aylacine effects. So now we've got a program where we're developing. We've developed this maser. There's impurities in these crystals at low temperatures, and we can get a three-level system. And we've got quite a few publications on that, but we're also using it as a sensor to maybe look at WIMP dark matter. We're also these low noise oscillators where we excite two modes and we can look for axioms. So not only can we put it in our defense systems, we can use these to test fundamental physics. And here is the basic oscillator, which follows Leeson's model and gives you your integrated noise within the bandwidth. And this is how we defeat that noise. We reflect off, we use this... microwave interferometer, we tune it up with balance the two sides, amplify, phase detect and feedback and cancel the noise. And it works really well. And now we can say we're building cryogenic versions of this. We've come up with some new sort of minor discoveries on how to do this. And we hope to make cryogenic versions of these low phase noise oscillators, not just high stability, which are the other type. So we have this, one of the ways we do it is we suppress the noise with the resonator itself by using filtering. And we hope that we've worked out the best ways to do this. Now I'll talk about... Another area I got into because of this research, my research started off in gravity waves building oscillators, but then you want to understand sapphire because how does sapphire work well? Well, how can you make a high-stability oscillator out of sapphire? Well, the magic was here. When you measure the frequency versus temperature, there's a turnover point at 8 Kelvin. in this sapphire resonator. So if I control the temperature to here in the cryogenic environment and I just heat up a bit, that's when you get the good result. So why does that happen? Why is there a turnover point? And it turns out it's because of spins, residual spins in the system. So if I take a pure piece of sapphire like this, there's an order of parts per billion spins in there. And those spins supply a magnetic susceptibility to the lattice. So the lattice has a t to the fourth dependence. So as you tune it, the dielectric constant changes and there should be no turnover point. But the susceptibility, depending if you're below the transition. of that paramagnetic impurity gives the opposite effect and so they directly cancel and allow you to give to do this and the funny thing is we can buy nearly any piece of sapphire which is high purity and it always has a turning point between four to ten kelvin And it could be different impurities. It's sort of like magic. It's just that's where it happens. We did buy one that was at 2 Kelvin. It was the highest Q1 we had. It was very pure, but it was useless because we couldn't use it in a 4K system, even though it was the best sample. So this is absolutely magic, you know. That turning point exists, and it exists. It doesn't matter if I have chromium, Fe3+, or whatever in there. It's always around there. You do the calculation. t to the one on four dependence and makes it happen i can't remember so then we started looking at different types of resonators we had the sapphire we also we coupled um nano diamonds to a rutile resonator with some guys at macquarie we worked with the guys pavel bushev to look at yso and low diminished cavity so we started cut we started understanding spins and then the quantum thing came in the quantum center and we wanted to to look at photons interacting with spins. We also, these reentering cavities is what we used as a readout for the gravity wave detector. They're very interesting. They're lumped circuits. There's a capacitance here and inductance here. And then we worked out if you could have arrays of them, you sort of get topological systems. And so we have a few papers on that as well. So here's, I'll show you this because when we got our first dilution fridge, first thing we wanted to do was put SAFIRE in there and check it out. and sapphire is multi-mode it has a lot of whispering gallery mode so what you see across the horizontal here is the whispering gallery modes and what you see as we apply a magnetic field a dc magnetic field these we see spins interact with the whispering gallery modes and we put a dot every time they go through and we can get a map of all the spin impurities in the sample So this is pretty cool. It's very high precision spectroscopy. We saw Fe3+, Cl3+, Vanadium 2+, some unknown big thing, probably rare earth. And we could predict, because back in the 60s, they did a lot of crystal field theory to do these predictions, and we could match it easy with the theory. So that was pretty good. We could see all that. And the reagent cavities... When I was working on gravity waves, this is a displacement sensor, but I always wondered what happens if I have more than one post? And then Maxine came along, started working with us, and he said, let's... And these spheres started to get popular. This is one of the first papers of coupling photons with magnons, and we delayed it because we got a patent on this. We noticed that these are basically lump circuits. So if we have a reentrum cavity, which acts as two capacitors and two inductors, if these two electric fields are in phase, then this whole two system acts like a single post and expels all the magnetic field outside. But if they're out of phase, it puts all the RF magnetic field inside. I thought that was pretty cool because I didn't know any system that could concentrate the magnetic field inside. the RF magnetic field into a small point. And if you then put your Yig sphere there, you get a huge coupling. And when we measured that and we decided to patent this, turns out that IBM had some similar patents because they wanted to use these as buses. I visited them and then I tried to sell them our patent, but they never took up on that. I was trying to get a bit of money for research. But, you know, you do anything once you get to this level to get money. So anyway, we've got huge couplings of gigahertz and no one ever saw such strong couplings in the past in any other system. And you can see that that's really strong coupling. Our best to date is now we've got on the order of six gigahertz couplings. between photons and these magnons. Yeah, huge couplings. So we even coupled to diamond. The goal was to couple to NV centers, but in the end, this sample we had didn't have many NVs. They had P1 centers, but we still coupled strongly to them. So it just shows you that from one project leads up to a whole lot of different physics. Another interesting idea, which I'll put out there in the translational area, is that my friend Alexi here had this idea to use acoustic resonator to measure gravity gradients. So we teamed up together. you know precision optomechanics really where we now have a instead of having a gravity wave bar with a re-entry cavity we've got this s-shaped resonator which is sensitive to gravity gradients it's a gradient along there it's got special boundary conditions we haven't quite published he's published a paper on the theory um and calls it taipan because that's a anyone heard of a taipan it's a poisonous poisonous snake in australia but it's um It doesn't attack because it's pretty much scared of everything. So this looks like a... So what happens with this mode, it's insensitive to the common mode gravitational effect, but it's sensitive to the differential. So this was a new idea, and we drive with low phase noise. So we're working with a company on this, Lockheed Martin. So I just thought I would show this to show you the sort of translational technology that you can get involved in. And so this shows the re-entrant cavities, and there here is a test match where you can measure the gravity gradient. Yeah, so it's pretty, and it's small, so it could be, so Lockheed Martin's the only company that leases gravity gradiometers, so they're still funding this. So now I'll talk about new physics, about searching for physics, new physics, and first I'll talk about dark matter. Now, dark matter, we know it's all around us. You hear this all the time. So the dark matter halo is here right now. And so if they're particles, they're in this room right now and we can try and detect them. And there's all this different... So it'll be all around us. And there's all these different evidence that shows that it's not just a modification of gravity, but it actually should be a particle. This is a typical bullet cluster where the luminous matter and the actual matter is a different center of mass. So it's passing through us. So the question is, does dark matter interact with standard model particles? Can we convert dark matter to a standard model particle? Because that's what we want to do if we want to detect it. Can we use precision measurement to search for dark matter? And obviously the answer is we can try if we think we know what it is. But the question, what is it? No one really knows what it is. We only know from its gravitational interaction. But the matter that we know is only a very, very small amount of the universe. So it's a significant problem to understand. So candidates for dark matter. The problem is there's all these theories of dark matter that range such a variety of masses from very low to very high. The very high ones were popular a few decades ago because supersymmetry seemed to suggest that you would have this high mass wimps. However... Those experiments have failed, and now it's becoming more popular to think of it maybe as this low mass, what we call wave-like dark matter. And one of the best candidates is called the axion because it solves a strong CP problem. The strong charge parity problem was why a neutron doesn't have an electric diapole moment, and when you do the calculations, it should be created in the early universe if it exists. So these... low mass experiments will appear in experiments by a wave phenomena rather than individual quanta, which occurs up here. So you need precision experiments to do this. And so in our dark matter center, our group is down here. We have this experiment called ORGAN, and we're also part of the ADMX collaboration, which is sort of the biggest, it's been the longest serving axion type experiment in the world. And so our center of excellence is geared on these two areas, looking for dark matter. So a generic experiment, a wave-like dark matter experiment, could be some sort of, like I put before, some sort of precision measurement. Like me, there could be photons. It could be some sort of spin, magnetic resonance, or it could be an atom. But you've got to, this physics package should be sensitive. to the dark matter you're looking for you have to do calculations so you've got to design this physics package make it sensitive to the type of dark matter of interest it could be axion a dilaton is a scale of dark matter And we have to have the theory of how it interacts with the experiment. So the theorists have to tell us this. And there's a lot of theorists out there telling us this. So it makes life good for an experimentalist. And we have to reduce fundamental noise. And it ends up being quantum metrology in the end when you surpass the quantum limit. So Wavelike Dark Matter program at UWA, first we've become part of the Axion Dark Matter experiment. We're contributing to that. Some of our students, well, one of them went over to the collaboration meeting just recently. We have this oscillating resonator group Axion experiment, which is just currently we did our first scanning publication, came out. We have this one which uses low noise oscillators, which I sort of mentioned before, and we're looking at low mass lumped element systems as well. And also you can use these magnon cavities to search for dark matter, which is coupled to electron spins. And the interesting thing is one model of axions won't couple to electron spins, another model will. So in the end, if we detect the axion, we can use this to sort of look at which model is correct. And then there's light scalar dark matter, which is like a dilaton, and they might couple to different. So there's a couple of papers in this area that our students have put out recently. And what I will focus on first is the axion and why it should exist. This was dubbed by Frank Wilczek. He named it after this dishwashing or washing liquid because he told me personally when we were here five years ago that it was because he thought it would be a cool name for a particle when he was a kid. And I thought, oh, okay, already thinking of particles. And he's still actively around giving talks on this. And then there's Pierre Sikivi, who first came up with the axion haloscope, how we use a high magnetic field at low temperatures to convert axions into photons. And this is what he came up with. So if axion is dark matter, it's everywhere around us now. And it will couple to two photons. If we make one of these photons a DC magnetic field, because a DC magnetic field is a source of photons, you all know that, right? It's virtual photons. But it's just a photon at zero frequency, and they're virtual. So in the final picture, you've got all these photons coming up. So one photon is DC. and your other photon then is converted from the mass of the axion to the frequency. So the frequency that you should detect is directly related to the mass. And how do we do that? Here we have our big magnetic field, we have our axion, and what we do here is we tune a cavity, because if we have a high Q cavity, we can sort of enhance the photons. So this is your typical. So if you look back at that diagram, there was this coupling term that couples the axion to the two photons, which is the A gamma gamma. And in GEV to the minus one, this is your coupling. And the QCD axion models predict couplings versus mass here. And then we have these experiments that try and get down to here. But the early universe axions are actually easier to couple to. And now there's theories that show that the QCD axion could be anywhere. This is why theorists are good. They can say, oh, hang on, they're called photophilic or photophobic axions. Don't ask me about them. You know, my theory is not that good to know what they are, but I can sort of understand. And what it means is just the assumptions made here have been relaxed and actually your QCD axion could be up here or down here. Anyway, so they could be these. predicted so there's this paper which predicts these axions to be created in the early universe so now we can start trying to rule those out and so this is our dilution fridge when it arrived we got funding to we've got three dilution fridges two for quantum sort of stuff and one for dark matter but we just use them as we please and our experiments up here at much higher masses than where everyone else is looking at why are we up here you might ask it's because this model predicts that the axions here And this model is a standard model, Axion Seasaw Higgs model, which solves six problems apparently in one theory. And so we thought that was a good reason to look up here. Another good reason that we should look up here is because we're very good at those frequencies where all these other guys are not. But our background of using microwaves naturally put us up here as well. So that's why we chose there. And we just had this published this month, and it's our first scan. and it's in science advances, and we put the first limits in this region where these axions are predicted. Also, Lattice QCD predicts them to be here too, so it's a good reason. And so this was our first experiment, and we ruled out some of these ALP cogenesis axions. There's some gaps here. That's just because there's mode crossings in our oscillators and we know how to get rid of them now, but we wanted to get our first paper out, of course. And we have a run plan. We have a run plan to scan and get down to the QCD Axion limits. I won't go into this too much because of lack of time, but the most important thing to be able to do this is actually quantum technologies to build a readout that will be in quantum technologies. These tunable resonators which can scan. And the annoying thing is that the modes that couple to your axion are the transverse magnetic modes, and they're independent of length. So you can't tune them with just a plunger. You have to move the radius. How do you move the radius? Well, physicists always, they can work things out. They just put a rod in there and stir it and sort of stir it around, and you can sort of tune it. So that's how it's done. which is a bit annoying, but this is what we have to develop at these frequencies to get to the standard, to get to the QCD axion. We have to develop a single photon detector and in Equus we are trying to develop this. We had a student working on this and we're still working on this. We finally got this device working, we had a few problems, but it's basically a Josephson junction and we're trying to use it to detect single photons. ADMX we're part of this collaboration they're already using quantum technologies on their readout they use parametric amplifiers and they tune them and they scan them and they've been able to put limits down at the QCD Axion at frequencies on 650 megahertz to a gigahertz we're looking up at 15 gigahertz to 50 gigahertz they have a higher frequency one too and we've been involved in this work there's another interesting effect is that Gravity waves can be converted into photons under a high magnetic field as well. And this has been known for a while. It's called the inverse Gerhenstein effect. I don't know if you've heard of that, but if I have a gravitational wave and I get a high magnetic field, I can use a photon. It'll convert to a photon. And this was just published in PRD, and it tells us how to do that. And there's another one which has just came out. And it shows you how it's converted, how gravity waves are converted into photons in a cavity. And it turns out that axion detectors are actually sensitive to gravity waves as well, which is interesting because I used to work on gravity waves, as I just told you. And here's our experiment here. They did an analysis for our experiment of what sort of sensitivity we could get. Of course, it could be better than that because we've actually got better results now. And there's this effective current. that creates an axion, which are proportional to the DCB field, and that there's an effective current that's generated that interacts with a magnetic field, which will interact with your microwave cavity for gravity wave as well. And they've identified that the sensitivity, the strain sensitivity is the same as this axion theta angle, which is your coupling times your axion scalar field. So that's very interesting for someone who's worked on gravity waves before. So ultra-high frequency gravity waves motivation is that if we detect, we now know we can detect gravity waves, right? Do higher frequency ones exist? The people working in there say, oh, it's very unlikely the whole universe will collapse if they do. But of course you know that they probably will. Just as an experimentalist, my gut feeling is there's probably sources out there. And any discovery of gravitational waves at higher frequency would indicate new physics beyond the standard model. So it's worth having a look. And there is exotic sources which are predicted. So we're looking at this. And Dave Tanner, who's at University of Florida, is also working on axions and gravity waves. And we've put in a grant with him. So as we're searching for axions, we can just use instead of the axion template. is what is the axion template when I'm searching for an axion? Well, the dark matter halo is virialized, and so it's basically a narrowband noise source with an effective Q factor of part and 10 to the 6. So it's got a line width of part 10 to the 6, so you can integrate it coherently for a certain amount of time, and then you can't anymore. So we have to take that into account when we're looking for it. And then there might be sources from the galaxy coming in more coherently. You know, you could do, actually, if we do discover the axion, we could do axion astronomy. And you can look at those, and they'll be much more narrow than the galactic halo. And then you can look at the Doppler effects and things like this. So as a gravity wave, we can just treat it like a different type of axion. We can put templates and search. So it wouldn't be much to just change our... Because what ADMX does, they do a high-resolution analysis looking for cold flows from the centre of the galaxy, and they also look for the galactic halo, and each has a different filtering technique. So all we have to do is develop a different filtering technique and look for gravity. That's all we have to do. Just do it after the fact. And so we're looking here... So this, some predicted sources, and here's some predicted sensitivities of some axion detectors. And we've also built these bulk acoustic wave detectors, which are little resonant ones that can search for gravity waves. So I like to look at this. This LIGO, they use strain sensitivity per root hertz. I've worked out how to do that. Axion detectors because I worked in both domains. No one's worked that out yet, but it's not that difficult. So we can look at if these will be the sensitivity of ADMX in terms of just instrument noise. It looks good, but it's also higher energy. Also, we've used our technology to look for Lorentz invariance violations when there's a background field. So I'm now moving on from the dark matter and tell you, we did this precision test of Lorentz symmetry with sapphire resonators and they basically like a Michelson-Morley experiment. So the theorist behind this is Alan Kosteleski, where you have these background fields and you might see signals. And these are effective field theories with all known Lagrangians plus all possible Lorentz-violating background fields. And you could do it in different types of sectors. We had this rotating experiment in the past, and we published quite a few papers on this in the past. just to show you so this is the same technology that can be used for radar and things like that and we moved our um they had a better rotation system so we moved our our experiment to berlin with um akim peters and we did a our final work was with him and it's still currently the best limit lab limit on lorenz violations and there's these standard model parameters i won't get into it this is a delta c on c um anyway And we've done the same thing with phonons. Phonons you can use as well. A quartz oscillator is based on phonons. It's a bulk acoustic wave resonance, and this bulk acoustic wave resonance is based the acoustic equivalent of the Fabry-Perot cavity. It is shaped like a mirror, and all the oscillations are in the middle, so there's no suspension losses, and you get extremely high cues in this system. And they're piezoelectric, so they're easy to read out. When we cool to those temperatures, you can get acoustic cues of 10 to the 10. This technology is really very good. When we use these acoustic phonon resonance, we use them to do a Lorentz invariance experiment with Holger Muller in Berkeley. Our first, and we've got a whole bunch of data from our lab, but we just haven't analysed it yet because we're doing a bunch of things, but we've got the data and we need to put new limits with these phonons. And the other type of experiment we're looking at is that it's relativity modified, this is quantum mechanics modified. So the Heisenberg uncertainty relationship, the commutator relationship might be modified if we have a big mass. And this paper was published a while ago, which sort of sent people looking at maybe we can test this, look at what happens when you have a big mass. So is quantum mechanics possible with macroscopic masses? Does the mass modify the position of momentum commutator relations? Quantum gravity theories predict the nonlinear corrections to the canonical communication, commutation between position and momentum. And we can test this with precision optomechanics. So this is this paper with Pavel Bushev and Stefan Danelich, the theorist and a friend experimentalist, came up with this idea that if this commutator was changed, there'll be an amplitude to frequency conversion. So now we're just looking for this, trying to measure an amplitude to frequency conversion in this experiment precision. So we search for low energy signals of quantum gravity. We want to detect a change in the commutator from gravity corrections. There's this amplitude frequency effect, and that's what we will look for. And we've measured this amplitude frequency effect in a high mass system. And we can either be a ball or a sapphire. That's what we've used. And that's what this did. We put new limits on this in this paper. We modeled first the sapphire transducer, we could model all the acoustic modes in there, then we could model how they interact with the whispering gallery modes. So this is a big sapphire bar. which has an acoustic modulation, and the strain dependence modulates the frequency of these, and we have a transducer. Here is suspended in a system, and we can turn this into an oscillator even. And we measured the ring down. We could excite this system with radiation pressure. We excite it with radiation pressure and watch it ring down. In the end, this is what we use to put limits. It wasn't a precision measurement. We're just using ring down curves because we did this experiment before this idea. Now we have to redo the idea in a more precision way. We can make huge difference. The experiment used a low noise oscillator then coupled to this bar. and we put best limits. But if we did a proper experiment where we say integrate it for a while and change the amplitude of vibration and look for these nonlinear terms, we could easily get into this regime where you might see something. But we haven't done that yet because it's just another thing. The last thing I'll talk about, because I'm getting close to time, is how we use these acoustic devices to look for gravity waves. This is done with our PhD student, and my ex-student is now a professor in Glasgow. He's an expert on data analysis for gravity waves, and Serge Gagliot, who's developed this acoustic technology. And this is basically a little gravity wave detector. We couple it to a squid amplifier. We did a proposal paper where we showed that it would be quite sensitive. We cooled these down and we measured the thermal noise, the acoustic thermal noise in these systems. And then we actually ran this for 150 days. And it was published last year in PRL. And it basically uses a squid. And we measured two modes with lock-in amplifiers, down converting that. And we saw out of all 150 days, we saw one event in the first part of the experiment. And this event occurred in mode two, which was at 5.5 megahertz, but not in mode one. Then after we had a break, we thought, let's put two near five megahertz. And then we saw another event and occurred in both modes. And if we look at the histograms, you get these high energy events. But these high energy events, if we look at the actual two events that we saw, all these high energy events from the whole data can be explained by these two events that we saw. And so that was a bit of a mystery. It got a bit of publicity that we saw two events. Who knows what they are? But we're setting this experiment up again. It's called the Multimode Acoustic Gravitational Wave Experiment MAGE. And we're going to have multiple, measure multiple modes with FPGAs and different bores. And this is what the student drew up. It's like that. We found that there's another experiment with the same acronym, but we're not going to change because this is too good with the quarts here. I've put in a funding application for this, along with the Axion stuff, and we hope to get a high number of modes and just look and see if we see more events. So we need a cosmic particle veto system. Some Italians are interested now. We're going to have a meeting with them, and they want to build one underground or something. Anyway. like i'll finish now that's the end it's a good time to finish um 50 minutes is what my time was and sorry if i covered a lot of stuff but uh thank you",
+  "segments": [
+    {
+      "start": 10.02,
+      "end": 35.67,
+      "text": "it's a pleasure to be here in singapore when i was an undergraduate at monash university i grew up in victoria and went to monash there was a lot of i had a lot of friends from singapore malaysia india and i'd come out here to visit them every now and again my biggest memory is going to a deep purple concert here that was great i couldn't believe it i came here and saw deep purple anyway so younger people might know that band but"
+    },
+    {
+      "start": 35.94,
+      "end": 54.84,
+      "text": "So today it's great to be here and I'm going to talk, I'm talking on behalf of the IEEE as well, who it's ultrasonic, ferroelectric and frequency control. We're into that group does high precision measurements and frequency standards."
+    },
+    {
+      "start": 55.49,
+      "end": 82.43,
+      "text": "So this is the team, and as was said, we're part of two ARC Centres of Excellence, and our lab is the Quantum Technologies and Dark Matter Research Laboratory, and here's a sort of summary of the team. And we have a web page, and you can actually do a virtual tour if you're interested. We have three dilution refrigerators and a lot of different cryogenic capability of going to low temperature."
+    },
+    {
+      "start": 82.76,
+      "end": 103.39,
+      "text": "So this talk, I'm going to first talk about precision technology using photons, phonons and spins and the type of technology that can come out from that. And the second part, I'm talking about testing fundamental physics and solving some major unsolved problems in physics, like what is dark matter?"
+    },
+    {
+      "start": 103.49,
+      "end": 130.75,
+      "text": "And does relativity and quantum mechanics break down? And is there a theory of quantum gravity? These are the sort of experiments that we've been involved with in the past. So first I will say I like this statement. Physics is an experimental science. It's experiment which guides physics. And it's good to see lots of experimental labs. I'm very impressed with the labs here. It's very interesting. And there was this..."
+    },
+    {
+      "start": 130.95,
+      "end": 158.94,
+      "text": "Statement. One accurate measurement is worth a thousand expert opinions by Grace Hopper. Does anyone know who Grace Hopper is? Silence. Well, as you can see, she's wearing a navy hat. She invented cobalt. Have you heard of cobalt? It's not so ancient. And here's a computer. So she's a computer scientist."
+    },
+    {
+      "start": 158.98,
+      "end": 188.73,
+      "text": "and some of you might be if you know about the new quantum computers and writing software in the end it's the measurement that guides us right it's the physics and that's what i like about this quality of a person making this statement and that's sort of what's been guiding my career precision measurement so when we do a precision measurement we generally we could do phase frequency energy time we have to pick an observable to measure it could be voltage as well or something like that"
+    },
+    {
+      "start": 188.93,
+      "end": 217.69,
+      "text": "And what we developed in our lab is this high-Q technology. In other words, systems of very narrow line widths in frequency. And to get low noise, usually most techniques are classical when you're fighting in the lab, but when you beat all these classical effects, you end up with this quantum effects. And that's all the buzz these days. We get down to this quantum limit and we can put quantum in it and get funding."
+    },
+    {
+      "start": 218.34,
+      "end": 240.76,
+      "text": "And with these, we can do new tests of fundamental physics. Rather than have a high-energy collider, we can do precision measurement and see new physics. But this same technology has application into sensors, clock, radar, and this is very important for communications, military, and a lot of applications. And really, throughout my career, I found..."
+    },
+    {
+      "start": 240.87,
+      "end": 264.21,
+      "text": "Making headway in this area also leads to headway here. And there's a synergy. And I guess the story of my career has been taking advantage of these translational outcomes as well. But my heart is here. But I think we have a moral obligation to do this. And you can license technology to companies and not, if you're not, that's..."
+    },
+    {
+      "start": 264.21,
+      "end": 293.95,
+      "text": "Or you might be the sort of, you have all sorts of students. Some people want to make money, invent new things. And so this is a good discipline because there's a broad range of things for everyone. And generally, this feeds back into new technology. From the applications, you feed back into new technology and new ideas. So over my career, I've got about 12 patents in radar, gradiometer, sensing and oscillators. And we also have done some of the best tests on dark matter, quantum gravity and relativity."
+    },
+    {
+      "start": 295.14,
+      "end": 324.79,
+      "text": "So first, there's precision measurement technology. There's a whole range of different sort of sectors you can use. It could be the photon sector, where in the low frequency will be an LC circuit. At sort of intermediates, it might be some sort of, you know, strip line cavity or some resonator up to optics. So we work in this area. We have microwave RF. We do a little bit of optics."
+    },
+    {
+      "start": 325.0,
+      "end": 355.67,
+      "text": "And then phonons, we have worked in building low-loss mechanical systems for precision measurement as well. They could be structures of bulk acoustic waves and spins. So, for example, there's a big effort into magnons, spin waves. We've worked in that era, an ensemble of spins in materials. And, of course, there's all the atoms, but that's not our area of expertise. There's other people like here who have that expertise. But there's a range of things you can use."
+    },
+    {
+      "start": 355.91,
+      "end": 387.03,
+      "text": "And sort of my career started out with this technology. It's called a HiQ Sapphire Resonator. It's a bulk piece of sapphire that you'll get fairly pure. And this is what we call a crystal dielectric resonator. We can excite microwaves in these resonators. And generally, they're very low loss. The crystal, a lot of crystals are anisotropic. So the permittivity in one direction will be different to the other direction and have a high quality factor and a narrow line width."
+    },
+    {
+      "start": 387.27,
+      "end": 412.92,
+      "text": "the permittivity of sapphire is on the order of 10 and therefore if you don't want your photons to leak you have to have a fairly high order mode and they're called whispering gallery modes some of you might have heard of whispering gallery modes i were working on them since the 90s in sapphire at microwave frequencies and here's a range of different crystals we've looked at over the years that makes a nice photo so i can talk about this sapphire resonator"
+    },
+    {
+      "start": 413.57,
+      "end": 427.67,
+      "text": "We make oscillators out of these resonators and we generate a precision frequency or phase or timing standard. And basically we house this resonator into a cavity."
+    },
+    {
+      "start": 428.23,
+      "end": 455.16,
+      "text": "And then we have to control everything. When you're doing something precision, it becomes control systems, and you have to control the temperature, we have to cool to low temperatures, etc. So what happens when we do that? We have two probes which transmit microwaves, which then start to oscillate around this sapphire, and we measure a transmission line with a certain bandwidth, and the Q is just the ratio of the bandwidth to the frequency."
+    },
+    {
+      "start": 455.33,
+      "end": 474.71,
+      "text": "And in Sapphire, we get cues on the order of 10 to the 9 at 10 gigahertz. And you can get higher than this. We can approach 10 to the 10. So you're looking at 10 gigahertz with 10 to 1 hertz line width in these resonators. So the extremely narrow line width. And so this is a greater than a billion microwave frequencies."
+    },
+    {
+      "start": 474.95,
+      "end": 494.75,
+      "text": "so here's some examples of the oscillators we built now we used to use liquid helium now they use cryo cooled system this is from cryomech and you can see the microwaves here and inside there's one of those resonators and they um i joined um a while ago we have some"
+    },
+    {
+      "start": 495.01,
+      "end": 522.87,
+      "text": "papers, which review papers, which describe this technology. But in the end, you can get quite easily parts in 10 to the 16 in frequency stability. This is what we call alum deviation, which is a two-sample variance. But no matter how you measure your stability over a certain averaging time, from one second to now, this has even been dragged out longer. It's very, very good."
+    },
+    {
+      "start": 523.75,
+      "end": 552.79,
+      "text": "um so back in those days it generated a lot of interest and you can buy these products there's a there was a company which i'll which i'll talk a bit about in perth uh in freemantle now there's another company with my colleague andre has moved to adelaide and started selling these as well plus we're working with this company to build other products so that's what i mean if you're the academic type you don't have to do that you can just license technology and get some benefit"
+    },
+    {
+      "start": 552.87,
+      "end": 582.3,
+      "text": "So these oscillators, so one of our oscillators forms the heart of the Paris Observatory Clock Ensemble. So back in the year 2000, we transferred a cryogenic sapphire oscillator operating at 12 gigahertz. And there's this thing called the DICAFET. When you're sampling atoms, you get aylosing. So if the phase noise of your oscillator is not good enough, you won't get the timing, accuracy or frequency stability that you want out of your clock."
+    },
+    {
+      "start": 582.79,
+      "end": 602.84,
+      "text": "So, and it's basically alicing because you're not measuring all the time, you're just sampling. So this was very important because the normal quartz oscillators weren't good enough to get to the quantum projection noise limit. So, and now this is the same, this is true of qubits now too. Qubits have exactly the same problem."
+    },
+    {
+      "start": 602.98,
+      "end": 627.03,
+      "text": "We are working with a group in Sydney, Mike Bierczyk, which uses these trapped ions, and they use a cryogenic SAPPA oscillator to generate their pulse for their qubits. It's not as simple as a pulse in here for a clock, it's more complicated, but it's still basically the same. So we're trying to build, we looked at their synthesis and we could easily improve that, so we're working with them."
+    },
+    {
+      "start": 627.08,
+      "end": 657.08,
+      "text": "in this center of excellence to help them improve. And this is going to be a big thing for quantum technologies. They all need low phase noise oscillators. So there's a sort of resurgence. It came for clocks and now for qubits. So these will need them and other systems will too. And where did this start? I started my PhD trying to measure gravity waves with a big acoustic detector, which would then interact with a parametric transducer. This was..."
+    },
+    {
+      "start": 657.19,
+      "end": 669.47,
+      "text": "Quantum Optomechanics before it had the name. And we even did the post-resolve sideband cooling of the mechanical system before the name was out. We just called it..."
+    },
+    {
+      "start": 669.61,
+      "end": 697.63,
+      "text": "We called it cold damping in the regime where you could do quantum non-demolition, but that's actually what you call resolve sideband cooling. The atom guys were using that terminology, but the acoustic guys weren't. That came later, the new wave of this stuff. But back in the 90s, my PhD was working on this huge optoelectronic system, and we did some bursts that weren't properly recognised because in those days it was just classical."
+    },
+    {
+      "start": 697.63,
+      "end": 722.43,
+      "text": "That was my PhD 89 to 93. And if I just go back, one of the most important things of this readout, and we knew then, was the phase noise of the pump. There's a motion transducer here, which is a re-entrant cavity, and as these acoustic oscillators oscillate, it puts side bands onto your microwaves. So..."
+    },
+    {
+      "start": 722.53,
+      "end": 740.6,
+      "text": "We had to build a low noise oscillator and we had to build a low noise readout system. And both of these became technology in low phase noise oscillators, which I'll explain. This was basic research just to measure out vibrations at a really small level."
+    },
+    {
+      "start": 742.12,
+      "end": 761.72,
+      "text": "So the oscillator work that I was doing is based on this model called Leeson's model where you get positive feedback into a resonator and you get noise from an amplifier which is integrated within the bandwidth, but just the amplifier noise outside. So that's easy to model. It's called Leeson's model. I won't get into that."
+    },
+    {
+      "start": 761.96,
+      "end": 791.51,
+      "text": "But it depends on the amplifier phase noise and the cavity Q. So you want a low noise amplifier and you want a high Q. So my PhD supervisor used to say to me, high Q, good, low Q, bad. So that was... So anyway, so the oscillator phase noise spectrum has these power laws. So you look at the spectral density of phase fluctuations as a function of Fourier frequency. And within the bandwidth of the resonator, it's amplified. And outside, you get just the amplifier noise."
+    },
+    {
+      "start": 791.56,
+      "end": 819.83,
+      "text": "That's basically the physics. So we started looking how to cancel the noise inside the bandwidth. So we simply just reflect off a resonator, use a mixer. In optics, you don't have a mixer, which is unfortunate. So you can just split it, and this becomes a phase detector. And then you do a low-pass filter back to a phase shifter in your oscillator feedback, and you can cancel the noise. You can measure it and cancel it."
+    },
+    {
+      "start": 820.26,
+      "end": 834.27,
+      "text": "So this is what happens. You cancel the noise here. And so we started working in that area because we started working on low noise oscillators and we came up with this idea. It's called a carrier suppression interferometer, which we developed."
+    },
+    {
+      "start": 834.34,
+      "end": 863.55,
+      "text": "in in 93 and it if designed properly only depended on thermal noise in your system even though you had a large signal and this was licensed to poseidon scientific instruments in freemantle and they started selling these all over the world because when we first turned on this system we measured a phase noise 1000 times lower than what has ever was ever done before so we're in the lab we turn it on there was myself eugene and a pa eugene and a phd student richard"
+    },
+    {
+      "start": 863.55,
+      "end": 885.11,
+      "text": "we turned it on at work straight away it was a little bit of a fluke because there was a few complications but and we saw in front of our eyes phase noise on an oscillator 1000 times lower than ever before and of course we got out the champagne and the way it worked this is the we couldn't publish to 1998 because the company wouldn't let us"
+    },
+    {
+      "start": 885.41,
+      "end": 914.94,
+      "text": "So that was five years later. And the reason why we could publish, because someone at NIST worked out what we did and was thinking they'd done something new when we'd been doing it for five years. So then the guy said, OK, get your publication out. But this is what it looks like. You have an oscillator, you split it. If I want to measure the phase noise of this device under test, what we have is a carrier suppression interferometer here where we've got a bright port and a dark port. And in the dark port, you have the phase noise sidebands, but no carrier."
+    },
+    {
+      "start": 915.11,
+      "end": 918.04,
+      "text": "And when you have no carrier going into an amplifier,"
+    },
+    {
+      "start": 918.12,
+      "end": 945.59,
+      "text": "Amplifiers, if you put high power in there, they've got flicker noise. If you put no power in there, they're just limited by their noise temperature. So here we have an amplifier, which has got the side bands of the device under test, the phase side bands, but no carrier. So this is operating like an amplifier with nothing going in. So that's noise temperature. Then we go into the mixer, and basically you reduce the noise floor of this mixer by the gain of this amplifier."
+    },
+    {
+      "start": 945.83,
+      "end": 974.97,
+      "text": "And this was the technology that we patented and gave us the advantage. And so we measured such low phase noise that had never been measured before, and we've been working on this ever since, and we're still working on it. Now we're doing cryogenic systems, and we've still got good ideas in this domain. The phase detector itself was the same phase sensitivity as LIGO."
+    },
+    {
+      "start": 975.17,
+      "end": 1005.18,
+      "text": "LIGO is on about, if you look at it as a phase detector, it's about this. And these systems are about the same. And that's because they're pretty much like each other. It's just an interferometer. So without feeding back to the oscillator, we can just look at this as a microwave interferometer with very low noise, with your low noise amplifier and your high phase sensitivity. And the best we did was with WaveGuide. We got down to really low phase noise in these phase detectors."
+    },
+    {
+      "start": 1005.45,
+      "end": 1032.38,
+      "text": "So then this company started producing these really low noise oscillators and they became very popular around the world. And sometimes they would, whoever their source was, need to buy them again because they would destroy them. So you could guess what the application was. But anyway, the idea was to make them very compact and have rack mounted ones for researchers and compact ones for other applications."
+    },
+    {
+      "start": 1033.16,
+      "end": 1045.66,
+      "text": "But now this company in Adelaide is trying to reproduce these oscillators because in the end, what happened is that Raytheon was in all of Raytheon's defense radar had this technology."
+    },
+    {
+      "start": 1045.7,
+      "end": 1071.26,
+      "text": "In Raytheon, all of it has this. So they bought the company out and took the technology and stopped selling the devices. So you couldn't buy them anymore. So they just kept it for themselves. And I've seen talks by Raytheon, and it's still in all their radar systems, defense radar systems. But the patents have run out, so now you can build them, and this company in Adelaide is trying to build them again."
+    },
+    {
+      "start": 1071.94,
+      "end": 1101.79,
+      "text": "And now there's a resurgence in low noise due to qubits. So these oscillators can be important again if you want to excite qubits at a certain frequency with low noise and not have all these aylacine effects. So now we've got a program where we're developing. We've developed this maser. There's impurities in these crystals at low temperatures, and we can get a three-level system. And we've got quite a few publications on that, but we're also using it as a sensor to maybe look at WIMP dark matter."
+    },
+    {
+      "start": 1102.21,
+      "end": 1129.75,
+      "text": "We're also these low noise oscillators where we excite two modes and we can look for axioms. So not only can we put it in our defense systems, we can use these to test fundamental physics. And here is the basic oscillator, which follows Leeson's model and gives you your integrated noise within the bandwidth. And this is how we defeat that noise. We reflect off, we use this..."
+    },
+    {
+      "start": 1129.86,
+      "end": 1154.87,
+      "text": "microwave interferometer, we tune it up with balance the two sides, amplify, phase detect and feedback and cancel the noise. And it works really well. And now we can say we're building cryogenic versions of this. We've come up with some new sort of minor discoveries on how to do this."
+    },
+    {
+      "start": 1154.98,
+      "end": 1180.12,
+      "text": "And we hope to make cryogenic versions of these low phase noise oscillators, not just high stability, which are the other type. So we have this, one of the ways we do it is we suppress the noise with the resonator itself by using filtering. And we hope that we've worked out the best ways to do this. Now I'll talk about..."
+    },
+    {
+      "start": 1180.17,
+      "end": 1205.11,
+      "text": "Another area I got into because of this research, my research started off in gravity waves building oscillators, but then you want to understand sapphire because how does sapphire work well? Well, how can you make a high-stability oscillator out of sapphire? Well, the magic was here. When you measure the frequency versus temperature, there's a turnover point at 8 Kelvin."
+    },
+    {
+      "start": 1205.54,
+      "end": 1232.79,
+      "text": "in this sapphire resonator. So if I control the temperature to here in the cryogenic environment and I just heat up a bit, that's when you get the good result. So why does that happen? Why is there a turnover point? And it turns out it's because of spins, residual spins in the system. So if I take a pure piece of sapphire like this, there's an order of parts per billion spins in there. And those spins supply a magnetic susceptibility to the lattice."
+    },
+    {
+      "start": 1232.87,
+      "end": 1248.12,
+      "text": "So the lattice has a t to the fourth dependence. So as you tune it, the dielectric constant changes and there should be no turnover point. But the susceptibility, depending if you're below the transition."
+    },
+    {
+      "start": 1248.23,
+      "end": 1266.75,
+      "text": "of that paramagnetic impurity gives the opposite effect and so they directly cancel and allow you to give to do this and the funny thing is we can buy nearly any piece of sapphire which is high purity and it always has a turning point between four to ten kelvin"
+    },
+    {
+      "start": 1266.95,
+      "end": 1295.9,
+      "text": "And it could be different impurities. It's sort of like magic. It's just that's where it happens. We did buy one that was at 2 Kelvin. It was the highest Q1 we had. It was very pure, but it was useless because we couldn't use it in a 4K system, even though it was the best sample. So this is absolutely magic, you know. That turning point exists, and it exists. It doesn't matter if I have chromium, Fe3+, or whatever in there. It's always around there. You do the calculation."
+    },
+    {
+      "start": 1295.97,
+      "end": 1321.41,
+      "text": "t to the one on four dependence and makes it happen i can't remember so then we started looking at different types of resonators we had the sapphire we also we coupled um nano diamonds to a rutile resonator with some guys at macquarie we worked with the guys pavel bushev to look at yso and low diminished cavity so we started cut we started understanding spins and then the quantum thing came in the quantum center and we wanted to"
+    },
+    {
+      "start": 1321.41,
+      "end": 1349.21,
+      "text": "to look at photons interacting with spins. We also, these reentering cavities is what we used as a readout for the gravity wave detector. They're very interesting. They're lumped circuits. There's a capacitance here and inductance here. And then we worked out if you could have arrays of them, you sort of get topological systems. And so we have a few papers on that as well. So here's, I'll show you this because when we got our first dilution fridge, first thing we wanted to do was put SAFIRE in there and check it out."
+    },
+    {
+      "start": 1349.29,
+      "end": 1372.19,
+      "text": "and sapphire is multi-mode it has a lot of whispering gallery mode so what you see across the horizontal here is the whispering gallery modes and what you see as we apply a magnetic field a dc magnetic field these we see spins interact with the whispering gallery modes and we put a dot every time they go through and we can get a map of all the spin impurities in the sample"
+    },
+    {
+      "start": 1372.26,
+      "end": 1400.73,
+      "text": "So this is pretty cool. It's very high precision spectroscopy. We saw Fe3+, Cl3+, Vanadium 2+, some unknown big thing, probably rare earth. And we could predict, because back in the 60s, they did a lot of crystal field theory to do these predictions, and we could match it easy with the theory. So that was pretty good. We could see all that. And the reagent cavities..."
+    },
+    {
+      "start": 1401.38,
+      "end": 1425.59,
+      "text": "When I was working on gravity waves, this is a displacement sensor, but I always wondered what happens if I have more than one post? And then Maxine came along, started working with us, and he said, let's... And these spheres started to get popular. This is one of the first papers of coupling photons with magnons, and we delayed it because we got a patent on this."
+    },
+    {
+      "start": 1425.89,
+      "end": 1454.46,
+      "text": "We noticed that these are basically lump circuits. So if we have a reentrum cavity, which acts as two capacitors and two inductors, if these two electric fields are in phase, then this whole two system acts like a single post and expels all the magnetic field outside. But if they're out of phase, it puts all the RF magnetic field inside. I thought that was pretty cool because I didn't know any system that could concentrate the magnetic field inside."
+    },
+    {
+      "start": 1454.46,
+      "end": 1472.19,
+      "text": "the RF magnetic field into a small point. And if you then put your Yig sphere there, you get a huge coupling. And when we measured that and we decided to patent this, turns out that IBM had some similar patents because they wanted to use these as buses."
+    },
+    {
+      "start": 1472.39,
+      "end": 1500.54,
+      "text": "I visited them and then I tried to sell them our patent, but they never took up on that. I was trying to get a bit of money for research. But, you know, you do anything once you get to this level to get money. So anyway, we've got huge couplings of gigahertz and no one ever saw such strong couplings in the past in any other system. And you can see that that's really strong coupling. Our best to date is now we've got on the order of six gigahertz couplings."
+    },
+    {
+      "start": 1500.54,
+      "end": 1526.46,
+      "text": "between photons and these magnons. Yeah, huge couplings. So we even coupled to diamond. The goal was to couple to NV centers, but in the end, this sample we had didn't have many NVs. They had P1 centers, but we still coupled strongly to them. So it just shows you that from one project leads up to a whole lot of different physics."
+    },
+    {
+      "start": 1526.79,
+      "end": 1542.71,
+      "text": "Another interesting idea, which I'll put out there in the translational area, is that my friend Alexi here had this idea to use acoustic resonator to measure gravity gradients. So we teamed up together."
+    },
+    {
+      "start": 1543.01,
+      "end": 1570.39,
+      "text": "you know precision optomechanics really where we now have a instead of having a gravity wave bar with a re-entry cavity we've got this s-shaped resonator which is sensitive to gravity gradients it's a gradient along there it's got special boundary conditions we haven't quite published he's published a paper on the theory um and calls it taipan because that's a anyone heard of a taipan it's a poisonous poisonous snake in australia but it's um"
+    },
+    {
+      "start": 1570.73,
+      "end": 1597.88,
+      "text": "It doesn't attack because it's pretty much scared of everything. So this looks like a... So what happens with this mode, it's insensitive to the common mode gravitational effect, but it's sensitive to the differential. So this was a new idea, and we drive with low phase noise. So we're working with a company on this, Lockheed Martin. So I just thought I would show this to show you the sort of translational technology that you can get involved in."
+    },
+    {
+      "start": 1598.44,
+      "end": 1628.67,
+      "text": "And so this shows the re-entrant cavities, and there here is a test match where you can measure the gravity gradient. Yeah, so it's pretty, and it's small, so it could be, so Lockheed Martin's the only company that leases gravity gradiometers, so they're still funding this. So now I'll talk about new physics, about searching for physics, new physics, and first I'll talk about dark matter."
+    },
+    {
+      "start": 1629.03,
+      "end": 1645.85,
+      "text": "Now, dark matter, we know it's all around us. You hear this all the time. So the dark matter halo is here right now. And so if they're particles, they're in this room right now and we can try and detect them. And there's all this different... So it'll be all around us."
+    },
+    {
+      "start": 1645.93,
+      "end": 1675.32,
+      "text": "And there's all these different evidence that shows that it's not just a modification of gravity, but it actually should be a particle. This is a typical bullet cluster where the luminous matter and the actual matter is a different center of mass. So it's passing through us. So the question is, does dark matter interact with standard model particles? Can we convert dark matter to a standard model particle? Because that's what we want to do if we want to detect it."
+    },
+    {
+      "start": 1675.88,
+      "end": 1699.0,
+      "text": "Can we use precision measurement to search for dark matter? And obviously the answer is we can try if we think we know what it is. But the question, what is it? No one really knows what it is. We only know from its gravitational interaction. But the matter that we know is only a very, very small amount of the universe. So it's a significant problem to understand."
+    },
+    {
+      "start": 1699.88,
+      "end": 1724.41,
+      "text": "So candidates for dark matter. The problem is there's all these theories of dark matter that range such a variety of masses from very low to very high. The very high ones were popular a few decades ago because supersymmetry seemed to suggest that you would have this high mass wimps. However..."
+    },
+    {
+      "start": 1724.52,
+      "end": 1753.31,
+      "text": "Those experiments have failed, and now it's becoming more popular to think of it maybe as this low mass, what we call wave-like dark matter. And one of the best candidates is called the axion because it solves a strong CP problem. The strong charge parity problem was why a neutron doesn't have an electric diapole moment, and when you do the calculations, it should be created in the early universe if it exists. So these..."
+    },
+    {
+      "start": 1753.41,
+      "end": 1781.79,
+      "text": "low mass experiments will appear in experiments by a wave phenomena rather than individual quanta, which occurs up here. So you need precision experiments to do this. And so in our dark matter center, our group is down here. We have this experiment called ORGAN, and we're also part of the ADMX collaboration, which is sort of the biggest, it's been the longest serving axion type experiment in the world."
+    },
+    {
+      "start": 1781.93,
+      "end": 1809.21,
+      "text": "And so our center of excellence is geared on these two areas, looking for dark matter. So a generic experiment, a wave-like dark matter experiment, could be some sort of, like I put before, some sort of precision measurement. Like me, there could be photons. It could be some sort of spin, magnetic resonance, or it could be an atom. But you've got to, this physics package should be sensitive."
+    },
+    {
+      "start": 1809.29,
+      "end": 1820.67,
+      "text": "to the dark matter you're looking for you have to do calculations so you've got to design this physics package make it sensitive to the type of dark matter of interest it could be axion a dilaton is a scale of dark matter"
+    },
+    {
+      "start": 1820.81,
+      "end": 1846.46,
+      "text": "And we have to have the theory of how it interacts with the experiment. So the theorists have to tell us this. And there's a lot of theorists out there telling us this. So it makes life good for an experimentalist. And we have to reduce fundamental noise. And it ends up being quantum metrology in the end when you surpass the quantum limit."
+    },
+    {
+      "start": 1846.73,
+      "end": 1871.13,
+      "text": "So Wavelike Dark Matter program at UWA, first we've become part of the Axion Dark Matter experiment. We're contributing to that. Some of our students, well, one of them went over to the collaboration meeting just recently. We have this oscillating resonator group Axion experiment, which is just currently we did our first scanning publication, came out."
+    },
+    {
+      "start": 1871.56,
+      "end": 1883.9,
+      "text": "We have this one which uses low noise oscillators, which I sort of mentioned before, and we're looking at low mass lumped element systems as well."
+    },
+    {
+      "start": 1884.52,
+      "end": 1910.87,
+      "text": "And also you can use these magnon cavities to search for dark matter, which is coupled to electron spins. And the interesting thing is one model of axions won't couple to electron spins, another model will. So in the end, if we detect the axion, we can use this to sort of look at which model is correct. And then there's light scalar dark matter, which is like a dilaton, and they might couple to different."
+    },
+    {
+      "start": 1911.14,
+      "end": 1917.66,
+      "text": "So there's a couple of papers in this area that our students have put out recently."
+    },
+    {
+      "start": 1918.02,
+      "end": 1945.21,
+      "text": "And what I will focus on first is the axion and why it should exist. This was dubbed by Frank Wilczek. He named it after this dishwashing or washing liquid because he told me personally when we were here five years ago that it was because he thought it would be a cool name for a particle when he was a kid. And I thought, oh, okay, already thinking of particles. And he's still actively around giving talks on this."
+    },
+    {
+      "start": 1945.25,
+      "end": 1963.64,
+      "text": "And then there's Pierre Sikivi, who first came up with the axion haloscope, how we use a high magnetic field at low temperatures to convert axions into photons. And this is what he came up with. So if axion is dark matter, it's everywhere around us now."
+    },
+    {
+      "start": 1963.97,
+      "end": 1984.83,
+      "text": "And it will couple to two photons. If we make one of these photons a DC magnetic field, because a DC magnetic field is a source of photons, you all know that, right? It's virtual photons. But it's just a photon at zero frequency, and they're virtual. So in the final picture, you've got all these photons coming up. So one photon is DC."
+    },
+    {
+      "start": 1984.87,
+      "end": 2006.49,
+      "text": "and your other photon then is converted from the mass of the axion to the frequency. So the frequency that you should detect is directly related to the mass. And how do we do that? Here we have our big magnetic field, we have our axion, and what we do here is we tune a cavity, because if we have a high Q cavity, we can sort of enhance the photons."
+    },
+    {
+      "start": 2006.95,
+      "end": 2034.14,
+      "text": "So this is your typical. So if you look back at that diagram, there was this coupling term that couples the axion to the two photons, which is the A gamma gamma. And in GEV to the minus one, this is your coupling. And the QCD axion models predict couplings versus mass here. And then we have these experiments that try and get down to here. But the early universe axions are actually easier to couple to."
+    },
+    {
+      "start": 2034.57,
+      "end": 2063.07,
+      "text": "And now there's theories that show that the QCD axion could be anywhere. This is why theorists are good. They can say, oh, hang on, they're called photophilic or photophobic axions. Don't ask me about them. You know, my theory is not that good to know what they are, but I can sort of understand. And what it means is just the assumptions made here have been relaxed and actually your QCD axion could be up here or down here. Anyway, so they could be these."
+    },
+    {
+      "start": 2063.14,
+      "end": 2093.05,
+      "text": "predicted so there's this paper which predicts these axions to be created in the early universe so now we can start trying to rule those out and so this is our dilution fridge when it arrived we got funding to we've got three dilution fridges two for quantum sort of stuff and one for dark matter but we just use them as we please and our experiments up here at much higher masses than where everyone else is looking at why are we up here you might ask it's because this model predicts that the axions here"
+    },
+    {
+      "start": 2093.29,
+      "end": 2122.81,
+      "text": "And this model is a standard model, Axion Seasaw Higgs model, which solves six problems apparently in one theory. And so we thought that was a good reason to look up here. Another good reason that we should look up here is because we're very good at those frequencies where all these other guys are not. But our background of using microwaves naturally put us up here as well. So that's why we chose there. And we just had this published this month, and it's our first scan."
+    },
+    {
+      "start": 2123.17,
+      "end": 2149.88,
+      "text": "and it's in science advances, and we put the first limits in this region where these axions are predicted. Also, Lattice QCD predicts them to be here too, so it's a good reason. And so this was our first experiment, and we ruled out some of these ALP cogenesis axions."
+    },
+    {
+      "start": 2149.93,
+      "end": 2180.54,
+      "text": "There's some gaps here. That's just because there's mode crossings in our oscillators and we know how to get rid of them now, but we wanted to get our first paper out, of course. And we have a run plan. We have a run plan to scan and get down to the QCD Axion limits. I won't go into this too much because of lack of time, but the most important thing to be able to do this is actually quantum technologies to build a readout that will be in quantum technologies."
+    },
+    {
+      "start": 2180.54,
+      "end": 2208.83,
+      "text": "These tunable resonators which can scan. And the annoying thing is that the modes that couple to your axion are the transverse magnetic modes, and they're independent of length. So you can't tune them with just a plunger. You have to move the radius. How do you move the radius? Well, physicists always, they can work things out. They just put a rod in there and stir it and sort of stir it around, and you can sort of tune it. So that's how it's done."
+    },
+    {
+      "start": 2209.06,
+      "end": 2237.88,
+      "text": "which is a bit annoying, but this is what we have to develop at these frequencies to get to the standard, to get to the QCD axion. We have to develop a single photon detector and in Equus we are trying to develop this. We had a student working on this and we're still working on this. We finally got this device working, we had a few problems, but it's basically a Josephson junction and we're trying to use it to detect single photons."
+    },
+    {
+      "start": 2240.39,
+      "end": 2271.67,
+      "text": "ADMX we're part of this collaboration they're already using quantum technologies on their readout they use parametric amplifiers and they tune them and they scan them and they've been able to put limits down at the QCD Axion at frequencies on 650 megahertz to a gigahertz we're looking up at 15 gigahertz to 50 gigahertz they have a higher frequency one too and we've been involved in this work there's another interesting effect is that"
+    },
+    {
+      "start": 2272.23,
+      "end": 2304.15,
+      "text": "Gravity waves can be converted into photons under a high magnetic field as well. And this has been known for a while. It's called the inverse Gerhenstein effect. I don't know if you've heard of that, but if I have a gravitational wave and I get a high magnetic field, I can use a photon. It'll convert to a photon. And this was just published in PRD, and it tells us how to do that. And there's another one which has just came out."
+    },
+    {
+      "start": 2304.29,
+      "end": 2335.0,
+      "text": "And it shows you how it's converted, how gravity waves are converted into photons in a cavity. And it turns out that axion detectors are actually sensitive to gravity waves as well, which is interesting because I used to work on gravity waves, as I just told you. And here's our experiment here. They did an analysis for our experiment of what sort of sensitivity we could get. Of course, it could be better than that because we've actually got better results now. And there's this effective current."
+    },
+    {
+      "start": 2335.08,
+      "end": 2365.82,
+      "text": "that creates an axion, which are proportional to the DCB field, and that there's an effective current that's generated that interacts with a magnetic field, which will interact with your microwave cavity for gravity wave as well. And they've identified that the sensitivity, the strain sensitivity is the same as this axion theta angle, which is your coupling times your axion scalar field. So that's very interesting for someone who's worked on gravity waves before."
+    },
+    {
+      "start": 2366.05,
+      "end": 2394.39,
+      "text": "So ultra-high frequency gravity waves motivation is that if we detect, we now know we can detect gravity waves, right? Do higher frequency ones exist? The people working in there say, oh, it's very unlikely the whole universe will collapse if they do. But of course you know that they probably will. Just as an experimentalist, my gut feeling is there's probably sources out there."
+    },
+    {
+      "start": 2394.47,
+      "end": 2423.25,
+      "text": "And any discovery of gravitational waves at higher frequency would indicate new physics beyond the standard model. So it's worth having a look. And there is exotic sources which are predicted. So we're looking at this. And Dave Tanner, who's at University of Florida, is also working on axions and gravity waves. And we've put in a grant with him. So as we're searching for axions, we can just use instead of the axion template."
+    },
+    {
+      "start": 2423.25,
+      "end": 2435.71,
+      "text": "is what is the axion template when I'm searching for an axion? Well, the dark matter halo is virialized, and so it's basically a narrowband noise source with an effective Q factor of part and 10 to the 6."
+    },
+    {
+      "start": 2435.78,
+      "end": 2459.92,
+      "text": "So it's got a line width of part 10 to the 6, so you can integrate it coherently for a certain amount of time, and then you can't anymore. So we have to take that into account when we're looking for it. And then there might be sources from the galaxy coming in more coherently. You know, you could do, actually, if we do discover the axion, we could do axion astronomy. And you can look at those, and they'll be much more narrow than the galactic halo."
+    },
+    {
+      "start": 2459.92,
+      "end": 2472.99,
+      "text": "And then you can look at the Doppler effects and things like this. So as a gravity wave, we can just treat it like a different type of axion. We can put templates and search."
+    },
+    {
+      "start": 2473.13,
+      "end": 2501.43,
+      "text": "So it wouldn't be much to just change our... Because what ADMX does, they do a high-resolution analysis looking for cold flows from the centre of the galaxy, and they also look for the galactic halo, and each has a different filtering technique. So all we have to do is develop a different filtering technique and look for gravity. That's all we have to do. Just do it after the fact. And so we're looking here..."
+    },
+    {
+      "start": 2502.92,
+      "end": 2525.18,
+      "text": "So this, some predicted sources, and here's some predicted sensitivities of some axion detectors. And we've also built these bulk acoustic wave detectors, which are little resonant ones that can search for gravity waves. So I like to look at this. This LIGO, they use strain sensitivity per root hertz. I've worked out how to do that."
+    },
+    {
+      "start": 2525.45,
+      "end": 2543.16,
+      "text": "Axion detectors because I worked in both domains. No one's worked that out yet, but it's not that difficult. So we can look at if these will be the sensitivity of ADMX in terms of just instrument noise. It looks good, but it's also higher energy."
+    },
+    {
+      "start": 2545.86,
+      "end": 2568.22,
+      "text": "Also, we've used our technology to look for Lorentz invariance violations when there's a background field. So I'm now moving on from the dark matter and tell you, we did this precision test of Lorentz symmetry with sapphire resonators and they basically like a Michelson-Morley experiment."
+    },
+    {
+      "start": 2568.93,
+      "end": 2596.6,
+      "text": "So the theorist behind this is Alan Kosteleski, where you have these background fields and you might see signals. And these are effective field theories with all known Lagrangians plus all possible Lorentz-violating background fields. And you could do it in different types of sectors. We had this rotating experiment in the past, and we published quite a few papers on this in the past."
+    },
+    {
+      "start": 2596.65,
+      "end": 2624.79,
+      "text": "just to show you so this is the same technology that can be used for radar and things like that and we moved our um they had a better rotation system so we moved our our experiment to berlin with um akim peters and we did a our final work was with him and it's still currently the best limit lab limit on lorenz violations and there's these standard model parameters i won't get into it this is a delta c on c um anyway"
+    },
+    {
+      "start": 2625.99,
+      "end": 2649.59,
+      "text": "And we've done the same thing with phonons. Phonons you can use as well. A quartz oscillator is based on phonons. It's a bulk acoustic wave resonance, and this bulk acoustic wave resonance is based the acoustic equivalent of the Fabry-Perot cavity. It is shaped like a mirror, and all the oscillations are in the middle, so there's no suspension losses, and you get extremely high cues in this system."
+    },
+    {
+      "start": 2649.77,
+      "end": 2680.63,
+      "text": "And they're piezoelectric, so they're easy to read out. When we cool to those temperatures, you can get acoustic cues of 10 to the 10. This technology is really very good. When we use these acoustic phonon resonance, we use them to do a Lorentz invariance experiment with Holger Muller in Berkeley. Our first, and we've got a whole bunch of data from our lab, but we just haven't analysed it yet because we're doing a bunch of things, but we've got the data and we need to put new limits with these phonons."
+    },
+    {
+      "start": 2680.74,
+      "end": 2701.79,
+      "text": "And the other type of experiment we're looking at is that it's relativity modified, this is quantum mechanics modified. So the Heisenberg uncertainty relationship, the commutator relationship might be modified if we have a big mass."
+    },
+    {
+      "start": 2702.12,
+      "end": 2728.44,
+      "text": "And this paper was published a while ago, which sort of sent people looking at maybe we can test this, look at what happens when you have a big mass. So is quantum mechanics possible with macroscopic masses? Does the mass modify the position of momentum commutator relations? Quantum gravity theories predict the nonlinear corrections to the canonical communication, commutation between position and momentum."
+    },
+    {
+      "start": 2728.68,
+      "end": 2758.14,
+      "text": "And we can test this with precision optomechanics. So this is this paper with Pavel Bushev and Stefan Danelich, the theorist and a friend experimentalist, came up with this idea that if this commutator was changed, there'll be an amplitude to frequency conversion. So now we're just looking for this, trying to measure an amplitude to frequency conversion in this experiment precision. So we search for low energy signals of quantum gravity. We want to detect a change in the commutator from gravity corrections."
+    },
+    {
+      "start": 2758.47,
+      "end": 2780.89,
+      "text": "There's this amplitude frequency effect, and that's what we will look for. And we've measured this amplitude frequency effect in a high mass system. And we can either be a ball or a sapphire. That's what we've used. And that's what this did. We put new limits on this in this paper."
+    },
+    {
+      "start": 2781.61,
+      "end": 2792.41,
+      "text": "We modeled first the sapphire transducer, we could model all the acoustic modes in there, then we could model how they interact with the whispering gallery modes. So this is a big sapphire bar."
+    },
+    {
+      "start": 2792.71,
+      "end": 2813.5,
+      "text": "which has an acoustic modulation, and the strain dependence modulates the frequency of these, and we have a transducer. Here is suspended in a system, and we can turn this into an oscillator even. And we measured the ring down. We could excite this system with radiation pressure."
+    },
+    {
+      "start": 2813.5,
+      "end": 2836.92,
+      "text": "We excite it with radiation pressure and watch it ring down. In the end, this is what we use to put limits. It wasn't a precision measurement. We're just using ring down curves because we did this experiment before this idea. Now we have to redo the idea in a more precision way. We can make huge difference. The experiment used a low noise oscillator then coupled to this bar."
+    },
+    {
+      "start": 2837.61,
+      "end": 2855.67,
+      "text": "and we put best limits. But if we did a proper experiment where we say integrate it for a while and change the amplitude of vibration and look for these nonlinear terms, we could easily get into this regime where you might see something. But we haven't done that yet because it's just another thing."
+    },
+    {
+      "start": 2856.55,
+      "end": 2877.5,
+      "text": "The last thing I'll talk about, because I'm getting close to time, is how we use these acoustic devices to look for gravity waves. This is done with our PhD student, and my ex-student is now a professor in Glasgow. He's an expert on data analysis for gravity waves, and Serge Gagliot, who's developed this acoustic technology."
+    },
+    {
+      "start": 2877.93,
+      "end": 2909.47,
+      "text": "And this is basically a little gravity wave detector. We couple it to a squid amplifier. We did a proposal paper where we showed that it would be quite sensitive. We cooled these down and we measured the thermal noise, the acoustic thermal noise in these systems. And then we actually ran this for 150 days. And it was published last year in PRL. And it basically uses a squid. And we measured two modes with lock-in amplifiers, down converting that."
+    },
+    {
+      "start": 2909.57,
+      "end": 2928.89,
+      "text": "And we saw out of all 150 days, we saw one event in the first part of the experiment. And this event occurred in mode two, which was at 5.5 megahertz, but not in mode one. Then after we had a break, we thought, let's put two near five megahertz. And then we saw another event and occurred in both modes."
+    },
+    {
+      "start": 2929.06,
+      "end": 2948.79,
+      "text": "And if we look at the histograms, you get these high energy events. But these high energy events, if we look at the actual two events that we saw, all these high energy events from the whole data can be explained by these two events that we saw. And so that was a bit of a mystery. It got a bit of publicity that we saw two events. Who knows what they are?"
+    },
+    {
+      "start": 2948.97,
+      "end": 2976.83,
+      "text": "But we're setting this experiment up again. It's called the Multimode Acoustic Gravitational Wave Experiment MAGE. And we're going to have multiple, measure multiple modes with FPGAs and different bores. And this is what the student drew up. It's like that. We found that there's another experiment with the same acronym, but we're not going to change because this is too good with the quarts here."
+    },
+    {
+      "start": 2976.9,
+      "end": 2998.17,
+      "text": "I've put in a funding application for this, along with the Axion stuff, and we hope to get a high number of modes and just look and see if we see more events. So we need a cosmic particle veto system. Some Italians are interested now. We're going to have a meeting with them, and they want to build one underground or something. Anyway."
+    },
+    {
+      "start": 2999.24,
+      "end": 3009.95,
+      "text": "like i'll finish now that's the end it's a good time to finish um 50 minutes is what my time was and sorry if i covered a lot of stuff but uh thank you"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+r197 / E192 -- which kind of medium can supply the confining pressure?
+
+==============================================================================
+A. A cavity in a fluid carries fluid with it: added mass (ideal fluid, sphere)
+==============================================================================
+   grid 80x60: M_added / (rho V) = 0.5022   (exact 0.5)
+   grid 160x120: M_added / (rho V) = 0.5005   (exact 0.5)
+   grid 240x180: M_added / (rho V) = 0.5002   (exact 0.5)
+   textbook (Lamb): M_added = (1/2) rho V for a sphere.  In a relativistic fluid rho is replaced by the enthalpy density w = rho + P.
+   Consequence for a bubble of contents-mass m_c in a fluid of density rho (no rest-frame ambiguity at low speed):
+     inertia = m_c + (1/2) rho V,  weight = (m_c - rho V) g.  An empty bubble (m_c = 0) accelerates upward at 2 g: the textbook
+     result (checked: weight / inertia = -rho V / (rho V / 2) = -2).
+
+==============================================================================
+B. Energy bookkeeping: vacuum-like medium (V) against a fluid (F)
+==============================================================================
+  Object energy relative to the background: M = E_w + (rho_in - rho_out) V.  Pressure balance: P_out - P_in = E_w/(3V).
+  (V) false-vacuum bag: rho_in - rho_out = B, P_out - P_in = B, w_out = 0  ->  E_w = 3 B V, M = 4 B V   (this is E190).
+  (F) fluid outside, empty cavity (rho_in = P_in = 0): E_w = 3 P V, M = (3 P - rho) V, needs rho < 3 P to be a positive mass.
+      enthalpy w = rho + P.  kappa = w V / M = (rho + P)/(3 P - rho).  Inertia = M (1 + 1.5 kappa), weight = M.
+      m_g / m_i = 1 / (1 + 1.5 kappa).
+
+   fluid type (rho/P)        kappa = w V/M    m_g/m_i
+   rho << P (limit; minimum kappa)        0.333    0.667
+   radiation (rho = 3 P)           -> infinity   (mass M -> 0: the cavity is a pure buoyant void)
+   stiff (rho = P)                       1.000    0.400
+   soft (rho = P/2)                      0.600    0.526
+   rho = 2 P                             3.000    0.182
+   Smallest possible kappa for a fluid is 1/3 (at rho/P -> 0): inertia exceeds weight by at least 50 %.
+   (V): w = 0 so kappa = 0 and m_g = m_i exactly, as E190 verified numerically (Tolman mass / E = 1.0003).
+   A cavity in a medium at rest 'pressing' with a positive-pressure fluid cannot have inertia = E/c^2 and weight = E/c^2
+   at the same time; a vacuum-like medium (rho + P = 0, no rest frame) can.
+
+==============================================================================
+C. Equivalence-principle bound
+==============================================================================
+  Suppose a fraction f_nb of an object's energy is NOT held in bags of this medium (nuclear binding energy, field energy,
+  electron-sector energy), so it has kappa_nb = 0, and the rest is bags with kappa.  Then
+     m_g/m_i = 1 - 1.5 kappa (1 - f_nb) + ...   and two bodies with different f_nb differ by Delta eta ~ 1.5 kappa Delta f_nb.
+  A universal kappa (same for all bags) only rescales G; it is the composition dependence that is measured.
+  MICROSCOPE (Touboul et al. 2022): eta(Ti, Pt) = [-1.5 +- 2.3 (stat) +- 1.5 (syst)] x 10^-15.  Nuclear binding energy per mass
+  differs between Ti and Pt by Delta f ~ 1e-3 (8.7 vs 7.9 MeV per nucleon over 931 MeV, plus Coulomb and other pieces).
+   Delta f_nb = 1e-03:  kappa <= 3.1e-12  (2 sigma statistical)
+   Delta f_nb = 1e-04:  kappa <= 3.1e-11  (2 sigma statistical)
+  Compare the fluid minimum kappa = 1/3: the fluid reading fails by ~1e12-1e13.  A vacuum-like medium has kappa = 0.
+  Equivalently the enthalpy density of the pressing medium must satisfy |rho + P| < ~1e-12 B: its stress tensor must be
+  proportional to the metric to 12 digits, i.e. Lorentz invariant.  [scaling estimate; assumes binding energy lives outside the bags]
+
+==============================================================================
+D. Where this leaves versions A and B
+==============================================================================
+  A (spatial substrate with a rest frame): a substrate with a rest frame generically has rho + P != 0 in that frame, so a
+     pressure supplied by it is of type (F): disfavoured by ~12 orders unless its enthalpy density is tuned to 1e-12 of B
+     (that is, unless it behaves as a Lorentz-invariant vacuum, which a rest-frame substrate does not).  A would need a second,
+     Lorentz-invariant sector for the bag pressure, and then the matter would not be made of the substrate's own waves (E80).
+  B (random in spacetime): no preferred frame, vacuum energy is the natural pressure: type (V) is allowed.
+     Cost: the cut-off noise acts on the bag too (E82 heating); not tested here.
+  So Shivam's pressure idea is best stated as: the medium has states of different energy density (phases), and the cost of making a
+  region of the higher state is the pressure that holds trapped waves.  It is not a hydrostatic pressure of a fluid at rest.

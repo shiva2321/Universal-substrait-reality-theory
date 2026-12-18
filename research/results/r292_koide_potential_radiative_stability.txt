@@ -1,0 +1,64 @@
+
+==============================================================================
+A. Algebra: V on the eigenvalue space
+==============================================================================
+  Cayley-Hamilton check: [Phi^4] - (4/3 I4 + I3/2 - I2 + I1/6) = 0  (so four quartic U(3) invariants suffice)
+  N^2 = I3, N q = (2/3) I2 - I3, q^2 = (4/9) I1 - (4/3) I2 + I3  (residuals 0, 0, 0)
+  So  g1 I1 + g2 I2 + g3 I3 + g4 I4  has  eps = (3/2)(g2 + 3 g1)  and  kappa = (9/4) g1:   Koide's structure (eps = 0)  <=>  g2 = -3 g1  (the E263 'B = -3C').
+  at fixed N the minimum over q is q* = -N*eps/(2*kappa)  (a minimum for kappa > 0)
+  q/N = (2 - u^2)/(2 + u^2) for s_k = a(1 + u cos(delta + 2 pi k/3))  =>  u^2 - 2 = -4 q/N = 2 eps/kappa (to first order)
+  1-sigma tolerance |u^2 - 2| < 3.06e-05  =>  |eps/kappa| < 1.53e-05   (the relation must hold to ~16.0 bits)
+  The phase: with gamma = 0, V depends on (e1, p2) only, so the whole circle delta is flat (an accidental modulus); gamma I4 ~ cos 3 delta puts the minimum at
+  cos 3 delta = +-1 = two equal roots (E268).  Only roots with all s_k > 0 are the physical masses: that is |delta| < 15 deg of the 60 deg fundamental domain.
+
+==============================================================================
+B. Minimising V over a general Hermitian Phi from random starts (alpha = 1, kappa = 1, eps = gamma = 0)
+==============================================================================
+  40 starts: V_min spread -0.25000000 .. -0.25000000;  signed Q = Sum z^2/(Sum z)^2 spread 1.6e-08 from 2/3 (max over starts)
+  2 of 40 have all three eigenvalues the same sign (physical Q = 2/3); the other 38 have one root negative (then the physical Q = Sum z^2/(Sum |z|)^2 is not 2/3)
+  mass ratios (rel. heaviest) of the same-sign starts: [4.0149e-04 5.7416e-02 1.0000e+00]; [6.3048e-04 5.4171e-02 1.0000e+00]   (the starts are not uniform on the phase circle: random Hermitian eigenvalues repel)
+  -> unlike Sumino's 2009 quartic (E286), this potential's true minimum IS on the cone; the position along the circle is accidental (flat).
+
+==============================================================================
+C. One-loop closure: does eps = gamma = 0 survive?  mu dV/dmu = (1/32 pi^2) Tr[(V'')^2]
+==============================================================================
+  Tr[H_k H_l] fitted to the four quartic invariants; max relative residual 1.6e-15 (closure of the invariant space)
+  Koide-type potential V = alpha N^2 + kappa q^2 (eps = gamma = 0):  beta in the basis (alpha, eps, kappa, gamma), units of kappa^2/(32 pi^2)
+      alpha/kappa = 0.0:  beta_alpha =    64.000  beta_eps =    -0.000  beta_kappa =   208.000  beta_gamma =    -0.000
+      alpha/kappa = 0.5:  beta_alpha =   164.000  beta_eps =  -112.000  beta_kappa =   304.000  beta_gamma =    -0.000
+      alpha/kappa = 1.0:  beta_alpha =   400.000  beta_eps =  -224.000  beta_kappa =   400.000  beta_gamma =    -0.000
+      alpha/kappa = 2.0:  beta_alpha =  1280.000  beta_eps =  -448.000  beta_kappa =   592.000  beta_gamma =    -0.000
+      alpha/kappa = 5.0:  beta_alpha =  7184.000  beta_eps = -1120.000  beta_kappa =  1168.000  beta_gamma =    -0.000
+  sanity: kappa = 0 (pure N^2, O(9)-symmetric): beta = (272.000, -0.000, -0.000, -0.000) -> only alpha runs, as it must
+
+  Generated eps/kappa per unit ln(mu), as a multiple of kappa/(32 pi^2):  -0.00, -112.00, -224.00, -448.00, -1120.00  (for alpha/kappa = 0, 0.5, 1, 2, 5)
+  Required: |eps/kappa| < 1.5e-05  (1 sigma).  Over L = ln(M_Pl/TeV) = 37 e-folds the generated value is  kappa * L * c/(32 pi^2) = kappa * c * 1.17e-01
+      alpha/kappa = 0.0:  no eps generated (but V = -mu^2 N + kappa q^2 alone is unbounded below along the cone, so alpha > 0 is required)
+      alpha/kappa = 0.5:  kappa must be below 1.2e-06 (quartic coupling at the 1e-6 level) for eps/kappa to stay inside the window (no log: 4.3e-05)
+      alpha/kappa = 1.0:  kappa must be below 5.8e-07 (quartic coupling at the 1e-6 level) for eps/kappa to stay inside the window (no log: 2.2e-05)
+      alpha/kappa = 2.0:  kappa must be below 2.9e-07 (quartic coupling at the 1e-6 level) for eps/kappa to stay inside the window (no log: 1.1e-05)
+      alpha/kappa = 5.0:  kappa must be below 1.2e-07 (quartic coupling at the 1e-6 level) for eps/kappa to stay inside the window (no log: 4.3e-06)
+  (scalar loops only; the generated eps/kappa is proportional to kappa itself, so a tiny quartic coupling would protect the relation)
+
+==============================================================================
+C2. If Phi carries the family gauge coupling (as in Sumino's model): gauge loops generate eps proportional to g^4, not to kappa
+==============================================================================
+  identity for three numbers: sum_(i<j) (z_i - z_j)^4 - (9/2) b^2 = 0   (b = |traceless part|^2 = (N - q)/2)
+  adjoint Phi, L = (1/2) Tr (D Phi)^2: off-diagonal gauge boson pair (i,j) has M^2 = (g^2/2)(z_i - z_j)^2, two real vectors per pair, so Tr M_V^4 = (9 g^4/4) b^2 = (9 g^4/16)(N - q)^2
+  Landau-gauge one-loop: mu dV/dmu contains (3/32 pi^2) Tr M_V^4  ->  coefficient of N q:  -(27/8) g^4/(32 pi^2) per e-fold,  coefficient of q^2: +(27/16) g^4/(32 pi^2)
+  with g^2 = 16 pi alpha(m_tau) = 0.375 (E284 used 0.367 at alpha(0)): eps generated per e-fold = -1.51e-03;  required |eps/kappa| < 1.5e-05  =>  kappa > 9.8e+01 per e-fold of running
+  A quartic coupling above ~60 is non-perturbative, so with a gauged nonet the relation eps = 0 cannot be kept by smallness of kappa; it would have to be re-tuned by hand (or cancelled by a
+  supersymmetric spectrum, which is the route Sumino's review points to).  Caveat: the bifundamental Phi of the 2009 model has a different gauge structure; the order of magnitude
+  (g^4/(16 pi^2) ~ 1e-3 against a 1e-5 window) does not depend on the normalisation.
+
+==============================================================================
+D. Tolerance and verdict
+==============================================================================
+  1. Koide's potential (eps = gamma = 0, i.e. g2 = -3 g1: the singlet and octet quartic self-couplings equal, equivalently V built from N and q^2) has Koide's cone as its exact
+     minimum for any alpha, kappa > 0; 40 of 40 random starts end on the cone (signed eigenvalues, B; only the all-same-sign arc is a physical mass triple).  This is the one potential
+     route that really gives u^2 = 2 as a minimum (E263 D, now with a minimiser).
+  2. The phase is NOT fixed: V depends only on (e1, p2), so the circle delta is a flat modulus.  Adding the only other quartic (gamma I4 ~ cos 3 delta) gives two equal masses.
+  3. The condition eps = 0 is not a U(3) symmetry statement: the scalar loop generates eps ~ kappa^2 (table in C), so it survives only if kappa is tiny (<~1e-6 over 37 e-folds);
+     and with the family gauge coupling the gauge loop generates eps ~ g^4 ~ 1e-3 per e-fold against a 1.5e-5 window (C2): the relation would have to be re-tuned at every scale.
+  4. Net: Koide in the potential = ONE relation among quartic couplings holding to ~1e-5 (about 16 bits, the same as the bare u^2 = 2) unless a symmetry forces it;
+     the candidate symmetry (exchange of singlet-norm and octet-norm, q -> -q) is not a linear symmetry (1-dim against 8-dim, or 1 against 2 in the eigenvalue plane) and is broken by one loop.

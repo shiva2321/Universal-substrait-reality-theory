@@ -1,0 +1,128 @@
+r218 - matter's waves, resonance as gravity, lasting effects.  Inputs typed by hand are marked [typed].
+
+==============================================================================
+W. WAVES MADE BY MOVING MATTER: how much does matter radiate into the medium, and how fast could that move matter?
+==============================================================================
+Gravitational waves are the medium's texture waves (E56, E60).  Power from two bodies in orbit (Peters 1964): P = (32/5) G^4 (m1 m2)^2 (m1+m2) / (c^5 a^5) x f(e).
+   Earth around the Sun                  P =  1.964e+02 W
+   Jupiter around the Sun                P =  5.203e+03 W
+   Hulse-Taylor binary pulsar            P =  7.774e+24 W
+   GW150914 merger (peak) [typed]        P =  3.600e+49 W
+   (for scale: the Sun's light is 3.8e26 W.  Hulse-Taylor: P = 7.77e+24 W; the measured orbital decay matches GR to 0.2%, E53.)
+   Ordinary bumping and orbiting matter radiates almost nothing into the medium; only compact mergers do (and only for seconds).
+   Total from all events: Omega_gw ~ 1e-9 (LIGO band, expected) to 8e-9 (nanohertz, measured), E210.
+
+How fast can such waves make matter move?  Free masses in a wave of strain h change their separation by h L / 2.  For separations smaller than the wavelength the
+relative speed is ~ pi h f L, for larger ones it cannot exceed ~ h c.  So v <~ h c.
+   Speed ceiling v <= h_c c from the BBN bound Omega_gw < 3.7e-6 (the most any gravitational waves present at BBN can carry), by frequency:
+      f =   1e-18 Hz:  h_c <= 1.6e-03  ->  v <= 4.91e+02 km/s
+      f =   1e-17 Hz:  h_c <= 1.6e-04  ->  v <= 4.91e+01 km/s
+      f =   1e-15 Hz:  h_c <= 1.6e-06  ->  v <= 4.91e-01 km/s
+      f =   1e-12 Hz:  h_c <= 1.6e-09  ->  v <= 4.91e-04 km/s
+      f =   1e-09 Hz:  h_c <= 1.6e-12  ->  v <= 4.91e-07 km/s
+   The ceiling only reaches the observed 370 km/s (h = 1.2e-3) at f <~ 1.3e-18 Hz, i.e. waves as long as the Universe's own age, where the CMB tensor limit r < 0.036
+   CMB B-mode limit r < 0.036 [typed]: tensor amplitude sqrt(r A_s) = 8.7e-06 -> v <= 2.6 km/s at those scales [rough].
+   Measured nanohertz background (rms h = 1.3e-14, E210): v <= 3.9e-06 m/s.
+==> Waves from matter exist, are measured, and move matter by at most a few km/s even at the largest allowed amplitudes (nanohertz: 4e-6 m/s).  They cannot be the 370 km/s.
+
+==============================================================================
+B. RESONANCE AS GRAVITY: the classical model (secondary Bjerknes force), derived, checked, and costed
+==============================================================================
+Model: a body that pulsates in volume, V(t) = V0 + a cos(w t + phi), in a fluid of density rho.  Close to it (distance d << wavelength) the fluid is effectively
+incompressible; the pressure it makes is p = rho (d^2V/dt^2) / (4 pi d), so a second body of volume V2(t) feels F = - V2(t) grad p = + V2 rho V1'' / (4 pi d^2) (outward).
+Time-averaged:   <F> = - rho a1 a2 w^2 cos(phi1 - phi2) / (8 pi d^2)      (negative = toward the other body).
+   check, phase difference     0 deg:  numerical average -3.730194e-01   formula -3.730194e-01
+   check, phase difference    90 deg:  numerical average +5.093170e-16   formula -2.284085e-17
+   check, phase difference   180 deg:  numerical average +3.730194e-01   formula +3.730194e-01
+   The instantaneous first-order push (the V0 term) oscillates with an amplitude V0/a2 = 20 times the steady attraction: the bodies are also shaken.
+   So a pair of in-phase pulsating bodies attract with a 1/d^2 law, strength rho a1 a2 w^2 / 8 pi.  Setting a_i = kappa m_i (volume amplitude proportional to mass)
+   gives exactly Newton:  G = rho kappa^2 w^2 / (8 pi).   This is the Bjerknes hydrodynamic analogue of gravity (1900s), and the reason 'resonance gravity' deserves a test.
+
+B1. The sign depends on phase.  Two oscillators with natural frequencies w1 < w2 driven at w (damped, zeta = 0.05): phase of each relative to the driver, then cos(dphi).
+   driven at w =  0.4  (natural: 1.0, 3.0):  cos(dphi) = +1.00  ->  ATTRACT
+   driven at w =  1.7  (natural: 1.0, 3.0):  cos(dphi) = -0.99  ->  REPEL
+   driven at w =  8.0  (natural: 1.0, 3.0):  cos(dphi) = +1.00  ->  ATTRACT
+   Driven between their two natural frequencies, one is above resonance and the other below: they move in opposite phase and REPEL.
+   For a population of matter with natural frequencies on both sides of the drive, a fraction q above and 1-q below, the average attraction is (2q-1)^2 of full strength:
+      q = 0.00:  net attraction 1.00 of full
+      q = 0.10:  net attraction 0.64 of full
+      q = 0.25:  net attraction 0.25 of full
+      q = 0.50:  net attraction 0.00 of full
+   Real matter resonates from ~1e-15 rad/s (galaxy orbits) through 1e-2 (stars, planets), 1e13 (solids), 1e16 (atoms) to 1e21 (nuclei) [typed, order of magnitude].
+   Universal attraction therefore needs the driving frequency below ALL of them (quasi-static) or above ALL of them.  A driver 'in the middle' makes gravity partly repulsive.
+
+B2. Range.  The 1/d^2 form holds only for d << lambda = 2 pi c_s / w.  Beyond that the force oscillates in sign with distance.  Gravity is 1/d^2 from 5e-5 m [typed, Lee+ 2020]
+    to planetary distances (3e12 m) and, with dark matter in the fit, galaxies (1e21 m).  So w <~ 2 pi c / d_max:
+      planetary (30 AU)    d_max = 4.5e+12 m  ->  w <= 4.2e-04 rad/s
+      a galaxy (10 kpc)    d_max = 3.1e+20 m  ->  w <= 6.1e-12 rad/s
+      a cluster (3 Mpc)    d_max = 9.3e+22 m  ->  w <= 2.0e-14 rad/s
+
+B3. The cost.  The pulsation radiates sound (here: waves in the medium).  A monopole of volume amplitude a radiates P = rho a^2 w^4 / (8 pi c_s).
+    With a = kappa m and G = rho kappa^2 w^2 / (8 pi) this is  P = G m^2 w^2 / c_s,   independent of rho and kappa.
+    Fraction of the rest mass radiated per second:  Gamma = P / (m c^2) = G m w^2 / c^3  (for c_s = c; a slower medium is worse).
+    If resonance supplies only a fraction f of an object's gravity, its loss is f Gamma.  Requiring f Gamma t_U < 1 gives f_max = 1/(Gamma t_U).
+      object                                        m (kg)      w (rad/s)    Gamma (1/s)   1/Gamma         Gamma*t_U     max fraction of its gravity
+      electron, at its Compton frequency            9.11e-31    7.76e+20     1.36e-24    2.3e+16 yr     5.92e-07     1.00e+00
+      proton, at its Compton frequency              1.67e-27    1.43e+24     8.42e-15    3.8e+06 yr     3.67e+03     2.73e-04
+      neutron star 1.4 Msun, 2 kHz mode [typed]     2.78e+30    1.26e+04     1.09e+03     9.2e-04 s     4.74e+20     2.11e-21
+      Sun, 5-minute p-modes [typed]                 1.99e+30    2.09e-02     2.16e-09    1.5e+01 yr     9.41e+08     1.06e-09
+      Earth, 54-minute seismic mode [typed]         5.97e+24    1.94e-03     5.56e-17    5.7e+08 yr     2.42e+01     4.13e-02
+      Milky Way, orbital (8 kpc, 220 km/s) [typed]  1.99e+42    8.80e-16     3.82e-24    8.3e+15 yr     1.66e-06     1.00e+00
+    Compton-frequency pulsation (w = m c^2 / hbar) survives the age of the Universe only for m < (hbar^2 / G c t_U)^(1/3) = 1.08e-28 kg = 61 MeV/c^2.
+    The electron passes (0.511 MeV).  The proton and neutron (938 MeV) fail by a factor (938/62)^3 ~ 3500, and every heavier particle fails faster.
+    Compton wavelength of the proton is 1.3e-15 m: the 1/d^2 form would hold only inside a femtometre.
+==> Resonance can mimic Newton's law, but only (i) with the whole of matter on one side of the drive frequency, (ii) with w so low that the force stays 1/d^2 out to the
+    distances where gravity is tested (w <~ 1e-3 rad/s at 30 AU), and (iii) with each object radiating away less than its rest mass in 13.8 Gyr, which fails for the Sun
+    (it would lose its mass-energy in ~15 years at its p-mode frequency) and for neutron stars (milliseconds).  Real objects' own resonances can supply at most 1e-9 (Sun),
+    ~4e-2 (Earth) of their gravity.  Resonance is not the source of gravity.  The static version (w -> 0) is the sink/source picture already tested in E55.  [model estimate]
+
+==============================================================================
+L. LASTING EFFECTS: what does the whole history of structure leave in the medium?
+==============================================================================
+Static part: the gravitational field of all matter is the medium's 'bent' state.  Its energy density is of order rho_m v^2 (virial), with v ~ 370 km/s:
+   u ~ 3.7e-16 J/m^3 = 0.9% of the CMB energy, and 1.5e-06 of the matter's rest-mass energy.
+   This is the permanent dent of structure.  It is real, and it does not 'restlessly move'; it is set by the matter present now (constraint fields, E54).
+Dynamic part: texture waves.  Measured (E210): strain 1.3e-14 over 2-100 nHz, Omega_gw = 8e-9.  Accumulated memory (E120): ~1e-16, 24 micrometres of Earth-Sun distance.
+Pressure of matter on the medium is real and is already in the theory: the clock-rate equation is sourced by rho + 3p/c^2 (E54), and it sets the Buchdahl limit.  It is a static
+effect, not a wave.
+
+==============================================================================
+S. SETTLING: is the medium like a pond?  (constant disturbances keep it restless; after they stop it takes a while to calm)
+==============================================================================
+In a pond the calming comes from (a) friction (viscosity) and (b) walls that hold the energy in until friction removes it.  Three questions for the medium.
+
+S1. How much friction can the medium have?  Shear viscosity eta damps gravitational waves at the rate Gamma = 16 pi G eta / c^2 (Hawking 1966), whatever their wavelength.
+      material           eta (Pa s) [typed]      damping time 1/Gamma         x age of the Universe
+      air                 1.8e-05                4.72e+22 yr              3.42e+12
+      water               1.0e-03                8.49e+20 yr              6.15e+10
+      honey               1.0e+01                8.49e+16 yr              6.15e+06
+      pitch               2.3e+08                3.69e+09 yr              2.68e-01
+      Earth's mantle      1.0e+21                8.49e-04 yr              6.15e-14
+    A medium as thick as 6.2e+07 Pa s (tar) would damp gravitational waves in the age of the Universe.
+    GW170817 came 40 Mpc (133 Myr) with its amplitude-derived distance matching the optical one to ~10-15% [typed] -> Gamma T < ~0.15 ->
+    eta < ~1e+09 Pa s.  So space's shear viscosity is at most tar-like, and may be zero.  A medium with water's viscosity (1e-3) would take 1e11 ages to calm.
+    If the medium were an ordinary strongly coupled fluid with one degree of freedom per Planck volume, the KSS value eta = hbar s / (4 pi k_B) would be 2e+69 Pa s,
+    which is 2e+60 times above the bound.  So the texture cannot be an ordinary normal fluid: for its waves it must be frictionless (superfluid-like, T = 0).  [rough]
+
+S2. If there is no friction, what calms the medium?  Nothing calms it.  Waves keep going; they only thin out.  Open space has no walls, and the expansion stretches
+    each graviton's energy by 1/(1+z).  Energy still present today from a source that has been steady: u0 = S_c integral a dt (steady per comoving volume).
+    effective memory time (source constant per comoving volume): 7.7 Gyr = 0.55 x age;  (constant per proper volume): 3.1 Gyr = 0.22 x age.
+    So the medium behaves like a frictionless ocean with no shore: it remembers about half the age of the Universe's worth of its sources, the limit being the expansion,
+    not friction.  The accumulated record is the measured background (E210).  A pond would hold S/gamma; this holds ~S x 0.3-0.6 t_U.
+
+S3. Rain on three ponds, simulated (1D wave equation with the same random kicks; energy against time, arbitrary units):
+      closed pond with friction   : energy at t = 2000:   562.75;  t = 4000:   700.06;  t = 6000:   572.90   (energy injected so far   7245.3)
+      closed box, no friction     : energy at t = 2000:  2199.78;  t = 4000:  4415.57;  t = 6000:  7114.52   (energy injected so far   7245.3)
+      open ocean, no friction     : energy at t = 2000:   514.72;  t = 4000:   760.46;  t = 6000:   624.69   (energy injected so far   7245.3)
+      Closed pond with friction: plateau at S/gamma, calms with e-fold time 1/gamma = 500.   Closed frictionless box: grows without limit (nothing removes the energy).
+      Open ocean: plateau at S L/c, then each ripple simply leaves.  The Universe is the open, frictionless case with the extra thinning from expansion.
+
+==============================================================================
+SUMMARY
+==============================================================================
+W: bodies radiate almost nothing (Earth 196 W; only mergers matter); waves move matter by at most a few km/s (CMB limit) and 4e-6 m/s (measured nanohertz).
+B: resonance can mimic 1/d^2 (secondary Bjerknes force) but the sign follows the phase, the law holds only inside a wavelength, and the radiation bill kills it: the Sun would lose
+   its mass-energy in ~15 years; resonance can supply at most ~1e-9 of the Sun's gravity.
+L: the lasting effect of structure is a static dent (a percent of the CMB's energy density) plus a tiny wave record (strain 1e-14, memory 1e-16).
+S: the medium cannot be pond-like: friction is at most tar-like (eta < ~1e9 Pa s, water-like friction would take 1e11 ages to calm) and probably zero; nothing calms it, waves only thin out with expansion.
+   It behaves as a frictionless open ocean that remembers ~0.3-0.6 of the age of the Universe of its sources, so persistence is real but the amount is what E210 measured.

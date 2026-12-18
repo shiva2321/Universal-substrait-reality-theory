@@ -1,0 +1,163 @@
+1
+00:00:03,050 --> 00:00:10,040
+Can you fit all of the information in the universe into a region smaller than the universe? Let's find out.
+
+2
+00:00:15,300 --> 00:00:38,330
+There's quite a bit of stuff in the universe, to put it mildly. Hundreds of billions of galaxies, each with hundreds of billions of stars, each with rather a lot of particles in them. And then there's all the stuff that isn't stars, the dark matter, black holes, planets, and the particles and radiation in between the stars and galaxies, not to mention space itself with its fluctuating quantum fields, dark energy, blah, blah, stuff everywhere.
+
+3
+00:00:38,690 --> 00:01:05,050
+But is the universe actually made of stuff? An increasing number of physicists view the universe, view reality, as informational at its most fundamental level and its evolution through time can be thought of as a computation. And then there's the simulation hypothesis in which that computation is engineered by who knows what or who. How big a memory bank would you even need to compute a universe?
+
+4
+00:01:05,130 --> 00:01:16,600
+Seriously, let's figure it out. How much information does it take to describe the entire observable universe? After we're done with that, I'm going to have an even cooler challenge question for you.
+
+5
+00:01:16,740 --> 00:01:45,580
+I casually mentioned in the last episode that our 3D universe may just be a projection of information imprinted on its two-dimensional boundary. No biggie. That's the holographic principle, and we've talked a lot about some ideas leading up to it. Don't worry, the full holographic principle episode is still coming. But our recent episode on black hole entropy and some of the lead-ups to that might be helpful here. You can also watch this video as a standalone and go back to those earlier ones later if you feel like it. But the main point.
+
+6
+00:01:45,580 --> 00:01:57,500
+The really weird, surprising point is that the maximum amount of information that can fit in a volume of space is not proportional to that volume, is proportional to the surface area of that region of space.
+
+7
+00:01:57,570 --> 00:02:21,660
+Jacob Bekenstein figured this out by realizing that the entropy of a black hole is proportional to the surface area of its event horizon. But entropy is just a measure of hidden information. So the Bekenstein bound is equally a limit on how much information you can fit into any region of space. We'll come back to the Bekenstein bound in a sec. But for now, let's think about why this dependence on surface area is surprising.
+
+8
+00:02:21,960 --> 00:02:51,170
+Well, common sense would suggest that the maximum information content depends on volume, not surface area. I mean, a pile of thumb drives has a total storage capacity that depends on its volume. But instead of storage capacity, let's think about the information needed to perfectly describe a patch of space. You'd think that to fully describe, say, the universe, you'd need to know what's going on in every tiniest possible 3D chunk. That smallest element is roughly a cube.
+
+9
+00:02:51,170 --> 00:03:20,440
+One Planck length on a side, where the Planck length is the smallest meaningful measure of distance at around 1.6 times 10 to the negative 35 meters. It's the smallest possible chunk of space, so let's say it can contain the smallest amount of information, one bit per Planck volume. That's kind of like saying we can describe the universe completely if we go through all of its quantum voxels and answer the yes-no question of whether it's full or empty.
+
+10
+00:03:20,680 --> 00:03:50,350
+This probably way underestimates how much info you really need to describe the universe, but let's start with this anyway. So how many Planck volumes are there in the universe? Well, the radius of the universe is something like 47 billion light years, which is a few times 10 to the power of 61 Planck lengths. Four on three pi r cubed, so the universe contains 10 to the power of 183 Planck volumes. You'll see estimates that the radius of the universe is a mere
+
+11
+00:03:50,350 --> 00:04:16,700
+10 to the 60 Planck lengths rather than 10 to the 61 and that its volume is 10 to the power of 180 units. And that's because cosmologists tend to round down at every step and so drop a bunch of orders of magnitude. Astrophysicists are, by comparison, highly accurate. We only drop factors of two. But what's a few orders of magnitude between friends? You might argue that more than one bit can fit at each grid point in the universe.
+
+12
+00:04:16,810 --> 00:04:45,790
+You might be right. Particles have more information than just their position. It will be better to use the number of grid points in quantum phase space, which includes position, but also other degrees of freedom like momentum, spin direction, etc. In other words, we should count all possible quantum states in the universe. Anyway, the real number is going to be way higher than our estimate of 10 to the 180, but as we'll see, we're already way, way higher than the actual information limit of the universe. Okay, so...
+
+13
+00:04:45,790 --> 00:05:11,730
+10 to the power of 180 or so bits is the minimum if you want to describe every 3D quantum voxel completely independently. But the Bekenstein bound tells us that the information content of any volume isn't the number of these Planck volumes, but rather the number of Planck areas on the surface. The observable universe has a surface area of 10 to the power of 120 to 10 to the power of 124.
+
+14
+00:05:11,730 --> 00:05:35,070
+Planck areas, depending on whether you're rounding like a cosmologist or an astrophysicist. So the storage capacity of the universe is around 10 to the 60 lower than the number of volume elements it contains. So how do you encode a whole universe in a space far smaller than the universe itself? There must be some amazing compression algorithm. Maybe middle out?
+
+15
+00:05:35,530 --> 00:06:02,680
+In fact, in a sense, the holographic principle is a compression algorithm. See, you don't really need one bit per volume element of the universe. They'll be like having separate completely independent memory elements for every empty pixel in an image file. Most of space is indeed empty. Let's say instead you only need a single bit of information for every element in phase space that's occupied. In other words, one bit per elementary particle.
+
+16
+00:06:02,730 --> 00:06:24,300
+The observable universe contains something like 10 to the power of 80 protons. Each proton has three quarks, and there are a similar number of electrons. Most other particles are much rarer, so we're still in the realm of 10 to the 80 to 10 to the 81. Neutrinos and photons formed in the Big Bang are probably a billion times more abundant than protons.
+
+17
+00:06:24,300 --> 00:06:51,310
+That's verified experimentally in the case of photons. The cosmic microwave background has around 10 to the power of 89 photons across the observable universe. So almost all of the information, and for that matter the entropy, in particles is in neutrinos and in the cosmic microwave background photons. The situation with dark matter is unclear, so let's just round up to 10 to the power of 90 bits of information in particles in our universe.
+
+18
+00:06:51,310 --> 00:07:00,510
+That sounds like a lot, but happily it's way less than the 10 to the power of 120-ish limit of the Bekenstein bound. But there's one more source of information.
+
+19
+00:07:00,550 --> 00:07:25,270
+Black holes. As I mentioned last time, black holes contain most of the entropy in the universe. The relationship between black hole entropy and information deserves some thought. Black hole entropy, in terms of number of bits, tells you the information you'd need to describe all possible initial states that could have possibly formed the same black hole, of which there are many, 2 to the power of the number of bits of entropy.
+
+20
+00:07:25,410 --> 00:07:45,240
+And for black holes, that entropy is the Bekenstein bound, the number of Planck areas on its event horizon. Because the information about the black hole's previous state is lost, to fully describe it, you need to fully describe its event horizon. You need its full Bekenstein bound in information. How much information is that?
+
+21
+00:07:45,410 --> 00:08:14,540
+Let's take a supermassive black hole as an example, Sagittarius A star in the center of the Milky Way, which has a mass of 4 million suns. Its event horizon is around 12 billion meters, giving it a surface area of 10 to the power of 90 to 10 to the power of 91 Planck units. So the Milky Way's black hole has as much entropy and hidden information as all of the matter and radiation in the entire rest of the universe.
+
+22
+00:08:14,540 --> 00:08:38,170
+And there are some hundreds of billions of galaxies in the universe, each with its own supermassive black hole. We're talking something like 10 to the power of 101 to 10 to the power of 102 bits of entropy or information. Black holes contain by far most of the entropy in the universe and require most information to fully describe. But again, we're still below the Bekenstein bound for the whole universe.
+
+23
+00:08:38,210 --> 00:09:05,410
+I know you're as relieved as I am. We are nowhere near the universe's memory limit. The universe can keep having particles, and you can leave your horribly bloated email inbox alone. But what would actually happen if the universe contained too much information, say in the form of too many particles? What if we started to fill up those empty Planck-sized cubes of space throughout the universe until it contained more information than the Bekenstein bound allowed? Well, the answer is straightforward enough.
+
+24
+00:09:05,410 --> 00:09:31,350
+At the moment the universe reaches the information limit, it would immediately become a black hole with an event horizon as big as the current cosmic horizon. It would be the end of spacetime. The Bekenstein bound does apply equally to engineered information storage as it does to black holes and universes. It gives the limit of storage capacity within a given volume before the interior collapses into a black hole.
+
+25
+00:09:31,810 --> 00:09:46,550
+That suggests a nice challenge question. So answer me this. Imagine a super advanced civilization built a computer with memory storage that operates at the Bekenstein bound. Essentially they're computing on the surface of a black hole event horizon.
+
+26
+00:09:46,980 --> 00:10:15,260
+How large a black hole computer would you need in mass and radius to contain enough data to simulate the entire observable universe? Let's ignore really high entropy stuff like black holes, the cosmic background radiation, and neutrinos. Also ignore dark matter. Just regular matter like protons, electrons, etc. Assume one bit per elementary particle. And I also have an extra credit question. Go and read the paper.
+
+27
+00:10:15,260 --> 00:10:33,240
+Computational capacity of the universe by Seth Lloyd. Link in the description. And answer this. How long would that black hole computer take to simulate the entire universe? You're going to need to make a bunch of assumptions, and there isn't a single perfect answer. But I'm really curious to see what you come up with.
+
+28
+00:10:33,860 --> 00:11:02,370
+For both questions, I'll post detailed wording and perhaps some hints on Twitter and on my own Instagram. Links in the description. By the way, the latter is very new and I'm using it, among other things, to give you a bit of a behind-the-scenes on spacetime stuff, especially graphics, as well as the extra details on challenge questions. Submit your answers to the challenge question within two weeks of release of this episode. Email them to pbsspacetime at gmail.com and use the subject line, simulated universe challenge.
+
+29
+00:11:02,370 --> 00:11:13,950
+Use exactly this subject line and check your spelling because we filter by subject line. Please make sure your answers are neat and show complete working and use full English sentences to explain your thinking.
+
+30
+00:11:14,250 --> 00:11:43,940
+You may know that you're a genius, but it's important to be able to communicate that fact to others. OK, assuming no one switches off the simulation, I'll see you next week for a new episode of Space Time. So we're a bit behind on comment responses due to my troubles. We're going to catch up on responses to the Life on Mars and the End of the Universe episodes today. And next week, we'll get to responses to black hole entropy as well as today's episode. Starting with our episode on the history of life on Mars.
+
+31
+00:11:43,940 --> 00:12:07,970
+StushDew says, cool, the show is current enough to acknowledge the recent discovery of liquid water. On Mars, that is. Yeah, for a show that's about a 13.8 billion-year-old universe, we do try to keep it on human timescales, at least most of the time. In fact, this episode was even more up to date than we'd planned. We'd already filmed it, including the bit about the underground lake.
+
+32
+00:12:07,970 --> 00:12:36,120
+When the giant dust storm hit Mars and the Opportunity rover went silent, we re-recorded and tried to pretend that we intended it all along to be a homage to Opportunity. And speaking of Opportunity, this is probably a good Opportunity to update you further about Opportunity. No word there yet, I'm afraid. Opportunity is still silent. The dust storm is nearly over and NASA will keep trying to make contact, at least for several weeks.
+
+33
+00:12:36,230 --> 00:13:04,350
+Patrick Dunn offered a very reasonable clarification of a point that I rushed over regarding the Viking lander's labeled release experiment, which had an initial positive result for possible biotic activity, which then couldn't be replicated. Patrick points out that what I should have said was that they couldn't induce a second peak of gas release from the same samples. The key is that they were the same samples, opening the possibility that anything living in that soil
+
+34
+00:13:04,350 --> 00:13:31,630
+Could have been harmed by the disturbance caused by the experiment, resulting in the second null result. Not saying there was life, I have to look deeper into that, but this highlights the danger in simple interpretation of secondhand reports, i.e., you gotta read the original paper. And now onto our episode on the end of the universe. Spencer Twitty is amused at my use of the word prompt for the timescale of evaporation by Hawking radiation.
+
+35
+00:13:31,630 --> 00:13:59,660
+Yeah, that's the weird thing about timescales of the end of the universe. They're so ridiculously long that even other ridiculously long timescales look short in comparison. Orders of magnitude are wacky. But scientific intuition is served very well if you can get your head around comparative orders of magnitude. Particularly in astrophysics, it's really useful to be able to ignore insignificant amounts of space or time or energy in the presence of much larger quantities.
+
+36
+00:13:59,660 --> 00:14:26,840
+Regarding the fact that the hypothetical proton decay time is 10 to the power of 40 years, Vinay K asks if a proton created in, say, 10 to the power of 36 years from now would still decay in 10 to the power of 40 years, or would it decay in 10 to the power of 40 years after its birth? Well, neither, actually. That 10 to the 40 years is a crude estimate of the proton's half-life, assuming it decays at all, which it might not.
+
+37
+00:14:26,890 --> 00:14:47,120
+Half-lives are more commonly used for radioactive elements but can be used for anything that has a constant probability of decaying in a given amount of time. So the half-life is the amount of time it takes for something to have a 50% chance of decaying at some point during that time. The actual amount of time it takes to decay is random.
+
+38
+00:14:47,120 --> 00:14:59,970
+And there's a constant probability of it happening at every set interval. So if these decays happen at all, then after 10 to the power of 40 years, every proton in the universe will have had a 50% chance of decaying.
+
+39
+00:14:59,970 --> 00:15:20,210
+That means around 50% of them will have decayed, and many of those will have decayed much sooner than 10 to the 40 years. After another 10 to the 40 years, 50% of the remaining protons will have decayed, and so on. That halving of the number of protons will happen 10 times by 10 to the power of 41 years, so the fraction of protons left will be
+
+40
+00:15:20,210 --> 00:15:41,020
+0.5 to the power of 10 or around 1 1,000th. To reliably eliminate all of the 10 to the power of 80 protons in the observable universe, you need around 265 half-lives or 10 to the power of 42 to 43 years. Marco Dalla Gasparina points out that the nothing can be defeated with the help of the luck dragon.
+
+41
+00:15:41,020 --> 00:16:05,790
+Is that a metaphor for quantum fluctuations in impossibly distant futures, spontaneously generating a new Big Bang by pure chance? Or do you mean that while we're waiting through the infinite future for a new Big Bang, quantum fluctuations will produce all sorts of weird things first, like Boltzmann brains and Falkor? Valid point. Maybe Artax will come back too. I hope so.

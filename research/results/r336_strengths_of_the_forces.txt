@@ -1,0 +1,74 @@
+
+==============================================================================
+r336 / E331  Why the four forces have the strengths they have
+==============================================================================
+A. the four strengths between two protons (dimensionless, same units for all)
+   strong : alpha_s at 1 GeV (two-loop run from M_Z; not trustworthy this low) = 0.44; at 2 GeV = 0.297  -> of order 1
+   EM     : alpha = 1/137.036 = 7.2974e-03
+   weak   : G_F m_p^2 = 1.027e-05   (= pi alpha_W/(sqrt2) (m_p/M_W)^2 ~ (m_p/v)^2 up to a number of order 1; (m_p/v)^2 = 1.45e-05)
+   gravity: G m_p^2/(hbar c) = 5.906e-39  = (m_p/M_Pl)^2 = 5.906e-39
+   ratios to EM:  strong/EM = 61, weak/EM = 1.4e-03, gravity/EM = 8.1e-37
+   Two of the four numbers are not couplings at all: the weak force is weak at the proton scale because the Higgs value v is 262
+   times the proton mass (alpha_W itself is 1/30, bigger than alpha), and gravity is weak because the proton is 1e-19 of the Planck mass.
+
+B. dimensional transmutation: how a grain coupling sets the proton mass and with it gravity's strength
+   QCD-only two-loop run: 1/alpha_3 at M_Pl that gives alpha_s(M_Z) = 0.1180 is 53.02   (r335 with the full two-loop SM gave 52.90)
+   scale where alpha_s reaches 1 (nf = 3, two loops): mu_1 = 0.527 GeV for that start; m_p/mu_1 = 1.78 (I assume this ratio stays fixed)
+   mu_1/M_Pl = 4.31e-20 ;  ln(M_Pl/mu_1) = 44.6 ;  one-loop estimate (2 pi/b0) (1/alpha_3(M_Pl) - 1) with b0 = 7: 46.7
+   proton mass and gravity's strength as the grain coupling changes (m_p = 0.9383 GeV x mu_1/mu_1(ref)):
+     1/alpha_3(M_Pl)    m_p (GeV)         G m_p^2/(hbar c)
+      45.00             3.933e+02         1.038e-33
+      48.00             3.650e+01         8.939e-36
+      50.00             7.395e+00         3.669e-37
+      52.00             1.825e+00         2.235e-38
+      53.02             9.383e-01         5.906e-39
+      54.00             4.901e-01         1.611e-39
+      56.00             1.284e-01         1.106e-40
+      58.00             3.325e-02         7.416e-42
+      60.00             8.549e-03         4.903e-43
+   sensitivity: d ln(m_p)/d(1/alpha_3) = -0.658 per unit, i.e. 1 % in 1/alpha_3 moves m_p by a factor 1.42 and gravity's strength by 2.01
+   how precisely must the grain coupling be right to land gravity's strength within a given number of orders of magnitude?
+   (prior: 1/alpha_G log-uniform over 20..100, a factor 5 wide)
+     tolerance on G m_p^2/(hbar c)    allowed range of 1/alpha_3    fraction of the prior    bits
+     within  0.5 orders               52.2 ...   53.8               0.018                5.8
+     within  1.0 orders               51.5 ...   54.8               0.038                4.7
+     within  2.0 orders               49.8 ...   56.2               0.076                3.7
+     within  3.0 orders               48.5 ...   58.0               0.111                3.2
+   -> gravity's 38-order smallness costs the grain coupling being right to about 3 percent (about 5 bits), because the
+      exponent is 2 pi/(7 alpha_G): a weak but unremarkable coupling at the grain gives a huge hierarchy.
+
+C. the same grain coupling, different groups: where does each confine (alpha -> 1)?   (one loop: the exponent is good to about +-2, i.e. Lambda to a factor 8)
+   take the same 1/alpha = 53.0 at M_Pl for every group
+     group                                        ln(M_Pl/Lambda)   Lambda (GeV)      length hbar c/Lambda
+     SU(3), 6 flavours (b=7)                          46.7          6.43e-02       3.07e-15 m
+     SU(2) with SM matter and Higgs (b=19/6)         103.2          1.82e-26       1.08e+10 m
+     pure SU(2) (b=22/3)                              44.6          5.37e-01       3.67e-16 m
+     SU(4), 6 flavours (b=(44-12)/3)                  30.6          6.01e+05       3.28e-22 m
+     SU(5), 6 flavours (b=(55-12)/3)                  22.8          1.53e+09       1.29e-25 m
+     SU(6), 6 flavours (b=(66-12)/3)                  18.2          1.59e+11       1.24e-27 m
+   U(1)_Y with the SM matter (b = -41/6 going up): 1/alpha_Y = 52.8 at M_Pl falls to 0 (Landau pole) at ln(mu/M_Pl) = 48.5, i.e. 1.5e+40 GeV
+   -> with one grain coupling, the group with the largest b confines highest: SU(3) lands at the proton scale, a would-be SU(4) at
+      hundreds of TeV, SU(2) so low (1e-20 GeV scale) that its confinement never happens, U(1) never. So the ORDER strong > weak > EM at
+      low energy follows from group theory (b = 7, 19/6, 41/6 with opposite sign); the chosen group, SU(3), is not derived:
+      for each SU(N) a different grain coupling would also land at 0.2 GeV:
+        SU(2): needs 1/alpha = 25.2 at the grain  (b = 3.33)
+        SU(3): needs 1/alpha = 51.8 at the grain  (b = 7.00)
+        SU(4): needs 1/alpha = 78.3 at the grain  (b = 10.67)
+        SU(5): needs 1/alpha = 104.9 at the grain  (b = 14.33)
+        SU(6): needs 1/alpha = 131.5 at the grain  (b = 18.00)
+
+D. electromagnetism's 1/137 as a sum of two inverse couplings plus running  (two-loop SM numbers from r335)
+   e^2 = g^2 g'^2/(g^2 + g'^2)  =>  1/alpha_em = 1/alpha_2 + 1/alpha_Y  (exact, tree level)
+   at M_Pl: 1/alpha_em = 49.15 + 55.08 = 104.23
+   at M_Z : 1/alpha_em = 29.59 + 98.4 = 127.95 (measured), i.e. running from the grain to M_Z adds 23.7
+   at 0   : 137.036, running from M_Z (light fermion loops) adds 9.1
+   share of 1/alpha_em(0) that is already there at the grain: 76 %
+   So 1/137 = (about 2 x 1/53) + 33 of running.  EM is weaker than each of its two 'parents' by a factor of 2 because it is the
+   combination g g'/sqrt(g^2+g'^2); 'why 1/137' becomes 'why are the two parents about 1/53'.
+
+E. what this does NOT explain (numbers)
+   ln(M_Pl/m_p) = 44.0 (explained in B by 1/alpha_3 = 53), ln(M_Pl/v) = 38.4 (not explained), ln(M_Pl/m_e) = 51.5, ln(1/y_e) = 12.7 (y_e = sqrt2 m_e/v)
+   weak-force weakness at the proton scale = (m_p/v)^2 needs v/M_Pl = 2.0e-17; if v came from a transmutation with the same grain coupling it would need
+   a b = 2 pi (1/alpha)/ln(M_Pl/v) = 8.7.  Group-theory values b = (11 N - 2 n_f)/3 are spaced by 2/3 (SU(3): 7, 7.67, 8.33, 9, ...), so any target is
+   within 0.33 of one of them: SU(3) with 4 flavours (8.33) would 'fit' to 4 percent and mean nothing. No test is possible here.
+   Gravity between electrons: G m_e^2/(hbar c) = 1.75e-45 = (m_e/M_Pl)^2; it needs the electron's small y_e on top (E260-E275: not explained).

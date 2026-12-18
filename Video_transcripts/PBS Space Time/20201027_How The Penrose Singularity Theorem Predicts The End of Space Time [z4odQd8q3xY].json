@@ -1,0 +1,234 @@
+{
+  "metadata": {
+    "video_id": "z4odQd8q3xY",
+    "url": "https://www.youtube.com/watch?v=z4odQd8q3xY",
+    "title": "How The Penrose Singularity Theorem Predicts The End of Space Time",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1019,
+    "upload_date": "20201027",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 16.779,
+  "created_at": "2026-12-15T02:39:15.275658+00:00",
+  "text": "The Nobel Prize in Physics this year went to black holes. Well, generally speaking. Specifically, it was shared by the astronomers who revealed to us the Milky Way's central black hole and by Roger Penrose, who proved that in general relativity every black hole contains a place of infinite gravity, a singularity. But the true impact of Penrose's singularity theorem is much deeper. It leads us to the limits of Einstein's great theory and to the origin of the universe. Black holes have haunted our theories of gravity since the 1700s. When John Mitchell and Pierre-Simon Laplace explored Newton's law of universal gravitation, they realized the possibility of a star so massive that it would prevent even light from escaping its surface. Few people took these dark stars seriously, especially when we learned that light didn't really behave as Mitchell, Laplace, and even Newton assumed. And then of course we figured out that not even gravity worked as Newton had told us. In 1915, Newtonian gravity was superseded by Einstein's general theory of relativity. But that wasn't the end of black holes or dark stars. It was their resurrection. Carl Schwarzschild solved the equations of general relativity soon after Einstein published them, revealing that a sufficiently dense ball of matter would be surrounded by a surface where time froze. Beneath that event horizon, all matter, light, space itself was doomed to fall inwards to a central point. At that so-called singularity, the gravitational field becomes infinite. But physicists tend to be dubious about infinities. More often than not they turn out to be a glitch in the theory. Einstein himself doubted that black holes could form in the real universe, and even if they could, they certainly shouldn't harbor singularities. After all, Schwarzschild's solution didn't say anything about how a clump of matter could reach the densities high enough to produce an event horizon, nor even whether such dense matter would really contract to a single point. It only showed that once so contracted, the resulting black hole was stable. But the intriguing and terrifying possibility that black holes might really exist inspired some of our greatest minds to find ways that they could exist. In 1939, Robert Oppenheimer and Hartland Snyder showed that a perfectly spherical, perfectly smooth ball of dust could collapse into a Schwarzschild black hole, singularity and all. It makes sense. If all particles are falling directly towards each other on a perfect collision course, the math says they have to land all in the center. But this didn't convince anyone. What in our universe is perfectly spherical or smooth? It was assumed that normal messy objects could never collapse to a perfect point. Surely any tiny deviation from spherical symmetry would cause particles to miss each other at the last instant. That might for example result in in-falling matter flying back outwards again. So, for example, a star that collapses at the end of its life might entirely rebound as a giant explosion. And now we come to the mid-1960s. Roy Kerr had just figured out how to describe a rotating black hole in Einstein's theory. In it, the central point of infinite gravity is spun out into a ring, but it was a singularity nonetheless. The Kerr solution was still highly symmetrical, so the same old arguments held against these things forming in reality. It took a young Cambridge physicist named Roger Penrose to prove that black hole singularities were utterly unavoidable in Einstein's theory. Penrose's singularity paper is deceptively short, just a couple of pages in physical review letters. However, that brevity is deceptive. Some say this 1965 paper produced the first truly new advances in general relativity half a century after the theory was published. So what did Penrose discover? How did he manage to peer into the mathematical heart of the black hole? And why did this deserve a Nobel Prize? Penrose set out to show that an event horizon and a singularity would form in any distribution of matter, no matter how messy, as long as that matter was compacted to a small enough volume of space. At least according to general relativity. And his singularity theorem succeeded in that. But it succeeded in so much more. As we'll see. Today I'm going to give you a sense of Penrose's breakthrough and why it revolutionized general relativity. For a more complete picture, I can refer you to a good grad program in physics, but let's see how much we can do in a handful of minutes. Basically, Penrose showed that according to Einstein's theory plus a couple of assumptions, black holes must contain singularities. And this is true regardless of how the black hole forms. He did it in a clever way, by showing that the grid of spacetime literally comes to an end inside a black hole. In general relativity, we map the fabric of spacetime with gridlines that we call geodesics. These are the paths traveled by an object in free-fault in a gravitational field. The path traveled by a ray of light is called a null geodesic. They are the gold standard for gridding up spacetime. Null geodesics traveling into or past any gravitational field tend to be drawn together, or converged, or be focused. This is gravitational lensing. Gravitational fields produced by regular matter always produce this convergence. It would take negative mass or negative pressure to cause light rays to diverge. This focusing property of gravitational fields is called the weak energy condition of general relativity, and it almost certainly holds in black holes. So, null geodesics traveling down into a black hole are going to converge. No big surprise there. But the crazy thing about black holes is that null geodesics beneath the event horizon that are trying to travel outwards also converge. Actually, the whole idea of the event horizon is tricky here. There are multiple ways to define an event horizon depending on where you sit compared to the black hole. Penrose came up with a more precise idea. That of the trapped surface. That's any closed surface that has this property that null geodesics, and so any light pointed outwards from the surface actually moved downwards. Any closed surface inside the black hole is considered a trapped surface. Penrose showed that at least some of the parallel null geodesics leaving any trapped surface either up or down had to converge, had to cross each other and come to a focus. And he also showed that for rays departing a trapped surface it's meaningless to continue to track the progression of space and time beyond one of these focal points. In other words, space and time end at the focus. I can only give you a vague sense of why this is the case. Penrose proves it by showing that impossible contradictions arise otherwise. Imagine a pair of light rays emerging from the same point and then focused back towards each other. Both are equally the shortest path between those points. Now imagine extending one of those paths just a little. The distance from the starting point to the end of that extension is still the same whether we take the left or right arc, but now we can find an even shorter path, one obtained by smoothing out this kink. And that has to be shorter than both the original paths. So there's the contradiction. We found a shorter path and the supposedly shortest paths. This tells us that the null geodesic does not continue past the focal points as a null geodesic. Null geodesics terminate at these focal points within a black hole. We call this geodesic incompleteness. Because they're the grid we use to map space and time, geodesic incompleteness means space and or time end at these termination points. They don't just freeze, they literally cease. Let's try an analogy. The geodesics we use to map the surface of the earth are longitude and latitude. Lines of longitude come to a focus at the north and south poles. A line of longitude is the shortest distance to, say, the north pole, the quickest way for you to increase your northness. But if you travel past the north pole you're no longer on the shortest path to any new point that you reach. And at the same time you reached the end of north, maxed out your northness, and started traveling south again. Well, in a black hole you don't reach the end of north, you reach the end of time. Or space. They are dead ends to reality. So yeah, geodesic incompleteness is pretty freaky. Prior to Penrose it was generally held that geodesics could be traced indefinitely into the past and future. All of spacetime should be this smooth if curved structure, a manifold cleanly defined everywhere. Penrose showed that space and time could have holes in it. These holes tend to be associated with infinite spacetime curvature, infinite gravity. In other words, singularities. Penrose didn't actually show what type of singularity would form in a black hole, just that some type was inevitable. In a Schwarzschild black hole, Time ceases at the point like central singularity, while in a Kerr black hole, space ends at the ring singularity. With Roger Penrose's discovery, black holes and the singularities within had to be taken more seriously. But the true utility of the singularity theorem went well beyond black holes. Just after Penrose published his paper, a young graduate student was inspired to apply the singularity theorem in a very different way. That student was Stephen Hawking. In his PhD thesis, Hawking showed that you could use the same arguments to investigate the behavior of geodesics traced backwards through our entire universe towards the Big Bang. Now at this point we'd known for 40 years that the universe is expanding and probably started in a much denser state. In fact, the latter had been verified by the detection of the cosmic microwave background just prior in the year 1964. We knew that geodesics converge towards each other looking backwards in time. But that doesn't mean they all had to meet. They could for example miss and weave past each other in an insanely dense, but not infinitely dense, knot. This might be the case if the universe underwent cyclic big bounces. Hawking showed that Penrose's arguments about black holes also applied to the universe, that geodesics trace backwards in an expanding universe had to truly meet to form a singularity, which meant they had to terminate. Time itself could not be traced beyond that point, which suggested that time really started at the Big Bang. Hawking and Penrose further developed these ideas together, publishing a clean proof in 1970. We now call the combined proofs of geodesic incompleteness the Penrose-Hawking singularity theorems. This is probably the right time to tell you how the singularity theorems must be wrong. Or at least point to wrongness. They give us the predictions of pure general relativity and assume various energy conditions. We know that general relativity is not the entire picture, and this might be the most powerful result of the singularity theorems. Remember, we should be dubious when we see infinities and singularities in our theories. Penrose showed us that singularities are unavoidable in general relativity, and so GR must break down at these points. The resolution must be the union of general relativity and quantum mechanics, a theory of quantum gravity from which both quantum mechanics and relativity are just approximations. Such a theory may tell us what really happens to geodesics when they approach and merge. And even hopefully what geodesics and space and time really are. Penrose's singularity theorem is a big part of what set us on the path to this yet undiscovered greater theory. Roger Penrose won this year's Nobel Prize in Physics for his contributions to our theoretical understanding of black holes. He shared it with Andrea Ghez and Reinhard Genzel, who proved to us the existence of the Milky Way's central supermassive black hole by monitoring the crazy orbits of stars in the galactic core. The work of Ghez and Genzel and other astronomers have guaranteed the existence of black holes, which means there are places in the universe where general relativity must break down. or produce singularities, Nobel-worthy insights, and all from some bright ideas about how light rays travel and terminate at the singular dead ends of spacetime. This week we want to extend our heartfelt thanks to Brodie Rao for your incredible support on Patreon. Brodie, while we are singularly grateful for your support, our appreciation is by no means geodesically incomplete. Rather, it extends infinitely into the future and into the past. With your help, spacetime might do the same. Well, not into the past. Hard to make new episodes before the first one. Although if anyone could, Gabe could. Hmm. Well, for now we'll keep pushing into the future, and thanks to all of you for your support to do that. Last week we continued our discussion of determinism in relativity and the block universe, but this time weaving in what quantum mechanics had to say about the whole mess. Quantum mechanics had a few things to say, but you guys had more. Let's get to the comments. Zoltan asks if there's any possibility to observe or interact with any of the other worlds in the many-worlds interpretation, and if not, how is the idea falsifiable? Well, actually, yeah, we can interact with the other worlds, aka branches of the wave function. That's exactly what a quantum interference experiment is seeing. Multiple possible realities overlapping and either stacking or canceling each other out to strengthen or cancel out certain ongoing branches of the wave function. Many worlds say that we find ourselves in one of those branches. The problem isn't that we can't observe the other branches at all, it's just that we can't observe them on macroscopic scales. There is one proposal by Steven Weinberg called the Everett-Wheeler telephone that allows a type of communication between worlds, but only works if quantum mechanics itself works in a very particular non-linear way. We should probably just do an episode on that. As for falsifiability I'll try to give Sean Carroll's argument for this one. Many worlds can be considered the cleanest interpretation of quantum mechanics. It's what you get when you assume nothing but the evolution of the wave function under the Schrodinger equation. Other interpretations – Copenhagen, pilot wave theory, etc. – actually add things to the pure evolution of the wave function under the Schrodinger equation. So we can look for those extra things. The moment of wave function collapse, the guiding function, or the empty wave functions of pilot wave theory. If we continue to try and fail to detect these required additions, then pure quantum mechanics becomes more likely, and some would argue that means many worlds. Michal points out that we forgot to mention Carlo Rovelli's relational quantum mechanics interpretation. Well actually I didn't forget, I had a whole section on that, but then realized there's no way to do it justice, especially because we haven't done an episode on that topic before. So how about we just do that episode? Because I agree, relational quantum mechanics is a really profound perspective in which the real quantum states aren't the entities, but the relationships between the entities, pretty relevant for addressing the reality of other parts of the block universe. Alan Foxman struggles with the concept that there's no objective now. Even though we can only see the universe of the past, e.g. a star 100 light years away being a century in the past, surely if we could teleport there we'd see the modern version. Well that's true, but here's the issue. If you and your friend do the same teleport to that star, you'd end up at different times depending on your relative velocities. Your velocity determines your definition of the present. Look, these concepts are all very hard, but Coffey gives us a way out, saying that this could be the moment when a Boltzmann brain is the simplest explanation. So that means you're just random particles accidentally assembled from the void with your current memories and experience of the world and are about to evaporate back into the void. Prove I'm wrong. There. Science. Done. Maybe I'll teach that next semester and just walk out 15 seconds into the first lecture. Nice.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 30.14,
+      "text": "The Nobel Prize in Physics this year went to black holes. Well, generally speaking. Specifically, it was shared by the astronomers who revealed to us the Milky Way's central black hole and by Roger Penrose, who proved that in general relativity every black hole contains a place of infinite gravity, a singularity. But the true impact of Penrose's singularity theorem is much deeper. It leads us to the limits of Einstein's great theory and to the origin of the universe."
+    },
+    {
+      "start": 34.05,
+      "end": 50.55,
+      "text": "Black holes have haunted our theories of gravity since the 1700s. When John Mitchell and Pierre-Simon Laplace explored Newton's law of universal gravitation, they realized the possibility of a star so massive that it would prevent even light from escaping its surface."
+    },
+    {
+      "start": 50.63,
+      "end": 75.29,
+      "text": "Few people took these dark stars seriously, especially when we learned that light didn't really behave as Mitchell, Laplace, and even Newton assumed. And then of course we figured out that not even gravity worked as Newton had told us. In 1915, Newtonian gravity was superseded by Einstein's general theory of relativity. But that wasn't the end of black holes or dark stars."
+    },
+    {
+      "start": 75.37,
+      "end": 97.53,
+      "text": "It was their resurrection. Carl Schwarzschild solved the equations of general relativity soon after Einstein published them, revealing that a sufficiently dense ball of matter would be surrounded by a surface where time froze. Beneath that event horizon, all matter, light, space itself was doomed to fall inwards to a central point."
+    },
+    {
+      "start": 97.57,
+      "end": 117.47,
+      "text": "At that so-called singularity, the gravitational field becomes infinite. But physicists tend to be dubious about infinities. More often than not they turn out to be a glitch in the theory. Einstein himself doubted that black holes could form in the real universe, and even if they could, they certainly shouldn't harbor singularities."
+    },
+    {
+      "start": 117.93,
+      "end": 146.75,
+      "text": "After all, Schwarzschild's solution didn't say anything about how a clump of matter could reach the densities high enough to produce an event horizon, nor even whether such dense matter would really contract to a single point. It only showed that once so contracted, the resulting black hole was stable. But the intriguing and terrifying possibility that black holes might really exist inspired some of our greatest minds to find ways that they could exist."
+    },
+    {
+      "start": 146.75,
+      "end": 171.58,
+      "text": "In 1939, Robert Oppenheimer and Hartland Snyder showed that a perfectly spherical, perfectly smooth ball of dust could collapse into a Schwarzschild black hole, singularity and all. It makes sense. If all particles are falling directly towards each other on a perfect collision course, the math says they have to land all in the center. But this didn't convince anyone."
+    },
+    {
+      "start": 171.81,
+      "end": 191.67,
+      "text": "What in our universe is perfectly spherical or smooth? It was assumed that normal messy objects could never collapse to a perfect point. Surely any tiny deviation from spherical symmetry would cause particles to miss each other at the last instant. That might for example result in in-falling matter flying back outwards again."
+    },
+    {
+      "start": 191.78,
+      "end": 217.88,
+      "text": "So, for example, a star that collapses at the end of its life might entirely rebound as a giant explosion. And now we come to the mid-1960s. Roy Kerr had just figured out how to describe a rotating black hole in Einstein's theory. In it, the central point of infinite gravity is spun out into a ring, but it was a singularity nonetheless. The Kerr solution was still highly symmetrical, so the same old arguments held against these things forming in reality."
+    },
+    {
+      "start": 218.34,
+      "end": 245.63,
+      "text": "It took a young Cambridge physicist named Roger Penrose to prove that black hole singularities were utterly unavoidable in Einstein's theory. Penrose's singularity paper is deceptively short, just a couple of pages in physical review letters. However, that brevity is deceptive. Some say this 1965 paper produced the first truly new advances in general relativity half a century after the theory was published."
+    },
+    {
+      "start": 246.34,
+      "end": 274.78,
+      "text": "So what did Penrose discover? How did he manage to peer into the mathematical heart of the black hole? And why did this deserve a Nobel Prize? Penrose set out to show that an event horizon and a singularity would form in any distribution of matter, no matter how messy, as long as that matter was compacted to a small enough volume of space. At least according to general relativity. And his singularity theorem succeeded in that. But it succeeded in so much more."
+    },
+    {
+      "start": 274.82,
+      "end": 300.86,
+      "text": "As we'll see. Today I'm going to give you a sense of Penrose's breakthrough and why it revolutionized general relativity. For a more complete picture, I can refer you to a good grad program in physics, but let's see how much we can do in a handful of minutes. Basically, Penrose showed that according to Einstein's theory plus a couple of assumptions, black holes must contain singularities. And this is true regardless of how the black hole forms."
+    },
+    {
+      "start": 301.22,
+      "end": 327.23,
+      "text": "He did it in a clever way, by showing that the grid of spacetime literally comes to an end inside a black hole. In general relativity, we map the fabric of spacetime with gridlines that we call geodesics. These are the paths traveled by an object in free-fault in a gravitational field. The path traveled by a ray of light is called a null geodesic. They are the gold standard for gridding up spacetime."
+    },
+    {
+      "start": 327.33,
+      "end": 355.33,
+      "text": "Null geodesics traveling into or past any gravitational field tend to be drawn together, or converged, or be focused. This is gravitational lensing. Gravitational fields produced by regular matter always produce this convergence. It would take negative mass or negative pressure to cause light rays to diverge. This focusing property of gravitational fields is called the weak energy condition of general relativity, and it almost certainly holds in black holes."
+    },
+    {
+      "start": 355.33,
+      "end": 381.09,
+      "text": "So, null geodesics traveling down into a black hole are going to converge. No big surprise there. But the crazy thing about black holes is that null geodesics beneath the event horizon that are trying to travel outwards also converge. Actually, the whole idea of the event horizon is tricky here. There are multiple ways to define an event horizon depending on where you sit compared to the black hole. Penrose came up with a more precise idea."
+    },
+    {
+      "start": 381.09,
+      "end": 397.08,
+      "text": "That of the trapped surface. That's any closed surface that has this property that null geodesics, and so any light pointed outwards from the surface actually moved downwards. Any closed surface inside the black hole is considered a trapped surface."
+    },
+    {
+      "start": 397.93,
+      "end": 425.5,
+      "text": "Penrose showed that at least some of the parallel null geodesics leaving any trapped surface either up or down had to converge, had to cross each other and come to a focus. And he also showed that for rays departing a trapped surface it's meaningless to continue to track the progression of space and time beyond one of these focal points. In other words, space and time end at the focus."
+    },
+    {
+      "start": 425.7,
+      "end": 447.03,
+      "text": "I can only give you a vague sense of why this is the case. Penrose proves it by showing that impossible contradictions arise otherwise. Imagine a pair of light rays emerging from the same point and then focused back towards each other. Both are equally the shortest path between those points. Now imagine extending one of those paths just a little."
+    },
+    {
+      "start": 447.14,
+      "end": 474.43,
+      "text": "The distance from the starting point to the end of that extension is still the same whether we take the left or right arc, but now we can find an even shorter path, one obtained by smoothing out this kink. And that has to be shorter than both the original paths. So there's the contradiction. We found a shorter path and the supposedly shortest paths. This tells us that the null geodesic does not continue past the focal points as a null geodesic."
+    },
+    {
+      "start": 474.43,
+      "end": 491.32,
+      "text": "Null geodesics terminate at these focal points within a black hole. We call this geodesic incompleteness. Because they're the grid we use to map space and time, geodesic incompleteness means space and or time end at these termination points. They don't just freeze, they literally cease."
+    },
+    {
+      "start": 491.78,
+      "end": 520.38,
+      "text": "Let's try an analogy. The geodesics we use to map the surface of the earth are longitude and latitude. Lines of longitude come to a focus at the north and south poles. A line of longitude is the shortest distance to, say, the north pole, the quickest way for you to increase your northness. But if you travel past the north pole you're no longer on the shortest path to any new point that you reach. And at the same time you reached the end of north, maxed out your northness, and started traveling south again."
+    },
+    {
+      "start": 520.42,
+      "end": 538.49,
+      "text": "Well, in a black hole you don't reach the end of north, you reach the end of time. Or space. They are dead ends to reality. So yeah, geodesic incompleteness is pretty freaky. Prior to Penrose it was generally held that geodesics could be traced indefinitely into the past and future."
+    },
+    {
+      "start": 538.6,
+      "end": 564.06,
+      "text": "All of spacetime should be this smooth if curved structure, a manifold cleanly defined everywhere. Penrose showed that space and time could have holes in it. These holes tend to be associated with infinite spacetime curvature, infinite gravity. In other words, singularities. Penrose didn't actually show what type of singularity would form in a black hole, just that some type was inevitable. In a Schwarzschild black hole,"
+    },
+    {
+      "start": 564.06,
+      "end": 589.24,
+      "text": "Time ceases at the point like central singularity, while in a Kerr black hole, space ends at the ring singularity. With Roger Penrose's discovery, black holes and the singularities within had to be taken more seriously. But the true utility of the singularity theorem went well beyond black holes. Just after Penrose published his paper, a young graduate student was inspired to apply the singularity theorem in a very different way."
+    },
+    {
+      "start": 589.45,
+      "end": 601.69,
+      "text": "That student was Stephen Hawking. In his PhD thesis, Hawking showed that you could use the same arguments to investigate the behavior of geodesics traced backwards through our entire universe towards the Big Bang."
+    },
+    {
+      "start": 601.83,
+      "end": 629.91,
+      "text": "Now at this point we'd known for 40 years that the universe is expanding and probably started in a much denser state. In fact, the latter had been verified by the detection of the cosmic microwave background just prior in the year 1964. We knew that geodesics converge towards each other looking backwards in time. But that doesn't mean they all had to meet. They could for example miss and weave past each other in an insanely dense, but not infinitely dense, knot."
+    },
+    {
+      "start": 630.09,
+      "end": 649.59,
+      "text": "This might be the case if the universe underwent cyclic big bounces. Hawking showed that Penrose's arguments about black holes also applied to the universe, that geodesics trace backwards in an expanding universe had to truly meet to form a singularity, which meant they had to terminate."
+    },
+    {
+      "start": 649.89,
+      "end": 663.07,
+      "text": "Time itself could not be traced beyond that point, which suggested that time really started at the Big Bang. Hawking and Penrose further developed these ideas together, publishing a clean proof in 1970."
+    },
+    {
+      "start": 663.33,
+      "end": 691.23,
+      "text": "We now call the combined proofs of geodesic incompleteness the Penrose-Hawking singularity theorems. This is probably the right time to tell you how the singularity theorems must be wrong. Or at least point to wrongness. They give us the predictions of pure general relativity and assume various energy conditions. We know that general relativity is not the entire picture, and this might be the most powerful result of the singularity theorems."
+    },
+    {
+      "start": 691.46,
+      "end": 720.11,
+      "text": "Remember, we should be dubious when we see infinities and singularities in our theories. Penrose showed us that singularities are unavoidable in general relativity, and so GR must break down at these points. The resolution must be the union of general relativity and quantum mechanics, a theory of quantum gravity from which both quantum mechanics and relativity are just approximations. Such a theory may tell us what really happens to geodesics when they approach and merge."
+    },
+    {
+      "start": 720.11,
+      "end": 731.14,
+      "text": "And even hopefully what geodesics and space and time really are. Penrose's singularity theorem is a big part of what set us on the path to this yet undiscovered greater theory."
+    },
+    {
+      "start": 731.14,
+      "end": 759.2,
+      "text": "Roger Penrose won this year's Nobel Prize in Physics for his contributions to our theoretical understanding of black holes. He shared it with Andrea Ghez and Reinhard Genzel, who proved to us the existence of the Milky Way's central supermassive black hole by monitoring the crazy orbits of stars in the galactic core. The work of Ghez and Genzel and other astronomers have guaranteed the existence of black holes, which means there are places in the universe where general relativity must break down."
+    },
+    {
+      "start": 759.2,
+      "end": 770.43,
+      "text": "or produce singularities, Nobel-worthy insights, and all from some bright ideas about how light rays travel and terminate at the singular dead ends of spacetime."
+    },
+    {
+      "start": 771.17,
+      "end": 797.82,
+      "text": "This week we want to extend our heartfelt thanks to Brodie Rao for your incredible support on Patreon. Brodie, while we are singularly grateful for your support, our appreciation is by no means geodesically incomplete. Rather, it extends infinitely into the future and into the past. With your help, spacetime might do the same. Well, not into the past. Hard to make new episodes before the first one. Although if anyone could, Gabe could. Hmm."
+    },
+    {
+      "start": 797.86,
+      "end": 818.17,
+      "text": "Well, for now we'll keep pushing into the future, and thanks to all of you for your support to do that. Last week we continued our discussion of determinism in relativity and the block universe, but this time weaving in what quantum mechanics had to say about the whole mess. Quantum mechanics had a few things to say, but you guys had more. Let's get to the comments."
+    },
+    {
+      "start": 818.57,
+      "end": 847.23,
+      "text": "Zoltan asks if there's any possibility to observe or interact with any of the other worlds in the many-worlds interpretation, and if not, how is the idea falsifiable? Well, actually, yeah, we can interact with the other worlds, aka branches of the wave function. That's exactly what a quantum interference experiment is seeing. Multiple possible realities overlapping and either stacking or canceling each other out to strengthen or cancel out certain ongoing branches of the wave function."
+    },
+    {
+      "start": 847.23,
+      "end": 874.75,
+      "text": "Many worlds say that we find ourselves in one of those branches. The problem isn't that we can't observe the other branches at all, it's just that we can't observe them on macroscopic scales. There is one proposal by Steven Weinberg called the Everett-Wheeler telephone that allows a type of communication between worlds, but only works if quantum mechanics itself works in a very particular non-linear way. We should probably just do an episode on that. As for falsifiability"
+    },
+    {
+      "start": 874.75,
+      "end": 899.15,
+      "text": "I'll try to give Sean Carroll's argument for this one. Many worlds can be considered the cleanest interpretation of quantum mechanics. It's what you get when you assume nothing but the evolution of the wave function under the Schrodinger equation. Other interpretations – Copenhagen, pilot wave theory, etc. – actually add things to the pure evolution of the wave function under the Schrodinger equation. So we can look for those extra things."
+    },
+    {
+      "start": 899.15,
+      "end": 922.1,
+      "text": "The moment of wave function collapse, the guiding function, or the empty wave functions of pilot wave theory. If we continue to try and fail to detect these required additions, then pure quantum mechanics becomes more likely, and some would argue that means many worlds. Michal points out that we forgot to mention Carlo Rovelli's relational quantum mechanics interpretation."
+    },
+    {
+      "start": 922.1,
+      "end": 950.62,
+      "text": "Well actually I didn't forget, I had a whole section on that, but then realized there's no way to do it justice, especially because we haven't done an episode on that topic before. So how about we just do that episode? Because I agree, relational quantum mechanics is a really profound perspective in which the real quantum states aren't the entities, but the relationships between the entities, pretty relevant for addressing the reality of other parts of the block universe. Alan Foxman struggles with the concept that there's no objective now."
+    },
+    {
+      "start": 950.95,
+      "end": 974.98,
+      "text": "Even though we can only see the universe of the past, e.g. a star 100 light years away being a century in the past, surely if we could teleport there we'd see the modern version. Well that's true, but here's the issue. If you and your friend do the same teleport to that star, you'd end up at different times depending on your relative velocities. Your velocity determines your definition of the present."
+    },
+    {
+      "start": 974.98,
+      "end": 1002.36,
+      "text": "Look, these concepts are all very hard, but Coffey gives us a way out, saying that this could be the moment when a Boltzmann brain is the simplest explanation. So that means you're just random particles accidentally assembled from the void with your current memories and experience of the world and are about to evaporate back into the void. Prove I'm wrong. There. Science. Done. Maybe I'll teach that next semester and just walk out 15 seconds into the first lecture. Nice."
+    }
+  ]
+}

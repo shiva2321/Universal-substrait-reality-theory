@@ -1,0 +1,101 @@
+
+==============================================================================
+P1. Flat-slice condition at leading order (exact algebra)
+==============================================================================
+Weak-field static masses: ds^2 = -(1-2U)dt^2 + (1+2U)dx^2, U = Newton potential (>0).
+A new time t' = t + T(x) with T = O(sqrt U) gives the slice metric
+      gamma_ij = delta_ij + h_ij ,   h_ij = 2U delta_ij - dT_i dT_j   (+ O(U^2))
+It is flat (up to a relabelling of positions) iff its linearised Einstein tensor vanishes.
+   identity  G_lin[ dT dT ]      = - cof(Hess T)            : True
+   identity  G_lin[ 2U delta ]   = - (Hess U - I lap U)     : True
+   => FLAT-SLICE CONDITION:   cof( Hess T ) = Hess U - I lap U        (6 equations, 1 unknown T)
+   trace:  sigma_2(Hess T) = -2 lap U = 8 pi G rho   (E150's Hamiltonian constraint)
+   the lapse of the flat slice is N^2 = 1 - 2U + |grad T|^2 (not 1 in general); v = -grad T.
+   single mass, T = 2 sqrt(2 M r):  cof(Hess T) - Hess U = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])  (Kepler river, exact)
+   Counting: 6 equations for 1 function. A spherical mass satisfies them; generic sources need not.
+
+==============================================================================
+P2. Two static masses: is cof(Hess T) = Hess U (vacuum) integrable?
+==============================================================================
+M = Hess U. If a flat slice exists, H = -adj(M)/sqrt(det M) must be the Hessian of T,
+i.e. d_k H_ij = d_i H_kj. Relative defect (|d_k H_ij - d_i H_kj| / |dH|) at 2000 random points
+(|x| ~ 3, at least 0.5 from each mass; masses at z = -1 and +1):
+   single mass (control)        median 8.61e-10   90th pct 3.57e-09   points with det<0 (no real H): 0.0 %
+   two masses, m2/m1 = 0.001    median 4.46e-04   90th pct 2.69e-03   points with det<0 (no real H): 0.0 %
+   two masses, m2/m1 = 0.01     median 4.42e-03   90th pct 2.64e-02   points with det<0 (no real H): 0.0 %
+   two masses, m2/m1 = 0.1      median 3.77e-02   90th pct 1.98e-01   points with det<0 (no real H): 0.3 %
+   two masses, m2/m1 = 1        median 1.06e-01   90th pct 3.89e-01   points with det<0 (no real H): 0.4 %
+   control: uniform ball interior (M = 2 m/R^3 * I): H is a multiple of I -> T = a r^2/2, integrable:
+      cof(a I) = a^2 I = (2 m/R^3) I  ->  a = sqrt(2m/R^3), v = a r (homologous flow, E150 collapse)
+   Defect is zero for ONE mass (1e-9 = rounding) and grows linearly with the second mass:
+      median defect ~ (m2/m1)^0.96
+   => there is NO flat slice through the spacetime of two masses, to leading order in G.
+      (Exactly analogous to Kerr, Visser & Liberati 2022: it needs a distortion of space.)
+
+==============================================================================
+P3. Best possible flow for two masses: how much strain is left? (axisymmetric fit)
+==============================================================================
+Axisymmetric: masses on the z axis at z = -1 and +1, unknown T(rho, z) on a grid, far boundary
+fixed to the single-mass river of the total mass. Minimise sum over the 4 independent components of
+(cof(Hess T) - Hess U)/|Hess U| over the region further than 0.6 from each mass (box rho<6, |z|<6).
+   h = 0.30  m2/m1 = 0      rms residual: start 6.98e-03 -> best 3.56e-03   (optimizer status 2, 5 evaluations)
+   h = 0.30  m2/m1 = 0.01   rms residual: start 1.83e-02 -> best 9.48e-03   (optimizer status 2, 16 evaluations)
+   h = 0.30  m2/m1 = 0.03   rms residual: start 4.21e-02 -> best 2.24e-02   (optimizer status 2, 17 evaluations)
+   h = 0.30  m2/m1 = 0.1    rms residual: start 9.85e-02 -> best 4.14e-02   (optimizer status 2, 13 evaluations)
+   h = 0.30  m2/m1 = 0.3    rms residual: start 2.43e-01 -> best 5.53e-02   (optimizer status 2, 12 evaluations)
+   h = 0.30  m2/m1 = 1      rms residual: start 1.01e+00 -> best 6.19e-02   (optimizer status 2, 18 evaluations)
+   h = 0.20  m2/m1 = 0      rms residual: start 3.03e-03 -> best 1.51e-03   (optimizer status 3, 13 evaluations)
+   h = 0.20  m2/m1 = 0.01   rms residual: start 1.66e-02 -> best 9.02e-03   (optimizer status 2, 59 evaluations)
+   h = 0.20  m2/m1 = 0.03   rms residual: start 4.10e-02 -> best 2.21e-02   (optimizer status 2, 55 evaluations)
+   h = 0.20  m2/m1 = 0.1    rms residual: start 9.83e-02 -> best 4.03e-02   (optimizer status 2, 61 evaluations)
+   h = 0.20  m2/m1 = 0.3    rms residual: start 2.98e-01 -> best 5.44e-02   (optimizer status 2, 31 evaluations)
+   h = 0.20  m2/m1 = 1      rms residual: start 2.20e+00 -> best 6.11e-02   (optimizer status 2, 24 evaluations)
+   equal masses, h = 0.25 (other settings): start from the sum of two rivers 9.115e-01 (stuck in a bad local
+      minimum, so the best of the starts is taken);
+      bigger box (|z|, rho < 8): rms 4.644e-02 (smaller only because the average now includes more far field,
+      where the pair looks like one mass); mask radius 1.0 instead of 0.6: rms 5.859e-02.
+   discretisation floor (single mass): 1.5e-03 at h = 0.2, 3.6e-03 at h = 0.3 (ratio 2.4 ~ (0.3/0.2)^2,
+      i.e. second-order convergence); the two-mass residuals barely move between h = 0.3 and 0.2.
+   P2 is the proof that no exact flow exists (the unique candidate H is not a Hessian). P3 is a
+   constructive UPPER bound on the strain that is left: the best flow found leaves ~6 % rms (equal masses).
+   equal masses: local residual median 0.046, 90th percentile 0.151, max 0.833
+   local residual (equal masses, best flow) by distance from the pair's centre (separation 2):
+      distance 0.6-1.5: median 0.345   max 0.833
+      distance 1.5-2.5: median 0.161   max 0.597
+      distance 2.5-4.0: median 0.070   max 0.229
+      distance 4.0-6.0: median 0.042   max 0.112
+   (the residual is concentrated near the pair and fades with distance; the far boundary is pinned to a single river, which may inflate the outer values)
+   Order of magnitude of the strain the texture must carry: h_tex/(2U) ~ curvature residual ~ 6 % (equal
+   masses), 4 % (m2/m1 = 0.1), 1 % (m2/m1 = 0.01), averaged over the box. [estimate, not a solved field]
+   Far field: the Hamiltonian is quadratic, so rivers add as v^2 = sum v_i^2 (energies), not
+   v = sum v_i: two equal masses far away flow at sqrt(2) x a single mass's speed, not 2x.
+
+==============================================================================
+P4. Swirl: the momentum constraint is the linear (additive) part
+==============================================================================
+Rigidly rotating uniform ball: Ampere law curl curl v = 16 pi G j with j = rho Omega x x:
+   ODE  f'' + 4 f'/r = -16 pi G rho Omega  (inside), 0 (outside); solution outside f = 16*pi*G*Omega*R**5*rho/15/r^3
+   compare 2 G J  (J = 2/5 M R^2 Omega):  difference = 0
+   => outside: v_phi = 2 G J sin(theta)/r^2   -- the frame-dragging flow of E58 (GP-B), exactly
+      (E150's claim, now verified rather than asserted). Frame dragging rate 2GJ/(c^2 r^3).
+
+Mass M moving with velocity W through the medium (E58): flow v = v_river + eps*ds with
+   ds = (2GM/r)[2(W.n)n - W],  clock dipole alpha = 1 + eps*s_a*(v_river.W).
+Momentum constraint with a lapse:  d_j[(S_ij - delta_ij theta)/alpha] = 0 away from the mass,
+evaluated at O(eps) (max |residual| over 2 random points and 3 components):
+   E58 drag, alpha = 1 - v.W (E58)            |residual| = 3.75e-16
+   E58 drag, alpha = 1 (no clock dipole)      |residual| = 4.30e-01
+   E58 drag, alpha = 1 + v.W (wrong sign)     |residual| = 8.61e-01
+   no drag, alpha = 1 - v.W                   |residual| = 4.30e-01
+   nothing added (static river only)          |residual| = 0.00e+00
+Source strength: flux of the O(eps) constraint through a sphere (r = 1.7) for the drag + dipole solution:
+   computed [-13.069, 26.1381, -16.3363]   expected -8 pi G M W = [-13.069, 26.1381, -16.3363]
+   -> the solution carries exactly the momentum 8 pi G M W of the moving mass (right amplitude).
+   curl(ds) / curl(A_Coulomb), A_C = 4GM W / r (the alpha = 1 Ampere solution): [1/2, 1/2, 1/2]
+=> E58's moving-mass solution satisfies the (lapse-corrected) momentum constraint exactly. Its
+   drag carries exactly HALF of the gravitomagnetic swirl; the other half comes from the clock
+   dipole multiplying the river's own strain -- this resolves E58's open '1/2'. For a body at
+   rest (alpha = 1) Ampere's law is exactly linear: swirl of several spinning bodies adds.
+   The swirl part of the combination law is therefore additive; the inflow part is not (P2, P3).
+
+[runtime 56.6 s]

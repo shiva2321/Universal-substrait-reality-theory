@@ -1,0 +1,64 @@
+
+==============================================================================
+P1. Wave modes of a tensor texture, without and with the medium's flow (shift) and clock rate (lapse)
+==============================================================================
+    Determinant of the field equations for a plane wave exp(i(kz - wt)); a mode exists where it vanishes for some w(k).
+    (a) Texture alone, GR's coefficients, no flow and no clock-rate field:
+        tensor (+, x) : -(k - omega)*(k + omega)   -> waves at w = k
+        vector        : omega**2   -> w = 0 twice: frozen modes that grow linearly in time
+        scalar        : -omega**4   -> w = 0 four times: the same
+    (b) Texture + flow n_i + clock rate phi (none has its own time derivative); spatial relabelling fixed by V_x = 0, S_z = 0:
+        tensor        : -k**2*xi + omega**2   -> waves at speed sqrt(xi)
+        vector        : k**2   -> never zero: NO vector mode
+        scalar        : 8*k**6*xi**2*(lambda - 1)   -> no w dependence: NO scalar mode (for lambda != 1; lambda = 1 is GR's time relabelling)
+    RESULT (computed here): the flow and the clock rate of E53-E58 are exactly the two fields that, acting as constraints with
+    no dynamics of their own, remove the texture's four extra modes and leave the two observed polarisations.  This is GR's
+    3+1 structure: texture = spatial metric, flow = shift, clock rate = lapse.  The flow does NOT obey a fluid (Euler/
+    Bernoulli) equation; that is why E55 needed a 'drain'.
+
+==============================================================================
+P2. A medium with one absolute clock (no local clock-rate field): projectable Horava gravity
+==============================================================================
+    scalar sector determinant: -2*k**2*(k**2*lambda*xi - k**2*xi + 3*lambda*omega**2 - omega**2)
+    -> w^2/k^2 = xi*(1 - lambda)/(3*lambda - 1)
+    For lambda > 1 or lambda < 1/3: w^2 < 0, an exponential instability.  For 1/3 < lambda < 1: real w but negative energy (a
+    ghost; standard result, e.g. Blas, Pujolas & Sibiryakov 2009).  At lambda = 1: w = 0, strongly coupled.
+    RESULT: a medium whose clocks all tick together cannot carry gravity.  Its clock rate must vary from place to place, as
+    E54 found inside matter (the clock rate is the local wave speed).
+
+==============================================================================
+P3. The general medium with a rest frame (Einstein-aether, unit flow u): how strongly may the flow gravitate?
+==============================================================================
+    Action: S = (1/16 pi G_ae) Int sqrt(-g) [R - c1 (Du)^2 - c2 (D.u)^2 - c3 Du.Du^T + c4 (u.Du)^2 + lagrange(u.u + 1)]
+    Mode speeds and preferred-frame parameters (Jacobson & Mattingly 2004; Foster 2006; as given in Oost, Mukohyama & Wang 2018):
+      c_T^2 = 1/(1 - c13);  c_V^2 = (-c1 + (c1 - c3)*(c1 + c3)/2)/((c1 + c4)*(c1 + c3 - 1)) ;  c_S^2 = (c1 + c2 + c3)*(c1 + c4 - 2)/((c1 + c4)*(c1 + c3 - 1)*(c1 + 3*c2 + c3 + 2))
+    GW170817 + GRB 170817A: -3e-15 < c_T - 1 < 7e-16  ->  |c13| < 1e-15.  Set c3 = -c1 exactly. Then (sympy):
+      alpha1 = -4*c1 - 4*c4 ;   alpha2 = -(c1 + c4)*(2*c1*c2 + c1 + 2*c2*c4 - c2 + c4)/(c2*(c1 + c4 - 2))
+      c_V^2 = c1/(c1 + c4) ;   c_S^2 = -c2*(c1 + c4 - 2)/((c1 + c4)*(3*c2 + 2)) ;   G_cos/G_N = (-c1 - c4 + 2)/(3*c2 + 2)
+    Bounds (as used by Oost, Mukohyama & Wang 2018): |alpha1| <= 1e-4, |alpha2| <= 1e-7 (Solar System); c_S^2, c_V^2 >= 1 (no
+    gravi-Cherenkov loss of cosmic rays); |G_cos/G_N - 1| <= 1/8 (nucleosynthesis); c_V^2 only needs c1 >= c14, so the
+    allowed region lives in the (c14, c2) plane.
+      alpha2 in terms of c14 only: -C14*(2*C14*c2 + C14 - c2)/(c2*(C14 - 2))  (c1 drops out)
+    Scan on a 700 x 700 log grid, c14 in [1e-10, 1e-3], c2 in [1e-10, 1]:
+      largest allowed c14 = 2.39e-05;  allowed c2 range 1.03e-10 - 0.093
+      at c14 = 1.0e-07: allowed c2/c14 from 1.033 to 9.24e+05
+      at c14 = 9.9e-07: allowed c2/c14 from 1.023 to 1.25
+      at c14 = 9.9e-06: no grid point inside (the band is narrower than the grid spacing there)
+      at c14 = 2.0e-05: no grid point inside (the band is narrower than the grid spacing there)
+      i.e. above c14 ~ 3e-7 only a thin band survives, where alpha2's two terms cancel (c2 close to c14)
+    RESULT: the medium's own flow may carry at most ~1e-7 of gravity's stiffness generically (up to 2.5e-5 in a tuned band),
+    while the tensor texture must carry essentially all of it, at a speed equal to light's to 1e-15.  [Oost, Mukohyama & Wang
+    2018 reach the same picture; Gupta et al. 2021 tighten it with binary pulsars (not re-derived here).]
+
+==============================================================================
+P4. The drain law of E55/E56, read in this structure
+==============================================================================
+    E55's family of exact solutions (constant kappa) are DIFFERENT TIME SLICINGS of one Schwarzschild geometry.  In GR the
+    slicing is a free choice (lapse and shift are constraint fields, P1), which is why no static observation could pick kappa
+    (E56 P1).  In a medium with a physical rest frame (P3), the slicing is the medium's own and is fixed by the aether/
+    khronon field equation: THAT equation is the drain law.  It must hold with couplings <= 1e-5-1e-7 (P3), so it hardly
+    changes the geometry: the drain follows the geometry rather than making it.
+    [cited from memory, not re-derived: for static black holes in Einstein-aether theory, regularity of the aether at the
+    spin-0 'sound horizon' picks one member of a one-parameter family (Eling & Jacobson 2006), the analogue of fixing kappa.]
+
+Runtime 1.6 s

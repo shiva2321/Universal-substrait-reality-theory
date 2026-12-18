@@ -1,0 +1,54 @@
+r346 re-run of scripts r76 to r299 in a scratch copy (time limit 150 s each; a second pass gave a few slow scripts 900 s)
+scripts run: 80; identical to saved results (run-time lines ignored): 46; finished with differences: 9; finished, no saved text to compare: 0; timed out: 21; errors: 4
+
+-- finished with differences (first differing line shown) --
+r115_quantum_as_fluid.py: 1 of 70 lines differ.  saved:   Schmidt weights of the initial state: 0.5030, 0.4970, next 2.4e-31  (a product of two fluids has one weight  | rerun:   Schmidt weights of the initial state: 0.5030, 0.4970, next 4.9e-31  (a product of two fluids has one weight 
+r145_prediction_beyond_einstein.py: 2 of 95 lines differ.  saved:   everpresent Lambda (r146): typical change of dark energy since z = 1 vs DESI's ~25 % precision -> log10 rati | rerun:   everpresent Lambda (r146): typical change of dark energy since z = 1 vs DESI's ~25 % precision -> log10 rati
+r147_light_on_the_grain.py: 3 of 44 lines differ.  saved:             2  0.861           12.0    0.0308           24.2    0.0234           0.0108 | rerun:             2  0.861           12.0    0.0308           24.0    0.0234           0.0109
+r166_moving_rods_and_clocks.py: 1 of 80 lines differ.  saved: (45 runs, 50s) | rerun: (45 runs, 48s)
+r177_generations_from_a_ring_of_folds.py: 1 of 54 lines differ.  saved:   light masses (theta=0):   [1.91093470e-16 9.41373553e-06 9.41373553e-06]   next level 1.863e-01 | rerun:   light masses (theta=0):   [9.07929170e-17 9.41373553e-06 9.41373553e-06]   next level 1.863e-01
+r179_ring_vacuum_dynamics.py: 1 of 112 lines differ.  saved:   theta = 0   : masses [9.38026558e-12 1.00000000e+00 1.00000000e+00]   (exact zero mode + a degenerate pair) | rerun:   theta = 0   : masses [6.31478236e-12 1.00000000e+00 1.00000000e+00]   (exact zero mode + a degenerate pair)
+r198_bag_dynamics_fall_and_boost.py: 1 of 27 lines differ.  saved: [total time 11 s] | rerun: [total time 6 s]
+r259_positive_lambda_and_creation.py: 13 of 57 lines differ.  
+r278_flux_as_modulus.py: 5 of 39 lines differ.  saved:   theta = 0.00: light fermion masses  product ansatz [1.4731e-15 1.5704e-04 1.5704e-04]  exact [9.3326e-16 1.5 | rerun:   theta = 0.00: light fermion masses  product ansatz [9.9168e-16 1.5704e-04 1.5704e-04]  exact [1.0011e-16 1.5
+
+-- finished, nothing to compare --
+
+-- timed out --
+r87_wave_swerve_causal_set.py
+r95_horizon_temperature_random_substrate.py
+r165_light_on_the_cells.py
+r185_green_function_waves_2d.py
+r186_layered_propagator_3plus1.py
+r187_everpresent_lambda_early_universe.py
+r195_bag_pressure_balance.py
+r207_gauge_forces_as_medium_features.py
+r208_quantum_relaxation_born_rule.py
+r209_signalling_needs_nonequilibrium.py
+r237_wheeler_dewitt_clock_choice.py
+r239_counting_clock_noise.py
+r246_string_waves_3d_lattice.py
+r247_superfluid_line_kelvin_waves.py
+r251_wave_line_versus_defect_line.py
+r255_simple_lambda_real_limits.py
+r256_zas_model2.py
+r257_lambda_variants.py
+r258_scale_free_no_go_and_late_data.py
+r260_early_free_variants_data_test.py
+r261_const_plus_noise.py
+
+-- errors --
+r217_cmb_acoustics_and_flows.py: ModuleNotFoundError: No module named 'camb'
+r225_hopfion_energy_vs_charge.py: ModuleNotFoundError: No module named 'jax'
+r236_ephemeris_time_from_shape.py: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/de421x/de421-2008.1/de421/jpl-sun.npy'
+r240_time_scorecard.py: TypeError: unsupported format string passed to NoneType.__format__
+
+-- notes (added by hand after the second pass) --
+Second pass (limit 900 s): r175 reproduced (482 s, identical); r87, r95 (python-flint installed) and r165 (finufft installed) still timed out at 900 s;
+r217 still failed on the camb import after pip install camb in this scratch (not investigated); r185, r186, r187 were stopped while running (about 13 min in);
+r195, r237, r239, r246, r247, r251 were not run in the second pass.
+Differences explained: r115 roundoff (1e-31); r145 reads results/r146_everpresent_lambda_summary.json, absent in a fresh scratch folder (ordering artefact);
+r147 Monte Carlo noise in the third digit; r166, r198 run-time lines; r177, r179, r278 roundoff in masses that are zero (1e-12 to 1e-16);
+r259 the saved output was produced with the --mc flag; r278 also prints a threshold 'theta_min = 0 for r < 73.7' that became 0.7 because the theta grid
+contains both 0 and 2 pi and argmin breaks the tie by roundoff (the analytic ratio 73.0 and the fine scan 72.928 to 73.004 are unchanged).
+r240 fails because it summarises r236, which needs JPL DE421 data not present here.  Scripts numbered 300 and up belong to threads still running and were excluded.

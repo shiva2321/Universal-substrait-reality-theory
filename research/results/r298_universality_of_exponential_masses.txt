@@ -1,0 +1,66 @@
+
+==============================================================================
+0. Inputs
+==============================================================================
+  electron mass fraction Ti - Pt = 3.279e-05;  Coulomb-energy fraction Ti - Pt = -1.979e-03 (liquid-drop, typed formula)
+  MICROSCOPE 95 % bound |Delta k| < 6.88e-15   (E262: |k_e - k_N| < 2.10e-10 when only the electron term counts)
+
+==============================================================================
+A. Sensitivity of masses to the hidden size d:  s_i = d ln m_i / d ln d
+==============================================================================
+  Overlap mass: m = c M0 exp(-M0 d): s_i = -(x_i - 1/2) ~ -x_i with x_i = ln(M0 / m_i)  (exact solution, E290 section D).
+  wall scale M0                  x_e    x_mu   x_tau     x_N   |s_e - s_N| if x_N follows d    if the nucleon does not respond
+  0.7 TeV                      14.13    8.80    5.98    6.61         7.52                       13.63
+  1 TeV                        14.49    9.16    6.33    6.97         7.52                       13.99
+  10 TeV                       16.79   11.46    8.64    9.27         7.52                       16.29
+  1e16 GeV                     51.33   46.00   43.17   43.81         7.52                       50.83
+  Planck mass                  51.53   46.20   43.37   44.01         7.52                       51.03
+  If the gauge coupling at the wall scale is set by the same geometry (1/g^2 ~ d, as for a field living in the hidden direction),
+  the nucleon mass m_N ~ M0 exp(-2 pi / (b0 alpha_s)) moves with d too, and only the DIFFERENCE counts: ln(m_N/m_e) = 7.5 for every M0.
+  If the nucleon does not respond, the electron's own x_e (14 to 51) counts in full.
+
+==============================================================================
+B. How rigid must the hidden size be?  beta = d ln d / d phi  (phi = Newtonian potential, so m_i changes as exp(-x_i beta phi))
+==============================================================================
+  Free fall (MICROSCOPE, Ti vs Pt): Delta k_body = d_fe * (k_e - k_N) [+ Coulomb term if alpha also moves], k_i = s_i * beta.
+  M0 = 0.7 TeV    : |beta| < 2.8e-11 (electron term, nucleon follows d), < 1.5e-11 (nucleon does not), < 3.5e-12 (Coulomb term alone, alpha ~ 1/d); all three together (tied): < 4.0e-12
+  M0 = 1 TeV      : |beta| < 2.8e-11 (electron term, nucleon follows d), < 1.5e-11 (nucleon does not), < 3.5e-12 (Coulomb term alone, alpha ~ 1/d); all three together (tied): < 4.0e-12
+  M0 = 10 TeV     : |beta| < 2.8e-11 (electron term, nucleon follows d), < 1.3e-11 (nucleon does not), < 3.5e-12 (Coulomb term alone, alpha ~ 1/d); all three together (tied): < 4.0e-12
+  M0 = 1e16 GeV   : |beta| < 2.8e-11 (electron term, nucleon follows d), < 4.1e-12 (nucleon does not), < 3.5e-12 (Coulomb term alone, alpha ~ 1/d); all three together (tied): < 4.0e-12
+  M0 = Planck mass: |beta| < 2.8e-11 (electron term, nucleon follows d), < 4.1e-12 (nucleon does not), < 3.5e-12 (Coulomb term alone, alpha ~ 1/d); all three together (tied): < 4.0e-12
+  Other tests of the same beta (typed):
+    clock redshift (Galileo 5/6, |Z| < 2.5e-5, frequencies scale with m_e): |beta| < 1.8e-06 at M0 = 1 TeV (x_e = 14.5)
+    drift of m_p/m_e (|d ln mu / d ln a| < 1.4e-7): |d ln d / d ln a| < 1.9e-08 per e-fold of expansion (nucleon follows d), 1.0e-08 (it does not)
+    laboratory drift (|d ln mu/dt| < 1e-16 / yr, typed): |d ln d / dt| < 1.3e-17 / yr = 1.9e-07 H0
+  So the hidden size must not respond to gravitational potentials at the level 1e-11 to 1e-12 per unit phi (Earth: phi = 7e-10, Sun at Earth: 1e-8),
+  i.e. it is a rigid property of the medium, not a field that gravity and matter can push around.
+
+==============================================================================
+C. If the hidden size is a dynamical modulus (radion) with gravity-strength coupling, what must its mass be?
+==============================================================================
+  Coupling to matter: a scalar sourced by T^mu_mu with beta ~ O(1) in gravity units gives a force between bodies A, B of strength alpha_AB * G m_A m_B,
+  alpha_AB ~ (s_A - s_ref)(s_B - s_ref) beta^2 / 4 (up to an O(1) normalisation, [guess]).  The composition-dependent piece involves the electron / nucleon difference.
+  beta = 1: composition-dependent coupling ~ 14 x gravity
+  beta = 0.1: composition-dependent coupling ~ 0.14 x gravity
+  beta = 0.001: composition-dependent coupling ~ 1.4e-05 x gravity
+  The torsion-balance limit alpha < 1 for ranges above about 50 micrometres [typed] and alpha < 1e-4..1e-9 composition-dependent at cm to km (Eot-Wash [typed])
+  would then force the modulus to be heavy: m_mod >~ hbar c / 50 um = 3.9 meV (a range under ~50 micrometres) at beta ~ 1.
+  Alternatively beta must be tiny (section B), i.e. no gravity-strength modulus: the hidden size is a rigid input of the medium.
+  Either way the exponent M0 d is a number fixed once; the requirement is stiffness, which the E71 'what fixes the circle's size' (Goldberger-Wise) must supply.
+
+==============================================================================
+C2. Thermal and cosmic robustness (guess)
+==============================================================================
+  T = BBN, 1 MeV                  : thermal shift of the condensate ~ (T/M0)^2 = 1.0e-12 at M0 = 1 TeV  ->  delta ln m_e ~ x_e * eps = 1.4e-11
+  T = electroweak epoch, 100 GeV  : thermal shift of the condensate ~ (T/M0)^2 = 1.0e-02 at M0 = 1 TeV  ->  delta ln m_e ~ x_e * eps = 1.4e-01
+  T = recombination, 0.26 eV      : thermal shift of the condensate ~ (T/M0)^2 = 6.8e-26 at M0 = 1 TeV  ->  delta ln m_e ~ x_e * eps = 9.8e-25
+  [guess] a thermal correction of order (T/M0)^2 to the condensate is negligible from BBN on (1e-11 and below) but is 14 % in m_e at the
+  electroweak epoch for M0 = 1 TeV (the wall melts at T ~ M0): the electron mass was not a constant before BBN, which nothing tests.
+
+==============================================================================
+D. The same bound for a plain Higgs-vev mass (m_e = y v, nucleon mass nearly independent of v)
+==============================================================================
+  m_e ~ v (x = 1); nucleon m_N has d ln m_N / d ln v ~ 0.07 (quark-mass fraction of the nucleon mass, [typed], sigma-term-like).
+  |d ln v / d phi| < 2.3e-10  (compare E262: |k_e - k_N| < 2.1e-10).
+  The vev picture is 15 times less constrained than the exponential overlap with M0 = 1 TeV, but equally 'rigid': any such field must be a constant of the medium.
+  Not covered: mu and tau couple to ordinary matter only through loops; their sensitivities x_mu, x_tau are untested by free fall.

@@ -1,0 +1,56 @@
+
+==============================================================================
+0. The tension (typed; sources in E324)
+==============================================================================
+  CMB combined (Planck+ACT DR6+SPT-3G)                 S8 = 0.8360 +- 0.0125   ratio to CMB +0.0%
+  DES Y6 3x2pt                                         S8 = 0.7890 +- 0.0120   ratio to CMB -5.6%
+  KiDS-Legacy [from memory: 0.815 +0.016 -0.021]       S8 = 0.8150 +- 0.0185   ratio to CMB -2.5%
+  HSC + BOSS lensing (Luo+ 2025)                       S8 = 0.8294 +- 0.0110   ratio to CMB -0.8%
+  eROSITA clusters                                     S8 = 0.8600 +- 0.0100   ratio to CMB +2.9%
+  weighted weak-lensing mean 0.8116 +- 0.0074: -2.9% +- 1.7% of the CMB value (1.7 sigma low)
+  DES Y6 alone is 2.6 sigma low in S8 (1.8 sigma in the full parameter space); KiDS-Legacy and HSC+BOSS agree with the CMB;
+  eROSITA clusters sit above. The tension is smaller than in 2021-2024 and is carried mainly by DES.
+
+==============================================================================
+1. A's flow sector: growth against eps = G_N/G_cos - 1 = 3 c2/2
+==============================================================================
+       eps       c2  D(1)/D0 - 1   S8 -> 
+    -0.020  -0.0133       -7.15%   (start z = 1e4: -9.01%)   S8 = 0.776
+    -0.010  -0.0067       -3.63%   (start z = 1e4: -4.60%)   S8 = 0.806
+    -0.005  -0.0033       -1.83%   (start z = 1e4: -2.33%)   S8 = 0.821
+    +0.000  +0.0000       +0.00%   (start z = 1e4: +0.00%)   S8 = 0.836
+    +0.002  +0.0013       +0.74%   (start z = 1e4: +0.94%)   S8 = 0.842
+    +0.005  +0.0033       +1.86%   (start z = 1e4: +2.38%)   S8 = 0.852
+    +0.010  +0.0067       +3.75%   (start z = 1e4: +4.80%)   S8 = 0.867
+    +0.020  +0.0133       +7.63%   (start z = 1e4: +9.81%)   S8 = 0.900
+    +0.050  +0.0333      +20.03%   (start z = 1e4: +26.17%)   S8 = 1.003
+  growth sensitivity: d ln D / d eps = 3.70   (pure matter era from z = 1000 would give 0.6 ln(1000) = 4.14; dark energy cuts it)
+  What the data would like: the weighted lensing mean is -2.9% below the CMB, which needs eps = -0.0079 (c2 = -0.0053), a NEGATIVE c2:
+  that makes the aether's scalar mode unstable (c_S^2 < 0, E60), so the stable sign of A's flow sector raises S8 and worsens this tension.
+  95 % one-sided: the lensing mean allows at most eps <= 0.0000 on top of the CMB value (-0.1% room);
+  taking the CMB side only (S8 free within its own 1.5 % error): eps <= 0.0066 -> c2 <= 0.0044
+  So c2 <~ 0.004 (and ~0 if the lensing mean is taken at face value), 20 times tighter than E60's 0.093 (assumption: growth uses G_N, expansion G_cos; a full aether
+  perturbation calculation was not done).
+
+==============================================================================
+2. Texture-wave radiation (Delta N_eff = 0.30) and S8, CAMB with the other parameters refit
+==============================================================================
+  baseline: sigma8 = 0.8110, Omega_m = 0.3138, S8 = 0.8294
+  + Delta N_eff = 0.30 with H0 69.47, omch2 0.1242, ombh2 0.02269, ns 0.9785, ln10As 3.058 refit:
+    sigma8 = 0.8243 (+1.64%), Omega_m = 0.3043, S8 = 0.8303 (+0.10%)
+  sigma8 rises +1.6% but Omega_m falls -3.0% along the degeneracy, so S8 is nearly unchanged (+0.10%): radiation does not help S8.
+
+==============================================================================
+3. B's Lambda ripple (alpha = 0.01 and 0.03), growth from the same initial data
+==============================================================================
+  alpha = 0.01: change of S8 mean +0.43%, rms 2.06%, 5-95 % [-2.83%, +3.50%]
+  alpha = 0.03: change of S8 mean -0.02%, rms 5.20%, 5-95 % [-9.86%, +8.43%]
+  The ripple is zero-mean: a random universe can have S8 higher or lower by a few per cent, not systematically lower.
+
+==============================================================================
+Verdict
+==============================================================================
+  Direction needed: S8 lower by ~3 % (lensing mean) or 5.6 % (DES Y6 alone). The medium offers: A's flow sector with its stable sign raises
+  S8 by 3.7 % per % of eps (c2 = 0.01 gives +5.7%); extra radiation leaves it unchanged (+0.1%);
+  B's ripple is zero-mean scatter (about +-2 % at alpha 0.01, +-5 % at 0.03); B itself (Lorentz invariant, G_cos = G_N) predicts the plain CMB value. Nothing helps; A hurts.
+  Plus: the growth bound c2 <~ 0.004 is a new, tighter limit on A (E60: 0.093; deuterium alone gives 0.06).

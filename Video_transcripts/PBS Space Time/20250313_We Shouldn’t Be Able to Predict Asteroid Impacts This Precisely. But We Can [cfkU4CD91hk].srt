@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:20,890
+Thank you to Delete Me for supporting PBS. Giant space rocks are definitely going to hit the Earth again. We actually do know how to deflect them, but only if we find them and correctly assess their risk first. But the solar system is a chaotic place. How is it even possible to tell if a space rock will one day collide with the Earth?
+
+2
+00:00:27,330 --> 00:00:40,440
+Hey everyone, before we dive in, a quick update on our experiment. A few episodes ago we asked for your help in an experiment to see if more likes, comments, and subscribes could give spacetime a boost in the algorithm.
+
+3
+00:00:40,550 --> 00:01:05,400
+And yeah, did you deliver some impressive data points or what? In the first 24 hours of our latest episodes we saw over 8000 comments, which is a 1043% increase, and 45000 likes, so up 275%. Overall this helped boost impressions by 143%, spreading spacetime to more of the community.
+
+4
+00:01:05,510 --> 00:01:19,190
+Even better, many of you told us that spacetime is popping up on your homepages again. Honestly, this has been the best 10 year anniversary gift we could have asked for. So what's next? Phase 2.
+
+5
+00:01:19,300 --> 00:01:44,120
+This time, let's push even further. Our goal is 50,000 plus likes in 24 hours in the thriving comments section. So that means asking questions, replying to others, and keeping the conversation going. We will track the results and report back soon. And if you haven't seen yet, we've got special 10 year anniversary merch to celebrate a decade of breaking brains. Check it out at the merch store.
+
+6
+00:01:44,170 --> 00:01:57,340
+Now let's get into it. To you this may look like a moving smudge, but it's actually the asteroid 2024 YR4 discovered by the Asteroid Terrestrial Impact Last Alert System, ATLAS.
+
+7
+00:01:57,540 --> 00:02:22,030
+Based on early observations, NASA calculated a 3.1% chance of this striking the Earth on the 22nd of December 2032. Since then, further observations have lowered that impact probability to close to zero. Low enough that we don't need to scramble our spaceship full of oil rig workers, and also low enough that this isn't an episode about whether 2024 YR4 will hit us. Rather,
+
+8
+00:02:22,030 --> 00:02:51,030
+This is an episode about how it's even possible to go from a fuzzy dot hopping across a screen to a precise probability of that dot manifesting as a giant space rock burning through our atmosphere and flattening a city or continent. In our recent episode we talked about the OSIRIS-REx mission, which successfully intercepted the asteroid Bennu and returned a sample to Earth. Bennu is what we call an Earth-crossing asteroid, which means its orbital path crosses right through Earth's path.
+
+9
+00:02:51,170 --> 00:02:59,510
+That means that it potentially has a risk of hitting us if that crossing occurs when Earth happens to also be at the same spot in its orbit.
+
+10
+00:02:59,810 --> 00:03:29,010
+Bennu won't do that any time soon, although to land on the thing, we still needed incredibly precise knowledge of its trajectory through 3D space, which had to be determined from those fuzzy moving dots. Now that OSIRIS-REx has finished with Bennu, it's been renamed OSIRIS-APEX, and it'll intercept the asteroid Apophis, which has a series of uncomfortably close approaches over the next several decades. But space is
+
+11
+00:03:29,010 --> 00:03:53,970
+Very, very big. How is it possible to know the location and orbit of a faint space rock with the precision to land on it or to know whether it'll land on us? Imagine that you're an astronomer doing some astronomy of some sort on a big telescope. You notice that an unknown blob moves across the patch of sky that you're observing over the course of a few nights.
+
+12
+00:03:53,970 --> 00:04:12,920
+Looks like an asteroid because of the speed of motion and the lack of a tail, which probably means it's not a comet. You check against databases of all known solar system bodies and it's not one of those. So it's new. How do you know whether it's coming our way? From these grainy images, you don't know much.
+
+13
+00:04:13,160 --> 00:04:42,300
+This thing could be big, far away and fast, or small, closer and slower, or anything in between. We would say that these properties are degenerate. They look the same from this 2D image. Now you as an astronomer have of course seen don't look up, and so you know that time is of the essence when evaluating a potentially threatening object. So you get to work figuring out its orbit. The first step is to determine the true location of the object.
+
+14
+00:04:42,730 --> 00:05:06,520
+You know its exact angular position, the direction relative to Earth, because you know where your telescope was pointing in each of these images, and more importantly you can calibrate very precisely relative to the well-known stars in the background. But you have no idea how far away it is, and so we have this degeneracy that I mentioned between close, slow orbits and distant, fast orbits.
+
+15
+00:05:06,730 --> 00:05:36,700
+Fortunately, the problem of determining an orbit has been solved for a couple hundred years by some of the greats of old, Laplace and Gauss in particular. They in turn used the even older work of Johann Kepler who provided the first mathematically accurate description of elliptical orbits. So with only three observations, reasonably separated in time, it should be possible to determine which Keplerian orbit your moving smudge is really on.
+
+16
+00:05:36,900 --> 00:06:03,070
+These days there are improved versions of the Laplace and Gauss methods, but the principle is the same. From your few observations, you managed to solve for the six classical Keplerian orbital parameters, which tells you the path the asteroid would follow around the sun, assuming the only thing affecting that motion was the sun's gravity. Which isn't the case, but I'll come back to that. Right away you can figure out some useful stuff.
+
+17
+00:06:03,140 --> 00:06:19,580
+The asteroid has an eccentric orbit that takes it from midway between the orbits of Earth and Mars when furthest from the sun, it's aphelion, to midway between Earth and Venus when closest, at perihelion. This means you've found a new Apollo group asteroid.
+
+18
+00:06:19,620 --> 00:06:47,130
+Which means it crosses Earth's orbit and has a semi-major axis or average orbital radius larger than Earth's, in contrast to the other group of Earth-crossers, the ATANS, which have smaller semi-major axis than Earth. Either way, these Earth-crossing asteroids are dangerous because they pass through Earth's path twice during each of their orbits, and if that happens while the Earth is in the same spot, then kablooey.
+
+19
+00:06:47,750 --> 00:06:56,570
+You calm yourself by remembering that 2024 YR4 and Apophis, which did not hit the Earth, were both Apollos.
+
+20
+00:06:56,650 --> 00:07:23,220
+But then you recall that the Chelyabinsk and Tunguska objects were also Apollo's and they did hit. But how big a hit would this be? It depends on the object size, which you can now estimate. You know that the light you receive from this asteroid is reflected sunlight. And if you assume a typical rocky composition, you can guess it's albedo, the fraction of light reflected.
+
+21
+00:07:23,220 --> 00:07:45,150
+Now that you know its current distance from the sun and from the earth, you can compute what surface area it would need in order to have the observed brightness. That in turn gives you the approximate size, with some assumptions about its shape. You estimate around 40 meters in diameter, assuming that it's roughly spherical.
+
+22
+00:07:45,610 --> 00:08:04,220
+There's a very large uncertainty in this due to the assumptions, so it could actually be as little as half or as much as twice that size. If the former, it's the same size as the one that exploded over Chelyabinsk in 2014 with the explosive equivalent of a smallish thermonuclear bomb.
+
+23
+00:08:04,520 --> 00:08:28,620
+But the upper end of that size is in the realm of the Tunguska impactor that flattened 2,000 square kilometers of Siberian forest in 1908, with an explosive power an order of magnitude larger than the Chelyabinsk explosion. Given a bit of time, the size can be properly determined. By taking the spectrum of the object, you'd determine its composition, and so
+
+24
+00:08:28,620 --> 00:08:43,000
+That would give you a much better constraint on its albedo-enhanced size, and observations with a more powerful telescope or radar could resolve the object and literally measure its size. But that'll have to wait for a close approach to the Earth.
+
+25
+00:08:43,110 --> 00:09:00,190
+For now, you have enough information about this new, potentially hazardous object to keep digging. Now that you know the orbital elements, you could just run a simulation of both Earth and the asteroid's orbit far far into the virtual future to see if they ever collide.
+
+26
+00:09:00,390 --> 00:09:15,000
+And you know that will be useless. The real solar system is a messy place. Your asteroid is going to be tugged off its perfect Keplerian orbit by the gravitational fields of the planets. It's also going to be pushed ever so slightly by sunlight, by radiation pressure.
+
+27
+00:09:15,210 --> 00:09:43,030
+And there can even be a significant nudge caused by a sun-heated rock radiating away its own heat in different directions as it rotates. That's the Jakovsky effect. The only way to understand the possible trajectories of this object is to simulate that future motion step by step by step, and at each step figure out the tiny deflections caused by all of these influences.
+
+28
+00:09:43,490 --> 00:09:54,040
+The gravitational pulls of Venus, Mars, Jupiter, Saturn, and even sometimes the moon have small but noticeable effects, but the real wildcard is Earth's own influence.
+
+29
+00:09:54,250 --> 00:10:23,900
+When the asteroid makes a close approach to the Earth, it's deflected by the Earth's gravitational field, sometimes getting slung into a very different orbit. That deflection depends strongly on exactly where the asteroid passes the Earth on that close approach, and that's very hard to predict due to various uncertainties. You find that the main uncertainties are the effects of solar radiation and the Yakovsky effect due to the unknown geometry and composition of the object.
+
+30
+00:10:24,230 --> 00:10:52,510
+These only have a tiny influence in the moment, but that influence and so the uncertainty compounds over time. But worse than that is the fact that your starting position and velocity for the asteroids are already uncertain, in particular due to the difficulty in knowing the exact distance from the Earth. Due to these uncertainties, there's no way to find an exact path. The best you can do is simulate many possible paths that
+
+31
+00:10:52,550 --> 00:11:05,430
+Explore the range of the uncertain parameters. In other words, you need to run a Monte Carlo simulation. Doing that, you discover a huge range of possible futures for this asteroid.
+
+32
+00:11:05,890 --> 00:11:33,900
+On each close encounter with Earth, it passes either in front or behind the Earth, or sometimes straight into it. But you notice something interesting. Hypothetical trajectories that do end up hitting the Earth tend to be deflected onto those deadly paths by the Earth itself during a previous close encounter. And during those close encounters, all of the subsequently cataclysmic trajectories pass through a small region in space.
+
+33
+00:11:33,900 --> 00:11:54,900
+Or one of a few regions. These regions are called gravitational keyholes, and they can be as small as hundreds of meters in diameter. If a trajectory misses a keyhole, Earth is safe for the time being. But if it threads one of the keyholes for a given close encounter, then impact at the next close encounter is extremely likely.
+
+34
+00:11:54,900 --> 00:12:04,250
+Calculating an impact probability is now simplified to calculating the probability of threading a gravitational keyhole.
+
+35
+00:12:04,360 --> 00:12:33,780
+It's also true that deflecting a potential impactor is simplified to diverting it from passing through a keyhole if you can catch it before that happens. That means you only have to offset its position by kilometers at the keyhole rather than the several thousand kilometers needed to avoid the Earth collision after it has already passed through a keyhole. In 2022, NASA's DART mission proved we can indeed deflect a large asteroid by the requisite amount by
+
+36
+00:12:33,780 --> 00:12:48,120
+Slamming a mass into it, as long as we do it early enough. But assuming that keyhole passage happens, now you can at least calculate with some accuracy when and where the asteroid will impact the Earth. Each different keyhole
+
+37
+00:12:48,230 --> 00:13:14,810
+focuses the asteroid towards an impact corridor, a trail across the planet that's defined by the fairly precise location that the asteroid crosses our orbit with the uncertainty in the crossing time stretching that impact point into an impact line. So now you have a probability of impact for the next few close approaches and a rough idea of the possible impact locations for each.
+
+38
+00:13:14,920 --> 00:13:45,080
+Further observations over time will narrow all of that down as the orbit of the asteroid becomes better known. Ultimately, you'll have a very reliable probability of an impact in the next few close encounters. But beyond that, the uncertainties start to blow up. So what did you discover? Do we need to launch the nukes or the miners? Or organize an apocalypse party? I have no idea. The whole scenario is just made up. Feel free to choose your own ending.
+
+39
+00:13:45,380 --> 00:14:05,720
+But the process I just described is more or less what we do to turn a newly noticed moving smudge into an impact probability. And it's more or less what was done with the most recent scare, 2024 Yr4, although in this case by the Atlas robotic survey, not by some astronomer who happened to look at the right spot.
+
+40
+00:14:06,090 --> 00:14:36,190
+Anyway, as I said, simulations based on our first set of observations revealed a 3.1% chance of a December 2032 impact by 2024 YR4. The impact corridor was equatorial and included parts of Africa, India, and South and Central America. But as further observations were made, the uncertainties in the orbital parameters dropped, and so too did the number of simulated trajectories that impact the Earth.
+
+41
+00:14:36,360 --> 00:14:54,590
+By March this year, NASA revived the impact probability to 1 in around 5500, while further analysis by ESA set the chance to nearly only 1 in a million. It's actually more likely that the rock will hit the moon in 2032 than it will hit the Earth.
+
+42
+00:14:54,760 --> 00:15:24,440
+For the time being, 2024 YR4 isn't a threat, which is good because this thing is between 40 and 90 meters in diameter, which is around the size of the Tunguska impactor. It could make a mess. A more perennial threat is the asteroid Apophis, which is nearly half a kilometer long. Big enough that it gets to have a cool name, in this case after the Egyptian god of darkness and chaos, which would certainly ensue if Apophis decided to descend upon the Earth.
+
+43
+00:15:24,930 --> 00:15:56,250
+If it ever hits, it would be with an energy just shy of all existing nuclear weapons or several Krakatoa eruptions. That means regional devastation and tsunamis for an ocean hit, as well as some years of global cooling from dust and ash in the atmosphere. Apophis is too small to be an extinction-level impactor. For example, the object that ended the dinosaur 66 million years ago was around 20 times larger than Apophis.
+
+44
+00:15:56,390 --> 00:16:12,350
+Won't hit us anytime soon. Although when it was first discovered in 2004, early observations and orbital simulations indicated a 2029 impact chance of up to 2.9%.
+
+45
+00:16:12,550 --> 00:16:34,680
+Further observations including radar by Arecibo slowly downgraded the risk for a 2029 impact, instead indicating a possibility of passing through an 800 meter wide gravitational keyhole for a 2036 impact. Happily, yet more observations show that there's no impact likely for the next century.
+
+46
+00:16:35,050 --> 00:17:02,580
+Still, Apophis is a great test case for planetary defense. As I mentioned in the recent episode, planetary defense is one of the reasons the newly renamed OSIRIS Apex will intercept Apophis on its now benign 2029 encounter, in particular to assess how its interaction with Earth's gravitational field changes the structure and rotation of the asteroid, all of which are important for future simulations of near-Earth object trajectories.
+
+47
+00:17:02,580 --> 00:17:15,960
+Following a close encounter with Earth. As far as we know, there are no giant space rocks about to drop into our atmosphere. The fact that we're still finding new Earth crossing objects is a bit worrying.
+
+48
+00:17:16,490 --> 00:17:34,390
+However, the Rubin Observatory's LSSD survey that starts this year will find many of the missing ones. NASA's Near-Earth Object Surveyor to launch in 2027 or so is supposed to find at least two-thirds of objects larger than 140 meters.
+
+49
+00:17:34,390 --> 00:18:02,940
+In 2005, the US Congress mandated NASA to find at least 90% of the estimated 15,000 near-Earth objects larger than 140 meters. So you know, we're getting there. At least we know when we do spot a new space rock hopping across the grainy starfield of our survey images, we know exactly how to figure out its potentially Earth-bound trajectory through spacetime.
+
+50
+00:18:03,690 --> 00:18:25,310
+Thank you to Delete.me for supporting PBS. Delete.me was started to help protect its members from the work of data brokers. These brokers employ web crawlers to scrape public databases and social media platforms, cross-referencing this information with purchased commercial records, and compile complex relational databases of personal data that they then sell.
+
+51
+00:18:25,540 --> 00:18:50,460
+Whether the risk is doxing, harassment or identity theft, Delete.me was created to help. Delete.me uses advanced monitoring tools to locate your data across hundreds of broker sites. They compile a custom report showing where your information is exposed and then submit formal requests to remove it. They keep scanning to cat tree appearances over time. And because data brokers frequently cross-reference related individuals
+
+52
+00:18:50,570 --> 00:19:14,620
+By enrolling everyone in a family plan, Delete Me membership can help ensure that all your relatives' personal data are included in the scanning and removal process, reducing the overall risk for the entire family. You can get 20% off any Delete Me consumer or family plan at joindeliteme.com slash spacetime with promo code SPACETIME. There's a link in the description.

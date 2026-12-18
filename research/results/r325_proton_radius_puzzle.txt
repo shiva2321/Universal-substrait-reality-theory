@@ -1,0 +1,63 @@
+
+==============================================================================
+1. Where the puzzle stands (typed values, fm)
+==============================================================================
+  muonic H, Pohl 2010                    0.84184 +- 0.00067
+  muonic H, Antognini 2013               0.84087 +- 0.00039
+  CODATA 2022 (incl. muonic)             0.84075 +- 0.00064
+  CODATA 2022 (no muonic data)           0.85290 +- 0.00430
+  H spectroscopy, old average            0.87580 +- 0.00770
+  H spectroscopy, Maisenbacher 2026      0.84060 +- 0.00150
+  H spectroscopy, Bullis 2026            0.84330 +- 0.00310
+  H spectroscopy, new average            0.84330 +- 0.00130
+  e-p scattering, PRad                   0.83100 +- 0.01389
+  e-p scattering, Mainz ISR              0.81000 +- 0.07400
+
+  Tension against muonic H, Antognini 2013:
+    muonic H, Pohl 2010                     +1.25 sigma
+    CODATA 2022 (incl. muonic)              -0.16 sigma
+    CODATA 2022 (no muonic data)            +2.79 sigma
+    H spectroscopy, old average             +4.53 sigma
+    H spectroscopy, Maisenbacher 2026       -0.17 sigma
+    H spectroscopy, Bullis 2026             +0.78 sigma
+    H spectroscopy, new average             +1.79 sigma
+    e-p scattering, PRad                    -0.71 sigma
+    e-p scattering, Mainz ISR               -0.42 sigma
+  (CODATA 2022 itself quotes the electron-only value 0.8529(43) as 2.8 sigma from its muonic-included fit.)
+  The old puzzle: electron average 0.8758(77) vs muonic 0.84087(39): +4.5 sigma, a 4.2 % difference in radius.
+  Today: new hydrogen average vs muonic: +1.8 sigma, a +0.29 % difference.
+
+==============================================================================
+2. What a radius difference means in muonic hydrogen (2S level)
+==============================================================================
+  finite-size shift of the muonic 2S level for r = 0.84087 fm: 3.6749 meV (textbook 3.7 meV: pass)
+  old electron radius 0.8758 vs muonic 0.84087: the 2S level would move by 0.312 meV (0.31 meV is the famous number)
+  today's leftover (0.8433 vs 0.84087): 0.021 +- 0.012 meV
+
+==============================================================================
+3. What the medium could supply
+==============================================================================
+  (a) texture exchange (gravity strength) between muon and proton at 1 fm: V = 1.31e-28 meV
+      needed: 0.31 meV  ->  short by a factor 2.4e+27
+  (b) version A grain at 3.15 l_P: relative correction (l_P/a_mu)^2 = 3.2e-45  (muonic Bohr radius 285 fm)
+  (c) E82's toy smearing length 4 fm would add 3 l^2 = 48 fm^2 to <r^2> = 0.707 fm^2 (68 times)
+      It is degenerate with the proton's own size in any one atom (so atoms cannot bound it alone) but collider
+      contact limits (2e-19 m, E82/E181) already exclude it; E181's retarded-propagator window (<= 2e-19 m) is invisible here.
+  (d) E262: |k_e - k_nucleon| < 2e-10 from MICROSCOPE. A muon-specific coupling is not bounded by it; the loop-level muon
+      coupling is not computed, so a muon-only extra force is not excluded by earlier results, nor suggested by any.
+
+==============================================================================
+4. The pressure-bag proton (E191) against a 4 % puzzle
+==============================================================================
+  bag, Z0 = 1.84 (rms quark radius)        0.88 fm  = +5 % from the settled charge radius 0.84087
+  bag, Z0 = 0                              1.25 fm  = +49 % from the settled charge radius 0.84087
+  The puzzle was 4.2 %; the bag's own error is 5 % at best (its rms is of the quark distribution, not the charge).
+  So the bag cannot say which radius is right. It neither helps nor hurts.
+
+==============================================================================
+5. Verdict
+==============================================================================
+  Today: electron and muon radii differ by about 0.3 %, 1.8 sigma (new hydrogen average); PRad is 0.8 sigma below the
+  muonic value. The 4 % gap of 2010-2018 is gone, but MUSE (muon scattering) has no result yet and PRad-II is analysing.
+  Medium: universal coupling predicts equal radii. Texture exchange is 1e27 too weak to make a lepton-dependent shift,
+  grains are 1e-45, and the bag's own accuracy is as large as the old gap. No shift predicted; nothing to explain.

@@ -1,0 +1,60 @@
+
+==============================================================================
+r165  Light on the same random cells as scalar waves (DEC Maxwell on the Voronoi-Delaunay complex)
+==============================================================================
+box L = 16, N = 4096 points (mean spacing a = 1), periodic.  Hodge stars from the circumcentric (Voronoi) dual.
+stealthy chi=0.4 point set: residual S per constrained k = 1.5e-28, K = 5.219/a, 53s
+box plane-wave shell multiplicities (scalar): {1: 6, 2: 12, 3: 8, 4: 6}  -> photon expects 2x (two polarisations)
+
+==============================================================================
+[poisson_a] complex and Hodge-star identities
+==============================================================================
+tets 27663, edges 31759, faces 55326;  Euler V-E+F-T = 0 (3-torus: 0)
+max |d1 d0| = 0 (exact sequence: 0)
+sum of Voronoi cell volumes / L^3 = 1.000000000000
+negative dual measures: edges 0, faces 0, cells 0
+max |sum_e |e||e*| t t^T / V - I| = 4.4e-15   (identity -> permittivity exactly 1)
+max |sum_f |f||f*| n n^T / V - I| = 9.1e-15   (identity -> permeability exactly 1)
+
+==============================================================================
+[poisson_a] spectrum  (711s)
+==============================================================================
+zero modes: scalar 1 (expect 1), light 3 (expect 3 harmonic = uniform A on the 3-torus)
+ n^2   k      #sc #ph   c_scalar   c_light   c_light/c_scalar   spread_sc  spread_ph  gap-to-next(ph)
+  1  0.3927    6  12   0.993754   0.995567   1.001825        4.2e-04    6.4e-04    +9.58e-01
+  2  0.5554   12  24   0.987401   0.990924   1.003568        2.2e-03    2.9e-03    +4.63e-01
+  3  0.6802    8  16   0.980942   0.986051   1.005208        2.1e-03    2.9e-03    +2.99e-01
+  4  0.7854    6  12   0.974353   0.980832   1.006650        1.4e-03    2.6e-03    +nan
+fit c^2 = c0^2 (1 - beta k^2):  scalar c0 = 1.00017, beta = 0.0825;   light c0 = 1.00055, beta = 0.0628;   c0_light/c0_scalar - 1 = +3.79e-04
+
+==============================================================================
+[stealthy] complex and Hodge-star identities
+==============================================================================
+tets 27153, edges 31249, faces 54306;  Euler V-E+F-T = 0 (3-torus: 0)
+max |d1 d0| = 0 (exact sequence: 0)
+sum of Voronoi cell volumes / L^3 = 1.000000000000
+negative dual measures: edges 0, faces 0, cells 0
+max |sum_e |e||e*| t t^T / V - I| = 2.4e-15   (identity -> permittivity exactly 1)
+max |sum_f |f||f*| n n^T / V - I| = 6.1e-15   (identity -> permeability exactly 1)
+
+==============================================================================
+[stealthy] spectrum  (678s)
+==============================================================================
+zero modes: scalar 1 (expect 1), light 3 (expect 3 harmonic = uniform A on the 3-torus)
+ n^2   k      #sc #ph   c_scalar   c_light   c_light/c_scalar   spread_sc  spread_ph  gap-to-next(ph)
+  1  0.3927    6  12   0.995187   0.997475   1.002299        3.8e-05    6.9e-05    +9.88e-01
+  2  0.5554   12  24   0.990382   0.994919   1.004581        1.5e-04    2.1e-04    +4.90e-01
+  3  0.6802    8  16   0.985593   0.992344   1.006850        1.7e-04    2.8e-04    +3.24e-01
+  4  0.7854    6  12   0.980848   0.989787   1.009113        1.8e-04    2.9e-04    +nan
+fit c^2 = c0^2 (1 - beta k^2):  scalar c0 = 0.99990, beta = 0.0613;   light c0 = 1.00002, beta = 0.0330;   c0_light/c0_scalar - 1 = +1.27e-04
+
+==============================================================================
+[naive_poisson_a] spectrum  (707s)
+==============================================================================
+zero modes: scalar 1 (expect 1), light 3 (expect 3 harmonic = uniform A on the 3-torus)
+ n^2   k      #sc #ph   c_scalar   c_light   c_light/c_scalar   spread_sc  spread_ph  gap-to-next(ph)
+  1  0.3927    6  12   2.011080   0.557127   0.277029        1.7e-02    1.5e-02    +7.73e-01
+  2  0.5554   12  24   1.981794   0.552806   0.278942        2.2e-02    2.2e-02    +3.08e-01
+  3  0.6802    8  16   1.955087   0.547936   0.280262        1.7e-02    1.6e-02    +1.94e-01
+  4  0.7854    6  12   1.913736   0.541200   0.282798        1.4e-02    1.4e-02    +nan
+fit c^2 = c0^2 (1 - beta k^2):  scalar c0 = 2.04377, beta = 0.1943;   light c0 = 0.56280, beta = 0.1184;   c0_light/c0_scalar - 1 = -7.25e-01

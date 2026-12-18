@@ -1,0 +1,167 @@
+1
+00:00:00,130 --> 00:00:27,900
+Fermilab physicists really care about the mass of the W boson. They spent nearly a decade recording collisions at the Tevatron Collider, and another decade analyzing the data. This culminated in the April 7th announcement that this obscure particle's mass seems to be 0.1% heavier than expected. So why do we care? Well, because understanding why this particle even has mass was one of the most important breakthroughs in our understanding of the subatomic world.
+
+2
+00:00:27,940 --> 00:00:56,350
+And because measuring its precise mass either doubles down on our current understanding, or reveals a path to even deeper knowledge, the Fermilab discrepancy is a tantalizing hint of the latter. The timing of Fermilab's discovery is weirdly convenient. Over several previous episodes we have been building towards an understanding of how the forces of nature are unified.
+
+3
+00:00:56,520 --> 00:01:25,020
+The most powerful clue driving this is the weirdness of the weak force, in particular the particles that carry this force. Its W and Z bosons have a property that we once thought no force carrying particle should have. They have mass. The W bosons are especially weird in that they also have electric charge. This allows the weak force to trespass on the province of electromagnetism, suggesting a connection between the two. This connection hints at a unification of the forces of nature.
+
+4
+00:01:25,130 --> 00:01:48,240
+The path to that unification leads to the Higgs mechanism, which not only explains the mass of the weak bosons, but teaches us about the nature of mass itself. To get to all of that good stuff we need a bit of a refresher on the episodes that led to this. Fields and forces and symmetries and all that. Similar to how the fabric of a drum has vibrational modes, so does the fabric of reality.
+
+5
+00:01:48,240 --> 00:02:17,140
+Every point in space can wiggle, twist, and oscillate in different ways. A quantum field just represents one of these modes. These wiggles are quantized. They come in discrete packets of energy that can move around, and those are the particles of the field. One special type of field is the gauge field. These arise from the fact that physics often doesn't care what coordinate system you use. The laws of physics are symmetric under certain transformations.
+
+6
+00:02:17,140 --> 00:02:38,070
+Physics works the same no matter where you decide to center your xyz axes, or where you put the zero point of your angles in polar coordinates. We saw in our episode on Notis' theorem that these symmetries lead to conservation laws. In quantum mechanics, this sort of redundant degree of freedom leads to a gauge field.
+
+7
+00:02:38,180 --> 00:03:02,810
+We've seen an example of this. The exact phase of the quantum wave function from one pointed space to the next, local phase, doesn't affect measurable quantities, only relative phase matters. When we enforce this requirement, we find that we have to add a new quantum field to the Schrodinger equation that lets the universe counteract these phase shifts. That gauge field turns out to be electromagnetism.
+
+8
+00:03:02,850 --> 00:03:27,510
+And oscillations in this field are the photon, our first gauge boson and carrier of the electromagnetic force. So one of the fundamental forces arises from a symmetry of nature, in this case the fact that the laws of physics are invariant under changes of local phase. The set of transformations that can change local phase are an example of a symmetry group, in this case unitary group 1, or U1.
+
+9
+00:03:27,650 --> 00:03:57,250
+These transformations can be represented with just one number, in this case rotation of a phase angle vector of unit length. See, this episode for all of the nitty-gritty, this is just a refresher. In the next episode we tried the same trick to explain the weak interaction as arising from symmetries. We saw that we could invent a pair of totally abstract degrees of freedom and demand that the universe be invariant to transformations of these.
+
+10
+00:03:57,250 --> 00:04:25,690
+We call this symmetry group SU for reasons. That requirement gave us a new gauge field that had three force carriers that look awfully like the weak force bosons. So far, so good. Except that the predicted particles are massless, while the real weak force bosons are, as I mentioned, pretty hefty. And that is a huge dealbreaker actually. Massive bosons break gauge symmetries.
+
+11
+00:04:25,960 --> 00:04:33,500
+According to something called Goldstone's theorem all gauge bosons are massless. So, so far so bad.
+
+12
+00:04:33,730 --> 00:04:59,190
+But we're going to forge on anyway and hope that this all gets sorted out. Another problem with this first pass at the weak force is that it has absolutely no connection to electromagnetism. These bosons do have properties that look like weak isospin and weak hypercharge, but no electric charge. In our universe these three quantities are sort of locked together, only taking on certain values relative to each other.
+
+13
+00:04:59,650 --> 00:05:21,700
+To see if we can duplicate that in our theory we need to combine the U1 and SU2 symmetries so that they all apply at the same time. We call this combined symmetry group U1 cross SU2. The resulting gauge field still has bosons that look a bit like the photon and the three weak force bosons, but the latter are still massless.
+
+14
+00:05:21,700 --> 00:05:46,170
+And the resulting charges are completely unconnected to each other. They're all free to be whatever they want, unlike the real universe where isospin and hypercharge are tightly coupled and their combination defines electric charge. So is it time to give up on this symmetry stuff? Well, there's one more long shot clue. I said that massive bosons break the gauge symmetry.
+
+15
+00:05:46,250 --> 00:06:09,080
+But what if that's okay? We've also talked about the idea of symmetry breaking before, using this example of a bunch of bar magnets. These magnets have high temperature, which makes them move randomly. But as the system cools down, this random thermal motion gets overpowered by the magnetic interaction, and they all end up aligning.
+
+16
+00:06:09,410 --> 00:06:37,080
+The equations of magnetism don't start out with a preferred orientation, but in certain conditions, namely cold ones, the system chooses a preferred direction. This is an example of spontaneous symmetry breaking. So if a bunch of magnets can live in a state that violates the symmetries of their ruling equations, maybe the universe can too. Here's another analogy. Consider a ball rolling back and forth in a valley.
+
+17
+00:06:37,160 --> 00:06:59,070
+The equations describing its motion are symmetric between left and right because the valley is symmetric. Now imagine it wasn't one valley, but two valleys with a hill in the middle. The system is still symmetric, but if the ball starts at the top of the hill it will randomly roll down into one of the valleys. Now the current state of the system has a broken symmetry.
+
+18
+00:06:59,110 --> 00:07:26,970
+Even if the symmetry of the landscape remains. Let's see if we can break the symmetries of the universe in a similar way. The equivalent of the simple valley does exist. A quantum field can oscillate around some zero point value like a ball rolling back and forth in the valley. The walls of the valley are just the potential energy, the energy stored when the field moves away from the zero point, trying to pull it back to the center.
+
+19
+00:07:27,300 --> 00:07:56,250
+Graphing this, the vertical represents potential energy and the horizontal represents the field strength. Particles of the field are just oscillations of its field strength across the lowest point, where the field strength is zero. But if there are no particles around, then the field just sits at the lowest point. We call that the vacuum state. Easy stuff, right? In that case, you won't mind seeing the math. Okay, don't freak out. It's not on the test.
+
+20
+00:07:56,290 --> 00:08:17,210
+This is a Lagrangian, something we've covered before. It's really just the difference between the kinetic energy and the potential energy in the field. Our plot was of the potential energy part. This particular Lagrangian describes a simple quantum field made of massive particles which interact with each other.
+
+21
+00:08:17,250 --> 00:08:46,010
+Let me talk you through the hieroglyphics. Firstly, phi is the quantum field itself. It just means there's a numerical strength of the field everywhere in space. The potential energy part is the shape of the field, and it's made of various powers of the field's strength, representing ways that the field's particles can interact. For example, this phi to the power of 4 term says that the particles of the field interact with particles of the same field with strength lambda.
+
+22
+00:08:46,250 --> 00:09:16,060
+This phi-squared term represents the field interacting with itself. That self-interaction is what leads to the property of mass. Gauge fields shouldn't interact with themselves, so shouldn't have a phi-squared term. And that means this probably isn't a gauge field. The gauge field is a thing that comes from the degrees of freedom within this field. This particular Lagrangian has the simple symmetry that it's the same if you reflect it around the y-axis.
+
+23
+00:09:16,550 --> 00:09:36,950
+If we complicate things by adding a second field component, phi1 and phi2, we get a parabolic bowl. If the current state of the field is at the bottom of the dip, then it has a single continuous degree of freedom in that you can rotate this thing and nothing changes. That would be a global U1 symmetry.
+
+24
+00:09:37,450 --> 00:10:03,190
+Repeating our electromagnetism trick means requiring local U1 invariants. We need the laws of physics to still make sense if there are rotations from one point in space to the next. That means adding a new gauge field to the Lagrangian that allows the angle of this rotational degree of freedom to vary. Oscillations in that field would be a gauge boson.
+
+25
+00:10:03,690 --> 00:10:28,630
+You can think about those oscillations as the angle twirling around freely, and it doesn't need any minimum energy to oscillate, so the gauge boson is massless. On the other hand, the particle of the original field needs a rest mass energy to be able to oscillate up and down the potential walls. So while this potential has its own mass of particles, it doesn't give us massive gauge bosons.
+
+26
+00:10:28,710 --> 00:10:49,980
+Let's make a slight change. We're going to switch the sign in front of the mass term. Then the potential would change to this, just like the two valleys we saw earlier. But now the second field component gives us this 3D shape. It's called a Mexican hat potential. This potential shape is the heart of the Higgs field.
+
+27
+00:10:50,020 --> 00:11:18,870
+It's still a symmetric potential. It has the same global U1 symmetry as the original, but if the universe suddenly transitions from the old potential to this one, then we have a problem. The field's strength would find itself at the top of the little hill, but then quickly roll down in a random direction. The new state of the field would not be symmetric to the same rotations because different points around this valley correspond to different physical states.
+
+28
+00:11:19,170 --> 00:11:47,480
+We say that the symmetry is spontaneously broken. The current state of the field is a state of broken symmetry even if the global field shape keeps its old symmetry. This is just like how the field of magnets can be in a state of broken symmetry even though the overall equations of magnetism have not changed. The transition from the central bump to the valley is an example of vacuum decay. And we saw how this can lead to the creation of cosmic strings in a recent episode.
+
+29
+00:11:47,490 --> 00:12:14,490
+But cosmic strings are perhaps the least interesting part of this process. Once the field has reached the base of this new minimum we have a new stable vacuum state. But this state is very different from the original for two reasons. The first is that the lowest energy state, the vacuum state, isn't where the field strength itself is zero. So this is called a non-zero vacuum expectation value.
+
+30
+00:12:14,760 --> 00:12:41,980
+The original massive particles of the field now oscillate in the radial direction, but no longer centered on the zero field value. And this is the Higgs boson. The second weird thing. There's not just a single vacuum state. There's a ring of valid states. The universe will just have chosen one state randomly. But the field can also oscillate along the base of the valley in what we'll call the theta direction.
+
+31
+00:12:42,470 --> 00:13:12,310
+The resulting particle is called a goldstone boson, and it's massless because the valley is flat. There's no energy differential. However, this is not a gauge boson because location around the valley represents a real physical difference in the field state. Okay, let's bring all of this together. We want to combine the weak and electromagnetic interactions, so we need simultaneous local U1 and SU2 symmetry.
+
+32
+00:13:12,490 --> 00:13:34,230
+Let's just do u1, because that gives us the basic picture. Because the potential is the same all around the valley, it shouldn't be possible to tell where in the valley you are. It matters if two adjacent patches of the universe are in different parts of the valley. The relative difference in the angle theta matters, but exact values don't.
+
+33
+00:13:34,690 --> 00:14:04,670
+So we're going to demand local U1 invariants and come up with a gauge field that shakes out the shifts in our arbitrary choice of the zero point of theta. But now this gauge field finds itself in a much more complex Lagrangian with this Mexican hat potential. Weird stuff happens when the gauge field couples to the particles of that potential. First of all, we see that the goldstone bosons, which are just oscillations in the theta angle,
+
+34
+00:14:04,770 --> 00:14:31,480
+Can be absorbed into this U1 gauge field. Both are oscillations around the valley. In the Lagrangian they get lumped together into a single field term that still looks like a gauge field with a single gauge boson. The gauge field sort of eats the goldstone boson. But when we do this, the new combined field has a field squared term in the Lagrangian, which is weird because those are mass terms.
+
+35
+00:14:31,530 --> 00:14:54,200
+Except that neither the original gauge boson nor the goldstone boson that it just ate had any mass. So where does this mass come from? Ultimately it's because the gauge boson is now anchored to the Higgs field. The goldstone boson that is now part of the gauge boson is coupled to the Higgs field, and that means that the gauge boson is also so coupled.
+
+36
+00:14:54,470 --> 00:15:09,880
+Ultimately this happens because of the non-zero vacuum state of the Higgs field. That little bit of Higgsiness everywhere refuses to cancel out in the Lagrangian, giving us our mass term. All of this was a simplified explanation.
+
+37
+00:15:09,960 --> 00:15:37,520
+I know, horrifying right? Imposing the full electroweak U1 x SU2 invariance on the true Higgs potential gets you three goldstone bosons that are eaten by three of the four electroweak gauge bosons. Those gain mass and become our 2w bosons and 1z boson of the weak interaction. The fourth boson manages to escape unscathed and massless, becoming the photon that we know and love.
+
+38
+00:15:37,520 --> 00:16:06,680
+It flew free of its heavier cousins, the independent mediator of a part of the old electroweak field, what we now experience as electromagnetism. While the W and Z slog on through the mire of their coupling with the Higgs field, their mass shortened their lifespans and so enormously reduced their range, weakening the force that they mediate. So that's where we are today. This is the Higgs mechanism.
+
+39
+00:16:06,790 --> 00:16:22,390
+The Higgs field also gives mass to the matter particles, the fermions, but that is for another time. But what about this new measurement of the W boson mass? Well, mass results from interaction with the Higgs field.
+
+40
+00:16:22,600 --> 00:16:39,030
+But also from other subtle interactions that a particle can undergo. The predicted mass of the W boson takes into account all standard model particles that could have a ghostly presence as virtual particles in the energy field of the boson.
+
+41
+00:16:39,560 --> 00:17:09,790
+The fact that Fermilab measured a larger mass than was predicted suggests an unknown particle or particles flickering around the W boson. The discovery of the Higgs boson 10 years ago verified the idea that the underlying symmetries of nature explain and unify some of the forces of nature. Perhaps new particles will lead us to new clues about yet deeper unifying symmetries of space-time.
+
+42
+00:17:09,930 --> 00:17:35,160
+Hey everyone, comments will return next week, but before we go I wanted to thank those of you who filled out our episode ideas survey. And if you haven't yet, there is still time. It's just a short 8-question survey that you can use to share your episode ideas, tell us what topics you'd like us to explore, and generally tell us more about you and what you'd like to see happen in the space-time universe. There's a link in the description.

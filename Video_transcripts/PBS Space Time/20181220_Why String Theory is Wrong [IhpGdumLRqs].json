@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "video_id": "IhpGdumLRqs",
+    "url": "https://www.youtube.com/watch?v=IhpGdumLRqs",
+    "title": "Why String Theory is Wrong",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1118,
+    "upload_date": "20181220",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 21.559,
+  "created_at": "2026-12-15T03:02:21.856273+00:00",
+  "text": "Thanks to Brilliant.org for supporting PBS Digital Studios. There's this idea that beauty is a powerful guide to truth in the mathematics of physical theory. String theory is certainly beautiful in the eyes of many physicists. But is it beautiful enough to pursue even if it's wrong? Herman Weil once said, if I have to choose between beauty and truth, I choose beauty. It was in reaction to a rebuke by Einstein. Weill had tried to explain electromagnetism by imposing on Einstein's general theory of relativity the very first gauge symmetry, Weill invariance. Einstein pointed out that the proposal led to some absurd results, and so the idea went down in flames. It just couldn't be true, despite the elegance of the math. But sometimes it can be hard to let go of the sense that a beautiful theory must be right. Could this also be the case with string theory? As it happens, Weil's old idea is It did work when translated to the very particular case of a quantum string, which is part of what got string theory going in the first place. We talked about this in detail in our episode on Why String Theory is Right, which itself was a sequel to our primer on the basics of string theory. In those episodes, we saw some of the remarkable ways that string theory promised to converge on a theory of everything. It seemed so beautiful. The effortlessness of its inclusion of quantum gravity, its promise to unify all particles under one umbrella. And there's also the convergence of many versions of string theory into a single picture with a very specific number of extra dimensions. I'll talk more about that today. So why, with all of this promise of being so right, do more and more physicists think that string theory is, after all, either woefully incomplete or just plain wrong? Modern string theory is the convergence of many beautiful ideas in physics, each of which feel right in their own way. To see where string theory ultimately fails, we need to rewind to look at some of these a bit closer. To start with, to a precursor to string theory and the origin of all this extra dimension stuff. In 1919, not long after Einstein published his great theory of gravity, Theodor Kaluza discovered something strange. He was playing around with the newfangled general relativity in five dimensions, four space in one time, because why not? He found that in the right sort of 5D spacetime, you can separate the resulting Einstein equations into a 4D component that looks exactly like the familiar general relativity in our universe, plus an extra bit of math from the extraspatial dimension. Crazily, that math also looked familiar. It looked like Maxwell's equations for electromagnetism. It appeared that gravity acting in this fifth dimension looks like electromagnetism to beings trapped in our 4D space time. Einstein himself was supposedly jubilant at the idea, a rather better reaction than was received for the electromagnetism of poor old Herman Weil. The mild inconvenience of there very clearly being no extra spatial dimension was solved by Oscar Klein in the late 1920s. Klein realized that you can get a sensible quantum theory if you compactify that extra dimension, shrink it down to around 10 to the power of negative 30th of a meter, so it's only visible to things equally minuscule. In the resulting Kaluza-Klein theory, the fifth dimension is looped into a tiny circle. At every point in space, there's another direction to move, up, down, left, right, forward, back, and Momentum in that looped dimension has the exact behavior of electric charge, with the direction of rotation determining the sign of the charge. It was an incredible discovery, and a beautiful one. It even made a prediction, the ratio between the mass of the electric charge and the electron. Assuming the experimentally measured value for the electric charge, the corresponding electron mass should be around 5 kilograms. Probably wrong, and it's not the only problem with the first version of Kaluza-Klein theory. It also predicted an unknown field, the dilaton field, and a corresponding particle that had never been seen. It also didn't give anything beyond electromagnetism, but to be fair the other fundamental forces hadn't even been discovered at that stage. These may have seemed like fatal flaws, but we can thank this wrongness for the later development of string theory. People tried various things to fix these issues, for example adding more compact dimensions of various shapes and of course strings. There are many Kaluza-Klein-inspired theories out there. String theory is just the most famous. So start with Kaluza-Klein, add vibrating strings and exactly the right extraspatial dimensions, and you have string theory. The last critical ingredient is supersymmetry. This is a theoretical symmetry between bosons and fermions which very elegantly explains certain anomalies like the vast differences in strengths between the fundamental forces. It also introduces fermions to the boson-only version of string theory to give superstring theory. The introduction of supersymmetry along with the discovery of the right symmetries for the extra dimensions Sparked the first SuperString revolution of the mid-80s, roughly coinciding with the theatrical release of weird science. Just saying. SuperString started out with incredible promise, and so there was a proliferation of different versions of SuperString theory. It turns out there are five ways to tie SuperString. Type 1, Type 2A and B, and heterotic SO32 and E8 by E8. Different approaches to getting all of the desired particles out of the basic premise of strings wiggling in 10 dimensions. All required six compactified extra dimensions of space. What differs is the detailed geometries and symmetries of those spaces and the way strings vibrate within them. In fact, these versions appeared fundamentally different from each other, divergent rather than convergent, contradictory even. Hardly elegant, one might even say ugly or wrong. But the key to their convergence and the return to beauty had already been glimpsed. The various superstring theories exhibited what we call dualities. A duality in physics is when two apparently different mathematical theories proved to represent the same physical process. These dualities revealed that certain classes of string theory were actually different ways of expressing exactly the same theory. Perhaps there was a glimmer of hope for these divergent versions of string theory after all. To give you a sense of what a duality looks like, let's go back to the good old simplicity of Kaluza-Klein theory, or at least to the simplicity of just one extra circular spatial dimension. In fact, let's simplify even further. Imagine. Only one extended and one compactified spatial dimension. If the latter is circular, we can get a tube. Our tiny quantum strings can roam that small dimension. They can even wind around it, perhaps multiple times in either direction before forming a closed loop. The number of times a string winds around this compactified dimension is called its winding number. The energy of such a string depends on the winding number times the radius of the compactified dimension. That makes sense. It basically gives the length of the string. These strings are vibrating with standing waves like guitar strings and their energy also depends on the frequency of that vibration. That frequency depends on the density of wave cycles on the string. That's just the number of wave cycles around each coil, or the mode number, divided by the radius. So there are two ways to get a high energy string. Have a large winding number along with a large radius that gives you a long string or have a large mode number with a small radius and that gives you a high frequency vibration. It turns out that mathematically these two are completely equivalent. At least they give exactly the same physics. Either winding number times radius Or mode number divided by radius can be used to define the momentum of a particle produced by this string. So you can construct a theory in which momentum increases with the size of the compact dimension or where momentum decreases with that size and both give the same results. It sounds weird, but this may just have saved string theory. I just described a type of duality, in this case t-duality, short for target space duality. In a duality, two apparently contradictory ways of describing the mechanics of the universe can lead to exactly the same results. The appearance of dualities tells us that we probably can't take our geometric interpretations of the math as seriously as we'd like to. T-dualities proved that some of these different versions of string theory were actually different expressions of the same theory. The other main type of duality in string theory is S-duality, strong-weak duality. In this case, it's a duality between strongly versus weakly interacting strings. This seems even more contradictory, but it's incredibly powerful. We'll glimpse the mechanics and the implications of S-duality as we look deeper into M-theory and holography. S-duality provided the final linchpin that demonstrated that the five different types of string theory were all manifestations of the same theory. The guy who ultimately brought it together was Ed Witten. At a string conference in 1995, Witten showed that the disparate string theories were all just different perspectives, different limits or special cases of a single overarching theory. This was M-theory. Where M stands for... Really, whatever you want it to. Membrane, magic, mother theory. According to Witten, it's to be decided when the full nature of the theory is understood. We'll come back to M-theory in real detail. But the important thing here is that it adds a single extra dimension to connect all of the five superstring theory types via S-duality. So whereas the original superstring theories were 10 dimensional with 6 compactified, M theory is 11D with 7 hidden dimensions. Wait, didn't the movie 7 come out in 95 also? Whoa. Well, that all sounds a bit arbitrary. Your theory not working? Just add an extra dimension. Actually, the realization that superstring theory could be 11-dimensional was a revolution. It sparked the second superstring revolution. See, in parallel to the development of superstring theory, other physicists had been working on supergravity. For independent reasons that we don't have time to get into, 11 is also the magic number for supergravity dimensions. Supergravity should be the low energy, large scale limit to superstring theory. So it was incredibly exciting that string theory appeared to have an 11 dimensional version, M theory. to correspond to everyone's favorite 11D supergravity. This convergence of the superstring theories with each other and with supergravity restored the sense of beauty to string theory. It appeared to be on the track to rightness once again. So where did things go wrong? Well, in a sense, they were never really right. This M-theory thing, it's still not well defined. It's not solvable using perturbation theory, which doesn't leave much room to explore its implications. In all superstring theories, the extraspatial dimensions are wrapped not in simple loops, but in complicated geometries called Calabi-Yau manifolds. The behavior of strings in these hyperdimensional surfaces is only understood in idealized cases. For example, sections of these manifolds that can be approximated as simple tubes like in Kaluza-Klein theory. But more worrying, there are countless possible geometries, countless Calabi-Yau manifolds to choose from. The standard number given is 10 to the power of 500 different topologies. The actual number is a lot higher. This is the string landscape. Each geometry for the compactified dimensions implies a different set of properties for vibrating strings, and so a different family of particles and different laws of physics to go with them. It seems an impossible task to find which one corresponds to our universe, if any do. This is the impasse. In principle, the standard model lives somewhere in the string landscape. But without knowing the geometry of the extra dimensions, this can't be verified, nor can we make testable predictions beyond the standard model. Well, there is supersymmetry. Essentially, all string theories require supersymmetry in order to work. Physicists at the Large Hadron Collider had expected to find supersymmetric particles by now. They haven't. There's a hint from cosmic rays. We talked about it earlier. But string theories are still rightly concerned. Their elegant theory, which was converging so beautifully, has stalled. Will they follow the example of Hermann Weil and choose beauty over truth? One last word on Weil. His idea of explaining electromagnetism by adding his gauge symmetry to general relativity was wrong, but it inspired the entire field of gauge theory upon which much of our understanding of the quantum world depends. It also gave us the sought-after quantum electromagnetism in the end, just with a slightly different symmetry. So perhaps string theorists should also stick to their guns. As wrong or incomplete as current string theory may be, it may also be the inevitable early step as we seek an even more beautiful and ultimately more right understanding of spacetime. Learning the physics required to understand string theory is tough. Thankfully there are online tools that can help, like Brilliant, a problem-solving website that teaches you to tackle difficult topics and think like a scientist by breaking up complexities into understandable pieces. And instead of just passively listening to lectures, you get to master concepts by solving interesting and challenging problems. So, whether you want to learn about special relativity, quantum physics, or brush up on your complex algebra and differential equations, you can learn more at brilliant.org slash spacetime. Now, before I get to comments, don't forget to check out our all-new spacetime merch store, and if you feel up for it, support us on Patreon. Links in the description. Now, last week we peered into the looking glass and saw how a universe that's spatially reflected in a mirror has fundamentally different laws of physics to our own. You had your own reflections on the subject. Socks with sandals points out that parity inversion isn't the only thing reflected in a true mirror universe. And that's right, in a perfect reflection of our universe not only are spatial coordinates flipped, charges are also reversed, and in fact time is reversed too. Only when you reverse parity charges and time do you get a universe that behaves like ours. One full of mirror-reflected antimatter traveling backwards in time. Or so the CPT theorem tells us, and we'll get back to that real soon. And yes, if matter from that mirror universe broke through and came into contact with ours, it wouldn't be pretty. Infinity years bad luck. William wonders whether the helix of the DNA molecule would be reverse in a mirror universe. Well, I think the answer is both yes and I don't know, depending on how you think about it. William is referring to the fact that DNA always winds in a particular direction. It's chiral and always has the same chirality. We define DNA to be right-handed. So, if you look at DNA in a mirror, it's left-handed. But is its chirality determined by something fundamental about our universe? If DNA forms on another planet, is it always right-handed? Would a parity-reflected universe always have left-handed DNA? Now that's not so obvious. Right-handed DNA is built entirely of right-handed amino acids, but those are in equal abundance to left-handed amino acids in nature. So why only right-handed DNA? It's likely because the first RNA precursor to DNA, just by chance, happened to form from right-handed amino acids. These could replicate, but only using other right-handed amino acids. After that, right-handed replicators were the only game in town. At least for the Earth. Some of you accused us of filming that episode in a mirror universe. Apparently balls were spinning clockwise when I said counterclockwise. Left became right. And vice versa, on multiple occasions, some of you even heard Yi and Lang instead of Li and Yang. Come on people, if I was in a mirror universe, I'd have a beard, be evil, and be like Australian or something. Anyway, as chiral chauvinist as it seems, I guess you have a right to complain about the handedness. Or as James Driscoll puts it, it's my parity and I'll cry if I want to.",
+  "segments": [
+    {
+      "start": 3.11,
+      "end": 35.93,
+      "text": "Thanks to Brilliant.org for supporting PBS Digital Studios. There's this idea that beauty is a powerful guide to truth in the mathematics of physical theory. String theory is certainly beautiful in the eyes of many physicists. But is it beautiful enough to pursue even if it's wrong? Herman Weil once said, if I have to choose between beauty and truth, I choose beauty. It was in reaction to a rebuke by Einstein."
+    },
+    {
+      "start": 36.01,
+      "end": 45.98,
+      "text": "Weill had tried to explain electromagnetism by imposing on Einstein's general theory of relativity the very first gauge symmetry, Weill invariance."
+    },
+    {
+      "start": 46.37,
+      "end": 69.52,
+      "text": "Einstein pointed out that the proposal led to some absurd results, and so the idea went down in flames. It just couldn't be true, despite the elegance of the math. But sometimes it can be hard to let go of the sense that a beautiful theory must be right. Could this also be the case with string theory? As it happens, Weil's old idea is"
+    },
+    {
+      "start": 69.52,
+      "end": 95.19,
+      "text": "It did work when translated to the very particular case of a quantum string, which is part of what got string theory going in the first place. We talked about this in detail in our episode on Why String Theory is Right, which itself was a sequel to our primer on the basics of string theory. In those episodes, we saw some of the remarkable ways that string theory promised to converge on a theory of everything."
+    },
+    {
+      "start": 95.43,
+      "end": 115.58,
+      "text": "It seemed so beautiful. The effortlessness of its inclusion of quantum gravity, its promise to unify all particles under one umbrella. And there's also the convergence of many versions of string theory into a single picture with a very specific number of extra dimensions. I'll talk more about that today."
+    },
+    {
+      "start": 115.65,
+      "end": 141.34,
+      "text": "So why, with all of this promise of being so right, do more and more physicists think that string theory is, after all, either woefully incomplete or just plain wrong? Modern string theory is the convergence of many beautiful ideas in physics, each of which feel right in their own way. To see where string theory ultimately fails, we need to rewind to look at some of these a bit closer."
+    },
+    {
+      "start": 141.57,
+      "end": 163.42,
+      "text": "To start with, to a precursor to string theory and the origin of all this extra dimension stuff. In 1919, not long after Einstein published his great theory of gravity, Theodor Kaluza discovered something strange. He was playing around with the newfangled general relativity in five dimensions, four space in one time, because why not?"
+    },
+    {
+      "start": 163.72,
+      "end": 188.5,
+      "text": "He found that in the right sort of 5D spacetime, you can separate the resulting Einstein equations into a 4D component that looks exactly like the familiar general relativity in our universe, plus an extra bit of math from the extraspatial dimension. Crazily, that math also looked familiar. It looked like Maxwell's equations for electromagnetism."
+    },
+    {
+      "start": 188.5,
+      "end": 217.42,
+      "text": "It appeared that gravity acting in this fifth dimension looks like electromagnetism to beings trapped in our 4D space time. Einstein himself was supposedly jubilant at the idea, a rather better reaction than was received for the electromagnetism of poor old Herman Weil. The mild inconvenience of there very clearly being no extra spatial dimension was solved by Oscar Klein in the late 1920s."
+    },
+    {
+      "start": 217.42,
+      "end": 245.66,
+      "text": "Klein realized that you can get a sensible quantum theory if you compactify that extra dimension, shrink it down to around 10 to the power of negative 30th of a meter, so it's only visible to things equally minuscule. In the resulting Kaluza-Klein theory, the fifth dimension is looped into a tiny circle. At every point in space, there's another direction to move, up, down, left, right, forward, back, and"
+    },
+    {
+      "start": 245.7,
+      "end": 276.38,
+      "text": "Momentum in that looped dimension has the exact behavior of electric charge, with the direction of rotation determining the sign of the charge. It was an incredible discovery, and a beautiful one. It even made a prediction, the ratio between the mass of the electric charge and the electron. Assuming the experimentally measured value for the electric charge, the corresponding electron mass should be around 5 kilograms."
+    },
+    {
+      "start": 276.49,
+      "end": 288.86,
+      "text": "Probably wrong, and it's not the only problem with the first version of Kaluza-Klein theory. It also predicted an unknown field, the dilaton field, and a corresponding particle that had never been seen."
+    },
+    {
+      "start": 289.13,
+      "end": 313.18,
+      "text": "It also didn't give anything beyond electromagnetism, but to be fair the other fundamental forces hadn't even been discovered at that stage. These may have seemed like fatal flaws, but we can thank this wrongness for the later development of string theory. People tried various things to fix these issues, for example adding more compact dimensions of various shapes and of course strings."
+    },
+    {
+      "start": 313.18,
+      "end": 326.94,
+      "text": "There are many Kaluza-Klein-inspired theories out there. String theory is just the most famous. So start with Kaluza-Klein, add vibrating strings and exactly the right extraspatial dimensions, and you have string theory."
+    },
+    {
+      "start": 327.01,
+      "end": 353.52,
+      "text": "The last critical ingredient is supersymmetry. This is a theoretical symmetry between bosons and fermions which very elegantly explains certain anomalies like the vast differences in strengths between the fundamental forces. It also introduces fermions to the boson-only version of string theory to give superstring theory. The introduction of supersymmetry along with the discovery of the right symmetries for the extra dimensions"
+    },
+    {
+      "start": 353.52,
+      "end": 380.96,
+      "text": "Sparked the first SuperString revolution of the mid-80s, roughly coinciding with the theatrical release of weird science. Just saying. SuperString started out with incredible promise, and so there was a proliferation of different versions of SuperString theory. It turns out there are five ways to tie SuperString. Type 1, Type 2A and B, and heterotic SO32 and E8 by E8."
+    },
+    {
+      "start": 380.96,
+      "end": 409.11,
+      "text": "Different approaches to getting all of the desired particles out of the basic premise of strings wiggling in 10 dimensions. All required six compactified extra dimensions of space. What differs is the detailed geometries and symmetries of those spaces and the way strings vibrate within them. In fact, these versions appeared fundamentally different from each other, divergent rather than convergent, contradictory even."
+    },
+    {
+      "start": 409.16,
+      "end": 431.93,
+      "text": "Hardly elegant, one might even say ugly or wrong. But the key to their convergence and the return to beauty had already been glimpsed. The various superstring theories exhibited what we call dualities. A duality in physics is when two apparently different mathematical theories proved to represent the same physical process."
+    },
+    {
+      "start": 432.1,
+      "end": 461.95,
+      "text": "These dualities revealed that certain classes of string theory were actually different ways of expressing exactly the same theory. Perhaps there was a glimmer of hope for these divergent versions of string theory after all. To give you a sense of what a duality looks like, let's go back to the good old simplicity of Kaluza-Klein theory, or at least to the simplicity of just one extra circular spatial dimension. In fact, let's simplify even further. Imagine."
+    },
+    {
+      "start": 461.99,
+      "end": 480.99,
+      "text": "Only one extended and one compactified spatial dimension. If the latter is circular, we can get a tube. Our tiny quantum strings can roam that small dimension. They can even wind around it, perhaps multiple times in either direction before forming a closed loop."
+    },
+    {
+      "start": 481.06,
+      "end": 497.02,
+      "text": "The number of times a string winds around this compactified dimension is called its winding number. The energy of such a string depends on the winding number times the radius of the compactified dimension. That makes sense. It basically gives the length of the string."
+    },
+    {
+      "start": 497.29,
+      "end": 516.62,
+      "text": "These strings are vibrating with standing waves like guitar strings and their energy also depends on the frequency of that vibration. That frequency depends on the density of wave cycles on the string. That's just the number of wave cycles around each coil, or the mode number, divided by the radius."
+    },
+    {
+      "start": 516.62,
+      "end": 540.3,
+      "text": "So there are two ways to get a high energy string. Have a large winding number along with a large radius that gives you a long string or have a large mode number with a small radius and that gives you a high frequency vibration. It turns out that mathematically these two are completely equivalent. At least they give exactly the same physics. Either winding number times radius"
+    },
+    {
+      "start": 540.3,
+      "end": 559.77,
+      "text": "Or mode number divided by radius can be used to define the momentum of a particle produced by this string. So you can construct a theory in which momentum increases with the size of the compact dimension or where momentum decreases with that size and both give the same results."
+    },
+    {
+      "start": 559.88,
+      "end": 587.48,
+      "text": "It sounds weird, but this may just have saved string theory. I just described a type of duality, in this case t-duality, short for target space duality. In a duality, two apparently contradictory ways of describing the mechanics of the universe can lead to exactly the same results. The appearance of dualities tells us that we probably can't take our geometric interpretations of the math as seriously as we'd like to."
+    },
+    {
+      "start": 587.75,
+      "end": 617.2,
+      "text": "T-dualities proved that some of these different versions of string theory were actually different expressions of the same theory. The other main type of duality in string theory is S-duality, strong-weak duality. In this case, it's a duality between strongly versus weakly interacting strings. This seems even more contradictory, but it's incredibly powerful. We'll glimpse the mechanics and the implications of S-duality as we look deeper into M-theory and holography."
+    },
+    {
+      "start": 617.2,
+      "end": 647.0,
+      "text": "S-duality provided the final linchpin that demonstrated that the five different types of string theory were all manifestations of the same theory. The guy who ultimately brought it together was Ed Witten. At a string conference in 1995, Witten showed that the disparate string theories were all just different perspectives, different limits or special cases of a single overarching theory. This was M-theory. Where M stands for..."
+    },
+    {
+      "start": 647.49,
+      "end": 668.99,
+      "text": "Really, whatever you want it to. Membrane, magic, mother theory. According to Witten, it's to be decided when the full nature of the theory is understood. We'll come back to M-theory in real detail. But the important thing here is that it adds a single extra dimension to connect all of the five superstring theory types via S-duality."
+    },
+    {
+      "start": 669.06,
+      "end": 691.99,
+      "text": "So whereas the original superstring theories were 10 dimensional with 6 compactified, M theory is 11D with 7 hidden dimensions. Wait, didn't the movie 7 come out in 95 also? Whoa. Well, that all sounds a bit arbitrary. Your theory not working? Just add an extra dimension."
+    },
+    {
+      "start": 692.2,
+      "end": 701.59,
+      "text": "Actually, the realization that superstring theory could be 11-dimensional was a revolution. It sparked the second superstring revolution."
+    },
+    {
+      "start": 701.7,
+      "end": 730.68,
+      "text": "See, in parallel to the development of superstring theory, other physicists had been working on supergravity. For independent reasons that we don't have time to get into, 11 is also the magic number for supergravity dimensions. Supergravity should be the low energy, large scale limit to superstring theory. So it was incredibly exciting that string theory appeared to have an 11 dimensional version, M theory."
+    },
+    {
+      "start": 730.73,
+      "end": 749.34,
+      "text": "to correspond to everyone's favorite 11D supergravity. This convergence of the superstring theories with each other and with supergravity restored the sense of beauty to string theory. It appeared to be on the track to rightness once again. So where did things go wrong?"
+    },
+    {
+      "start": 749.7,
+      "end": 773.65,
+      "text": "Well, in a sense, they were never really right. This M-theory thing, it's still not well defined. It's not solvable using perturbation theory, which doesn't leave much room to explore its implications. In all superstring theories, the extraspatial dimensions are wrapped not in simple loops, but in complicated geometries called Calabi-Yau manifolds."
+    },
+    {
+      "start": 773.65,
+      "end": 787.93,
+      "text": "The behavior of strings in these hyperdimensional surfaces is only understood in idealized cases. For example, sections of these manifolds that can be approximated as simple tubes like in Kaluza-Klein theory."
+    },
+    {
+      "start": 788.23,
+      "end": 816.29,
+      "text": "But more worrying, there are countless possible geometries, countless Calabi-Yau manifolds to choose from. The standard number given is 10 to the power of 500 different topologies. The actual number is a lot higher. This is the string landscape. Each geometry for the compactified dimensions implies a different set of properties for vibrating strings, and so a different family of particles and different laws of physics to go with them."
+    },
+    {
+      "start": 816.29,
+      "end": 840.86,
+      "text": "It seems an impossible task to find which one corresponds to our universe, if any do. This is the impasse. In principle, the standard model lives somewhere in the string landscape. But without knowing the geometry of the extra dimensions, this can't be verified, nor can we make testable predictions beyond the standard model. Well, there is supersymmetry."
+    },
+    {
+      "start": 840.93,
+      "end": 871.13,
+      "text": "Essentially, all string theories require supersymmetry in order to work. Physicists at the Large Hadron Collider had expected to find supersymmetric particles by now. They haven't. There's a hint from cosmic rays. We talked about it earlier. But string theories are still rightly concerned. Their elegant theory, which was converging so beautifully, has stalled. Will they follow the example of Hermann Weil and choose beauty over truth?"
+    },
+    {
+      "start": 871.88,
+      "end": 895.48,
+      "text": "One last word on Weil. His idea of explaining electromagnetism by adding his gauge symmetry to general relativity was wrong, but it inspired the entire field of gauge theory upon which much of our understanding of the quantum world depends. It also gave us the sought-after quantum electromagnetism in the end, just with a slightly different symmetry."
+    },
+    {
+      "start": 895.91,
+      "end": 914.46,
+      "text": "So perhaps string theorists should also stick to their guns. As wrong or incomplete as current string theory may be, it may also be the inevitable early step as we seek an even more beautiful and ultimately more right understanding of spacetime."
+    },
+    {
+      "start": 914.82,
+      "end": 938.02,
+      "text": "Learning the physics required to understand string theory is tough. Thankfully there are online tools that can help, like Brilliant, a problem-solving website that teaches you to tackle difficult topics and think like a scientist by breaking up complexities into understandable pieces. And instead of just passively listening to lectures, you get to master concepts by solving interesting and challenging problems."
+    },
+    {
+      "start": 938.02,
+      "end": 959.45,
+      "text": "So, whether you want to learn about special relativity, quantum physics, or brush up on your complex algebra and differential equations, you can learn more at brilliant.org slash spacetime. Now, before I get to comments, don't forget to check out our all-new spacetime merch store, and if you feel up for it, support us on Patreon. Links in the description."
+    },
+    {
+      "start": 959.62,
+      "end": 988.79,
+      "text": "Now, last week we peered into the looking glass and saw how a universe that's spatially reflected in a mirror has fundamentally different laws of physics to our own. You had your own reflections on the subject. Socks with sandals points out that parity inversion isn't the only thing reflected in a true mirror universe. And that's right, in a perfect reflection of our universe not only are spatial coordinates flipped, charges are also reversed, and in fact time is reversed too."
+    },
+    {
+      "start": 988.97,
+      "end": 1014.27,
+      "text": "Only when you reverse parity charges and time do you get a universe that behaves like ours. One full of mirror-reflected antimatter traveling backwards in time. Or so the CPT theorem tells us, and we'll get back to that real soon. And yes, if matter from that mirror universe broke through and came into contact with ours, it wouldn't be pretty. Infinity years bad luck."
+    },
+    {
+      "start": 1014.34,
+      "end": 1035.64,
+      "text": "William wonders whether the helix of the DNA molecule would be reverse in a mirror universe. Well, I think the answer is both yes and I don't know, depending on how you think about it. William is referring to the fact that DNA always winds in a particular direction. It's chiral and always has the same chirality. We define DNA to be right-handed."
+    },
+    {
+      "start": 1035.72,
+      "end": 1064.99,
+      "text": "So, if you look at DNA in a mirror, it's left-handed. But is its chirality determined by something fundamental about our universe? If DNA forms on another planet, is it always right-handed? Would a parity-reflected universe always have left-handed DNA? Now that's not so obvious. Right-handed DNA is built entirely of right-handed amino acids, but those are in equal abundance to left-handed amino acids in nature. So why only right-handed DNA?"
+    },
+    {
+      "start": 1065.19,
+      "end": 1091.57,
+      "text": "It's likely because the first RNA precursor to DNA, just by chance, happened to form from right-handed amino acids. These could replicate, but only using other right-handed amino acids. After that, right-handed replicators were the only game in town. At least for the Earth. Some of you accused us of filming that episode in a mirror universe. Apparently balls were spinning clockwise when I said counterclockwise. Left became right."
+    },
+    {
+      "start": 1091.57,
+      "end": 1113.47,
+      "text": "And vice versa, on multiple occasions, some of you even heard Yi and Lang instead of Li and Yang. Come on people, if I was in a mirror universe, I'd have a beard, be evil, and be like Australian or something. Anyway, as chiral chauvinist as it seems, I guess you have a right to complain about the handedness. Or as James Driscoll puts it, it's my parity and I'll cry if I want to."
+    }
+  ]
+}

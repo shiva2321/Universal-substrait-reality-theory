@@ -1,0 +1,66 @@
+
+==============================================================================
+Counted proper time (longest chain) in a causal diamond: mean and noise against N
+==============================================================================
+
+d = 2:
+       N        <L>  <L>/N^(1/d)     std L    std/<L>  samples
+     100      16.72       1.6716     1.643     0.0983     4000
+     316      31.52       1.7730     2.128     0.0675     4000
+    1000      58.20       1.8404     2.624     0.0451     3000
+    3162     106.22       1.8890     3.385     0.0319     2000
+   10000     192.19       1.9219     3.920     0.0204     1000
+   31623     346.12       1.9464     4.960     0.0143      500
+  100000     620.68       1.9628     6.311     0.0102      300
+
+d = 3:
+       N        <L>  <L>/N^(1/d)     std L    std/<L>  samples
+     100       7.67       1.6530     0.927     0.1208     1500
+     316      12.16       1.7856     1.056     0.0868      800
+    1000      18.88       1.8883     1.157     0.0613      600
+    3162      28.83       1.9644     1.345     0.0466      400
+   10000      43.86       2.0358     1.446     0.0330      200
+   20000      56.30       2.0741     1.607     0.0285      120
+   50000      77.42       2.1016     1.597     0.0206       80
+  100000      98.17       2.1149     1.589     0.0162       48
+
+d = 4:
+       N        <L>  <L>/N^(1/d)     std L    std/<L>  samples
+     100       4.79       1.5162     0.672     0.1401     1500
+     316       6.94       1.6454     0.685     0.0987      800
+    1000      10.02       1.7809     0.797     0.0796      600
+    3162      14.03       1.8706     0.854     0.0608      400
+   10000      19.61       1.9610     0.907     0.0462      200
+   20000      23.81       2.0020     0.802     0.0337      120
+   50000      30.69       2.0522     0.976     0.0318       80
+  100000      36.83       2.0713     0.753     0.0205       48
+
+==============================================================================
+Exponents (log-log fits over the last five N values)
+==============================================================================
+d = 2:  <L> ~ N^0.5138 (1/d = 0.5000);   sigma_L ~ N^0.186 +- 0.008;   relative noise ~ N^(-0.314)
+d = 3:  <L> ~ N^0.3547 (1/d = 0.3333);   sigma_L ~ N^0.052 +- 0.022;   relative noise ~ N^(-0.282)
+d = 4:  <L> ~ N^0.2797 (1/d = 0.2500);   sigma_L ~ N^-0.016 +- 0.055;   relative noise ~ N^(-0.266)
+(2D: the exact exponent is 1/6 = 0.1667, from Baik-Deift-Johansson; <L> -> 2 sqrt(N) and std -> 0.9018 N^(1/6).)
+2D check at N = 100000: <L>/(2 sqrt N) = 0.9814, std/N^(1/6) = 0.9263 (BDJ limit 0.9018)
+
+==============================================================================
+What this would mean for a real clock (extrapolation, a guess)
+==============================================================================
+Planck time 5.391e-44 s.  A 4D interval of 1 s at one element per Planck 4-volume holds N = 1.55e+172 elements;
+the counted time is ~ c_4 N^(1/4) = 2.28e+43 steps
+best measured clock stability at 1 s: 4.8e-17 (Oelker et al. 2019)
+d = 3: measured relative-noise exponent 0.282; extrapolated relative noise of a 1 s count at Planck density = 1.3e-49
+d = 4: measured relative-noise exponent 0.266; extrapolated relative noise of a 1 s count at Planck density = 5.7e-47
+the clock bound would be reached by an exponent of 0.095; the 4D measured exponent is 0.266
+so, if the 4D noise exponent measured at N <= 2e4 held for 170 more orders, the counted time of a 1 s clock would be
+stable to 5.7e-47: below the 5e-17 clock bound.
+
+Sensitivity: relative noise of a 1 s count against the assumed exponent gamma (rel. noise ~ N^-gamma, rel(N=1e4) = 0.05 as measured in 4D):
+  gamma = 0.050: 1.9e-10
+  gamma = 0.080: 1.8e-15
+  gamma = 0.095: 5.3e-18
+  gamma = 0.120: 3.3e-22
+  gamma = 0.150: 3.0e-27
+  gamma = 0.200: 1.2e-35
+  gamma = 0.250: 4.5e-44

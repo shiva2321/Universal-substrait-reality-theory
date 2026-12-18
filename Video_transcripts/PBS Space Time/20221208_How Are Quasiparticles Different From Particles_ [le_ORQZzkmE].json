@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "video_id": "le_ORQZzkmE",
+    "url": "https://www.youtube.com/watch?v=le_ORQZzkmE",
+    "title": "How Are Quasiparticles Different From Particles?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1003,
+    "upload_date": "20221208",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 15.45,
+  "created_at": "2026-12-14T20:15:05.283796+00:00",
+  "text": "Thank you to MagellanTV for supporting PBS. The device you're watching this video on is best understood by thinking about positive and negative charges moving around a circuit of diodes and transistors, but the only elementary particle actually flowing in that circuit are the negatively charged electrons. And yet those flowing positive charges are there, in the form of a particle you may have never heard of. Your device works because of quasiparticles, a class of strange emergent behaviors of nature that enable our most important technologies and are behind some of the weirdest phenomena that we have ever encountered. Let's begin our discussion of quasiparticles by talking about the particular quasiparticle that lets me talk to you about quasiparticles right now. Electrons, which are regular particles, are pushed around inside electrical circuits, but that's only half the story. In the semiconductors that make up transistors, diodes, and solar cells, the pushing around of a quasiparticle is equally important. Let's look at the material that is central to all modern electronics, silicon. The silicon atom has four electrons in the outer or valence shell. Atoms are most stable with full valence shells, which means 8 electrons. That's why silicon likes to form covalent bonds with 4 other silicons, and each of those with another 4, forming this tetrahedral crystal lattice. We're going to depict this as a square grid in 2D to save on animation costs. The valence electrons are now locked in place by the now full valence energy level. But they can still get bumped up to higher energy states, say by thermal vibrations or in the case of solar cells by a photon, at which point the electron is free to move from atom to atom, for example if pulled by a voltage applied across the silicon. Meanwhile, the gap left by this electron allows some movement in the valence shell. A neighboring electron can move there, and its neighbor can fill the new gap, etc. It looks like the hole moves around, and under a voltage the hole moves in the opposite direction to the flow of electrons. This is our first quasiparticle. It's an electron hole. It has an effective positive charge due to the charge of the nucleus not being properly cancelled by electrons in that location. It even has an effective positive mass. We can model it as though it's a real particle. To see how this quasiparticle is more than just a way of looking at things, consider perhaps the simplest semiconductor device, the diode. Diodes allow current to travel in one direction but not the other. They consist of two layers of silicon. On one side there's an excess of valence electrons, and on the other a deficit. This is achieved by doping. Contaminating each layer by a different element. On one side we sprinkle the silicon lattice with a tiny number of atoms that have five rather than four valence electrons. Phosphorus is a popular choice. Those extra electrons are more free to move around because they aren't part of the crystal bonds. This is an N-type semiconductor. N because the flowing charge is negative. The other side is doped with atoms that have three valence electrons, frequently boron. Now electrons on that side can move a little bit. They can shuffle to fill the gaps in the underfilled valence shells. So we have flowing positively charged electron holes and a p-type semiconductor. In a diode, n and p types are fused together. At the p-n junction, extra electrons in the n-type diffuse into the gaps in the p-type, so we end up with a region where all valence shells are filled so charge can't flow. Apply a voltage in one direction and the holes and the electrons flow away from this junction, expanding the non-conductive region and shutting down the current. But apply a voltage the other way and the electrons and the holes are driven towards the junction, causing it to narrow and the electrons to hop across, enabling the flow of electricity. That's the diode, a valve for electricity. And these PN junctions also drive solar cells, LEDs, and transistors. And they all depend on the behavior of these quasiparticles, these holes. Now you might argue that electron holes are just a convenient way of looking at things, but that they aren't real like electrons are. After all, if you melt the silicon the electrons still exist, but the holes don't. In a sense, that's right. Quasiparticles are emergent from the behavior of a particular configuration of matter, just like states of matter, which we talked about previously. But at the very least, quasiparticles make it much easier to model certain physical processes like semiconductor junctions, and in other cases they are indispensable. Let's explore one of those cases. We'll stick with our silicon crystal. We have one quasiparticle from making a gap in one spot in the electron energy level, but we can make another one by making a very different tweak to the local energy in the crystal. Another way energy can be stored in the lattice is in the vibrational modes of the atoms. Think of the curvalent bonds as springs, so when an atom receives pressure it will move, pressing on the springs and causing other nearby atoms to move as well. In this way vibrational energy can move around the lattice. But this seems a bit more like a sound wave than a particle. In fact, sound waves in solids do propagate exactly like this. But remember that we're dealing at the quantum scale here. Those vibrational modes in the crystal are quantized, similar to electron energy levels. In this case the crystal lattice can vibrate at any frequency, but the amount of energy in each vibrational mode can only go up in discrete chunks. That means vibrational energy also gets transferred in discrete packets. So now we have something like a particle, a quantum of vibrational energy moving around the lattice. I said that sound is transmitted through solids via these vibrations, so this makes the phonon a quantum of a sound wave, similar to how a photon is a quantum of light of an electromagnetic wave. The analogy is not a shallow one. Phonons behave in many ways like light. They travel at the speed of their wave type, sound in this case. They have energies equal to the Planck constant times their frequency. They are boson-like in that you can stack multiple phonons on top of each other in a single vibration. Compare that to electron holes which are fermion-like in that you can only have one at a given spot at one time. As well as being a quantum of sound in solids, they are also the quantum of heat. After all, heat in solids comes from the vibrational motion of its atoms, and that vibration is transferred around by phonons. You can think of sound as being like a coherent beam of phonons, like a laser, while heat is a random buzz of phonons. Understanding the behavior of phonons is critical for understanding the behavior of both sound and heat in solids at the quantum scale. And phonons are also really important for your computer, which as you know can get hot. Energy is often transferred between phonons and other particles, quasi and real. And modeling this is needed for modeling the behavior of heat on the quantum scale. For example, electrons traveling through a circuit encounter resistance. Basically they have collisions, which can be electromagnetic interactions with other electrons, or falling into a hole, etc. In doing so, they can dump their energy into a vibrational mode and create a phonon. This manifests as heat. The heat due to electrical resistance is one of the main limitations on running your computer as fast as you might like to, but quasiparticles can help there too. But before we get to that, a quick recap. We now have two types of quasiparticle. Holes, which are like quasi-electrons, or perhaps quasi-positrons, and we have phonons, which are analogous to photons. Now, elementary particles can be combined into composite particles. For example, an atom is composed of quarks forming the nucleus, and electrons bound to that nucleus by the exchange of virtual photons. Believe it or not, we can create composite quasiparticles in a similar way. And as it happens, the new quasiparticle that we're going to create can help us with this electrical resistance problem. You may have heard of a little something known as superconductivity. When you cool a metal to near absolute zero, the electrical resistance also becomes zero, which in turn creates many cool interactions with electromagnetic fields like levitating magnets, which you can then use to make superfast trains. We'll do a deeper dive into superconductivity another time. Today I just want to show you how this phenomenon is enabled by quasiparticles. Metals form from crystal lattices similar to silicon. But they are much better conductors because they don't use up all of their valence electrons in the bonds of the lattice. At a voltage, and those electrons are free to travel through the structure as electrical current. But of course we have them pesky phonons, which at any significant temperature just add up to a lot of random jiggling of atoms, aka heat. That motion, as we know, causes resistance. Electrons are jostled, exchanging phonons in both directions with the atoms, which prevents a smooth streamlined flow. You might think that cooling down the metal alone would be enough to enable higher conductivity, but it's not the relative stillness of the atoms that does this directly. It's something much more interesting. Very low temperature means few random noisy phonons, which in turn means that coherent structures of phonons become possible. In fact, it becomes possible for the phonons to take on another property analogous to the photon. They become the carrier of a force. In this case, a quasi-force that can actually bind electrons together. Normally, we think of electrons as repelling each other via the electromagnetic force mediated by photons. At the same time, the negatively charged electrons in a metal lattice attract the positive nuclei. The nuclei get tugged a tiny bit in the direction of a free-moving electron, and that tiny increase in positive charge can in turn attract more electrons to that location. Ideally that first electron is part of an electric current, so it just moves along. The nuclei spring back again and actually oscillate. They take a little bit of the original electron's energy in a vibration that's part of a phonon, mixed up and indistinguishable from all the other crazy oscillations across the lattice. Any electrons that were attracted by this momentary convergence of positive charge are jostled so much that this effect is tiny. But if the metal is really, really cold, like near absolute zero, then the phonons induced by this attraction of nuclei to a passing electron can be a dominant vibrational mode of the lattice. A stream of electrons in one direction sets up a sort of resonance in the vibrational modes of the lattice, effectively binding pairs of electrons together. In a very real way, these electrons are bound together by the exchange of phonons, similar to how electrons and nuclei are bound together by the exchange of photons. And this pair of electrons is our next quasi-particle. It's the Cooper pair. Now it's really a fair bit more complex than this. The pairs of electrons are bound over large distances, not separated by single atoms, and it's not simple to say which electron is bound to which other. In fact, a network of Cooper pairs move together in the mutually induced resonant oscillation of the metal lattice. An amazing thing about Cooper pairs is that they behave like bosons. Each electron is spin half, making them fermions, but two electrons together have spin 1, like a photon, and that's for reasons we can't get into. But this means that they act like photons in that many Cooper pairs can occupy the same quantum state. In fact, at very low temperatures, all of the pairs in an enormous network of flowing electrons can all occupy the lowest energy state. They don't have the energy to excite new phonons, and so they don't. This means they stream through the lattice with zero resistance. As I mentioned, there is a lot more to the story of superconductivity, and we will come back to it. And these Cooper pairs are also responsible for superfluidity. They are in general pretty super as far as quasiparticles go. There are many quasiparticles beyond the few that I had time for today. For example, quasiparticles appear in the lattices of quantum spin, like magnons, quanta of waves in that lattice, or skermions, which are localized stable topological field configurations, sort of like knots, all very important for the emerging field of spintronics. In superfluids we have rotons, a quantum of the vortex in the fluid. The roton is a quasiparticle enabled by another quasiparticle, kuba pairs, which in turn are enabled by yet another quasiparticle, the phonon. It seems that quasiparticles can build into complex hierarchies just like regular particles. Which shouldn't be so surprising, because quasiparticles are like regular particles in so many ways. After all, the elementary particles like electrons, photons and quarks are just excitations in the elementary quantum fields. But a field is just some property that can vary over space. Another field could be, say, the number of electrons in the valence shell of a block of silicon. And it turns out that any field, elementary or not, will give rise to particles as long as that field has quantized energy states. A crystal lattice supports many fields. The quantized number of valence electrons, or the many quantized vibrational modes in its bonds. We now know of dozens of quasiparticles, but there are no doubt many more waiting to be discovered. And some may enable new technologies just as cool as the superconductor or as world-changing as the transistor. All part of the magnificent complexity emergent from simple fields spanning spacetime. Thank you to MagellanTV for supporting PBS. Magellan is a documentary streaming service where you can stream thousands of 4K documentaries in genres as varied as science, history, true crime, nature, and of course, space. Magellan adds more than 20 hours of new content weekly, and in the Space Academy you can watch documentaries that explore cosmic ideas. Titles like Other Earth's The Search for Habitable Exoplanets, Planet Hunting with the James Webb Space Telescope, or Killer Asteroids Defending Earth, which looks at how new space missions are being designed to save us from the possibility of world-ending asteroid strikes. And a Magellan membership means you'll never have to watch ads. Plus, MagellanTV offers annual membership gift cards all year long. They're designed to be an easy gift for all kinds of occasions. For more information on membership, go to www.magellantv.com and use code PBS.",
+  "segments": [
+    {
+      "start": 0.07,
+      "end": 25.31,
+      "text": "Thank you to MagellanTV for supporting PBS. The device you're watching this video on is best understood by thinking about positive and negative charges moving around a circuit of diodes and transistors, but the only elementary particle actually flowing in that circuit are the negatively charged electrons. And yet those flowing positive charges are there, in the form of a particle you may have never heard of."
+    },
+    {
+      "start": 25.38,
+      "end": 60.31,
+      "text": "Your device works because of quasiparticles, a class of strange emergent behaviors of nature that enable our most important technologies and are behind some of the weirdest phenomena that we have ever encountered. Let's begin our discussion of quasiparticles by talking about the particular quasiparticle that lets me talk to you about quasiparticles right now. Electrons, which are regular particles, are pushed around inside electrical circuits, but that's only half the story."
+    },
+    {
+      "start": 60.39,
+      "end": 78.52,
+      "text": "In the semiconductors that make up transistors, diodes, and solar cells, the pushing around of a quasiparticle is equally important. Let's look at the material that is central to all modern electronics, silicon. The silicon atom has four electrons in the outer or valence shell."
+    },
+    {
+      "start": 78.6,
+      "end": 105.05,
+      "text": "Atoms are most stable with full valence shells, which means 8 electrons. That's why silicon likes to form covalent bonds with 4 other silicons, and each of those with another 4, forming this tetrahedral crystal lattice. We're going to depict this as a square grid in 2D to save on animation costs. The valence electrons are now locked in place by the now full valence energy level."
+    },
+    {
+      "start": 105.19,
+      "end": 133.11,
+      "text": "But they can still get bumped up to higher energy states, say by thermal vibrations or in the case of solar cells by a photon, at which point the electron is free to move from atom to atom, for example if pulled by a voltage applied across the silicon. Meanwhile, the gap left by this electron allows some movement in the valence shell. A neighboring electron can move there, and its neighbor can fill the new gap, etc."
+    },
+    {
+      "start": 133.29,
+      "end": 156.95,
+      "text": "It looks like the hole moves around, and under a voltage the hole moves in the opposite direction to the flow of electrons. This is our first quasiparticle. It's an electron hole. It has an effective positive charge due to the charge of the nucleus not being properly cancelled by electrons in that location. It even has an effective positive mass."
+    },
+    {
+      "start": 157.03,
+      "end": 184.22,
+      "text": "We can model it as though it's a real particle. To see how this quasiparticle is more than just a way of looking at things, consider perhaps the simplest semiconductor device, the diode. Diodes allow current to travel in one direction but not the other. They consist of two layers of silicon. On one side there's an excess of valence electrons, and on the other a deficit. This is achieved by doping."
+    },
+    {
+      "start": 184.29,
+      "end": 211.82,
+      "text": "Contaminating each layer by a different element. On one side we sprinkle the silicon lattice with a tiny number of atoms that have five rather than four valence electrons. Phosphorus is a popular choice. Those extra electrons are more free to move around because they aren't part of the crystal bonds. This is an N-type semiconductor. N because the flowing charge is negative. The other side is doped with atoms that have three valence electrons, frequently boron."
+    },
+    {
+      "start": 211.82,
+      "end": 239.39,
+      "text": "Now electrons on that side can move a little bit. They can shuffle to fill the gaps in the underfilled valence shells. So we have flowing positively charged electron holes and a p-type semiconductor. In a diode, n and p types are fused together. At the p-n junction, extra electrons in the n-type diffuse into the gaps in the p-type, so we end up with a region where all valence shells are filled so charge can't flow."
+    },
+    {
+      "start": 239.81,
+      "end": 259.77,
+      "text": "Apply a voltage in one direction and the holes and the electrons flow away from this junction, expanding the non-conductive region and shutting down the current. But apply a voltage the other way and the electrons and the holes are driven towards the junction, causing it to narrow and the electrons to hop across, enabling the flow of electricity."
+    },
+    {
+      "start": 259.91,
+      "end": 284.92,
+      "text": "That's the diode, a valve for electricity. And these PN junctions also drive solar cells, LEDs, and transistors. And they all depend on the behavior of these quasiparticles, these holes. Now you might argue that electron holes are just a convenient way of looking at things, but that they aren't real like electrons are. After all, if you melt the silicon the electrons still exist, but the holes don't."
+    },
+    {
+      "start": 285.0,
+      "end": 310.62,
+      "text": "In a sense, that's right. Quasiparticles are emergent from the behavior of a particular configuration of matter, just like states of matter, which we talked about previously. But at the very least, quasiparticles make it much easier to model certain physical processes like semiconductor junctions, and in other cases they are indispensable. Let's explore one of those cases. We'll stick with our silicon crystal."
+    },
+    {
+      "start": 310.69,
+      "end": 339.29,
+      "text": "We have one quasiparticle from making a gap in one spot in the electron energy level, but we can make another one by making a very different tweak to the local energy in the crystal. Another way energy can be stored in the lattice is in the vibrational modes of the atoms. Think of the curvalent bonds as springs, so when an atom receives pressure it will move, pressing on the springs and causing other nearby atoms to move as well."
+    },
+    {
+      "start": 339.33,
+      "end": 354.97,
+      "text": "In this way vibrational energy can move around the lattice. But this seems a bit more like a sound wave than a particle. In fact, sound waves in solids do propagate exactly like this. But remember that we're dealing at the quantum scale here."
+    },
+    {
+      "start": 355.24,
+      "end": 385.75,
+      "text": "Those vibrational modes in the crystal are quantized, similar to electron energy levels. In this case the crystal lattice can vibrate at any frequency, but the amount of energy in each vibrational mode can only go up in discrete chunks. That means vibrational energy also gets transferred in discrete packets. So now we have something like a particle, a quantum of vibrational energy moving around the lattice."
+    },
+    {
+      "start": 386.05,
+      "end": 412.57,
+      "text": "I said that sound is transmitted through solids via these vibrations, so this makes the phonon a quantum of a sound wave, similar to how a photon is a quantum of light of an electromagnetic wave. The analogy is not a shallow one. Phonons behave in many ways like light. They travel at the speed of their wave type, sound in this case. They have energies equal to the Planck constant times their frequency."
+    },
+    {
+      "start": 413.0,
+      "end": 441.02,
+      "text": "They are boson-like in that you can stack multiple phonons on top of each other in a single vibration. Compare that to electron holes which are fermion-like in that you can only have one at a given spot at one time. As well as being a quantum of sound in solids, they are also the quantum of heat. After all, heat in solids comes from the vibrational motion of its atoms, and that vibration is transferred around by phonons."
+    },
+    {
+      "start": 441.09,
+      "end": 470.71,
+      "text": "You can think of sound as being like a coherent beam of phonons, like a laser, while heat is a random buzz of phonons. Understanding the behavior of phonons is critical for understanding the behavior of both sound and heat in solids at the quantum scale. And phonons are also really important for your computer, which as you know can get hot. Energy is often transferred between phonons and other particles, quasi and real."
+    },
+    {
+      "start": 470.79,
+      "end": 497.21,
+      "text": "And modeling this is needed for modeling the behavior of heat on the quantum scale. For example, electrons traveling through a circuit encounter resistance. Basically they have collisions, which can be electromagnetic interactions with other electrons, or falling into a hole, etc. In doing so, they can dump their energy into a vibrational mode and create a phonon. This manifests as heat."
+    },
+    {
+      "start": 497.54,
+      "end": 520.79,
+      "text": "The heat due to electrical resistance is one of the main limitations on running your computer as fast as you might like to, but quasiparticles can help there too. But before we get to that, a quick recap. We now have two types of quasiparticle. Holes, which are like quasi-electrons, or perhaps quasi-positrons, and we have phonons, which are analogous to photons."
+    },
+    {
+      "start": 520.84,
+      "end": 548.95,
+      "text": "Now, elementary particles can be combined into composite particles. For example, an atom is composed of quarks forming the nucleus, and electrons bound to that nucleus by the exchange of virtual photons. Believe it or not, we can create composite quasiparticles in a similar way. And as it happens, the new quasiparticle that we're going to create can help us with this electrical resistance problem. You may have heard of a little something known as superconductivity."
+    },
+    {
+      "start": 549.06,
+      "end": 576.44,
+      "text": "When you cool a metal to near absolute zero, the electrical resistance also becomes zero, which in turn creates many cool interactions with electromagnetic fields like levitating magnets, which you can then use to make superfast trains. We'll do a deeper dive into superconductivity another time. Today I just want to show you how this phenomenon is enabled by quasiparticles. Metals form from crystal lattices similar to silicon."
+    },
+    {
+      "start": 576.52,
+      "end": 599.74,
+      "text": "But they are much better conductors because they don't use up all of their valence electrons in the bonds of the lattice. At a voltage, and those electrons are free to travel through the structure as electrical current. But of course we have them pesky phonons, which at any significant temperature just add up to a lot of random jiggling of atoms, aka heat."
+    },
+    {
+      "start": 599.78,
+      "end": 622.14,
+      "text": "That motion, as we know, causes resistance. Electrons are jostled, exchanging phonons in both directions with the atoms, which prevents a smooth streamlined flow. You might think that cooling down the metal alone would be enough to enable higher conductivity, but it's not the relative stillness of the atoms that does this directly. It's something much more interesting."
+    },
+    {
+      "start": 622.47,
+      "end": 650.2,
+      "text": "Very low temperature means few random noisy phonons, which in turn means that coherent structures of phonons become possible. In fact, it becomes possible for the phonons to take on another property analogous to the photon. They become the carrier of a force. In this case, a quasi-force that can actually bind electrons together. Normally, we think of electrons as repelling each other via the electromagnetic force mediated by photons."
+    },
+    {
+      "start": 650.31,
+      "end": 671.8,
+      "text": "At the same time, the negatively charged electrons in a metal lattice attract the positive nuclei. The nuclei get tugged a tiny bit in the direction of a free-moving electron, and that tiny increase in positive charge can in turn attract more electrons to that location. Ideally that first electron is part of an electric current, so it just moves along."
+    },
+    {
+      "start": 671.88,
+      "end": 685.75,
+      "text": "The nuclei spring back again and actually oscillate. They take a little bit of the original electron's energy in a vibration that's part of a phonon, mixed up and indistinguishable from all the other crazy oscillations across the lattice."
+    },
+    {
+      "start": 685.93,
+      "end": 707.23,
+      "text": "Any electrons that were attracted by this momentary convergence of positive charge are jostled so much that this effect is tiny. But if the metal is really, really cold, like near absolute zero, then the phonons induced by this attraction of nuclei to a passing electron can be a dominant vibrational mode of the lattice."
+    },
+    {
+      "start": 707.27,
+      "end": 732.41,
+      "text": "A stream of electrons in one direction sets up a sort of resonance in the vibrational modes of the lattice, effectively binding pairs of electrons together. In a very real way, these electrons are bound together by the exchange of phonons, similar to how electrons and nuclei are bound together by the exchange of photons. And this pair of electrons is our next quasi-particle. It's the Cooper pair."
+    },
+    {
+      "start": 732.93,
+      "end": 753.08,
+      "text": "Now it's really a fair bit more complex than this. The pairs of electrons are bound over large distances, not separated by single atoms, and it's not simple to say which electron is bound to which other. In fact, a network of Cooper pairs move together in the mutually induced resonant oscillation of the metal lattice."
+    },
+    {
+      "start": 753.13,
+      "end": 783.1,
+      "text": "An amazing thing about Cooper pairs is that they behave like bosons. Each electron is spin half, making them fermions, but two electrons together have spin 1, like a photon, and that's for reasons we can't get into. But this means that they act like photons in that many Cooper pairs can occupy the same quantum state. In fact, at very low temperatures, all of the pairs in an enormous network of flowing electrons can all occupy the lowest energy state."
+    },
+    {
+      "start": 783.4,
+      "end": 803.32,
+      "text": "They don't have the energy to excite new phonons, and so they don't. This means they stream through the lattice with zero resistance. As I mentioned, there is a lot more to the story of superconductivity, and we will come back to it. And these Cooper pairs are also responsible for superfluidity."
+    },
+    {
+      "start": 803.65,
+      "end": 831.42,
+      "text": "They are in general pretty super as far as quasiparticles go. There are many quasiparticles beyond the few that I had time for today. For example, quasiparticles appear in the lattices of quantum spin, like magnons, quanta of waves in that lattice, or skermions, which are localized stable topological field configurations, sort of like knots, all very important for the emerging field of spintronics."
+    },
+    {
+      "start": 831.42,
+      "end": 859.71,
+      "text": "In superfluids we have rotons, a quantum of the vortex in the fluid. The roton is a quasiparticle enabled by another quasiparticle, kuba pairs, which in turn are enabled by yet another quasiparticle, the phonon. It seems that quasiparticles can build into complex hierarchies just like regular particles. Which shouldn't be so surprising, because quasiparticles are like regular particles in so many ways."
+    },
+    {
+      "start": 860.01,
+      "end": 878.59,
+      "text": "After all, the elementary particles like electrons, photons and quarks are just excitations in the elementary quantum fields. But a field is just some property that can vary over space. Another field could be, say, the number of electrons in the valence shell of a block of silicon."
+    },
+    {
+      "start": 878.92,
+      "end": 897.47,
+      "text": "And it turns out that any field, elementary or not, will give rise to particles as long as that field has quantized energy states. A crystal lattice supports many fields. The quantized number of valence electrons, or the many quantized vibrational modes in its bonds."
+    },
+    {
+      "start": 897.51,
+      "end": 910.71,
+      "text": "We now know of dozens of quasiparticles, but there are no doubt many more waiting to be discovered. And some may enable new technologies just as cool as the superconductor or as world-changing as the transistor."
+    },
+    {
+      "start": 910.76,
+      "end": 932.03,
+      "text": "All part of the magnificent complexity emergent from simple fields spanning spacetime. Thank you to MagellanTV for supporting PBS. Magellan is a documentary streaming service where you can stream thousands of 4K documentaries in genres as varied as science, history, true crime, nature, and of course, space."
+    },
+    {
+      "start": 932.17,
+      "end": 956.19,
+      "text": "Magellan adds more than 20 hours of new content weekly, and in the Space Academy you can watch documentaries that explore cosmic ideas. Titles like Other Earth's The Search for Habitable Exoplanets, Planet Hunting with the James Webb Space Telescope, or Killer Asteroids Defending Earth, which looks at how new space missions are being designed to save us from the possibility of world-ending asteroid strikes."
+    },
+    {
+      "start": 956.33,
+      "end": 973.82,
+      "text": "And a Magellan membership means you'll never have to watch ads. Plus, MagellanTV offers annual membership gift cards all year long. They're designed to be an easy gift for all kinds of occasions. For more information on membership, go to www.magellantv.com and use code PBS."
+    }
+  ]
+}

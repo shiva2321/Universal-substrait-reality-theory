@@ -1,0 +1,59 @@
+
+==============================================================================
+r340 / E335  Compact U(1) lattice gauge theory: where does the Coulomb phase end, and does it depend on the action?
+==============================================================================
+Metropolis, 4D periodic L^4, hot (random) and cold (ordered) starts, discarding the first third of the sweeps; <cos(plaquette)>:
+
+Wilson action  S = -beta sum cos(theta_p)
+  L = 6      beta    <P> hot start   <P> cold start    difference
+          0.980      0.5489          0.5497          +0.0008
+          1.000      0.6217          0.5940          -0.0277
+          1.005      0.6280          0.6279          -0.0001
+          1.010      0.6535          0.6549          +0.0014
+          1.015      0.6654          0.6673          +0.0019
+          1.020      0.6702          0.6692          -0.0009
+          1.040      0.6856          0.6848          -0.0007
+          -> no hysteresis at this run length; steepest rise of <P> between beta = 1.005 and 1.010, beta_c about 1.007
+  L = 8      beta    <P> hot start   <P> cold start    difference
+          0.980      0.5494          0.5506          +0.0013
+          1.000      0.5855          0.5849          -0.0006
+          1.005      0.5986          0.5971          -0.0015
+          1.010      0.6537          0.6579          +0.0043
+          1.015      0.6630          0.6623          -0.0007
+          1.020      0.6676          0.6682          +0.0006
+          1.040      0.6843          0.6848          +0.0005
+          -> chains disagree for beta in [1.010, 1.010]: hysteresis window, beta_c about 1.010
+
+Villain action  exp(-S) = prod_p sum_n exp(-beta/2 (theta_p - 2 pi n)^2)
+  L = 6      beta    <P> hot start   <P> cold start    difference
+          0.560      0.4608          0.4615          +0.0007
+          0.600      0.5143          0.5142          -0.0001
+          0.620      0.5487          0.5488          +0.0001
+          0.640      0.6155          0.6211          +0.0056
+          0.660      0.6566          0.6563          -0.0003
+          0.680      0.6717          0.6715          -0.0002
+          0.720      0.6946          0.6946          +0.0000
+          -> chains disagree for beta in [0.640, 0.640]: hysteresis window, beta_c about 0.640
+  L = 8      beta    <P> hot start   <P> cold start    difference
+          0.560      0.4607          0.4609          +0.0002
+          0.600      0.5147          0.5140          -0.0007
+          0.620      0.5469          0.5493          +0.0024
+          0.640      0.6030          0.6129          +0.0099
+          0.660      0.6552          0.6554          +0.0003
+          0.680      0.6704          0.6715          +0.0010
+          0.720      0.6938          0.6948          +0.0010
+          -> chains disagree for beta in [0.640, 0.640]: hysteresis window, beta_c about 0.640
+
+Coupling at the transition (weak-coupling normalisation beta = 1/e^2, alpha = e^2/(4 pi) = 1/(4 pi beta)):
+  action   L   beta_c    e^2_c    alpha_c   1/alpha_c    literature
+  Wilson  6   1.007   0.993    0.0790    12.7       
+  Wilson  8   1.010   0.990    0.0788    12.7       Wilson: 1.0111(1) (Arnold, Lippert, Neuhaus, Schilling 2003)
+  Villain 6   0.640   1.562    0.1243    8.0       
+  Villain 8   0.640   1.562    0.1243    8.0       Villain: about 0.64 (Jersak, Lang, Neuhaus 1985; weakly first order)
+  (beta grid spacing 0.005 to 0.02 and hot/cold chains of 6000-10000 sweeps: beta_c is good to about +-0.01 for Wilson and +-0.02 for Villain, so
+   the ratio of the two critical couplings lies between 1.5 and 1.65.  The Wilson value agrees with 1.0111 and the Villain value with 0.64.)
+
+  The same continuum theory (identical at weak coupling), two natural lattice actions: critical alpha 0.079 (Wilson) and 0.124 (Villain):
+  a factor 1.58 between them.  So the medium's self-selected critical coupling is action dependent: it is an upper bound on alpha at the grain,
+  not a value, and its size (1/13 to 1/8) is 11 to 17 times the measured 1/137 and 4.3 to 6.8 times the grain value 1/55 found in r335.
+  The fine-structure constant is therefore far inside the Coulomb phase (weak coupling), where the lattice cannot select it.

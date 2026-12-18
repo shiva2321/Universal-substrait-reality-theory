@@ -1,0 +1,209 @@
+{
+  "metadata": {
+    "video_id": "HlNKj0K_3FY",
+    "url": "https://www.youtube.com/watch?v=HlNKj0K_3FY",
+    "title": "The Most Important Satellite You’ve (Probably) Never Heard Of",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 905,
+    "upload_date": "20250904",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 14.524,
+  "created_at": "2026-12-14T19:38:59.065403+00:00",
+  "text": "Thank you to Delete.me for their support of PBS. One of the most important reasons we go to space is to know our own planet better. Today I'm going to tell you about an orbiting facility that literally watches Earth's cities and biosphere breathe and grow and die with incredible resolution. I'll talk about its profound existential and economic importance, and why it's in danger of being lost. Hey everyone, before we get started I wanted to let you know that August 8th was the 94th birthday of Sir Roger Penrose. The work of Sir Roger and his famous Penrose diagram have been an important part of space-time, and to celebrate we have a limited edition Penrose diagram pin. This pin is based off our original design for the Penrose diagram. The pin will only be available via presale through mid-September. We're also offering 10% off for the first 24 hours, as well as 5% off all Penrose inspired merch. There are links to the merch store in the description. Now, on to the episode. Look again at that dot. That's here. That's home. That's us. In 1990, Carl Sagan asked NASA to turn the Voyager 1 spacecraft around for one last snapshot of its planet of origin before it began its long cold journey towards interstellar space. The result was this image, dubbed the Pale Blue Dot. And if you haven't heard Sagan's full speech and want some existential shivers, there's a link in the description. We normally think of astrophysics as an outward looking science, but one of the most important reasons to look outward is to better understand ourselves, and one of the most important reasons to build telescopes in space is to keep a careful eye on the most precious planet in the universe, our own Earth. Historically, a lot of this good work has fallen to NASA because no one else has the same level of joint expertise and experience in both rocket science and planetary science. One of NASA's Earth-watching programs is the Orbiting Carbon Observatory, the OCO program, which is dedicated to high-sensitivity, high-resolution observations of atmospheric carbon dioxide. The program stumbled at first. OCO-1 never quite made it to orbit after its launch vehicle fairing failed to separate. That was in 2009. OCO-2 launched successfully in 2014, and with the spare parts from both 1 and 2, NASA managed to assemble a third instrument, OCO-3, which now resides on the International Space Station. In fact, OCO-3 wouldn't exist if OCO-1 hadn't failed, so silver lining? From now on, if I'm referring to both OCO-2 and OCO-3, I'll just say OCO. Despite the rocky start, OCO is performing quite a bit better than expected. In fact, it has a pretty remarkable ability that wasn't even planned, and I'll come back to that. But first, the specs. OCO2 is part of the A-Train, a close-flying chain of Earth-observing satellites. This satellite constellation flies a near-polar 100-ish minute orbit at around 700km. The orbit is sun-synchronous, which means the path maintains its orientation relative to the sun, and that helps with the consistency of OCO2's measurements. OCO3, being on the International Space Station, has a lower faster orbit. Together, the OCOs produce high-resolution maps of CO2 density across the planet. So how do they do this? When sunlight passes through the atmosphere, reflects off the surface, and then passes back through the atmosphere, each type of molecule absorbs a particular set of wavelengths, revealing absorption lines. We see a sort of barcode when that light is broken into a spectrum. OCO captures the spectrum around two of the infrared CO2 and around one of the oxygen lines. The depth of the lines is sensitive to the number of molecules While the line widths carries information about pressure and temperature. The oxygen line is useful for things like path length and geometry. With these data, the OCO pipeline applies sophisticated physics like radiative transfer models to solve an inverse problem, asking the question what CO2 profile best explains these spectra given the viewing geometry. The result is a stunningly precise average density of CO2 along the column of each observation. These measurements allow OCO to map CO2 column density with a spatial resolution of a few kilometers and a sensitivity of around a part per million. This reveals the sources and sinks of atmospheric carbon down to neighborhood level precision, and it does this frequently enough to see seasonal swings and year-to-year anomalies. Combined with other atmospheric data, OCO's observations are used to build highly detailed models of the circulation of CO2 around the globe. This is important for knowing not just where CO2 is being produced, but also where it ends up. When OCO2 launched, it executed its intended functions exactly as planned. And then it revealed an ability that no one expected. It could literally see plants breathing. Photosynthesis. When chlorophyll is energized by incoming light, most of it goes to fueling the plant, but some of that energy is quickly re-emitted as infrared light. Now, sunlight that is simply reflected off the Earth's surface retains the dark absorption lines of the incoming sunlight. But this photosynthetic glow partially fills in those dark bands, allowing OCO to measure this Solar induced fluorescence. In this way we can now measure when and how efficiently plants are breathing. This has broad and incredibly powerful applications. Combined with other data, OCO allows us to watch the natural daily and seasonal shifts in plant metabolism across the globe. It also allows us to monitor the health of critical photosynthesizing systems from forests to savannas to ocean algae and agriculture. For example, OCO facilitates the prediction and assessment of oncoming droughts in a way that was previously impossible. A plant's photosynthesis efficiency drops very quickly in response to stress, for example due to the heat and dryness that precedes a drought. And these changes happen before there's any visible change in the plant life. Because OCO can monitor photosynthesis, it can track how vegetation is responding to harsh conditions. In fact, it's that response of vegetation that often worsens and even causes the drought. So when temperatures rise before a drought, plants actually become more productive and in the process draw water down into the ground. When temperatures then spike, soil moisture has become dangerously low, leading to the onset of flash drought in mere days. SIF monitoring is our best tool for catching this dangerous cycle before it happens. And it's not just security from catastrophic crop failure. OCO also enables us to perform highly nuanced measurements of plant metabolism, which lets us assess stress, forecast growth, and generally do global vegetation health monitoring. Arguably, the most important application of this is in crop yields. OCO's SIF data has been used to predict US corn belt crop yields down to the county level. It can do this with better accuracy than current USDA methods, and also much sooner. It's actually hard to overstate the importance of this. Besides the obvious fact that we have a lot of people to feed, agriculture is an enormous part of the economy. In the US, agriculture and its dependent industries represent several hundred billion to one and a half trillion dollars in Economic activity, depending on how you count, and also employs tens of millions of people. More reliable crop yield predictions is ultimately important for everyone, and this benefit is very much weighted to rural communities, and farmers in particular. For example, they often rely on futures contracts, payments based on crop yield predictions to finance their efforts. Better yield predictions means better financial security for farmers, and better food security for everyone. A primary goal of the OCO program was to track CO2 for the purpose of climate change modeling and mitigation, however the program is and always was way broader than this, and It would be a no-brainer even without the climate factor. OCO can pinpoint carbon sources and plant metabolic activity, which can be a powerful strategic tool both for geopolitical and humanitarian reasons. For example, it enables us to keep track of carbon-intensive activity like urban or industrial development, whether of friends or rivals. With remarkable resolution, it would literally be able to see a single new power plant or large factory no matter how well it was hidden from our regular cameras in the sky. Crop failure and the potential resulting famines and refugee crises. Regardless of what you think we should do about such things, it's always better to know in advance. And heaven forbid a major conflict breaks out between world powers, but if that happens it seems prudent to retain the ability to sense new industrial buildup, shifts in land use, supply chains, etc. Efforts that might otherwise be screened from direct observation. It's amazing that we have this capability at all. Currently, both OCO2 and 3 are in perfect working order and could run well into the 2030s and further. They were a substantial investment to build at around $750 million. However, the ongoing cost is relatively cheap, with a combined budget of $16.4 million proposed for this year. That's a tiny fraction of the potential returns for their benefit to agriculture alone. To say nothing of the much larger cost-risk analysis against Existential concerns like environmental and food security and even defense concerns. Let me re-serate, no nation other than the US nor private organizations have anything approaching the capabilities of the OCO program. Nonetheless, OCO was zeroed out in the White House's budget request for NASA this year, 2025. NASA's OCO team has been directed to plan for a mission closeout that means switching off OCO3 and deorbiting OCO2, burning it up in the atmosphere. This still needs to be approved by Congress, so it's not quite a done deal, but there's a fair chance that all of these amazing capabilities you just learned about will literally go up in flames. It's not too late, but it will be soon. Now, it is possible to build and launch new facilities. There was a plan to build GEOCARB, a satellite with expanded sensitivities to sit in geostationary orbit over the Americas. It would have been a great compliment to OCO because it would increase the resolution in NASA's home continent while OCO continues its global surveillance. The project was cancelled due to cost overruns, so currently there are no plans for new OCO-like facilities. If we ever do replace OCO, we'd be much, much better off replacing it while OCO is still running. The program now has a decade-long baseline of global monitoring. Shutting that down means breaking a continuous time series that future satellites will need for cross-calibration and continuity. From a data analyst perspective, that cross-calibration is incredibly important, to say nothing of the importance of continuity from a security perspective. Look, of course hard decisions need to be made when balancing a budget, but those decisions also need some economic foresight, and the potential value of OCO can't be overstated even if we only care about the economic return. Sagan usually says it best. Our planet is a lonely speck in the great enveloping cosmic dark. In our obscurity, in all this vastness, there is no hint that help will come from elsewhere to save us from ourselves. NASA's oft-stated prime directive is to explore the unknown in air and space, innovate for the benefit of humanity and inspire the world through discovery. The image of the Earth as a lonely blue speck, barely a pixel across, surrounded by the vast emptiness of space certainly does that. So does OCO's exquisitely resolved surveillance of a living, breathing planetary biosphere, our only known refuge in a vast and inhospitable space-time. Thank you to Delete Me for supporting PBS. Delete Me helps protect you from more than 800 data brokers. Data brokers are companies that scrape public records, mine social media, and buy commercial data to build and sell detailed profiles, often without individuals ever knowing. How does it work? Well, the platform searches through hundreds of data broker sites, identifies where your information is exposed, and issues official removal requests. But they don't just remove your information once. Delete.me keeps monitoring, so if a site tries to slip your details back online, they'll work to remove it again. You'll also get Regular privacy reports showing exactly where your info was found and removed, plus a dashboard for business customers to track progress across their teams. With a family plan, these protections extend to linked household members, reducing the chance brokers can map your connections. Get 20% off any Delete.me consumer or family plan at joindeleteme.com slash spacetime with promo code spacetime. There's a link in the description.",
+  "segments": [
+    {
+      "start": 0.01,
+      "end": 25.66,
+      "text": "Thank you to Delete.me for their support of PBS. One of the most important reasons we go to space is to know our own planet better. Today I'm going to tell you about an orbiting facility that literally watches Earth's cities and biosphere breathe and grow and die with incredible resolution. I'll talk about its profound existential and economic importance, and why it's in danger of being lost."
+    },
+    {
+      "start": 32.04,
+      "end": 52.57,
+      "text": "Hey everyone, before we get started I wanted to let you know that August 8th was the 94th birthday of Sir Roger Penrose. The work of Sir Roger and his famous Penrose diagram have been an important part of space-time, and to celebrate we have a limited edition Penrose diagram pin. This pin is based off our original design for the Penrose diagram."
+    },
+    {
+      "start": 52.93,
+      "end": 74.36,
+      "text": "The pin will only be available via presale through mid-September. We're also offering 10% off for the first 24 hours, as well as 5% off all Penrose inspired merch. There are links to the merch store in the description. Now, on to the episode. Look again at that dot. That's here. That's home. That's us."
+    },
+    {
+      "start": 74.66,
+      "end": 95.29,
+      "text": "In 1990, Carl Sagan asked NASA to turn the Voyager 1 spacecraft around for one last snapshot of its planet of origin before it began its long cold journey towards interstellar space. The result was this image, dubbed the Pale Blue Dot. And if you haven't heard Sagan's full speech and want some existential shivers, there's a link in the description."
+    },
+    {
+      "start": 95.65,
+      "end": 125.53,
+      "text": "We normally think of astrophysics as an outward looking science, but one of the most important reasons to look outward is to better understand ourselves, and one of the most important reasons to build telescopes in space is to keep a careful eye on the most precious planet in the universe, our own Earth. Historically, a lot of this good work has fallen to NASA because no one else has the same level of joint expertise and experience in both rocket science and planetary science."
+    },
+    {
+      "start": 125.99,
+      "end": 149.02,
+      "text": "One of NASA's Earth-watching programs is the Orbiting Carbon Observatory, the OCO program, which is dedicated to high-sensitivity, high-resolution observations of atmospheric carbon dioxide. The program stumbled at first. OCO-1 never quite made it to orbit after its launch vehicle fairing failed to separate. That was in 2009."
+    },
+    {
+      "start": 149.02,
+      "end": 171.1,
+      "text": "OCO-2 launched successfully in 2014, and with the spare parts from both 1 and 2, NASA managed to assemble a third instrument, OCO-3, which now resides on the International Space Station. In fact, OCO-3 wouldn't exist if OCO-1 hadn't failed, so silver lining? From now on, if I'm referring to both OCO-2 and OCO-3, I'll just say OCO."
+    },
+    {
+      "start": 171.37,
+      "end": 195.68,
+      "text": "Despite the rocky start, OCO is performing quite a bit better than expected. In fact, it has a pretty remarkable ability that wasn't even planned, and I'll come back to that. But first, the specs. OCO2 is part of the A-Train, a close-flying chain of Earth-observing satellites. This satellite constellation flies a near-polar 100-ish minute orbit at around 700km."
+    },
+    {
+      "start": 195.68,
+      "end": 216.57,
+      "text": "The orbit is sun-synchronous, which means the path maintains its orientation relative to the sun, and that helps with the consistency of OCO2's measurements. OCO3, being on the International Space Station, has a lower faster orbit. Together, the OCOs produce high-resolution maps of CO2 density across the planet."
+    },
+    {
+      "start": 216.71,
+      "end": 243.82,
+      "text": "So how do they do this? When sunlight passes through the atmosphere, reflects off the surface, and then passes back through the atmosphere, each type of molecule absorbs a particular set of wavelengths, revealing absorption lines. We see a sort of barcode when that light is broken into a spectrum. OCO captures the spectrum around two of the infrared CO2 and around one of the oxygen lines. The depth of the lines is sensitive to the number of molecules"
+    },
+    {
+      "start": 243.82,
+      "end": 252.15,
+      "text": "While the line widths carries information about pressure and temperature. The oxygen line is useful for things like path length and geometry."
+    },
+    {
+      "start": 252.2,
+      "end": 275.67,
+      "text": "With these data, the OCO pipeline applies sophisticated physics like radiative transfer models to solve an inverse problem, asking the question what CO2 profile best explains these spectra given the viewing geometry. The result is a stunningly precise average density of CO2 along the column of each observation."
+    },
+    {
+      "start": 276.23,
+      "end": 298.43,
+      "text": "These measurements allow OCO to map CO2 column density with a spatial resolution of a few kilometers and a sensitivity of around a part per million. This reveals the sources and sinks of atmospheric carbon down to neighborhood level precision, and it does this frequently enough to see seasonal swings and year-to-year anomalies."
+    },
+    {
+      "start": 298.6,
+      "end": 328.24,
+      "text": "Combined with other atmospheric data, OCO's observations are used to build highly detailed models of the circulation of CO2 around the globe. This is important for knowing not just where CO2 is being produced, but also where it ends up. When OCO2 launched, it executed its intended functions exactly as planned. And then it revealed an ability that no one expected. It could literally see plants breathing."
+    },
+    {
+      "start": 328.24,
+      "end": 354.77,
+      "text": "Photosynthesis. When chlorophyll is energized by incoming light, most of it goes to fueling the plant, but some of that energy is quickly re-emitted as infrared light. Now, sunlight that is simply reflected off the Earth's surface retains the dark absorption lines of the incoming sunlight. But this photosynthetic glow partially fills in those dark bands, allowing OCO to measure this"
+    },
+    {
+      "start": 354.77,
+      "end": 367.73,
+      "text": "Solar induced fluorescence. In this way we can now measure when and how efficiently plants are breathing. This has broad and incredibly powerful applications."
+    },
+    {
+      "start": 367.73,
+      "end": 393.4,
+      "text": "Combined with other data, OCO allows us to watch the natural daily and seasonal shifts in plant metabolism across the globe. It also allows us to monitor the health of critical photosynthesizing systems from forests to savannas to ocean algae and agriculture. For example, OCO facilitates the prediction and assessment of oncoming droughts in a way that was previously impossible."
+    },
+    {
+      "start": 393.48,
+      "end": 407.35,
+      "text": "A plant's photosynthesis efficiency drops very quickly in response to stress, for example due to the heat and dryness that precedes a drought. And these changes happen before there's any visible change in the plant life."
+    },
+    {
+      "start": 407.59,
+      "end": 437.31,
+      "text": "Because OCO can monitor photosynthesis, it can track how vegetation is responding to harsh conditions. In fact, it's that response of vegetation that often worsens and even causes the drought. So when temperatures rise before a drought, plants actually become more productive and in the process draw water down into the ground. When temperatures then spike, soil moisture has become dangerously low, leading to the onset of flash drought in mere days."
+    },
+    {
+      "start": 437.7,
+      "end": 463.64,
+      "text": "SIF monitoring is our best tool for catching this dangerous cycle before it happens. And it's not just security from catastrophic crop failure. OCO also enables us to perform highly nuanced measurements of plant metabolism, which lets us assess stress, forecast growth, and generally do global vegetation health monitoring. Arguably, the most important application of this is in crop yields."
+    },
+    {
+      "start": 463.72,
+      "end": 492.72,
+      "text": "OCO's SIF data has been used to predict US corn belt crop yields down to the county level. It can do this with better accuracy than current USDA methods, and also much sooner. It's actually hard to overstate the importance of this. Besides the obvious fact that we have a lot of people to feed, agriculture is an enormous part of the economy. In the US, agriculture and its dependent industries represent several hundred billion to one and a half trillion dollars in"
+    },
+    {
+      "start": 492.72,
+      "end": 508.76,
+      "text": "Economic activity, depending on how you count, and also employs tens of millions of people. More reliable crop yield predictions is ultimately important for everyone, and this benefit is very much weighted to rural communities, and farmers in particular."
+    },
+    {
+      "start": 508.84,
+      "end": 535.89,
+      "text": "For example, they often rely on futures contracts, payments based on crop yield predictions to finance their efforts. Better yield predictions means better financial security for farmers, and better food security for everyone. A primary goal of the OCO program was to track CO2 for the purpose of climate change modeling and mitigation, however the program is and always was way broader than this, and"
+    },
+    {
+      "start": 535.89,
+      "end": 549.34,
+      "text": "It would be a no-brainer even without the climate factor. OCO can pinpoint carbon sources and plant metabolic activity, which can be a powerful strategic tool both for geopolitical and humanitarian reasons."
+    },
+    {
+      "start": 549.45,
+      "end": 574.91,
+      "text": "For example, it enables us to keep track of carbon-intensive activity like urban or industrial development, whether of friends or rivals. With remarkable resolution, it would literally be able to see a single new power plant or large factory no matter how well it was hidden from our regular cameras in the sky."
+    },
+    {
+      "start": 574.91,
+      "end": 603.76,
+      "text": "Crop failure and the potential resulting famines and refugee crises. Regardless of what you think we should do about such things, it's always better to know in advance. And heaven forbid a major conflict breaks out between world powers, but if that happens it seems prudent to retain the ability to sense new industrial buildup, shifts in land use, supply chains, etc. Efforts that might otherwise be screened from direct observation. It's amazing that we have this capability at all."
+    },
+    {
+      "start": 603.76,
+      "end": 631.54,
+      "text": "Currently, both OCO2 and 3 are in perfect working order and could run well into the 2030s and further. They were a substantial investment to build at around $750 million. However, the ongoing cost is relatively cheap, with a combined budget of $16.4 million proposed for this year. That's a tiny fraction of the potential returns for their benefit to agriculture alone. To say nothing of the much larger cost-risk analysis against"
+    },
+    {
+      "start": 631.54,
+      "end": 649.15,
+      "text": "Existential concerns like environmental and food security and even defense concerns. Let me re-serate, no nation other than the US nor private organizations have anything approaching the capabilities of the OCO program."
+    },
+    {
+      "start": 649.57,
+      "end": 679.39,
+      "text": "Nonetheless, OCO was zeroed out in the White House's budget request for NASA this year, 2025. NASA's OCO team has been directed to plan for a mission closeout that means switching off OCO3 and deorbiting OCO2, burning it up in the atmosphere. This still needs to be approved by Congress, so it's not quite a done deal, but there's a fair chance that all of these amazing capabilities you just learned about will literally go up in flames."
+    },
+    {
+      "start": 679.4,
+      "end": 709.43,
+      "text": "It's not too late, but it will be soon. Now, it is possible to build and launch new facilities. There was a plan to build GEOCARB, a satellite with expanded sensitivities to sit in geostationary orbit over the Americas. It would have been a great compliment to OCO because it would increase the resolution in NASA's home continent while OCO continues its global surveillance. The project was cancelled due to cost overruns, so currently there are no plans for new OCO-like facilities."
+    },
+    {
+      "start": 709.54,
+      "end": 738.46,
+      "text": "If we ever do replace OCO, we'd be much, much better off replacing it while OCO is still running. The program now has a decade-long baseline of global monitoring. Shutting that down means breaking a continuous time series that future satellites will need for cross-calibration and continuity. From a data analyst perspective, that cross-calibration is incredibly important, to say nothing of the importance of continuity from a security perspective."
+    },
+    {
+      "start": 738.76,
+      "end": 761.53,
+      "text": "Look, of course hard decisions need to be made when balancing a budget, but those decisions also need some economic foresight, and the potential value of OCO can't be overstated even if we only care about the economic return. Sagan usually says it best. Our planet is a lonely speck in the great enveloping cosmic dark."
+    },
+    {
+      "start": 761.64,
+      "end": 774.81,
+      "text": "In our obscurity, in all this vastness, there is no hint that help will come from elsewhere to save us from ourselves. NASA's oft-stated prime directive is to explore the unknown in air and space, innovate"
+    },
+    {
+      "start": 774.85,
+      "end": 798.91,
+      "text": "for the benefit of humanity and inspire the world through discovery. The image of the Earth as a lonely blue speck, barely a pixel across, surrounded by the vast emptiness of space certainly does that. So does OCO's exquisitely resolved surveillance of a living, breathing planetary biosphere, our only known refuge in a vast and inhospitable space-time."
+    },
+    {
+      "start": 799.01,
+      "end": 827.6,
+      "text": "Thank you to Delete Me for supporting PBS. Delete Me helps protect you from more than 800 data brokers. Data brokers are companies that scrape public records, mine social media, and buy commercial data to build and sell detailed profiles, often without individuals ever knowing. How does it work? Well, the platform searches through hundreds of data broker sites, identifies where your information is exposed, and issues official removal requests. But they don't just remove your information once."
+    },
+    {
+      "start": 827.6,
+      "end": 836.46,
+      "text": "Delete.me keeps monitoring, so if a site tries to slip your details back online, they'll work to remove it again. You'll also get"
+    },
+    {
+      "start": 836.46,
+      "end": 864.22,
+      "text": "Regular privacy reports showing exactly where your info was found and removed, plus a dashboard for business customers to track progress across their teams. With a family plan, these protections extend to linked household members, reducing the chance brokers can map your connections. Get 20% off any Delete.me consumer or family plan at joindeleteme.com slash spacetime with promo code spacetime. There's a link in the description."
+    }
+  ]
+}

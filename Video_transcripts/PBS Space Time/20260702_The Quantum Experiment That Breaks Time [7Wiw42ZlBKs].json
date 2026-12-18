@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "video_id": "7Wiw42ZlBKs",
+    "url": "https://www.youtube.com/watch?v=7Wiw42ZlBKs",
+    "title": "The Quantum Experiment That Breaks Time",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1060,
+    "upload_date": "20260702",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 33.636,
+  "created_at": "2026-12-14T19:31:57.385111+00:00",
+  "text": "Modern physics is weird. In quantum mechanics we have the Schrödinger's cat thought experiment, a cat in a quantum superposition of being simultaneously alive and dead, and in relativity the twin paradox thought experiment, a spacefaring twin ages less than her stay-at-home sibling. But what if we could combine these and send our quantum twin around the galaxy? Could we be simultaneously old and young? What would that tell us about the quantum nature of time? And would we need Schrödinger birthday candles? Before we get started, a couple of quick announcements. First, we have some new data. Liking and commenting really does help get the episodes shared. So, you know, please do both of those things. And we've also learned that the number one reason that people support us on Patreon isn't actually the perks. It's simply to support the spacetime community and the work that we do. So for those of you who do support, thank you so so much. But don't get me wrong, there are perks, and they're good. There's a link in the description if you'd like to join. This really would be a huge help. This month marks an incredible milestone, 50 years since humanity first landed on Mars. On the 20th of July 1976, Viking 1 became the first spacecraft to successfully touch down. To celebrate, we've created a limited edition 50 years on Mars collection featuring the iconic Viking 1 lander as a UV glow t-shirt and hoodie. We also have a new desktop and gaming mat that shows the actual location of every Mars lander. If Mars exploration has inspired you as much as it's inspired us, check it out at the spacetime merch store. Now onto the episode. Time is both the most intuitive and the most mysterious feature of the universe. It seems fundamental and unavoidable, but physicists and philosophers have argued over its true nature forever. Even our best modern theories of physics don't agree. In our strangest modern theory, quantum mechanics, time is surprisingly straightforward. It appears in the Schrodinger equation as a well-defined parameter that moves at the same rate for all particles. Even if those particles have all the other sorts of quantum weirdness. That's just as it is in good old Newtonian physics, where time is a global parameter that ticks the same for everyone and everyone agrees on a singular now. But in relativity, time isn't global, it's local. The rate of its passage depends on the relative location and speed of a clock compared to whoever's watching the clock. Even the definitions of past, present, and future get warped in relativity. That leads to strange scenarios like the twin paradox, where one twin goes on a quickspace adventure at close to the speed of light and returns to find her stay-at-home sibling has been worried sick for decades. An essential step in our quest for a unified picture of reality is to bring together quantum mechanics and the full relativity theory, general relativity. At a bare minimum, that means they need to agree on what time is. In relativity, there's a beautiful symmetry between the nature of time and the nature of space, but in the quantum, time remains special somehow. For example, a quantum object could occupy two places or travel two paths at once, like in the double-slit experiment. But can a quantum object occupy two times at once, or have two different ages at the same time? We really don't know how to make time quantum. Well, one thing we can try is to explore the strange relativistic effects of time on truly quantum systems. Maybe something like a quantum twin paradox. But what does that even mean? One approach might be to take two different quantum particles and send them on Different routes, with different speeds and or different positions in a gravitational field, and then see how they age differently. In fact, this has been done already with incredible precision. The quantum particles in question are the cause of atomic clocks. I'll come back to exactly how those work later, because they may be the key to this whole thing. The first twin paradox-like experiment, the 1971 Hafele-Keite experiment, involved sending an atomic clock on a plane around the world and comparing it to one that stayed at home. Time on the traveling clock slowed due to relative speed, we'll call that motional time dilation, but time sped up due to its increased distance from Earth's core, and that's called gravitational time dilation. The resulting difference was exactly as predicted by Einstein's relativity theory. By the way, relativistic time dilation had already been measured decades earlier using muons and other unstable particles, but the Hafele-Keating experiment showed it directly with atomic clocks. Modern atomic clocks are now so precise that motional time dilation can in principle be observed by taking an atomic clock for a walk, and gravitational time dilation is measurable by moving an atomic clock up by centimeters. As fascinating as these experiments are, they aren't measuring anything truly quantum about time, even if the mechanism at the heart of the clock is quantum. Really, these are just precision measurements of a purely relativistic version of the twin paradox. What we really want to do is some sort of quantum twin paradox. Now, the quintessential weirdness of quantum mechanics is superposition, the fact that quantum systems can occupy multiple states simultaneously. So what about doing a twin paradox experiment where instead of sending identical twins on paths that have different time flows, we send the same particle on two separate paths at the same time by using quantum superposition? Well, that sounds like the double slit experiment, but with time dilation. In the double slit experiment, the wave function of a single particle travels through two slits, recombining on the other side to be detected as a single particle again at a screen. Although each particle is detected at a single point, successive particles build up an interference pattern that reflects a wave-like passage through both slits. The interpretation is that each particle travels through both slits as a probability wave and is more likely to be detected where the two components of this wave function stack, or are in phase. In general, clean double slit interference is observed when there are strong phase correlations between two paths. A disruption of that phase correlation blurs and ultimately erases the interference pattern. Curiously, the elimination of double slit interference seems to precisely track how much knowledge we could gain about which path. If a measurement is strong enough to tell you with certainty which path was traveled, it also scrambles phase information and eliminates the interference pattern. If the measurement is weaker and leaves uncertainty as to the path, then the interference pattern will be blurred rather than destroyed. So what happens if one of the double-slit paths experiences a different amount of time? For example, we could orient the experiment so the paths have different altitudes so gravitational time dilation slows the clock of the lower path relative to the upper. The easiest way to do this is to use a Mach-Zender interferometer rather than the classic double slit experiment. In this version a source of particles is split into two paths by a beam splitter, and then the two paths are brought back together and scrambled by a second beam splitter. The interference pattern is observed in the relative probabilities of the particle being seen in each of the final detectors. Those probabilities shift with any phase shift of the particles along the paths. And if we do something along those paths to determine which path was taken, interference fades or vanishes, just like with our regular double slit experiment. So what if the MZI paths are at different altitudes? Particles should accrue more age on the upper path compared to the lower path. Measuring the age of the particle should tell us which path it took which should, in principle, destroy the interference pattern. So this requires incredible precision, but it's simple enough as an experiment that we actually did it half a century ago. Back in the 70s, the Colella-Overhauser-Werner experiment sent neutrons through an MZI-style interferometer and found that neutrons taking the elevated path showed a phase shift that you would expect from the tiny speedup of time at their higher altitude. On the surface this feels like it can only be explained with both quantum mechanics and general relativity, bringing us closer to a union between the two. And maybe that's right? But this isn't a slam dunk. It turns out that this effect can be perfectly well described with quantum mechanics plus Good old Newtonian gravity. If we treat gravity as a simple force rather than some timey-wimey thing, then we find that the force induces exactly the same phase shift in the neutrons. The effect has been called the gravitational Aharonov-Bohm effect, where the regular Aharonov-Bohm effect is the same thing but for an electromagnetic field. So, yeah. Relative particle phase shift can track relative time, and the Cow experiment is consistent with seeing a superposition of gravitational time dilation this way, but the interpretation is a bit muddy. To really say for sure that we've observed a superposition of different time flows, we need something closer to an internal clock for our particle rather than a simple phase. And that's exactly what Magdalena, Zeich and company has proposed in a paper 15 years ago. Actually, they propose something a bit simpler. An internal quantum pendulum rather than the full quantum clock. More precisely, a superposition of two internal energy states whose relative quantum phase evolves predictably. They propose that if gravitational time dilation changes time flow of our two paths at different heights, then the tick-tocking of this quantum pendulum will get out of sync for the superposition components of a particle traveling the two paths. Each component should build up an internal memory of the path it took recorded on its flow of time that it measured. So when those components are brought back together, they would know which path they took. Now, if you remember from the double slit experiment, any path information disrupts the appearance of an interference pattern. Such a disruption in this case could be taken as evidence of a superposition of different particle ages. The two superposed clocks got out of sync, so they have a record of the path taken and so can no longer interfere perfectly. On the other hand, if no change is seen in the interference pattern, then there's no path information and it must be that the clocks remained in sync. That might indicate that both wavefunction components were ticking to the same global clock. In practice, this quantum pendulum gives an imperfect measure of the time, and so an imperfect determination of the path traveled. The result is a blurred interference pattern. But it turns out that the amount of blurring can be precisely determined by the difference in the time flow between the paths. So time dilation should in principle be measurable this way, and would be less ambiguous in its interpretation than the Cow experiment, which depends on simple phase differences along the paths. On the other hand, some have argued that even the internal quantum clock of a Zeich-type experiment can be interpreted in terms of the phase of those internal degrees of freedom. So, I don't know, maybe there's no way to disentangle the interpretations of phase decoherence versus time dilation as a witch path marker, in which case maybe the Cow experiment got it right 50 years ago. The Zeich et al. paper was 15 years ago, and no one has managed to actually pull it off yet. To be fair, it's a very hard experiment to do, and although there are many clever ideas as to how, we haven't managed to maintain quantum coherence on paths separated by enough height with enough length for a measurable relative time difference to build up. Hopefully that experiment will come along. But actually, we may not need it. There's a much easier way to measure a quantum superposition of time in an actual quantum clock. In September last year a new paper came out by Gabriel Sochi and colleagues in Igor Pikovsky's group, together with experimental teams at the National Institute for Standards and Technology, NIST, and Colorado State. The idea brings us back full circle to the atomic clock that we started with. The experiment proposed by the Zeich team used only the heart of the atomic clock, a sort of quantum pendulum, more technically a quantum oscillator. But every clock in history has the same basic anatomy, an oscillator and something to count the oscillations, like the pendulum of a grandfather clock and the year system to tick over with each swing. Nature gives us a very precise pendulum, the electron transition inside an atom, which in some cases can oscillate between two states with near-perfect regularity. To turn such a quantum pendulum into an atomic clock, you take an ion and hit it with a laser pulse that places it in a superposition of its ground state and excited state. This triggers the quantum system to begin evolving in a predictable fashion, with the phase of the system evolving at precisely the transition frequency. As we move the laser to that oscillator and then gearing down to our lower frequency laser the oscillations can be counted. The resulting clock can be so precise that it loses less than a second in precision over the entire age of the universe. The reason that no one has sent a full atomic clock through a full double slit or MZI experiment is that we haven't figured out how to create a quantum superposition of different spatial paths for such complex systems. But there's another way to create a superposition of different rates of time flow without the spatial separation. Now we've been talking about gravitational time dilation. Time ticks slower when you're deeper in gravitational fields. But remember that there's also motional time dilation due to relative speed. Now that doesn't sound immediately useful. If you try to put an object in a superposition of two different speeds, moving in a straight line, then one will outpace the other and end up in a different spatial trajectory, which we just figured out is hard to do for an atomic clock. But the idea of Sochi et al. is to put the quantum oscillator in a superposition of different internal motional states. Take an atom with an electron that can move between energy levels in a way that makes it a good atomic clock. That atom can have a net charge, then it's an ion, and that means it can be trapped in an electric or magnetic field. Then it can be made to vibrate back and forth in that EM trap. Its motional states are also quantized. It can be moving back and forth with specific frequencies. The higher the frequency, the faster the motion, and so in principle the more relativistic time dilation. The critical thing here is that if these motional states are really quantum then the ion can be in a quantum superposition of moving slower and faster at the same time. Without any time dilation this superposition state would be stable and lead to a regular oscillation in the interference between the states, which is measured by the laser. But with emotional time dilation, the superposition of speeds means also a superposition of rates of time flow. The fast emotional state accrues times slower than the slow emotional state, and so they become increasingly distinguished from each other. The regular interference pattern is disrupted, and this is picked up by the coupled laser. In this proposal the superposition of speeds of the trapped ion take the place of the superposition of paths in the various interferometer experiments. But the powerful thing here is that no large spatial separations are needed. A downside is this is a purely special relativistic effect, and gravity is irrelevant, so it's not the quantum general relativity link that everyone is desperate for. There's also debate about how to interpret the math of this proposal. Is the flow of time really changing due to motion? Or is the motion changing the internal mass of the system, which in turn affects the evolution of that motion? Whatever the interpretational limitations, being able to actually do an experiment counts for a lot. And according to the Sorci paper, we do have the measurement precision to do this experiment now. For example, for an aluminium ion clock, the time shift is of order a few parts in 10 billion billion, but the best NIST ion clocks now do have the precision to measure that discrepancy. This means That soon quantum mechanics may have to give up its single clock ticking in the background and instead treat time as a quantum property of each branch of the wave function, just as the double slit experiment does with space. One step closer to a unified quantum description of spacetime.",
+  "segments": [
+    {
+      "start": 0.07,
+      "end": 29.15,
+      "text": "Modern physics is weird. In quantum mechanics we have the Schrödinger's cat thought experiment, a cat in a quantum superposition of being simultaneously alive and dead, and in relativity the twin paradox thought experiment, a spacefaring twin ages less than her stay-at-home sibling. But what if we could combine these and send our quantum twin around the galaxy? Could we be simultaneously old and young? What would that tell us about the quantum nature of time? And would we need Schrödinger birthday candles?"
+    },
+    {
+      "start": 35.53,
+      "end": 64.12,
+      "text": "Before we get started, a couple of quick announcements. First, we have some new data. Liking and commenting really does help get the episodes shared. So, you know, please do both of those things. And we've also learned that the number one reason that people support us on Patreon isn't actually the perks. It's simply to support the spacetime community and the work that we do. So for those of you who do support, thank you so so much."
+    },
+    {
+      "start": 64.33,
+      "end": 74.3,
+      "text": "But don't get me wrong, there are perks, and they're good. There's a link in the description if you'd like to join. This really would be a huge help."
+    },
+    {
+      "start": 74.37,
+      "end": 99.98,
+      "text": "This month marks an incredible milestone, 50 years since humanity first landed on Mars. On the 20th of July 1976, Viking 1 became the first spacecraft to successfully touch down. To celebrate, we've created a limited edition 50 years on Mars collection featuring the iconic Viking 1 lander as a UV glow t-shirt and hoodie. We also have a new desktop and gaming mat that shows the actual location of every Mars lander."
+    },
+    {
+      "start": 99.98,
+      "end": 128.8,
+      "text": "If Mars exploration has inspired you as much as it's inspired us, check it out at the spacetime merch store. Now onto the episode. Time is both the most intuitive and the most mysterious feature of the universe. It seems fundamental and unavoidable, but physicists and philosophers have argued over its true nature forever. Even our best modern theories of physics don't agree. In our strangest modern theory, quantum mechanics, time is surprisingly straightforward. It appears in the Schrodinger equation as a well-defined parameter that moves at the same rate for all particles."
+    },
+    {
+      "start": 128.8,
+      "end": 142.81,
+      "text": "Even if those particles have all the other sorts of quantum weirdness. That's just as it is in good old Newtonian physics, where time is a global parameter that ticks the same for everyone and everyone agrees on a singular now."
+    },
+    {
+      "start": 142.89,
+      "end": 171.13,
+      "text": "But in relativity, time isn't global, it's local. The rate of its passage depends on the relative location and speed of a clock compared to whoever's watching the clock. Even the definitions of past, present, and future get warped in relativity. That leads to strange scenarios like the twin paradox, where one twin goes on a quickspace adventure at close to the speed of light and returns to find her stay-at-home sibling has been worried sick for decades."
+    },
+    {
+      "start": 171.17,
+      "end": 200.82,
+      "text": "An essential step in our quest for a unified picture of reality is to bring together quantum mechanics and the full relativity theory, general relativity. At a bare minimum, that means they need to agree on what time is. In relativity, there's a beautiful symmetry between the nature of time and the nature of space, but in the quantum, time remains special somehow. For example, a quantum object could occupy two places or travel two paths at once, like in the double-slit experiment."
+    },
+    {
+      "start": 200.82,
+      "end": 227.89,
+      "text": "But can a quantum object occupy two times at once, or have two different ages at the same time? We really don't know how to make time quantum. Well, one thing we can try is to explore the strange relativistic effects of time on truly quantum systems. Maybe something like a quantum twin paradox. But what does that even mean? One approach might be to take two different quantum particles and send them on"
+    },
+    {
+      "start": 227.89,
+      "end": 256.82,
+      "text": "Different routes, with different speeds and or different positions in a gravitational field, and then see how they age differently. In fact, this has been done already with incredible precision. The quantum particles in question are the cause of atomic clocks. I'll come back to exactly how those work later, because they may be the key to this whole thing. The first twin paradox-like experiment, the 1971 Hafele-Keite experiment, involved sending an atomic clock on a plane around the world and comparing it to one that stayed at home."
+    },
+    {
+      "start": 256.82,
+      "end": 273.63,
+      "text": "Time on the traveling clock slowed due to relative speed, we'll call that motional time dilation, but time sped up due to its increased distance from Earth's core, and that's called gravitational time dilation. The resulting difference was exactly as predicted by Einstein's relativity theory."
+    },
+    {
+      "start": 273.8,
+      "end": 299.87,
+      "text": "By the way, relativistic time dilation had already been measured decades earlier using muons and other unstable particles, but the Hafele-Keating experiment showed it directly with atomic clocks. Modern atomic clocks are now so precise that motional time dilation can in principle be observed by taking an atomic clock for a walk, and gravitational time dilation is measurable by moving an atomic clock up by centimeters."
+    },
+    {
+      "start": 300.26,
+      "end": 318.23,
+      "text": "As fascinating as these experiments are, they aren't measuring anything truly quantum about time, even if the mechanism at the heart of the clock is quantum. Really, these are just precision measurements of a purely relativistic version of the twin paradox. What we really want to do is some sort of quantum twin paradox."
+    },
+    {
+      "start": 318.31,
+      "end": 338.94,
+      "text": "Now, the quintessential weirdness of quantum mechanics is superposition, the fact that quantum systems can occupy multiple states simultaneously. So what about doing a twin paradox experiment where instead of sending identical twins on paths that have different time flows, we send the same particle on two separate paths at the same time by using quantum superposition?"
+    },
+    {
+      "start": 339.24,
+      "end": 363.79,
+      "text": "Well, that sounds like the double slit experiment, but with time dilation. In the double slit experiment, the wave function of a single particle travels through two slits, recombining on the other side to be detected as a single particle again at a screen. Although each particle is detected at a single point, successive particles build up an interference pattern that reflects a wave-like passage through both slits."
+    },
+    {
+      "start": 363.79,
+      "end": 393.07,
+      "text": "The interpretation is that each particle travels through both slits as a probability wave and is more likely to be detected where the two components of this wave function stack, or are in phase. In general, clean double slit interference is observed when there are strong phase correlations between two paths. A disruption of that phase correlation blurs and ultimately erases the interference pattern. Curiously, the elimination of double slit interference seems to precisely track how much knowledge we could gain about which path."
+    },
+    {
+      "start": 393.07,
+      "end": 417.18,
+      "text": "If a measurement is strong enough to tell you with certainty which path was traveled, it also scrambles phase information and eliminates the interference pattern. If the measurement is weaker and leaves uncertainty as to the path, then the interference pattern will be blurred rather than destroyed. So what happens if one of the double-slit paths experiences a different amount of time?"
+    },
+    {
+      "start": 417.22,
+      "end": 426.71,
+      "text": "For example, we could orient the experiment so the paths have different altitudes so gravitational time dilation slows the clock of the lower path relative to the upper."
+    },
+    {
+      "start": 427.11,
+      "end": 456.02,
+      "text": "The easiest way to do this is to use a Mach-Zender interferometer rather than the classic double slit experiment. In this version a source of particles is split into two paths by a beam splitter, and then the two paths are brought back together and scrambled by a second beam splitter. The interference pattern is observed in the relative probabilities of the particle being seen in each of the final detectors. Those probabilities shift with any phase shift of the particles along the paths."
+    },
+    {
+      "start": 456.02,
+      "end": 480.79,
+      "text": "And if we do something along those paths to determine which path was taken, interference fades or vanishes, just like with our regular double slit experiment. So what if the MZI paths are at different altitudes? Particles should accrue more age on the upper path compared to the lower path. Measuring the age of the particle should tell us which path it took which should, in principle, destroy the interference pattern."
+    },
+    {
+      "start": 481.25,
+      "end": 507.58,
+      "text": "So this requires incredible precision, but it's simple enough as an experiment that we actually did it half a century ago. Back in the 70s, the Colella-Overhauser-Werner experiment sent neutrons through an MZI-style interferometer and found that neutrons taking the elevated path showed a phase shift that you would expect from the tiny speedup of time at their higher altitude."
+    },
+    {
+      "start": 507.58,
+      "end": 524.08,
+      "text": "On the surface this feels like it can only be explained with both quantum mechanics and general relativity, bringing us closer to a union between the two. And maybe that's right? But this isn't a slam dunk. It turns out that this effect can be perfectly well described with quantum mechanics plus"
+    },
+    {
+      "start": 524.08,
+      "end": 545.55,
+      "text": "Good old Newtonian gravity. If we treat gravity as a simple force rather than some timey-wimey thing, then we find that the force induces exactly the same phase shift in the neutrons. The effect has been called the gravitational Aharonov-Bohm effect, where the regular Aharonov-Bohm effect is the same thing but for an electromagnetic field. So, yeah."
+    },
+    {
+      "start": 545.55,
+      "end": 574.07,
+      "text": "Relative particle phase shift can track relative time, and the Cow experiment is consistent with seeing a superposition of gravitational time dilation this way, but the interpretation is a bit muddy. To really say for sure that we've observed a superposition of different time flows, we need something closer to an internal clock for our particle rather than a simple phase. And that's exactly what Magdalena, Zeich and company has proposed in a paper 15 years ago."
+    },
+    {
+      "start": 574.25,
+      "end": 602.66,
+      "text": "Actually, they propose something a bit simpler. An internal quantum pendulum rather than the full quantum clock. More precisely, a superposition of two internal energy states whose relative quantum phase evolves predictably. They propose that if gravitational time dilation changes time flow of our two paths at different heights, then the tick-tocking of this quantum pendulum will get out of sync for the superposition components of a particle traveling the two paths."
+    },
+    {
+      "start": 602.66,
+      "end": 627.34,
+      "text": "Each component should build up an internal memory of the path it took recorded on its flow of time that it measured. So when those components are brought back together, they would know which path they took. Now, if you remember from the double slit experiment, any path information disrupts the appearance of an interference pattern. Such a disruption in this case could be taken as evidence of a superposition of different particle ages."
+    },
+    {
+      "start": 627.34,
+      "end": 648.44,
+      "text": "The two superposed clocks got out of sync, so they have a record of the path taken and so can no longer interfere perfectly. On the other hand, if no change is seen in the interference pattern, then there's no path information and it must be that the clocks remained in sync. That might indicate that both wavefunction components were ticking to the same global clock."
+    },
+    {
+      "start": 648.74,
+      "end": 678.14,
+      "text": "In practice, this quantum pendulum gives an imperfect measure of the time, and so an imperfect determination of the path traveled. The result is a blurred interference pattern. But it turns out that the amount of blurring can be precisely determined by the difference in the time flow between the paths. So time dilation should in principle be measurable this way, and would be less ambiguous in its interpretation than the Cow experiment, which depends on simple phase differences along the paths."
+    },
+    {
+      "start": 678.21,
+      "end": 700.6,
+      "text": "On the other hand, some have argued that even the internal quantum clock of a Zeich-type experiment can be interpreted in terms of the phase of those internal degrees of freedom. So, I don't know, maybe there's no way to disentangle the interpretations of phase decoherence versus time dilation as a witch path marker, in which case maybe the Cow experiment got it right 50 years ago."
+    },
+    {
+      "start": 700.65,
+      "end": 723.83,
+      "text": "The Zeich et al. paper was 15 years ago, and no one has managed to actually pull it off yet. To be fair, it's a very hard experiment to do, and although there are many clever ideas as to how, we haven't managed to maintain quantum coherence on paths separated by enough height with enough length for a measurable relative time difference to build up. Hopefully that experiment will come along."
+    },
+    {
+      "start": 724.26,
+      "end": 746.62,
+      "text": "But actually, we may not need it. There's a much easier way to measure a quantum superposition of time in an actual quantum clock. In September last year a new paper came out by Gabriel Sochi and colleagues in Igor Pikovsky's group, together with experimental teams at the National Institute for Standards and Technology, NIST, and Colorado State."
+    },
+    {
+      "start": 746.62,
+      "end": 772.94,
+      "text": "The idea brings us back full circle to the atomic clock that we started with. The experiment proposed by the Zeich team used only the heart of the atomic clock, a sort of quantum pendulum, more technically a quantum oscillator. But every clock in history has the same basic anatomy, an oscillator and something to count the oscillations, like the pendulum of a grandfather clock and the year system to tick over with each swing."
+    },
+    {
+      "start": 772.94,
+      "end": 802.54,
+      "text": "Nature gives us a very precise pendulum, the electron transition inside an atom, which in some cases can oscillate between two states with near-perfect regularity. To turn such a quantum pendulum into an atomic clock, you take an ion and hit it with a laser pulse that places it in a superposition of its ground state and excited state. This triggers the quantum system to begin evolving in a predictable fashion, with the phase of the system evolving at precisely the transition frequency."
+    },
+    {
+      "start": 802.54,
+      "end": 810.78,
+      "text": "As we move the laser to that oscillator and then gearing down to our lower frequency laser the oscillations can be counted."
+    },
+    {
+      "start": 810.85,
+      "end": 836.44,
+      "text": "The resulting clock can be so precise that it loses less than a second in precision over the entire age of the universe. The reason that no one has sent a full atomic clock through a full double slit or MZI experiment is that we haven't figured out how to create a quantum superposition of different spatial paths for such complex systems. But there's another way to create a superposition of different rates of time flow without the spatial separation."
+    },
+    {
+      "start": 836.61,
+      "end": 858.34,
+      "text": "Now we've been talking about gravitational time dilation. Time ticks slower when you're deeper in gravitational fields. But remember that there's also motional time dilation due to relative speed. Now that doesn't sound immediately useful. If you try to put an object in a superposition of two different speeds, moving in a straight line, then one will outpace the other and end up"
+    },
+    {
+      "start": 858.34,
+      "end": 870.65,
+      "text": "in a different spatial trajectory, which we just figured out is hard to do for an atomic clock. But the idea of Sochi et al. is to put the quantum oscillator in a superposition of different internal motional states."
+    },
+    {
+      "start": 870.76,
+      "end": 889.01,
+      "text": "Take an atom with an electron that can move between energy levels in a way that makes it a good atomic clock. That atom can have a net charge, then it's an ion, and that means it can be trapped in an electric or magnetic field. Then it can be made to vibrate back and forth in that EM trap."
+    },
+    {
+      "start": 889.01,
+      "end": 909.76,
+      "text": "Its motional states are also quantized. It can be moving back and forth with specific frequencies. The higher the frequency, the faster the motion, and so in principle the more relativistic time dilation. The critical thing here is that if these motional states are really quantum then the ion can be in a quantum superposition of moving slower and faster at the same time."
+    },
+    {
+      "start": 909.76,
+      "end": 939.18,
+      "text": "Without any time dilation this superposition state would be stable and lead to a regular oscillation in the interference between the states, which is measured by the laser. But with emotional time dilation, the superposition of speeds means also a superposition of rates of time flow. The fast emotional state accrues times slower than the slow emotional state, and so they become increasingly distinguished from each other. The regular interference pattern is disrupted, and this is picked up by the coupled laser."
+    },
+    {
+      "start": 939.18,
+      "end": 968.5,
+      "text": "In this proposal the superposition of speeds of the trapped ion take the place of the superposition of paths in the various interferometer experiments. But the powerful thing here is that no large spatial separations are needed. A downside is this is a purely special relativistic effect, and gravity is irrelevant, so it's not the quantum general relativity link that everyone is desperate for. There's also debate about how to interpret the math of this proposal. Is the flow of time really changing due to motion?"
+    },
+    {
+      "start": 968.5,
+      "end": 975.23,
+      "text": "Or is the motion changing the internal mass of the system, which in turn affects the evolution of that motion?"
+    },
+    {
+      "start": 975.33,
+      "end": 1001.12,
+      "text": "Whatever the interpretational limitations, being able to actually do an experiment counts for a lot. And according to the Sorci paper, we do have the measurement precision to do this experiment now. For example, for an aluminium ion clock, the time shift is of order a few parts in 10 billion billion, but the best NIST ion clocks now do have the precision to measure that discrepancy. This means"
+    },
+    {
+      "start": 1001.12,
+      "end": 1018.75,
+      "text": "That soon quantum mechanics may have to give up its single clock ticking in the background and instead treat time as a quantum property of each branch of the wave function, just as the double slit experiment does with space. One step closer to a unified quantum description of spacetime."
+    }
+  ]
+}

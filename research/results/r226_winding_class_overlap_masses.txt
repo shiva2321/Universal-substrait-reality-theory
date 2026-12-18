@@ -1,0 +1,54 @@
+r226 / E221 -- winding classes of a protected fold as the generation label; masses from overlap
+  Planck mass = 1.2209e+22 MeV;  exponents x = ln(M_P/m): e 51.5278, mu 46.1962, tau 43.3738
+  x ratios: x_mu/x_e = 0.8965, x_tau/x_e = 0.8418
+  measurement precision of ln m_tau: 5.1e-05 (muon and electron are known to ~1e-8)
+
+==============================================================================
+A. The model's one structural prediction
+==============================================================================
+  y_i = 1/(4 x_i^2) = p_i^2 A + q_i^2 B.  So y_tau is a fixed linear combination of y_e and y_mu with
+  coefficients set by the integer classes. The data:
+  y_e = 9.415776e-05,  y_mu = 1.171458e-04,  y_tau = 1.328877e-04   (y_tau - y_mu)/(y_mu - y_e) = 0.6848
+
+==============================================================================
+B. Scan over small integer classes (look-elsewhere count)
+==============================================================================
+  classes with p,q <= 2: 5 classes, 60 ordered assignments
+    leptons: best miss in ln m_tau = 6.65e+00  (131295.7 sigma of the tau mass);  assignments within 1e-2/1e-3/1e-4: 0/0/0
+    random triples (600): median best miss 3.02e+00; fraction with a best miss as good as the leptons': 0.99
+  classes with p,q <= 3: 9 classes, 504 ordered assignments
+    leptons: best miss in ln m_tau = 1.61e-01  (3181.9 sigma of the tau mass);  assignments within 1e-2/1e-3/1e-4: 0/0/0
+    random triples (600): median best miss 3.21e-01; fraction with a best miss as good as the leptons': 0.25
+  classes with p,q <= 4: 13 classes, 1716 ordered assignments
+    leptons: best miss in ln m_tau = 6.89e-02  (1361.3 sigma of the tau mass);  assignments within 1e-2/1e-3/1e-4: 0/0/0
+    random triples (600): median best miss 1.22e-01; fraction with a best miss as good as the leptons': 0.33
+    leptons' best assignments (class of e, mu, tau; miss in ln m_tau):
+      e=(1, 4), mu=(3, 1), tau=(3, 2)   miss +6.89e-02
+      e=(4, 1), mu=(1, 3), tau=(2, 3)   miss +6.89e-02
+      e=(3, 1), mu=(3, 2), tau=(1, 4)   miss +1.10e-01
+      e=(1, 3), mu=(2, 3), tau=(4, 1)   miss +1.10e-01
+  classes with p,q <= 6: 25 classes, 13800 ordered assignments
+    leptons: best miss in ln m_tau = 1.02e-02  (200.8 sigma of the tau mass);  assignments within 1e-2/1e-3/1e-4: 0/0/0
+    random triples (600): median best miss 1.09e-02; fraction with a best miss as good as the leptons': 0.47
+  classes with p,q <= 8: 45 classes, 85140 ordered assignments
+    leptons: best miss in ln m_tau = 6.71e-04  (13.2 sigma of the tau mass);  assignments within 1e-2/1e-3/1e-4: 10/2/0
+    random triples (300): median best miss 1.56e-03; fraction with a best miss as good as the leptons': 0.25
+    leptons' best assignments (class of e, mu, tau; miss in ln m_tau):
+      e=(1, 6), mu=(8, 1), tau=(2, 7)   miss +6.71e-04
+      e=(6, 1), mu=(1, 8), tau=(7, 2)   miss +6.71e-04
+      e=(4, 3), mu=(3, 8), tau=(5, 1)   miss -1.45e-03
+      e=(3, 4), mu=(8, 3), tau=(1, 5)   miss -1.45e-03
+
+==============================================================================
+C. 'Natural' patterns with no integer freedom (first generations = shortest classes)
+==============================================================================
+  (1,0),(1,1),(2,1)      predicts m_tau = 1.675e+11 MeV (measured 1776.93)  miss in ln m = -18.362
+  (1,0),(1,1),(1,2)      predicts m_tau = 1.477e+06 MeV (measured 1776.93)  miss in ln m = -6.723
+  (1,0),(0,1),(1,1)      predicts m_tau = 1.407e+07 MeV (measured 1776.93)  miss in ln m = -8.977
+  (1,0),(2,1),(3,1)      needs a negative geometry number (no solution)
+  (1,0),(1,1),(1,3)      predicts m_tau = 3.729e+09 MeV (measured 1776.93)  miss in ln m = -14.557
+  (1,1),(1,2),(1,3)      predicts m_tau = 4.686e+04 MeV (measured 1776.93)  miss in ln m = -3.272
+  (1,1),(2,1),(3,1)      predicts m_tau = 4.686e+04 MeV (measured 1776.93)  miss in ln m = -3.272
+  (1,2),(1,3),(1,4)      predicts m_tau = 2.074e+04 MeV (measured 1776.93)  miss in ln m = -2.457
+  Eight natural patterns were tried; none comes within a few percent of the tau mass unless an integer
+  choice is tuned (section B).

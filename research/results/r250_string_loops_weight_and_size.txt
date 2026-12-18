@@ -1,0 +1,48 @@
+
+==============================================================================
+A. Straight string: integrated stress from the r245 field profiles (per unit length, units 2 pi eta^2)
+==============================================================================
+  beta    E_grad    E_mag     E_pot   total    E_mag - E_pot   transverse pressure int(Txx+Tyy)/E   sum of rho+3p
+  0.25   0.46663  0.14539  0.14539  0.75742   -5.19e-08        +1.37e-07                      +1.37e-07
+  1.00   0.58465  0.20768  0.20768  1.00000   -5.48e-13        +1.10e-12                      +1.10e-12
+  4.00   0.76960  0.28549  0.28549  1.34059   +4.62e-07        -6.90e-07                      -6.90e-07
+  E_mag = E_pot to 1e-6 for every beta (Derrick/virial identity of the exact solution), so the transverse pressure integrates to zero.
+  Along the string T_zz = -T_00 (boost invariance along z): rho + p_x + p_y + p_z = mu + 0 - mu = 0.
+  Hence a straight string has no Newtonian pull, only a cone with deficit angle 8 pi G mu. For the hadronic tension mu = 0.184 GeV^2:
+  G mu = 1.23e-39, deficit angle 3.10e-38 rad: unobservable. (G = 6.709e-39 GeV^-2.)
+
+==============================================================================
+B. String loop: average pressure and weight (random Nambu-Goto loops)
+==============================================================================
+  (closure of the loop needs oint(a' + b') = 0; a first test with loops that did not close broke the identity, as it must)
+  kind     |P|/E     <int T^ii>/E (computed)    P^2/E^2 (identity)    max |<T^ij> - P^i P^j/E|/E
+  at rest  0.0000   +0.000000                 0.000000            2.6e-17
+  at rest  0.0000   -0.000000                 0.000000            6.2e-17
+  moving   0.3282   +0.107722                 0.107722            1.5e-11
+  moving   0.3063   +0.093822                 0.093822            8.1e-16
+  moving   0.2956   +0.087395                 0.087394            2.5e-07
+  circular loop at rest: |P|/E = 2.2e-17, <int T^ii>/E = -2.00e-16 (average pressure zero)
+  The identity <int T^ij> = P^i P^j/E is what any isolated bound system obeys (von Laue/virial theorem, as for the bag of E190-E193 and
+  the breather/oscillon of E61). So a loop at rest weighs E/c^2 on average; during a cycle the instantaneous pressure swings (it is not static).
+  Circular loop: R(t) = R0 cos(t/R0), shrinks to a point every half period pi R0 and re-expands. Energy 2 pi mu R0.
+
+==============================================================================
+C. Can a loop be a particle? Size against mass
+==============================================================================
+  Hadronic tension mu = 0.184 GeV^2, tube width w = 0.35 fm = 1.77 GeV^-1 (typed in, lattice flux-tube profile, from memory).
+  A loop is 'thin' (R0 >= w) only if M >= 2 pi mu w = 2.05 GeV. Lightest glueball masses from lattice are about 1.7 GeV
+  (SU(3), pure gauge, from memory): the same size, as it should be if glueballs are closed flux loops.
+  Particle  M [GeV]    R0 = M/(2 pi mu) [fm]   R0 / w     (for the hadronic mu)
+  electron    0.00051        0.00009               0.0002
+  muon        0.10566        0.01803               0.0515
+  tau         1.77693        0.30329               0.8665
+  proton      0.93827        0.16015               0.4576
+  A loop with the hadronic tension is far thinner than its own tube for e, mu and about as wide as the tube for tau and p: the
+  Nambu-Goto picture fails for them. Choose a smaller tension instead? Requirement R0 >= w with w >~ 1/sqrt(mu) gives sqrt(mu) <~ M/(2 pi)
+  and then R0 = M/(2 pi mu) >= 2 pi / M (in hbar = c = 1):
+  Particle  size floor 2 pi hbar/(M c) [m]    limit used in E191 [m]    ratio
+  electron  2.426e-12                  2.8e-19               8.67e+06
+  muon      1.173e-14                  2.8e-19               4.19e+04
+  tau       6.977e-16                  2.8e-19               2.49e+03
+  E191 found a trapped massless wave needs M R_rms >= 1.99 hbar c (ratios 2.7e6, 1.3e4, 7.9e2); a string loop needs M R >= 2 pi:
+  the same kind of failure, 3.2 times worse. Any object made only of trapped energy of its own mass is at least a Compton wavelength big.

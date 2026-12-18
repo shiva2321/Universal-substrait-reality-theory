@@ -1,0 +1,37 @@
+r267 / E262 -- how much can a lepton mass depend on the local medium state?
+  model: m_i(N) = m_i0 N^{k_i}, N = local clock rate (lapse); in a potential phi (|phi| = GM/rc^2 << 1) N = 1 + phi.
+  A body A of mass fractions f_i,A then has k_A = sum_i f_i,A k_i, and falls with a_A = g (1 + k_A) at fixed inertia.
+
+==============================================================================
+A. UFF (MICROSCOPE): species-dependent coupling of the ELECTRON mass
+==============================================================================
+    Ti (alloy ~Ti)        : electron rest-mass fraction = 2.5213e-04
+    Pt (alloy Pt-Rh ~Pt)  : electron rest-mass fraction = 2.1934e-04
+    difference Ti - Pt = 3.279e-05
+    MICROSCOPE final: eta(Ti,Pt) = (-1.5 +- 2.3 stat +- 1.5 syst)e-15 -> 95 % bound |eta| < 6.9e-15
+    => |k_e - k_nucleon| < 2.1e-10   (if the electron were the only species coupled)
+    In words: the electron's mass may depend on the gravitational potential at most 2e-10 differently from a nucleon's.
+    Muon and tau do not sit in ordinary matter; they enter only through loops (not computed): UFF does not bound them.
+
+==============================================================================
+B. Bounds from clocks and from time variation, for the same coupling
+==============================================================================
+    (a) Clock redshift (Galileo 5/6, 2018): |Z| < 2.5e-5 -> any k that scales atomic frequencies: |k_e| < ~2.5e-5.
+    (b) Drift of m_p/m_e (molecular hydrogen, z ~ 0.7-3, Delta mu/mu < ~1e-7 at 1 sigma) over ln(a) ~ 0.7:
+        |d ln(m_p/m_e) / d ln a| < 1.4e-07
+    (c) Scalar-tensor universal coupling: Cassini |gamma - 1| < 2.3e-5 -> alpha^2 < ~1.2e-5 -> |k_universal| < ~3e-3.
+    (d) Bag picture (E190): hadron mass ~ B^(1/4).  A medium whose B depends on the local clock rate as B ~ N^{kB}:
+        |k_p - k_e| = kB/4 < 2.1e-10  ->  |kB| < 8.4e-10  (UFF), and from (b) |d ln B / d ln a| < 5.7e-07.
+        So the medium's vacuum-like energy density B must be constant to better than ~6e-7 per e-fold of expansion.
+
+==============================================================================
+C. What this means for the lepton mass ratios
+==============================================================================
+  * A texture/clock coupling can fix at most ONE overall scale for the leptons: a universal factor N^k with k <~ 1e-5
+    (clocks) or 1e-3 (scalar-tensor). That makes the scale a constant of the medium, not a field.
+  * It cannot generate RATIOS m_mu/m_e, m_tau/m_mu: if the electron's mass differed from the nucleon's in how it
+    couples to the medium by more than 2e-10, free fall would differ between Ti and Pt.  A coupling that depends on
+    species through O(1) numbers (like a Yukawa pattern) is therefore not 'read from the texture'; it must come
+    from a species label hidden from gravity (consistent with E71: labels are topological, not textural).
+  * Loophole (not closed): mu and tau couple to matter only at loop level, so UFF does not bound their k_i; no direct
+    bound on them was found here (the loop-level coupling to ordinary matter is not computed).

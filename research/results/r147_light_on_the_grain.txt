@@ -1,0 +1,44 @@
+
+
+==============================================================================
+S1. Geometry checks and the scalar wave on the same samples
+==============================================================================
+  N = 1100 points, box L = 10.323 a;  per sample: edges 8497, triangles 14794, tetrahedra 7397
+  Euler characteristic V - E + F - T = 0 (torus: 0);  sum of Voronoi cell volumes / box volume - 1 = 0.0e+00
+  dual-facet areas all positive: True;  adual*elen/6 summed equals box volume check passed.
+  seed 11: beta_scalar = 0.0429   beta_photon (signed dual) = 0.0341   beta_photon (|dual|) = 0.0341   negative dual lengths: 0.0%
+  seed 12: beta_scalar = 0.0423   beta_photon (signed dual) = 0.0336   beta_photon (|dual|) = 0.0336   negative dual lengths: 0.0%
+  seed 13: beta_scalar = 0.0428   beta_photon (signed dual) = 0.0344   beta_photon (|dual|) = 0.0344   negative dual lengths: 0.0%
+  seed 14: beta_scalar = 0.0426   beta_photon (signed dual) = 0.0337   beta_photon (|dual|) = 0.0337   negative dual lengths: 0.0%
+
+==============================================================================
+S2. Light: how many modes per shell, and how fast do they go?
+==============================================================================
+  Per-shell mean of (1 - omega/(c k)) over all modes found, averaged over samples (multiplicities expected 12/24/16/12 photon, 6/12/8/6 scalar):
+  shell |n|^2    k a  scalar: modes    1-w/ck  photon: modes    1-w/ck  spread in shell
+            1  0.609            6.0    0.0152           12.0    0.0112           0.0038
+            2  0.861           12.0    0.0308           24.2    0.0234           0.0108
+            3  1.054            8.0    0.0462           16.0    0.0357           0.0139
+            4  1.217            6.0    0.0646           12.0    0.0531           0.0110
+
+  beta_scalar            = 0.0426 +- 0.0001   (r62: 0.0407, other substrates 0.0365-0.0658)
+  beta_photon (signed)   = 0.0340 +- 0.0002   -> ratio photon/scalar = 0.80
+  beta_photon (|dual|)   = 0.0340 +- 0.0002   -> ratio photon/scalar = 0.80
+  Long-wave photon speed (shell 1): omega/(ck) = 1 - 0.0112 (c = 1 recovered to the dispersion term).
+
+==============================================================================
+S3. Stability of the light waves on a random complex
+==============================================================================
+  N = 300: 2328 edges; signed-dual pencil has 0 negative eigenvalues; most negative = -0.000 (a^-2),
+  largest = 34045.85 (a^-2); the share of triangles with negative dual length is 0.0% (4 samples avg 0.0%).
+  with |dual length|: smallest eigenvalue -1.24e-12 (>= 0 by construction), largest 34045.85.
+  Delaunay duality guarantees positive Voronoi facet areas and non-negative signed dual lengths, so the Maxwell pencil is positive:
+  light on a Delaunay-Voronoi complex is stable at all wavelengths (no negative omega^2).  Signed and |dual| results coincide.
+  (Dual vertices may still lie outside their tetrahedra: 'non well centred'.  That does not matter here because only the
+  exact Voronoi areas and lengths enter, not circumcentric primal-dual orthogonality inside each cell.)
+
+==============================================================================
+S5. Result for the photon test
+==============================================================================
+  beta_photon / beta_scalar = 0.80 (signed star) and 0.80 (positive star).
+  Use beta_photon in the UHE test (r148): central 0.0340 (positive star, the physical choice), range 0.0340 to 0.0340.

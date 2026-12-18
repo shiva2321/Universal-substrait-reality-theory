@@ -1,0 +1,47 @@
+
+==============================================================================
+(A) Classical hole = critical bubble of true vacuum in a biased medium: E*R_rms in units of 1/lambda
+==============================================================================
+eps (bias; spinodal near 0.77; eps<=0.1 bubbles exceed the 60/m integration box, skipped), E*lam [1/m], R_rms [1/m], E*R_rms*lam, thin-wall prediction R=2 sigma/B
+ 0.02  no bounce found
+ 0.05  no bounce found
+ 0.10  no bounce found
+ 0.20  E=  332.300  R_rms=  8.576  E*R= 2849.671
+ 0.30  E=  137.093  R_rms=  5.810  E*R=  796.485
+ 0.40  E=   68.537  R_rms=  4.483  E*R=  307.219
+ 0.50  E=   36.473  R_rms=  3.754  E*R=  136.929
+ 0.60  E=   18.579  R_rms=  3.382  E*R=   62.831
+ 0.65  E=   12.293  R_rms=  3.327  E*R=   40.899
+ 0.70  E=    7.034  R_rms=  3.427  E*R=   24.107
+ 0.74  E=    3.234  R_rms=  3.855  E*R=   12.470
+
+min E*R*lambda over the scan = 12.47 (at eps=0.74), max 2849.7
+kappa = E R/(hbar c) = (E R lambda)/lambda.  Unitarity/perturbative-control limit lambda <~ 8 pi/3..4 pi  ->  kappa >= min(E R lam)/(4 pi)
+   kappa_min (lambda=4 pi) = 0.992   electron needs kappa <= 7.3e-7  -> short by 1.4e+06
+   Near the spinodal E R lambda -> 0 only because the amplitude of the bubble -> 0: it is a small ripple, not a lump;
+   its classical action is E R <~ hbar there, so the classical-lump treatment is invalid exactly where kappa < 1.
+
+==============================================================================
+(B) Quasi-hole in a filled band: staggered-mass lattice Dirac chain (1D), gap Delta, bandwidth ~ 2
+==============================================================================
+Delta= 0.40  E_particle=0.40000  E_hole=0.40000  (equal)  mass=Delta/v^2 ->  Compton length xi=v/Delta=   5.0 a
+Delta= 0.20  E_particle=0.20001  E_hole=0.20001  (equal)  mass=Delta/v^2 ->  Compton length xi=v/Delta=  10.0 a
+Delta= 0.10  E_particle=0.10001  E_hole=0.10001  (equal)  mass=Delta/v^2 ->  Compton length xi=v/Delta=  20.0 a
+Delta= 0.05  E_particle=0.05002  E_hole=0.05002  (equal)  mass=Delta/v^2 ->  Compton length xi=v/Delta=  40.0 a
+Particle and hole have identical rest energy, opposite charge (the hole is the antiparticle) at every gap, down to Delta -> 0.
+Rest energy = Delta, set by the gap, not by confining any energy: xi = a*(W/Delta) grows as the gap shrinks while the internal size stays a (one lattice spacing).
+Thus the 'wall' M c^2 R >= 2 hbar c does not apply: R there is the internal size (a), not the wave-packet size xi.
+
+==============================================================================
+(C) What gap ratio the electron needs, and a BCS-type exponential gap Delta = W exp(-1/g)
+==============================================================================
+e  : Delta/W (W = Planck mass) = 4.185e-23,  1/g = ln(W/Delta) = 51.5278,  g = 0.01941
+mu : Delta/W (W = Planck mass) = 8.654e-21,  1/g = ln(W/Delta) = 46.1962,  g = 0.02165
+tau: Delta/W (W = Planck mass) = 1.455e-19,  1/g = ln(W/Delta) = 43.3738,  g = 0.02306
+ratios g_mu/g_e = 1.1154, g_tau/g_e = 1.1880  (no round number)
+g_e / alpha = 2.6595   (8/3 = 2.6667: off by 0.27 %)
+'nice' expression library: 1092 values (p/q alpha^a pi^b, p,q<=12). Hits within 1% of g_e: 2; random targets: mean 2.31, P(>=hits)=0.75
+Look-elsewhere verdict: a match of g_e to a simple multiple of alpha is typical of random targets; it is not evidence.
+Also: g_mu and g_tau differ from g_e by 12 % and 20 %: a coupling that differs per family has no reason to be so close; 1/g steps are 5.33 and 2.82 (E269).
+
+Fractional-charge quasi-holes (Laughlin, nu=1/m): charge e/m. Integer electron charge excludes them; quarks' thirds fit them (E201 Z3) -- noted, not computed here.

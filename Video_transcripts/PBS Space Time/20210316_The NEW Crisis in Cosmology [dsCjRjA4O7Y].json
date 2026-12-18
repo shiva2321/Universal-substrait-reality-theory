@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "video_id": "dsCjRjA4O7Y",
+    "url": "https://www.youtube.com/watch?v=dsCjRjA4O7Y",
+    "title": "The NEW Crisis in Cosmology",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1089,
+    "upload_date": "20210316",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 19.261,
+  "created_at": "2026-12-15T02:35:52.090960+00:00",
+  "text": "I have good news and bad news. Bad news first. Two years ago we reported on the crisis in cosmology. Since then it's only gotten worse. And actually the good news is also that the crisis in cosmology has actually gotten worse, which means we may be onto something. The most exciting thing for any scientist is when something they thought they knew turns out to be wrong. So it's no wonder that many cosmologists are starting to get excited by what has become known as the Hubble tension or the crisis in cosmology. The crisis is the fact that we have two extremely careful increasingly precise measurements of how fast the universe is expanding, and we should agree with each other, and yet they don't. We first reported on the growing hints of this tension two years ago. Back then we expected the new refined measurements would bring the numbers into agreement. So far that's not been the case. But just recently, one of these methods received a massive refinement due to the Gaia mission and its unprecedented survey of a billion stars in the Milky Way. And guess what? The tension is now even tenser. So is it time to rethink all of cosmology? Before we can even think about doing that, we should probably do a refresher on what the issue actually is. So you may have heard that the universe is expanding. Space on the larger scales is stretching, throwing galaxies apart from each other. We've talked about how astronomers first figured this out. Long story short, when a distant galaxy's light travels to us through the expanding universe, it gets stretched out. Its wavelength increases. The distance to the galaxy, then we can figure out the rate at which space is expanding, at least along the path to that galaxy. Combine the redshifts and distances of many, many galaxies and you have the expansion rate of the universe, typically expressed as Hubble's constant after Edwin Hubble, the guy who first properly measured it back in 1929. By comparison, getting distances to a galaxy is much much trickier than getting redshifts. It depends on a long chain of distance measurements that we call the cosmic distance ladder. First, you measure the distance to objects in our solar system. Then you use those to measure distances to nearby stars, then more distant stars, then nearby galaxies, then distant galaxies, etc. If one of those distance measures is wrong, then all subsequent rungs of the distance ladder are off. Hubble's distance measurements were based on a method pioneered by Henrietta Swan-Livet. She developed one of the first so-called standard candles. These are objects whose true brightness or luminosity can be known. Knowing the true luminosity of an object means you can figure out its distance just by observing how its brightness has been dimmed by that distance. Swan Leavitt realized that a type of pulsating star known as a Cepheid variable has a rate of pulsation that depends on its luminosity. Measure the pulsation rate and you know its true brightness so you can find its distance. And if the Cepheid is in another galaxy, you have the distance to that galaxy also. Cepheid variables are great standard candles, but they're just stars. They are too faint to see beyond a certain distance. In the 1990s, two teams of astronomers employed a new type of standard candle, the incredibly bright Type Ia supernovae that result when a white dwarf star explodes after cannibalizing its binary partner. Using these supernovae to get distances to galaxies halfway across the universe, they found something totally unexpected. Not only is the universe expanding, but that expansion is accelerating. And so dark energy was discovered, a mysterious and ubiquitous energy that grows as the universe grows, speeding up its expansion. Dark energy very likely holds deep, deep clues about the fundamentals of reality. With its discovery, it became very important to perfect our measurements of the expansion rate, both to confirm dark energy's existence and to learn of its true nature. And this is where our story splits. There are, broadly, two approaches to improving that measurement. One is to double down on the old method, find more type 1a supernovae and improve those distance measures. The other is to find a totally independent measurement of the expansion rate. A good reason to do that is that the supernova method is a pretty high rung on the cosmic distance ladder, which means that if any rung below it is broken, the method fails. So, different teams of astronomers pursued both approaches, and this is where the crisis emerged. One alternative method for getting the expansion rate is to study the oldest light in the universe, the cosmic microwave background. This light was released only a few hundred thousand years after the big bang and carried with it vast information about the universe's early state. I'll leave you to watch our previous video on the subject to see how our map of the CMB using the Planck satellite can give us the expansion rate. The Planck team calculated a Hubble constant of 67.6 kilometers per second per megaparsec. Let's not worry about the weird units right now, but they also claim an uncertainty of about half a percent, making it the most precise measurement of the expansion rate ever made. Meanwhile, Adam Rees, one of the Nobel-winning discoverers of dark energy, has doubled down on the supernova method. A couple of years ago his team published a new Hubble constant of 73.5 plus or minus 1.5 kilometers per second per megaparsec that's in the same ballpark as the Planck result, but far enough off to raise many many eyebrows. One possible explanation for the difference is that the nature of dark energy has changed over time. The Planck team's Hubble constant assumes that dark energy has had a constant density for the entire age of the universe. That's what you'd expect for the simplest models of what dark energy might be. But if dark energy has changed over time, it could explain the discrepancy and indicate that dark energy is even weirder than we thought. It's hard to overstate how huge a discovery that would be. So you can see how it might be nice to find out one way or the other if the difference between Planck and supernova results is real. Most people still think there are unknown errors that are affecting one or both. For example, the cosmological distance ladder could have a broken rung. The supernova standard candles are calibrated based on distances from our good ol' Cepheid variables in galaxies where both are observed. But those distant Cepheids are in turn calibrated based on Cepheids in our own galaxy, which we can get by a method that's much more reliable. That method is stellar parallax, and it's about as direct a method you can get besides building a giant space ruler. Ultimately, refining the supernova distance measurements comes down to refining parallax measurements. And that's what we've finally achieved. You are already familiar with parallax. Place a finger in front of your eyes and blink left and right. Your finger moves relative to the background, which I guess is me in this case. Now move your finger away and the displacement is less, closer, and it increases. We can use this same trick to measure the distance to stars. As the Earth orbits the Sun over the course of a year, nearby stars appear to move relative to more distant stars. That's stellar parallax. And our quest to measure it has been central to our understanding of our universe for hundreds of years. Prior to the invention of the telescope, the fact that we didn't see obvious stellar parallax was taken as evidence that the Earth is not orbiting the Sun. It turns out That the stars are just so far away that you need careful observations with quite a good telescope to see parallax in even the nearest stars. And so it was that in 1912 Henrietta Swanlivet used parallax measurements of Cepheid in the Milky Way to turn these stars into standard candles and so founded our distance ladder, which ultimately led to the discovery of dark energy. But this feels a bit like a house of cards. The latter was entirely dependent on the relatively few Cepheids that are close enough for parallax measurements. Things started to get better when we put telescopes in space. Above the blurring effect of Earth's atmosphere it's possible to make better position measurements. The Hubble Space Telescope has done great work here, and so has the European Space Agency's Hipparchos satellite, which tracked the motion of 100,000 stars in our local patch of the galaxy. But to really nail down the lowest rung of the distance ladder, we need a lot more Cepheid parallaxes to much greater distances. And that's what ESA's Gaia mission has given us. Parked in an orbit just past the moon, Gaia scans the sky year after year, mapping the structure and the motion of a good fraction of the Milky Way galaxy. Gaia is making the most accurate catalog yet of stellar parallax measurements. For the nearest, brightest stars it's 200 times more accurate than any previous measurement. Gaia has allowed us to recalibrate Cepheid variables as standard candles, which in turn enabled a recalibration of type 1a supernovae, which in turn gave Adam Rees and team a refined measure of the Hubble constant. So what do you think? Do the supernova and Planck results agree? Not in the least. The Gaia-based Hubble constant of 73.2 kilometers per second per megaparsec seems to confirm the previous type 1a supernova result, now with more surety about the distance ladder it's based on. Now, before we start jumping up and down and yelling about new physics, remember that we are level-headed scientists. Two independent methods aren't enough, we need more, and we have some great options that will either break the tie between Planck and supernova, or confirm that the difference is real. We've already talked about one of these options is to look for vast ring-like patterns in the way galaxies are scattered across the universe and use those rings as a sort of standard ruler. These baryon acoustic oscillations are the fossils of ancient sound waves that reverberated through the hot dense plasma of the older universe. Now those ripples are frozen into the distribution of galaxies that formed from that matter. The baryon acoustic oscillations seem to be coming on the side of the Planck result, a Hubble constant in the high 60s. Another extremely promising method is from gravitational lensing. That's the bending of light around massive objects due to their warping of spacetime. One manifestation of this is when a distant quasar, a giant gas-guzzling black hole, happens to be closely aligned behind a more nearby galaxy. Then that quasar's light travels multiple paths through this gravitational lens resulting in multiple images of the quasar from our point of view. Quasars are violent beasts. The maelstrom of gas fluctuates in brightness as it spirals into the black hole, and so we see the lensed quasar images flickering. But they flicker out of sync. There's a time offset due to the fact that these different paths through the universe have slightly different lengths. By measuring the time delay in these flickering lenses we can get a measurement of cosmic distances, and with that a measurement of the expansion rate that's independent of the cosmic distance ladder. So far we've only done this with a small number of lenses and so the uncertainty is large, but published results give a Hubble constant in the low 70s, so in agreement with the supernova guys. But this game is about to take off with upcoming giant surveys set to discover thousands of new lenses that should massively improve this measurement. And before too long we may even be able to use gravitational waves from merging black holes to measure the Hubble constant. These waves get stretched by the expanding universe just like light does, but unlike light they also encode information about the distance they've traveled, and so can be used to measure the expansion rate without the cosmic distance ladder. We're calling these black hole mergers standard sirens, and while the error bars give a stool very large, they'll only get smaller over time. That is where the crisis stands. It's increasingly clear that there is a hole in our understanding of the universe. Whether it's a crack in a rung of the cosmic distance ladder, or something more fundamental about how the universe expands, scientists love being wrong. Because when you find the source of that wrongness, it can only lead to greater understanding. In this case of the strange forces driving our ever-expanding spacetime. As always I want to give a huge shout out to all of our Patreon supporters. Your continued support is such a huge help. If anyone would like to pitch in, even a couple of bucks a month makes a real difference, and also gets you access to the spacetime discord where you can nerd out 24-7. And today's extra special shout-out goes to Sandy Wu, who's supporting us at the Big Bang level. Sandy, these are such strange and uncertain times. I mean, seriously, we don't even know what Hubble's constant is. But your support grants some much-needed stability to spacetime. I mean, the YouTube show, not the expanding fabric of the universe. That is still freaking people out. Today we're doing comments for the last two episodes in which we explored the connection between gravity, light, and the flow of time. Time Bucks asks how we can be traveling at the speed of light in the time dimension. Well, I'm glad you asked because this notion gets stated without much justification. The idea is that massive objects travel through time at the speed of light. It's just one way really to interpret the math of special relativity. In relativity, there's a thing called the spacetime interval, which describes the separation between two events in space and time. It's the minus of the sum of the squares of x, y and z spatial intervals plus the square of the time interval times the speed of light. You need the speed of light in here to give time the same dimensionality as space. Your velocity through spacetime, also called your 4-velocity, is just the change in the spacetime interval divided by the change in time. But if you are motionless, then you have no change in the space intervals, and so your 4-velocity is just c times delta t divided by delta t, or just c, the speed of light. So that's where the idea comes from in the math. But what does that mean physically? Does it mean anything physically? Well that's less clear, because we don't really know what time is, nor space for that matter, or whether they're really the same type of thing, dimensionally speaking. We would also need to justify why the c in the space-time interval has to be the speed of light. It's worth a full episode to explore this one, and we'll definitely get around to it. But if you want a much better description of the math than I just gave, check out Sabina Hossenfelder's episode on this. Link in the description. John Smith noted that Huygens' principle seems eerily similar to the double slit experiment if there were an infinite number of slits. Well, John Smith, you're in good company. There's this story of a young physics student hearing the description of the double slit experiment in which the professor describes how you can figure out the interference patterns by thinking of circular waves originating from the slits and calculating how these ripples add up at the screen. The student raises his hand and asks, but what if you had three slits? So the professor says, well, you just add up the ripples of three waves. The student then trolls the professor further with, what about four slits? Which they reply with, obviously you add up the ripples of four waves. And then what about five slits, etc. Until finally, what about infinite slits? That student was Richard Feynman, or so the story goes, and he'd just figured out the Huygens or Huygens Fresnel principle all on his own a couple of centuries late, but independently nonetheless. So John Smith, you're another hundred years late, but good work anyway. Tom Kerouich and Clear Night Sky saw the Feynman connection also, pointing out that the Huygens principle feels like Feynman's path integral formulation of quantum mechanics. For those who don't know, the path integral calculates the trajectory of quantum objects By adding up all the possible and even impossible paths between two locations or states. The unlikely paths cancel out, leaving you with a prediction for the path it'll actually take. We actually did an episode search for path integral on the channel homepage. But it seems that Feynman was influenced by Huygens-Ranel and as well by the principle of least action. So yeah, nice work, reinventing, all the physics guys. Several of you commented that this whole gravity bending light thing might explain why stormtroopers have such terrible aim. I think you may be onto something if you think about it. These poor guys have to fight in so many different gravitational fields. Star Destroyers, the Death Star, forest moons, ice planets. Must be hard to recalibrate every time. Who knew that George Lucas was such a Jedi master with general relativity? But the whole series actually makes much more sense when you think about it. For example, when Greedo shot beforehand in the updated releases, we were really just watching the same scene. From the perspective of a passing Star Destroyer in hyperspace, its superluminal motion reversed the apparent causal ordering. Or, in other words, shot first, and did.",
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 28.44,
+      "text": "I have good news and bad news. Bad news first. Two years ago we reported on the crisis in cosmology. Since then it's only gotten worse. And actually the good news is also that the crisis in cosmology has actually gotten worse, which means we may be onto something. The most exciting thing for any scientist is when something they thought they knew turns out to be wrong."
+    },
+    {
+      "start": 28.52,
+      "end": 37.05,
+      "text": "So it's no wonder that many cosmologists are starting to get excited by what has become known as the Hubble tension or the crisis in cosmology."
+    },
+    {
+      "start": 37.13,
+      "end": 59.07,
+      "text": "The crisis is the fact that we have two extremely careful increasingly precise measurements of how fast the universe is expanding, and we should agree with each other, and yet they don't. We first reported on the growing hints of this tension two years ago. Back then we expected the new refined measurements would bring the numbers into agreement. So far that's not been the case."
+    },
+    {
+      "start": 59.11,
+      "end": 76.47,
+      "text": "But just recently, one of these methods received a massive refinement due to the Gaia mission and its unprecedented survey of a billion stars in the Milky Way. And guess what? The tension is now even tenser. So is it time to rethink all of cosmology?"
+    },
+    {
+      "start": 76.52,
+      "end": 105.74,
+      "text": "Before we can even think about doing that, we should probably do a refresher on what the issue actually is. So you may have heard that the universe is expanding. Space on the larger scales is stretching, throwing galaxies apart from each other. We've talked about how astronomers first figured this out. Long story short, when a distant galaxy's light travels to us through the expanding universe, it gets stretched out. Its wavelength increases."
+    },
+    {
+      "start": 105.74,
+      "end": 127.55,
+      "text": "The distance to the galaxy, then we can figure out the rate at which space is expanding, at least along the path to that galaxy. Combine the redshifts and distances of many, many galaxies and you have the expansion rate of the universe, typically expressed as Hubble's constant after Edwin Hubble, the guy who first properly measured it back in 1929."
+    },
+    {
+      "start": 127.62,
+      "end": 149.85,
+      "text": "By comparison, getting distances to a galaxy is much much trickier than getting redshifts. It depends on a long chain of distance measurements that we call the cosmic distance ladder. First, you measure the distance to objects in our solar system. Then you use those to measure distances to nearby stars, then more distant stars, then nearby galaxies, then distant galaxies, etc."
+    },
+    {
+      "start": 150.02,
+      "end": 160.99,
+      "text": "If one of those distance measures is wrong, then all subsequent rungs of the distance ladder are off. Hubble's distance measurements were based on a method pioneered by Henrietta Swan-Livet."
+    },
+    {
+      "start": 161.03,
+      "end": 188.94,
+      "text": "She developed one of the first so-called standard candles. These are objects whose true brightness or luminosity can be known. Knowing the true luminosity of an object means you can figure out its distance just by observing how its brightness has been dimmed by that distance. Swan Leavitt realized that a type of pulsating star known as a Cepheid variable has a rate of pulsation that depends on its luminosity. Measure the pulsation rate and you know its true brightness so you can find its distance."
+    },
+    {
+      "start": 188.94,
+      "end": 214.13,
+      "text": "And if the Cepheid is in another galaxy, you have the distance to that galaxy also. Cepheid variables are great standard candles, but they're just stars. They are too faint to see beyond a certain distance. In the 1990s, two teams of astronomers employed a new type of standard candle, the incredibly bright Type Ia supernovae that result when a white dwarf star explodes after cannibalizing its binary partner."
+    },
+    {
+      "start": 214.13,
+      "end": 241.56,
+      "text": "Using these supernovae to get distances to galaxies halfway across the universe, they found something totally unexpected. Not only is the universe expanding, but that expansion is accelerating. And so dark energy was discovered, a mysterious and ubiquitous energy that grows as the universe grows, speeding up its expansion. Dark energy very likely holds deep, deep clues about the fundamentals of reality."
+    },
+    {
+      "start": 241.61,
+      "end": 254.94,
+      "text": "With its discovery, it became very important to perfect our measurements of the expansion rate, both to confirm dark energy's existence and to learn of its true nature. And this is where our story splits."
+    },
+    {
+      "start": 255.01,
+      "end": 281.85,
+      "text": "There are, broadly, two approaches to improving that measurement. One is to double down on the old method, find more type 1a supernovae and improve those distance measures. The other is to find a totally independent measurement of the expansion rate. A good reason to do that is that the supernova method is a pretty high rung on the cosmic distance ladder, which means that if any rung below it is broken, the method fails."
+    },
+    {
+      "start": 282.05,
+      "end": 310.98,
+      "text": "So, different teams of astronomers pursued both approaches, and this is where the crisis emerged. One alternative method for getting the expansion rate is to study the oldest light in the universe, the cosmic microwave background. This light was released only a few hundred thousand years after the big bang and carried with it vast information about the universe's early state. I'll leave you to watch our previous video on the subject to see how our map of the CMB using the Planck satellite"
+    },
+    {
+      "start": 310.98,
+      "end": 337.89,
+      "text": "can give us the expansion rate. The Planck team calculated a Hubble constant of 67.6 kilometers per second per megaparsec. Let's not worry about the weird units right now, but they also claim an uncertainty of about half a percent, making it the most precise measurement of the expansion rate ever made. Meanwhile, Adam Rees, one of the Nobel-winning discoverers of dark energy, has doubled down on the supernova method."
+    },
+    {
+      "start": 337.89,
+      "end": 352.12,
+      "text": "A couple of years ago his team published a new Hubble constant of 73.5 plus or minus 1.5 kilometers per second per megaparsec that's in the same ballpark as the Planck result, but far enough off to raise many many eyebrows."
+    },
+    {
+      "start": 352.29,
+      "end": 378.81,
+      "text": "One possible explanation for the difference is that the nature of dark energy has changed over time. The Planck team's Hubble constant assumes that dark energy has had a constant density for the entire age of the universe. That's what you'd expect for the simplest models of what dark energy might be. But if dark energy has changed over time, it could explain the discrepancy and indicate that dark energy is even weirder than we thought."
+    },
+    {
+      "start": 378.92,
+      "end": 406.87,
+      "text": "It's hard to overstate how huge a discovery that would be. So you can see how it might be nice to find out one way or the other if the difference between Planck and supernova results is real. Most people still think there are unknown errors that are affecting one or both. For example, the cosmological distance ladder could have a broken rung. The supernova standard candles are calibrated based on distances from our good ol' Cepheid variables in galaxies where both are observed."
+    },
+    {
+      "start": 407.08,
+      "end": 434.62,
+      "text": "But those distant Cepheids are in turn calibrated based on Cepheids in our own galaxy, which we can get by a method that's much more reliable. That method is stellar parallax, and it's about as direct a method you can get besides building a giant space ruler. Ultimately, refining the supernova distance measurements comes down to refining parallax measurements. And that's what we've finally achieved. You are already familiar with parallax."
+    },
+    {
+      "start": 434.66,
+      "end": 448.86,
+      "text": "Place a finger in front of your eyes and blink left and right. Your finger moves relative to the background, which I guess is me in this case. Now move your finger away and the displacement is less, closer, and it increases."
+    },
+    {
+      "start": 448.97,
+      "end": 475.47,
+      "text": "We can use this same trick to measure the distance to stars. As the Earth orbits the Sun over the course of a year, nearby stars appear to move relative to more distant stars. That's stellar parallax. And our quest to measure it has been central to our understanding of our universe for hundreds of years. Prior to the invention of the telescope, the fact that we didn't see obvious stellar parallax was taken as evidence that the Earth is not orbiting the Sun. It turns out"
+    },
+    {
+      "start": 475.47,
+      "end": 497.85,
+      "text": "That the stars are just so far away that you need careful observations with quite a good telescope to see parallax in even the nearest stars. And so it was that in 1912 Henrietta Swanlivet used parallax measurements of Cepheid in the Milky Way to turn these stars into standard candles and so founded our distance ladder, which ultimately led to the discovery of dark energy."
+    },
+    {
+      "start": 498.02,
+      "end": 516.83,
+      "text": "But this feels a bit like a house of cards. The latter was entirely dependent on the relatively few Cepheids that are close enough for parallax measurements. Things started to get better when we put telescopes in space. Above the blurring effect of Earth's atmosphere it's possible to make better position measurements."
+    },
+    {
+      "start": 517.13,
+      "end": 546.77,
+      "text": "The Hubble Space Telescope has done great work here, and so has the European Space Agency's Hipparchos satellite, which tracked the motion of 100,000 stars in our local patch of the galaxy. But to really nail down the lowest rung of the distance ladder, we need a lot more Cepheid parallaxes to much greater distances. And that's what ESA's Gaia mission has given us. Parked in an orbit just past the moon, Gaia scans the sky year after year, mapping the structure and the motion of a good fraction of the Milky Way galaxy."
+    },
+    {
+      "start": 546.77,
+      "end": 574.59,
+      "text": "Gaia is making the most accurate catalog yet of stellar parallax measurements. For the nearest, brightest stars it's 200 times more accurate than any previous measurement. Gaia has allowed us to recalibrate Cepheid variables as standard candles, which in turn enabled a recalibration of type 1a supernovae, which in turn gave Adam Rees and team a refined measure of the Hubble constant. So what do you think? Do the supernova and Planck results agree?"
+    },
+    {
+      "start": 574.85,
+      "end": 589.85,
+      "text": "Not in the least. The Gaia-based Hubble constant of 73.2 kilometers per second per megaparsec seems to confirm the previous type 1a supernova result, now with more surety about the distance ladder it's based on."
+    },
+    {
+      "start": 590.21,
+      "end": 607.74,
+      "text": "Now, before we start jumping up and down and yelling about new physics, remember that we are level-headed scientists. Two independent methods aren't enough, we need more, and we have some great options that will either break the tie between Planck and supernova, or confirm that the difference is real."
+    },
+    {
+      "start": 608.07,
+      "end": 632.89,
+      "text": "We've already talked about one of these options is to look for vast ring-like patterns in the way galaxies are scattered across the universe and use those rings as a sort of standard ruler. These baryon acoustic oscillations are the fossils of ancient sound waves that reverberated through the hot dense plasma of the older universe. Now those ripples are frozen into the distribution of galaxies that formed from that matter."
+    },
+    {
+      "start": 632.93,
+      "end": 660.51,
+      "text": "The baryon acoustic oscillations seem to be coming on the side of the Planck result, a Hubble constant in the high 60s. Another extremely promising method is from gravitational lensing. That's the bending of light around massive objects due to their warping of spacetime. One manifestation of this is when a distant quasar, a giant gas-guzzling black hole, happens to be closely aligned behind a more nearby galaxy. Then that quasar's light travels multiple paths"
+    },
+    {
+      "start": 660.51,
+      "end": 685.27,
+      "text": "through this gravitational lens resulting in multiple images of the quasar from our point of view. Quasars are violent beasts. The maelstrom of gas fluctuates in brightness as it spirals into the black hole, and so we see the lensed quasar images flickering. But they flicker out of sync. There's a time offset due to the fact that these different paths through the universe have slightly different lengths."
+    },
+    {
+      "start": 685.35,
+      "end": 708.92,
+      "text": "By measuring the time delay in these flickering lenses we can get a measurement of cosmic distances, and with that a measurement of the expansion rate that's independent of the cosmic distance ladder. So far we've only done this with a small number of lenses and so the uncertainty is large, but published results give a Hubble constant in the low 70s, so in agreement with the supernova guys."
+    },
+    {
+      "start": 709.0,
+      "end": 737.2,
+      "text": "But this game is about to take off with upcoming giant surveys set to discover thousands of new lenses that should massively improve this measurement. And before too long we may even be able to use gravitational waves from merging black holes to measure the Hubble constant. These waves get stretched by the expanding universe just like light does, but unlike light they also encode information about the distance they've traveled, and so can be used to measure the expansion rate without the cosmic distance ladder."
+    },
+    {
+      "start": 737.2,
+      "end": 766.4,
+      "text": "We're calling these black hole mergers standard sirens, and while the error bars give a stool very large, they'll only get smaller over time. That is where the crisis stands. It's increasingly clear that there is a hole in our understanding of the universe. Whether it's a crack in a rung of the cosmic distance ladder, or something more fundamental about how the universe expands, scientists love being wrong. Because when you find the source of that wrongness, it can only lead to greater understanding."
+    },
+    {
+      "start": 766.4,
+      "end": 788.83,
+      "text": "In this case of the strange forces driving our ever-expanding spacetime. As always I want to give a huge shout out to all of our Patreon supporters. Your continued support is such a huge help. If anyone would like to pitch in, even a couple of bucks a month makes a real difference, and also gets you access to the spacetime discord where you can nerd out 24-7."
+    },
+    {
+      "start": 788.97,
+      "end": 818.59,
+      "text": "And today's extra special shout-out goes to Sandy Wu, who's supporting us at the Big Bang level. Sandy, these are such strange and uncertain times. I mean, seriously, we don't even know what Hubble's constant is. But your support grants some much-needed stability to spacetime. I mean, the YouTube show, not the expanding fabric of the universe. That is still freaking people out. Today we're doing comments for the last two episodes in which we explored the connection between gravity, light, and the flow of time."
+    },
+    {
+      "start": 818.82,
+      "end": 848.41,
+      "text": "Time Bucks asks how we can be traveling at the speed of light in the time dimension. Well, I'm glad you asked because this notion gets stated without much justification. The idea is that massive objects travel through time at the speed of light. It's just one way really to interpret the math of special relativity. In relativity, there's a thing called the spacetime interval, which describes the separation between two events in space and time."
+    },
+    {
+      "start": 848.55,
+      "end": 864.31,
+      "text": "It's the minus of the sum of the squares of x, y and z spatial intervals plus the square of the time interval times the speed of light. You need the speed of light in here to give time the same dimensionality as space."
+    },
+    {
+      "start": 864.49,
+      "end": 887.1,
+      "text": "Your velocity through spacetime, also called your 4-velocity, is just the change in the spacetime interval divided by the change in time. But if you are motionless, then you have no change in the space intervals, and so your 4-velocity is just c times delta t divided by delta t, or just c, the speed of light. So that's where the idea comes from in the math."
+    },
+    {
+      "start": 887.17,
+      "end": 899.83,
+      "text": "But what does that mean physically? Does it mean anything physically? Well that's less clear, because we don't really know what time is, nor space for that matter, or whether they're really the same type of thing, dimensionally speaking."
+    },
+    {
+      "start": 899.97,
+      "end": 929.42,
+      "text": "We would also need to justify why the c in the space-time interval has to be the speed of light. It's worth a full episode to explore this one, and we'll definitely get around to it. But if you want a much better description of the math than I just gave, check out Sabina Hossenfelder's episode on this. Link in the description. John Smith noted that Huygens' principle seems eerily similar to the double slit experiment if there were an infinite number of slits."
+    },
+    {
+      "start": 929.42,
+      "end": 950.27,
+      "text": "Well, John Smith, you're in good company. There's this story of a young physics student hearing the description of the double slit experiment in which the professor describes how you can figure out the interference patterns by thinking of circular waves originating from the slits and calculating how these ripples add up at the screen."
+    },
+    {
+      "start": 950.37,
+      "end": 972.31,
+      "text": "The student raises his hand and asks, but what if you had three slits? So the professor says, well, you just add up the ripples of three waves. The student then trolls the professor further with, what about four slits? Which they reply with, obviously you add up the ripples of four waves. And then what about five slits, etc. Until finally, what about infinite slits?"
+    },
+    {
+      "start": 972.77,
+      "end": 1001.23,
+      "text": "That student was Richard Feynman, or so the story goes, and he'd just figured out the Huygens or Huygens Fresnel principle all on his own a couple of centuries late, but independently nonetheless. So John Smith, you're another hundred years late, but good work anyway. Tom Kerouich and Clear Night Sky saw the Feynman connection also, pointing out that the Huygens principle feels like Feynman's path integral formulation of quantum mechanics. For those who don't know, the path integral calculates the trajectory of quantum objects"
+    },
+    {
+      "start": 1001.23,
+      "end": 1024.86,
+      "text": "By adding up all the possible and even impossible paths between two locations or states. The unlikely paths cancel out, leaving you with a prediction for the path it'll actually take. We actually did an episode search for path integral on the channel homepage. But it seems that Feynman was influenced by Huygens-Ranel and as well by the principle of least action."
+    },
+    {
+      "start": 1025.09,
+      "end": 1034.78,
+      "text": "So yeah, nice work, reinventing, all the physics guys. Several of you commented that this whole gravity bending light thing might explain why stormtroopers have such terrible aim."
+    },
+    {
+      "start": 1034.89,
+      "end": 1061.7,
+      "text": "I think you may be onto something if you think about it. These poor guys have to fight in so many different gravitational fields. Star Destroyers, the Death Star, forest moons, ice planets. Must be hard to recalibrate every time. Who knew that George Lucas was such a Jedi master with general relativity? But the whole series actually makes much more sense when you think about it. For example, when Greedo shot beforehand in the updated releases, we were really just watching the same scene."
+    },
+    {
+      "start": 1061.7,
+      "end": 1072.47,
+      "text": "From the perspective of a passing Star Destroyer in hyperspace, its superluminal motion reversed the apparent causal ordering. Or, in other words, shot first, and did."
+    }
+  ]
+}

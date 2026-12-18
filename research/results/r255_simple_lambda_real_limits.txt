@@ -1,0 +1,60 @@
+
+==============================================================================
+A. Limits used (typed from the literature; every number below depends on them)
+==============================================================================
+  BBN: N_eff = 2.99 +- 0.17 (Planck, as quoted in arXiv:2407.03508); one neutrino species is 0.163 of the radiation at 1 MeV, so |Delta N_eff| < 0.3 (2 sigma)
+       is |delta rho/rho_r| < 0.05, i.e. |H/H_std - 1| < 0.025.  Epochs: weak freeze-out T = 0.8 MeV (a = 2.10e-10), deuterium bottleneck T = 0.07 MeV (a = 3.35e-09).
+  CMB: constant-fraction early dark energy Omega_e < 0.0087 (Planck 2015 TT+lowP+lensing+WL), < 0.0036 (TT,TE,EE+lowP+BSH): arXiv:1502.01590 Table 3.
+       Dark energy acting only at z < 50: < ~2 % (same paper).  Weak points: a flickering fraction is not a constant fraction; the sound-horizon weighting is mine.
+  Late: Omega_L(today) 0.65-0.72, rho_L(z)/rho_L(0) within 30 % of 1 at z = 0.25, 0.5, 1, 1.5 (E140/E182 test; DESI DR2 CPL best fits give 1.12, 1.02, 0.74 at z = 0.5, 1, 2).
+  Reference: LCDM with a flat prior Omega_L in [0, 1] passes all of these with probability 0.07 (the width of the Omega_L window); K below = P(model) / 0.07.
+
+==============================================================================
+B. Validation against E182 (start a = 1e-9 as in r187, no window requirements)
+==============================================================================
+  alpha = 0.15: P(alive to a=0.01) = 0.749; P(today 0.65-0.72 | alive at a=0.01) = 8.12e-05 (1625 hits); product = 6.08e-05; E182 measured 8.7e-05 (8e6 histories)
+  alpha = 0.2: P(alive to a=0.01) = 0.106; P(today 0.65-0.72 | alive at a=0.01) = 2.24e-03 (44726 hits); product = 2.36e-04; E182 measured 2.7e-04 (8e6 histories)
+  (the product reproduces E182's P(today) to within a factor ~2 - the two integrators differ in step size and in the start of the process)
+
+==============================================================================
+C. Stage 1: probability that the EARLY universe passes (alive, windows), by alpha
+==============================================================================
+   alpha  histories   survivors with a BBN and a CMB bit       L1     L1b      L2      L3
+    0.15    2.0e+07                               152234   7.4e-03(147269)  3.1e-03(61079)  1.4e-04(2797)  <1e-07(0)
+    0.18    2.0e+07                                34824   1.7e-03(33796)  7.1e-04(14149)  2.8e-05(554)  <1e-07(0)
+    0.20    2.0e+07                                 7474   3.6e-04(7264)  1.5e-04(2967)  5.2e-06(104)  <1e-07(0)
+    0.22    2.0e+07                                 1041   5.1e-05(1015)  2.1e-05(417)  8.0e-07(16)  <1e-07(0)
+    0.25    2.0e+07                                   24   1.2e-06(24)  6.5e-07(13)  <1e-07(0)  <1e-07(0)
+  (L1 = BBN averaged and CMB loose; L1b = BBN averaged and CMB tight; L2 = BBN two epochs and CMB tight; L3 = |Omega_L| < 0.05 at every step of both windows)
+
+==============================================================================
+D. Stage 2: late universe, fresh states at a = 0.01 (Omega_L = N(0,1) x sigma, E182's stationary process)
+==============================================================================
+   alpha  histories   alive   P(today)  +steady30  +steady50     +z<50  all (30%, z<50)
+    0.15    2.0e+07   1.000   8.12e-05    2.0e-07    1.0e-06   8.7e-06          < 1e-07  (0 hits)
+    0.18    2.0e+07   0.993   8.34e-04    1.0e-06    6.3e-06   6.6e-05          1.5e-07  (3 hits)
+    0.20    2.0e+07   0.972   2.24e-03    3.1e-06    2.0e-05   1.6e-04          4.5e-07  (9 hits)
+    0.22    2.0e+07   0.927   4.44e-03    5.1e-06    3.9e-05   2.9e-04          4.0e-07  (8 hits)
+    0.25    2.0e+07   0.807   8.65e-03    8.7e-06    6.6e-05   4.9e-04          3.5e-07  (7 hits)
+  Independence check: the same late test started from the stage-1 survivors (their stored V, t, S) instead of fresh states:
+    alpha = 0.15: from survivors P(today) = 8.54e-05 [7.6e-05, 9.6e-05] (3.0e+06 histories) against fresh 8.12e-05; alive 1.000 vs 1.000
+    alpha = 0.18: from survivors P(today) = 8.28e-04 [7.9e-04, 8.7e-04] (2.0e+06 histories) against fresh 8.34e-04; alive 0.992 vs 0.993
+    alpha = 0.2: from survivors P(today) = 2.26e-03 [2.2e-03, 2.3e-03] (2.0e+06 histories) against fresh 2.24e-03; alive 0.971 vs 0.972
+    alpha = 0.22: from survivors P(today) = 4.36e-03 [4.3e-03, 4.5e-03] (2.0e+06 histories) against fresh 4.44e-03; alive 0.925 vs 0.927
+    alpha = 0.25: from survivors P(today) = 8.31e-03 [7.8e-03, 8.9e-03] (9.6e+04 histories) against fresh 8.65e-03; alive 0.806 vs 0.807
+
+==============================================================================
+E. Joint probability = stage 1 x stage 2, and the Bayes factor against LCDM with a flat Omega_L prior
+==============================================================================
+   alpha  P_late(all)            L1          L1b           L2           L3
+    0.15      0.0e+00       0.0e+00      0.0e+00      0.0e+00      0.0e+00
+    0.18      1.5e-07       2.5e-10      1.1e-10      4.2e-12      0.0e+00
+    0.20      4.5e-07       1.6e-10      6.7e-11      2.3e-12      0.0e+00
+    0.22      4.0e-07       2.0e-11      8.3e-12      3.2e-13      0.0e+00
+    0.25      3.5e-07       4.2e-13      2.3e-13      0.0e+00      0.0e+00
+  best over the scanned alpha, and ln K = ln(P/0.07) against LCDM with the flat prior:
+    L1 lenient (BBN averaged, CMB loose): P = 2.5e-10 at alpha = 0.18; K = 3.6e-09, ln K = -19.4
+    L1b (BBN averaged, CMB tight): P = 1.1e-10 at alpha = 0.18; K = 1.5e-09, ln K = -20.3
+    L2 medium (BBN two epochs, CMB tight): P = 4.2e-12 at alpha = 0.18; K = 5.9e-11, ln K = -23.5
+    L3 strict (|Omega|<0.05 at every epoch of both windows): no joint hits (P below the stage-1 resolution)
+  For orientation, the same model with E182's every-epoch rule over the whole radiation era gave <= 1e-33; with only the windows that data actually probe it is the L1 to L3 range above.

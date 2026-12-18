@@ -1,0 +1,27 @@
+
+==============================================================================
+1. Chiral-safe disorder (random bond strengths), L = 24: the gap is Delta, not shifted
+==============================================================================
+Delta=0.1, bond disorder d=0.0:  min|E| = 0.1000  (clean 0.1; k-grid limit for the clean case at this L)
+Delta=0.1, bond disorder d=0.1:  min|E| = 0.1000  (clean 0.1; k-grid limit for the clean case at this L)
+Delta=0.1, bond disorder d=0.3:  min|E| = 0.1002  (clean 0.1; k-grid limit for the clean case at this L)
+Delta=0.1, bond disorder d=0.5:  min|E| = 0.1006  (clean 0.1; k-grid limit for the clean case at this L)
+(clean lattice: the Dirac point sits on a k-grid so min|E| is limited by L; compare with disorder only qualitatively.)
+
+==============================================================================
+2. Chiral-BREAKING disorder: the Dirac-point level moves LINEARLY with the disorder, with a size-dependent prefactor
+==============================================================================
+eps=  1e-04, Delta = 0:  mean min|E| = 2.247e-06   ratio to eps = 0.022
+eps=  1e-03, Delta = 0:  mean min|E| = 2.475e-05   ratio to eps = 0.025
+eps=  1e-02, Delta = 0:  mean min|E| = 3.567e-04   ratio to eps = 0.036
+eps=  3e-02, Delta = 0:  mean min|E| = 3.703e-04   ratio to eps = 0.012
+eps=  1e-01, Delta = 0:  mean min|E| = 1.893e-03   ratio to eps = 0.019
+log-log slope of the shift vs eps (small eps): 0.95  (1 = linear; finite size L=24 sets a floor ~ v/L)
+
+Reading: the shift is linear in eps with prefactor 0.02-0.04 = about 1/sqrt(N) (N=1152 sites: 0.029), the first-order average of the random term over an extended zero-energy state.
+So the shift is eps/sqrt(N_sites): in a big medium the average over many sites helps, but an electron localised on n sites feels eps/sqrt(n).
+For the electron's Delta/W = 4.2e-23, chiral-breaking terms must be below ~4e-23*sqrt(n) of the hopping (n = sites the mode spreads over), or the gap is that shift, not Delta.
+Chiral-safe disorder (bond strengths) does not move the gap in the bipartite model: the protection is an exact symmetry, not a statistical average.
+Verdict for a random graph (version B): the small gap survives only if the graph stays bipartite (exact sublattice symmetry) in the medium's growth rule.
+A random causal set / random geometric graph is NOT bipartite in general: odd cycles exist (triangles), so the protection has to be put in by hand.
+random geometric graph, N=400, mean degree 6.8: triangles = 1923 (a bipartite graph has none)

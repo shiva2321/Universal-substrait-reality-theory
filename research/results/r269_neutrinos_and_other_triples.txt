@@ -1,0 +1,45 @@
+r269 / E264 -- Koide's Q for neutrinos and quarks: is it a generation property?
+
+==============================================================================
+A. Neutrinos with the measured mass-squared differences
+==============================================================================
+  inputs (typed): dm21^2 = 7.49e-05 eV^2, dm31^2(NO) = 2.513e-03, dm32^2(IO) = -2.484e-03
+  normal ordering:   Q ranges from 0.3333 (large lightest mass, 1/3) to a maximum of 0.5853 at lightest mass = 0.0e+00 eV
+  inverted ordering: Q ranges from 0.3333 to a maximum of 0.5000 at lightest mass = 0.0e+00 eV
+  => Q = 2/3 is NOT reachable: the maximum is 0.585 (NO) / 0.500 (IO), 0.081 below Koide.
+  Koide with a massless lightest neutrino needs dm21^2/dm31^2 = (2 - sqrt3)^4 = 0.00515; measured 0.0298 (5.8x larger).
+  Even in the best case the neutrino triple is far from 2/3, so Koide cannot be a property of 'any three generations'.
+  NO with sum of masses = 0.06 eV: lightest 1.1 meV, Q = 0.487
+  NO with sum of masses = 0.1 eV: lightest 21.8 meV, Q = 0.350
+
+==============================================================================
+B. Quarks (MS-bar masses at M_Z, Xing-Zhang-Zhou 2012, typed from memory; 1 sigma errors)
+==============================================================================
+  up (u, c, t)    : Q = 0.887, 1-sigma spread 0.003; distance from 2/3 = +66.4 sigma
+  down (d, s, b)  : Q = 0.743, 1-sigma spread 0.009; distance from 2/3 = +8.4 sigma
+  (scheme dependence is larger than these errors; the gap to 2/3 is 0.07 to 0.22, far beyond any scheme effect)
+
+==============================================================================
+C. Look-elsewhere on 'which triples'
+==============================================================================
+  triples tested: charged leptons (Q = 0.666664), neutrinos (<= 0.59), up quarks (~0.89), down quarks (~0.74).
+  1 of 4 near 2/3 (to 5e-6); the 3 others miss by >= 0.07.  In E175's accounting the chance is 1e-5 per triple that is
+  given a fixed relation; choosing the best of 4 triples multiplies the chance by about 4, so charged leptons alone
+  reach ~5e-5 for this family, not better.  More important: the relation is CHARGED-LEPTON-SPECIFIC.
+  Differences of the charged leptons from the other triples: they carry electromagnetic charge but no colour; they are
+  the only triple with pole masses free of strong-interaction running (E261); in the Standard Model they have both chiralities, while neutrinos have no right-handed
+  partner (in E71's ring picture a Dirac mass pairs a left mode at a wall with a right mode at an anti-wall).
+
+==============================================================================
+D. Neutrino oscillations and the meaning of a flavour label (typed constraints)
+==============================================================================
+  PMNS (NuFIT 6.0, NO, typed): sin^2 theta12 ~ 0.307, sin^2 theta13 ~ 0.0220, sin^2 theta23 ~ 0.57 -> labels are NOT conserved
+  in the neutral sector: neutrino flavour changes with O(1) probability.
+  Charged-lepton flavour violation limits: BR(mu -> e gamma) < 1.5e-13 (MEG II), BR(mu -> 3e) < 1e-12 (SINDRUM), mu-e conversion
+  < 7e-13 (SINDRUM II, Au): the charged labels are conserved to a probability ~1e-13; as a scaling estimate that is a mixing amplitude
+  below ~1e-6 for a tree-level exchange at TeV masses.  So a topological label (E71, E221) must be exact for charged leptons and
+  broken in the neutrino mass sector at O(1): the flavour label is a property of the Dirac (charged) zero modes, not of the
+  medium as a whole.
+  Trimaximal (TM2) check: |U_e2|^2 = sin^2 th12 cos^2 th13 = 0.300 against 1/3 (the Z3-singlet column): 2.5 sigma (sigma(sin^2 th12) ~ 0.013).
+  This is the one place where a Z3 structure shared with the charged-lepton circulant would show in the mixing; the data
+  are neither for nor decisively against it (2.5 sigma), and it says nothing about the masses.

@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "video_id": "j5HyMNNSGqQ",
+    "url": "https://www.youtube.com/watch?v=j5HyMNNSGqQ",
+    "title": "What Happens During a Quantum Jump?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 778,
+    "upload_date": "20210112",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 13.0,
+  "created_at": "2026-12-15T02:37:38.678453+00:00",
+  "text": "Since the very beginning of quantum mechanics a debate has raged about how to interpret its bizarre predictions, and at the heart and origin of that debate is the quantum jump or quantum leap, the seemingly miraculous and instantaneous transitions of quantum systems that have always defied observation or prediction, at least until now. The notion of a quantum jump or quantum leap is one of the founding concepts of quantum mechanics. It's really the OG of quantum weirdness, so much so that it's become part of common lexicon with very loose fidelity to the original meaning. It comes from the idea that electrons in atoms jump randomly and instantaneously from one orbit or energy level to another, without ever occupying the intervening space. The idea has become so ingrained into how we think about atoms that few think to question the notion. But one of the principal founders of quantum mechanics thought otherwise. Erwin Schrödinger himself never accepted the idea of the quantum jump, but could also never prove it wrong. That proof required precision measurements that didn't exist in Schrödinger's time. However, they exist now, and the reality of the quantum jump has finally been tested. It all started back in 1913 when the great Danish physicist Niels Bohr set about to explain emission spectra, the sharp bands of color produced when a simple tube of gas is energized. He took a lead from the recent success of Max Planck, who in 1901 had managed to explain the colors of light produced by a heated object, the so-called blackbody spectrum, by assuming that light is made up of irreducible packets of energy that we now call photons. Mohr placed a similar restriction on atoms. He required the electron energy levels to be quantized, though they could only have very specific energies that depended on the element. Electrons would then jump between energy levels by emitting or absorbing a photon that corresponded to the difference in energy. The result was the Bohr model of the atom, the very first attempt at a quantum theory, and it very neatly explained the specific frequencies of light observed in the spectrum of hydrogen, although it failed for more complex elements. Bohr's work inspired Werner Heisenberg and Erwin Schrödinger to develop the first complete formulations of quantum mechanics in 1925. Ultimately, these successfully predicted the spectra of elements of any complexity, and much more besides. But one thing remained mysterious. What was actually happening during the quantum jump, and what determined when a quantum jump would occur? To address questions like this, Bohr and Heisenberg teamed up to develop the Copenhagen interpretation of quantum mechanics. Copenhagen describes transitions in quantum states as fundamentally random. The dice are rolled, and the system transitions instantaneously. The electron goes from one energy level to the other without moving in between. Copenhagen says that measurement collapses the wave function, which these days is more often taken to mean that interaction with the environment causes the state transition. Causes the quantum jump. But one guy was not impressed by this idea. The inventor of the wave function himself, Erwin Schrödinger. When he visited Bohr's home in 1926, Schrödinger said, If you are still going to have me put up with these damn quantum jumps, I am sorry that I ever had anything to do with quantum theory. Schrodinger became bedridden with an illness during that visit. Perhaps he was that sick of the idea. But it didn't help. Supposedly, Bohr continued haranguing the poor sick man with the Copenhagen worldview. Bohr's efforts were to no avail. In 1952 Schrodinger published a two-part essay titled Are There Quantum Jumps, wherein he compared the theory of quantum jumps to that of epicycles, the long-dead theory about the motion of the planets in an Earth-centered solar system. He claimed that both epicycles and quantum jumps were ingenious constructs of the human mind that nevertheless were not true descriptions of nature. So why did Schrödinger hate quantum jumps so much? Simply put, they seemed unnatural and unphysical. A hack added to cover up a phenomenon that quantum theory could not yet properly explain. The debate over quantum jumps was just one part of a larger discussion about the quantum nature of reality. It was the Copenhagen interpretation versus, well, not Copenhagen. The most famous quote on the not Copenhagen side was from Albert Einstein. God does not play dice with nature. It was a reaction against one of the central tenets of Copenhagen, that subatomic phenomena are fundamentally random or probabilistic. But Schrodinger had his arguments also. He believed it all came down to waves, and that nothing was particularly special about these waves compared to any other kind of classical wave. He argued that most spooky quantum phenomena could be explained by classical resonance phenomena. He rejected the idea of the photon as an irreducible energy packet, and even dismissed the notion that electrons transitioned between discrete energy levels. He argued that the same emission spectra could be got by thinking of these levels as fundamental vibrational modes like on a drum or a guitar string. An atomic electron could then be considered a superposition of multiple vibrational modes, and that meant the electron could transition smoothly through a series of intermediate states during each transition, rather than undergoing instantaneous quantum jumps. A big part of the problem was that Bohr and others were using the behavior of systems of many many individual particles to infer the behavior of individual particles. He believed that it was completely nonsensical to even think about single particles. As he put it, we never experiment with just one electron or atom. In thought experiments we sometimes assume that we do. This invariably entails ridiculous consequences. That was in 1952. And in 1952 we had never seen a single photon produced by a single quantum jump in a single atom. But in time we figured out how to do exactly that. Fast forward 30 years. By the 1980s we'd learn how to trap and cool a single atom with lasers. And in 1986, almost simultaneously, three different teams observed quantum jumps in such an atom. Here's how it worked. The single atom, in this case mercury or barium, is bathed in a laser beam with a frequency exactly tuned to the energy difference between two of its electron levels. Call them 1 and 2. If the electron is in level 1 it should jump to level 2 by absorbing a photon from the laser light. If the electron then falls back to level 1 it should emit an identical photon in a random direction. For the right choice of energy levels this should happen extremely quickly. The electron should become locked between the two levels. In the 1986 experiments the electron in the trapped atom jumped between levels something like 100 million times per second. The individual photons emitted in this process couldn't be seen. Instead, the single atom just glowed, or fluoresced. This wasn't a direct observation of individual quantum jumps. That required an extra level of cleverness, as well as an extra electron energy level. We'll call this one level 3. Level 3 is far more stable than level 2, and an electron that finds itself there may take many seconds to drop back down. So, we have our atom happily fluorescing in the original laser beam. Now, flash a second laser with frequency tuned to take the electron from level 1 to level 3. Suddenly the atom goes dark. The fluorescent stops, because the electron is stuck in level 3 and no longer able to cycle between levels 1 and 2. Then, after a period of time, the electron decays and fluorescence starts again. In this way, physicists were able to gain fairly direct evidence of a single quantum jump. And the downward jumps, when the electron decayed out of level 3, appeared to occur at completely random times, just as Bohr had predicted. So that settled it. Schrödinger was wrong and Bohr was right, right? Well, not so fast. Although the jump appeared random, there was no way to tell whether it was instantaneous or whether the electron passed through some intermediate states during the jump. Fast forward another 30 plus years to a year ago. Technology has advanced to the point that we can not only see individual quantum jumps, we can monitor their progress and even interrupt them mid-jump. Now this isn't with an actual atom, but rather a sort of artificial atom made of two superconducting circuits. The three different energy levels of this artificial atom correspond to the number of electromagnetic quanta of energy stored in the circuits. The ground state, or state 1, using the notation from the previous experiment, corresponded to zero quanta in either circuit. States 2 and 3 correspond to one quantum in either respective circuit. They then placed these artificial atoms inside a microwave cavity, analogous to the laser, which could cause the atom to transition between states. But this also allowed the researchers to monitor the state of the system with far greater resolution than in the 1986 experiment. They could actually zoom in on a quantum jump and finally figure out whether it was truly an instantaneous transition. And they found that No, it was not instantaneous after all, but rather was a continuous transition over intermediate states that took a few microseconds. And that transition appeared to be perfectly described by theory. In this case, quantum trajectory theory. But what about the randomness of the event? Well, the spacing between events did appear to be random as Bohr thought. But just prior to each jump, the system started to shift in a way that enabled the researchers to predict the oncoming jump. And that ability to predict also allowed them to reverse the quantum jumps mid-flight by adjusting the microwave field during the process. Given that the quantum jump onset was predictable, and that its trajectory was extremely well described by theoretical calculations, it's tempting to wonder if the whole process is driven by an underlying deterministic mechanism rather than fundamental randomness. I suspect both Schrodinger and Einstein would agree. But what's really going on here? Well, just a couple of months ago a group of theorists claimed to have taken a major step towards figuring it out. They explained this non-instantaneous quantum transition in terms of something called the quantum xeno effect. We'll need a full episode to explain this phenomenon properly, but in short, the act of measuring a system will, in Copenhagen terms, collapse the wave function, which drastically changes how the system behaves. For example, trapping the system in one state. The theorists showed how quantum states can transition very predictably through a series of superposition states, much as Schrodinger proposed. But in addition to these predictable quantum jumps, there are fundamentally unpredictable ones that would have made Bohr proud. And the difference is to do with how strongly the system is coupled to the measurement apparatus. The weaker the measurement, the less likely a true quantum jump is to occur. But more on that another time. For now, both Bohr and Schrodinger camps have new evidence in their favor. For the longest time, physicists have shied away from asking which interpretation of quantum mechanics is correct. It's considered by many to be a point of philosophical preference, whether you roll the dice with Bohr and Heisenberg in Copenhagen, or ride the continuous and deterministic wave of Schrodinger and others. But experimentalists are proving far cleverer than the naysayers imagined. Nearly a century after Bohr and Schrodinger started the argument, we may be on the verge of the next quantum leap. to learning whether quantum jumps are instantaneous or continuous, and perhaps whether the quantum world is built upon fundamentally random processes or is driven by a rigidly deterministic mechanic of spacetime.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 19.16,
+      "text": "Since the very beginning of quantum mechanics a debate has raged about how to interpret its bizarre predictions, and at the heart and origin of that debate is the quantum jump or quantum leap, the seemingly miraculous and instantaneous transitions of quantum systems that have always defied observation or prediction, at least until now."
+    },
+    {
+      "start": 24.07,
+      "end": 52.25,
+      "text": "The notion of a quantum jump or quantum leap is one of the founding concepts of quantum mechanics. It's really the OG of quantum weirdness, so much so that it's become part of common lexicon with very loose fidelity to the original meaning. It comes from the idea that electrons in atoms jump randomly and instantaneously from one orbit or energy level to another, without ever occupying the intervening space. The idea has become so ingrained into how we think about atoms that few think to question the notion."
+    },
+    {
+      "start": 52.55,
+      "end": 66.84,
+      "text": "But one of the principal founders of quantum mechanics thought otherwise. Erwin Schrödinger himself never accepted the idea of the quantum jump, but could also never prove it wrong. That proof required precision measurements that didn't exist in Schrödinger's time."
+    },
+    {
+      "start": 67.17,
+      "end": 96.26,
+      "text": "However, they exist now, and the reality of the quantum jump has finally been tested. It all started back in 1913 when the great Danish physicist Niels Bohr set about to explain emission spectra, the sharp bands of color produced when a simple tube of gas is energized. He took a lead from the recent success of Max Planck, who in 1901 had managed to explain the colors of light produced by a heated object, the so-called blackbody spectrum, by assuming that light is made up of irreducible packets of energy"
+    },
+    {
+      "start": 96.26,
+      "end": 115.93,
+      "text": "that we now call photons. Mohr placed a similar restriction on atoms. He required the electron energy levels to be quantized, though they could only have very specific energies that depended on the element. Electrons would then jump between energy levels by emitting or absorbing a photon that corresponded to the difference in energy."
+    },
+    {
+      "start": 116.04,
+      "end": 145.09,
+      "text": "The result was the Bohr model of the atom, the very first attempt at a quantum theory, and it very neatly explained the specific frequencies of light observed in the spectrum of hydrogen, although it failed for more complex elements. Bohr's work inspired Werner Heisenberg and Erwin Schrödinger to develop the first complete formulations of quantum mechanics in 1925. Ultimately, these successfully predicted the spectra of elements of any complexity, and much more besides."
+    },
+    {
+      "start": 145.09,
+      "end": 175.16,
+      "text": "But one thing remained mysterious. What was actually happening during the quantum jump, and what determined when a quantum jump would occur? To address questions like this, Bohr and Heisenberg teamed up to develop the Copenhagen interpretation of quantum mechanics. Copenhagen describes transitions in quantum states as fundamentally random. The dice are rolled, and the system transitions instantaneously. The electron goes from one energy level to the other without moving in between."
+    },
+    {
+      "start": 175.37,
+      "end": 198.84,
+      "text": "Copenhagen says that measurement collapses the wave function, which these days is more often taken to mean that interaction with the environment causes the state transition. Causes the quantum jump. But one guy was not impressed by this idea. The inventor of the wave function himself, Erwin Schrödinger. When he visited Bohr's home in 1926, Schrödinger said,"
+    },
+    {
+      "start": 199.01,
+      "end": 218.3,
+      "text": "If you are still going to have me put up with these damn quantum jumps, I am sorry that I ever had anything to do with quantum theory. Schrodinger became bedridden with an illness during that visit. Perhaps he was that sick of the idea. But it didn't help. Supposedly, Bohr continued haranguing the poor sick man with the Copenhagen worldview."
+    },
+    {
+      "start": 218.34,
+      "end": 244.47,
+      "text": "Bohr's efforts were to no avail. In 1952 Schrodinger published a two-part essay titled Are There Quantum Jumps, wherein he compared the theory of quantum jumps to that of epicycles, the long-dead theory about the motion of the planets in an Earth-centered solar system. He claimed that both epicycles and quantum jumps were ingenious constructs of the human mind that nevertheless were not true descriptions of nature."
+    },
+    {
+      "start": 244.71,
+      "end": 256.35,
+      "text": "So why did Schrödinger hate quantum jumps so much? Simply put, they seemed unnatural and unphysical. A hack added to cover up a phenomenon that quantum theory could not yet properly explain."
+    },
+    {
+      "start": 256.39,
+      "end": 285.49,
+      "text": "The debate over quantum jumps was just one part of a larger discussion about the quantum nature of reality. It was the Copenhagen interpretation versus, well, not Copenhagen. The most famous quote on the not Copenhagen side was from Albert Einstein. God does not play dice with nature. It was a reaction against one of the central tenets of Copenhagen, that subatomic phenomena are fundamentally random or probabilistic. But Schrodinger had his arguments also."
+    },
+    {
+      "start": 285.49,
+      "end": 309.97,
+      "text": "He believed it all came down to waves, and that nothing was particularly special about these waves compared to any other kind of classical wave. He argued that most spooky quantum phenomena could be explained by classical resonance phenomena. He rejected the idea of the photon as an irreducible energy packet, and even dismissed the notion that electrons transitioned between discrete energy levels."
+    },
+    {
+      "start": 309.97,
+      "end": 335.68,
+      "text": "He argued that the same emission spectra could be got by thinking of these levels as fundamental vibrational modes like on a drum or a guitar string. An atomic electron could then be considered a superposition of multiple vibrational modes, and that meant the electron could transition smoothly through a series of intermediate states during each transition, rather than undergoing instantaneous quantum jumps."
+    },
+    {
+      "start": 335.68,
+      "end": 362.04,
+      "text": "A big part of the problem was that Bohr and others were using the behavior of systems of many many individual particles to infer the behavior of individual particles. He believed that it was completely nonsensical to even think about single particles. As he put it, we never experiment with just one electron or atom. In thought experiments we sometimes assume that we do. This invariably entails ridiculous consequences."
+    },
+    {
+      "start": 362.15,
+      "end": 387.35,
+      "text": "That was in 1952. And in 1952 we had never seen a single photon produced by a single quantum jump in a single atom. But in time we figured out how to do exactly that. Fast forward 30 years. By the 1980s we'd learn how to trap and cool a single atom with lasers. And in 1986, almost simultaneously, three different teams observed quantum jumps in such an atom."
+    },
+    {
+      "start": 387.56,
+      "end": 400.83,
+      "text": "Here's how it worked. The single atom, in this case mercury or barium, is bathed in a laser beam with a frequency exactly tuned to the energy difference between two of its electron levels. Call them 1 and 2."
+    },
+    {
+      "start": 400.93,
+      "end": 429.81,
+      "text": "If the electron is in level 1 it should jump to level 2 by absorbing a photon from the laser light. If the electron then falls back to level 1 it should emit an identical photon in a random direction. For the right choice of energy levels this should happen extremely quickly. The electron should become locked between the two levels. In the 1986 experiments the electron in the trapped atom jumped between levels something like 100 million times per second. The individual photons emitted in this process couldn't be seen."
+    },
+    {
+      "start": 429.81,
+      "end": 453.15,
+      "text": "Instead, the single atom just glowed, or fluoresced. This wasn't a direct observation of individual quantum jumps. That required an extra level of cleverness, as well as an extra electron energy level. We'll call this one level 3. Level 3 is far more stable than level 2, and an electron that finds itself there may take many seconds to drop back down."
+    },
+    {
+      "start": 453.22,
+      "end": 472.44,
+      "text": "So, we have our atom happily fluorescing in the original laser beam. Now, flash a second laser with frequency tuned to take the electron from level 1 to level 3. Suddenly the atom goes dark. The fluorescent stops, because the electron is stuck in level 3 and no longer able to cycle between levels 1 and 2."
+    },
+    {
+      "start": 472.49,
+      "end": 494.65,
+      "text": "Then, after a period of time, the electron decays and fluorescence starts again. In this way, physicists were able to gain fairly direct evidence of a single quantum jump. And the downward jumps, when the electron decayed out of level 3, appeared to occur at completely random times, just as Bohr had predicted. So that settled it. Schrödinger was wrong and Bohr was right, right?"
+    },
+    {
+      "start": 494.73,
+      "end": 520.7,
+      "text": "Well, not so fast. Although the jump appeared random, there was no way to tell whether it was instantaneous or whether the electron passed through some intermediate states during the jump. Fast forward another 30 plus years to a year ago. Technology has advanced to the point that we can not only see individual quantum jumps, we can monitor their progress and even interrupt them mid-jump."
+    },
+    {
+      "start": 520.81,
+      "end": 549.69,
+      "text": "Now this isn't with an actual atom, but rather a sort of artificial atom made of two superconducting circuits. The three different energy levels of this artificial atom correspond to the number of electromagnetic quanta of energy stored in the circuits. The ground state, or state 1, using the notation from the previous experiment, corresponded to zero quanta in either circuit. States 2 and 3 correspond to one quantum in either respective circuit."
+    },
+    {
+      "start": 549.86,
+      "end": 577.59,
+      "text": "They then placed these artificial atoms inside a microwave cavity, analogous to the laser, which could cause the atom to transition between states. But this also allowed the researchers to monitor the state of the system with far greater resolution than in the 1986 experiment. They could actually zoom in on a quantum jump and finally figure out whether it was truly an instantaneous transition. And they found that"
+    },
+    {
+      "start": 577.64,
+      "end": 602.33,
+      "text": "No, it was not instantaneous after all, but rather was a continuous transition over intermediate states that took a few microseconds. And that transition appeared to be perfectly described by theory. In this case, quantum trajectory theory. But what about the randomness of the event? Well, the spacing between events did appear to be random as Bohr thought."
+    },
+    {
+      "start": 602.44,
+      "end": 610.78,
+      "text": "But just prior to each jump, the system started to shift in a way that enabled the researchers to predict the oncoming jump."
+    },
+    {
+      "start": 610.95,
+      "end": 637.47,
+      "text": "And that ability to predict also allowed them to reverse the quantum jumps mid-flight by adjusting the microwave field during the process. Given that the quantum jump onset was predictable, and that its trajectory was extremely well described by theoretical calculations, it's tempting to wonder if the whole process is driven by an underlying deterministic mechanism rather than fundamental randomness. I suspect both Schrodinger and Einstein would agree."
+    },
+    {
+      "start": 637.67,
+      "end": 667.28,
+      "text": "But what's really going on here? Well, just a couple of months ago a group of theorists claimed to have taken a major step towards figuring it out. They explained this non-instantaneous quantum transition in terms of something called the quantum xeno effect. We'll need a full episode to explain this phenomenon properly, but in short, the act of measuring a system will, in Copenhagen terms, collapse the wave function, which drastically changes how the system behaves."
+    },
+    {
+      "start": 667.28,
+      "end": 685.79,
+      "text": "For example, trapping the system in one state. The theorists showed how quantum states can transition very predictably through a series of superposition states, much as Schrodinger proposed. But in addition to these predictable quantum jumps, there are fundamentally unpredictable ones that would have made Bohr proud."
+    },
+    {
+      "start": 686.02,
+      "end": 703.42,
+      "text": "And the difference is to do with how strongly the system is coupled to the measurement apparatus. The weaker the measurement, the less likely a true quantum jump is to occur. But more on that another time. For now, both Bohr and Schrodinger camps have new evidence in their favor."
+    },
+    {
+      "start": 704.13,
+      "end": 732.62,
+      "text": "For the longest time, physicists have shied away from asking which interpretation of quantum mechanics is correct. It's considered by many to be a point of philosophical preference, whether you roll the dice with Bohr and Heisenberg in Copenhagen, or ride the continuous and deterministic wave of Schrodinger and others. But experimentalists are proving far cleverer than the naysayers imagined. Nearly a century after Bohr and Schrodinger started the argument, we may be on the verge of the next quantum leap."
+    },
+    {
+      "start": 732.62,
+      "end": 747.45,
+      "text": "to learning whether quantum jumps are instantaneous or continuous, and perhaps whether the quantum world is built upon fundamentally random processes or is driven by a rigidly deterministic mechanic of spacetime."
+    }
+  ]
+}

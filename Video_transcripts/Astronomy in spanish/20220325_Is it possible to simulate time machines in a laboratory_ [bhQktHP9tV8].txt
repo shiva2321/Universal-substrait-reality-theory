@@ -1,0 +1,201 @@
+Title: Is it possible to simulate time machines in a laboratory?
+Channel: Astronomy in spanish
+URL: https://www.youtube.com/watch?v=bhQktHP9tV8
+Video ID: bhQktHP9tV8
+Duration: 47:20
+Language: en (transcribe) | Model: large-v3-turbo
+========================================================================
+
+Grabar y emitir y demás. Voy a grabar ahora, Gerardo. Ok, igual tengo que darle algo. No, no, no. Ok, good morning everybody. There is a micro still open. Ok, thank you very much for being here. and welcome for this new seminar. Today we will have a very nice talk by Gerardo Garcia Moreno from the Instituto de Astrofisica Andalusia and he will talk about is it possible to simulate TAM machines in a laboratory? Gerardo Garcia Moreno studied physics at the University of Complutense in Madrid between 2015 and 2019.
+
+and then the Master in Theoretical Physics at the University Autonoma de Madrid. During this time, he got over a number of scholarships and summer scholarships also in the Institute of Fundamental Physics, then in the Institute of Theoretical Physics. Both of them at SESIC in Madrid. And then in the Institute of Photonic Science in Barcelona. Then he started the PhD here at the Instituto de Estrofisica de Andalucía in October 2020. Under the direction of Dr. Carlos Barceló, Dr. Luis Garay from the Complutense.
+
+and Raúl Carvalho currently at the University of Odense in Netherlands. Then he has the scholarship for doing the PhD. So thank you very much Gerardo for giving this talk and I'm sure it will be very interesting and I will be here. So the floor is yours. Thank you René for the nice introduction. So as you've said, today I'm going to be talking about whether it's possible to simulate time machines in a laboratory. So first of all, let me give you a brief outline of my talk.
+
+Since today is the first time that I publicly speak in the IAA, I'm going to give a short introduction in which I will talk about the things that are my research lines and my scientific activity to give you a taste of the things I work on. And then I'll jump to the last three items that I showed there, which will be the main part, my main talk today. First of all, I would like to talk about general relativity.
+
+and what is the status of time machines in general relativity. I will discuss whether these things are possible or not, what do we think, what the community thinks about it. Then I will jump to discuss analog gravity, which is a research program in which we try to reproduce gravitational phenomena in laboratories.
+
+which is this second item i will briefly explain why we are interested on it and the things that we can learn about physics and gravitational phenomena from it and then finally i will discuss after these two introduction of these topics i will discuss our last paper that i did with carlos and other collaborators on whether it's possible to simulate these time machines there
+
+So, first of all, let me introduce myself. My research line is high-energy physics. I'm a high-energy physicist, and I'm interested in understanding high-energy physics. Because of spatial relativity, this means also a very short length case. And actually, I'm interested in putting together gravity and quantum field theory, which is essentially the theory that describes particle physics, the standard model of particle physics.
+
+And in doing that, we don't have reached yet the energy scales at which quantum gravity is expected to be relevant, which are essentially 10 to the 19 giga electron volts, or in length scales, 10 to the minus 33 centimeters. But in any case, we think it's useful to think about...
+
+the kind of imprints on low energies that this kind of quantum gravity theories that are relevant at high energies may have at low energies. In a sense, I'm not interested in any kind of particular approach toward quantum gravity. I don't do a string theory or I don't do quantum gravity, but I care about what are the physical consequences of these things. How can we measure things that come from those theories?
+
+Also, one thing that is characteristic of what we do is that we pay a lot of attention to condensed matter physics. This means systems that you can engineer in the laboratory and draw up conclusions and learn things that we can infer from the behavior of those systems with respect to quantum gravity.
+
+And actually will be what I will be talking today. But before that, let me tell you that essentially there are two situations in which we expect gravitational phenomena to be intense enough or strong enough for quantum gravity to be relevant. One of them is cosmology, the very early universe. I won't discuss much about that today. But the other one is black hole situations.
+
+Actually, I don't study much black holes, but what we call black hole mimickers. These are things that look like black holes in the sense that they reproduce the electromagnetic and gravitational wave observations that we have of black holes. But instead, they don't have the pathological behavior that general relativistic black holes have. For instance, they are not singular and they don't have event horizons. So within this context, you see here a bunch of things that I'm working on now.
+
+First of all, we are revisiting the famous Noehr theorem of general relativity. This means in general relativity, black holes are supposed to be characterized just by how massive they are and how fast they rotate.
+
+But when you move, you depart from general relativity, you study modifications that can come from instance, for instance, from quantum gravity, you soon break these snow-hair theorems. So we are understanding how you can break them and what things survive of these snow-hair theorems. We are studying bouncing models in which instead of forming a singularity after a star collapses, you stabilize an object, maybe after a...
+
+little bit of oscillations and all that but this is the way in which you would form this object this means it could not collapse until you have a singularity and also i'm interested in in how these objects could have a differential accretion behavior from black holes
+
+or how you can launch these ultra relativistic jets that these black holes that we observe in agns because it seems to be a different mechanism that acts on this kind of black hole mimickers than the one that acts in ordinary black holes also another topic which is more related actually is the topic of my talk today is what happens when you push the
+
+the causal conditions of general relativity, the structure of causality that you have in general relativity, to its limits. This means, essentially, I'm at very short scales, we think spacetimes are Lorentz invariant, but from many quantum gravity approaches we expect Lorentz invariance to be violated.
+
+And just here I've put some items, which are the tools that I use every day, just in case sometime you hear about them. These are the things that I fight against every day, effective field theories, quantum field theories and all that, which is the way in which we describe Lorentz invariance violations. Actually, today I will focus especially on this superluminality. Once you break Lorentz invariance, you can send superluminal signals.
+
+And I will focus on the problems that appear when you have superluminal signals, because it's very easy to engineer a time machine once you are allowed to send superluminal signals. This is something that I'll discuss a little bit later. So just as a remark, the interest in analyzing this issue of the building time machines is not just...
+
+because it's funny per se, but in the meantime, when you try to build these time machines, you're pushing your theory to its limits, and you might be probing a more microscopic and fundamental structure that appears in nature when you try to do this. Even if you don't manage to build it, you will be testing nature to scales. that you wouldn't test in in another way so in this talk i will focus on condensed matter physics physics which can be done can be realized in laboratories and the issues of that appear when i have superluminality
+
+So this finishes sort of my introduction for you to know what I work on. And now I'll jump to the main part of the talk and we will first discuss general relativity. So first of all, a question, who's here familiarized with general relativity? Please hands up. Come on, Victor. Okay, hard audience. So let me just briefly review what's general relativity. I will begin with the basics. What's the kinematics of general relativity?
+
+space time in general relativity is described as a curved manifold which is a very fancy mathematical word but you think you can think of space time as a curved surface this means take a piece of paper and fold it that's where space time is light rays in that folded space time follow the straightest you can exchange this word straightest by shortest
+
+possible paths in in this surface. This is the basic kinematics of general relativity. This we encoded mathematically in a metric which is this object g mu nu that I'm representing there which is a tensor and all that things but equivalently you can think that this g mu nu is encoding the light cone structure of this surface at each point. This means if you zoom one of these squares enough at sufficiently short scales
+
+Every spacetime looks like this. Looks like time flowing in one direction, space in the other. Looks approximately flat if you zoom in off. And you have at each point, at each point P that I'm writing here, a light cone. Actually, you have two. The future light cone, which is depicted in green here, and the red light cone, the past light cone, that is depicted in red there.
+
+the locality principle which is underlying general relativity tells us that we can send just information within this future light cone just between the borders of this green cone actually the closest you send this information to the boundary of the cone the fastest information is is moving to the future
+
+So this is a crucial point. And in my talk, I will be using this kind of code color for the light console the way. So for you to remember, I've chosen to put these two pictures in which Kermit for the Spanish speakers will represent the things that we can do. I mean, we can go in that direction. Kermit is going to be trying to move to the future always. And we have also this red panda from the recent film Red.
+
+that has anyone here seen the film red okay i expected those that had kids to have seen it so i'm not sure if the film is about this but i'm pretty sure it is it's about a red panda that gets very angry when someone tries to go back in time right thank you so that's the argument of the film so whenever we do fancy things in my talk today we do things like we're trying to go backwards in time this red panda will appear telling us that we cannot do it So now that I've discussed the kinematics of...
+
+of general relativity is time to move and discuss the dynamics. Essentially, the dynamics of general relativity is encoded in Einstein equations, which are these things that I've written here. We have the left-hand side, which is the Einstein tensor, encoding the spacetime curvature, telling us how much curve is a spacetime at a given point, and the right height, which tells us the energy density at a given point. This means the energy, essentially.
+
+that we have. So in that sense, Einstein equations simply relate how much energy is there at some point with how much curve is the spacetime at that point. From this perspective, the curvature can be equivalently thought, it's a very nice pictorial way of thinking about it, as a tilting of the light cones. Whenever we don't have a gravitational field, as I depict here in the left lower picture, the light cones flow normally to the future.
+
+Whenever we have a gravitational field, this is what that G in the left, in the right hand side represents, the light cones tilt. And actually the closest you are to the object emitting the gravitational field, the more tilted the cones are. As I told you before, the closest you move to the border of the light cone, the fastest you move to the future.
+
+So if you are closer to the border of the light cone, when you are closest to the object, time flows for you much slower than for someone that is very far from the light, from the surface of the object. This is exactly what happens in the film Interstellar. In Gargantua, you have your light cones. When they go down, very, very tilted.
+
+So this is essentially what happens in Gargantua. And also these things are required to be used by your GPS for you to not get lost. So now this is a little bit a departure from my talk, but I thought it was interesting to illustrate with this picture of the light cones what an event horizon is. This is a star, a spherical star. I'm just drawing here a circle because obviously I cannot draw more dimensions in a paper. So this star is collapsing until it forms a singularity at that point. And this gray shaded region is essentially what we call the black hole.
+
+It's the black hole region because the light cones tilt so much that whenever you are parallel to this event horizon, the locality principle tells you that you need to flow into the gray shaded region and for you it's not possible to escape to the white region. So in a sense a black hole is essentially something with a gravitational field so strong that the light cones have tilted so much that you cannot escape from that place. So within this context, one may try, sorry. So within this context, we can think of CTC. This stands for closed timelike curve.
+
+this means a curve such that the light cones are always flowing to the future and an observer can stay at a given point go through this loop and come back to the same point without violating this locality principle this thing you can conceive a geometry you can write down examples in which this occurs and essentially this is what would represent time travel in a sense someone coming back to the same point to the same space time point
+
+Of course, this is not problematic from the point of view of locality because you are always flowing within the light cone, but it's weird. I agree that it's a weird situation. However, we have solutions like this in general relativity. This means some geometries that solve Einstein equations and display this behavior. For instance, the most famous one was probably by a mathematician called Kurt Gödel, which is one of the greatest mathematicians in the 20th century.
+
+And they display this behavior. However, it's not so interesting for us because it's not something that we experience in our ordinary lives. We are not plagued by time travelers. So we are more interested in having a space time which has a normal...
+
+causal behavior and at some point we manage to generate just one of these CTCs and then time flows again. I'll put a picture in a moment. So this situation occurs in general relativity but it's not so interesting for us. Let me just now discuss something that I mentioned in the introduction and it's how superluminality and time travel are very related. Special relativity is okay for people here.
+
+Okay, so imagine that I have two reference frames. This one with the axis in blue, Tx, that I represent there, and the other one with the axis in red that I represent there. Let me call this one S and the other one S prime. And as you see, because of the twisting of the axis, this one is boosted with respect to the blue one. This means there is a Lorentz transformation relating there.
+
+and imagine that we are able also these dotted lines represent the light cones at each point obviously imagine that i'm able to send superluminal signals this means that instead of flowing within the interior region of the light cone i can go send signals outside it okay so this in principle is something that i'm allowed to do so send a signal from this point to p prime which is the origin of the other frame of reference now an observer that is lying here
+
+is for him or her, it's also possible to send superluminal signals. This means that he can send signals within this region of the light cone and this region of the light cone. And the issue is that the unique constraint that he needs to fulfill is that it goes to greater...
+
+positive values of t prime if this is t prime equals zero and this is fulfilled by this second trajectory that i draw here which goes to the past of the point t so in this sense it's possible for these observers to send like to engineer time travel essentially because this one is sending information to this this one is sending back to his past and in this way you've managed to send information to your past so this happened with super luminality just as an aside to become relevant later
+
+as i was saying before the kind of situation in which we are more interested is the one in which we have a normal time flow and at some given bounded region of our space time we are sort of engineer this kind of year that we glue to the space time and this year is a time machine this means that it has trajectories that go backwards to the same point and then go to the future in our standard
+
+knowledge of general relativity and the standard model of particle physics, it's possible to do this. It requires negative energies, which are something that is tightly constrained. We cannot manipulate at will these negative energies, but theoretically it's possible to conceive a situation, a future, a very advanced civilization or something like that, that is able to do it.
+
+So for that purpose, I'm going to tell you a story about someone that tried to do this, which is Kermit, the frog that wanted to time travel that I'm putting it here for you to see it. So this is the story of Kermit. Kermit was a very happy baby frog that grew up and became a high school student.
+
+so at some point in his life he decided that he wanted to uh engineer a time machine he wanted to be a time traveler so he decided to study physics he struggled with math but he passed his exams and he became a graduated kermit the frog so uh oh boy how fast they grow so um this kermit the frog wants to engineer machine so essentially
+
+he is able now that he knows a lot of physics and he manipulates at will uh negative energies and all that he's able to engineer this time machine and now he wants to use it so he travels through the time machine but now we have a problem imagine that this kermit becomes evil in the time travel comes back to the point to this point and wants to kill the older kermit so we have a problem
+
+It's like the kind of problem, this kind of grandfather paradox in which you killed your grandfather by using a time machine and you were never dead. So imagine now that we have a third kermit, many kermits, and essentially he becomes completely mad after all that.
+
+So someone is getting angry at this point in my talk because we are doing things that should be legal. For instance, if we time travel back and Kermit kills his elder, sorry, his younger version, how the hell could, sorry, how can he travel back in time? This is where the red panda is angry. Essentially, this suggests that this time travel is very pathological and we have to carefully consider it. And essentially,
+
+There is a principle of self-consistent histories. This means that you cannot have this kind of setups in which you travel back in time and kill your younger version. Well, since I'm using the Muppets, I want to be family friendly and that's why I shouted that. And I will describe the example with a billiard vault. Imagine that there is a billiard vault here that goes in this direction, goes through the loop.
+
+and finds the previous billiard ball here. But it hits it and deviates it from the trajectory. This is another kind of paradox that may appear in this situation. So one has to avoid that. But let's assume that we have avoided it. Furthermore, there is a second problem. The time machine is engineered with negative energy. Every time that our kermit travels through the time machine, since it's positive energy, you can check it if you want.
+
+it will generate an instability. It will try to destabilize this time machine. Also, every time that it goes through the loop, it will interact gravitationally back with the kermit that already was the younger version of kermit. And in that way, they will generate gravitational waves. So these gravitational waves will run through the loop. Each time it runs through the loop, it adds to the existing gravitational wave, it travels again, and in that way, it gets amplified. So this seems to be very unstable.
+
+So it seems that our kermit, poor kermit, cannot time travel at this point. But he still wants to make a time machine. However, even if you don't travel through the time machine, if you don't use it, there is an instability due to quantum effects. The quantum vacuum, you can never turn it off. And a good way of thinking of the quantum vacuum is essentially as particles and antiparticles that are created and destroyed all the time. Just you think about vacuuming that way.
+
+And this is something that is allowed by Heisenberg uncertainty principle. You can violate energy conservation, but just some very short timescales as permitted by this bound. And when you do it, it's possible that these particles propagate through the time machine again, very short timescales, but propagate there and destabilize the machine. All these observations on how hard is to engineer a time machine led Hawking to conjecture his famous chronology protection conjecture.
+
+which usually says that time machines should be forbidden by the laws of physics. There is still a gap in all this, and it's that the considerations that I've been doing apply until you reach this Planck scale at which quantum gravity effects become active. So in a sense, at that scale, we don't have any idea of what spacetime looks like, and things can just be very different. So at least for macroscopic scales,
+
+those that our kermit needs to time travel we cannot engineer this time machine and essentially we enter the regime of quantum gravity in which we cannot say much about this so we have that our red panda is happy because we are not doing chronologically
+
+forbidden things and our poor Kermit is very sad because he hasn't been able to time travel and also he had a friend that wanted to invest in a time tourism agency but it doesn't seem to be a very profitable business so poor Kermit okay so oops I should that's in Spanish I don't know why okay so at this point I'm going to move on to the next part of my talk in which I will describe analog gravity
+
+And essentially, to do it, I will use this analogy. Imagine this river is a fluid, essentially, and these fishes attempt to represent sound waves propagating on top of this fluid. Imagine there is a point, this point of no return, such that the fishes move with a speed of sound much smaller than the velocity of the fluid. This means that all these fishes that are from this point on to the waterfall would essentially be dragged by the fluid.
+
+So they cannot escape. But this is precisely the same thing that happens when you have a black hole. But instead of a black hole, it would be a dumb hole. This means this hole cannot speak in a sense.
+
+The analogy is as follows. These sound waves are essentially like light propagating on a black hole. This fluid is essentially playing the role of the substratum. That means where these sound waves propagate or this light propagates. This means it's the effective spacetime that we have. And this black hole is essentially replaced by this kind of hole that cannot speak. To pretend that I'm a theoretical physicist, I will now put some equations.
+
+this one is wrong actually i leave you as an exercise to notice what it's wrong so this is a question that describes sound propagation so this is in flat spacetime this equation is from your undergrad studies so i won't go into details but let me move on to what happens when you have sound in a curved spacetime
+
+I've written this equation here for those of you that understand it great for you for those of you that don't understand it I just want you to notice that here appears this g this square root of minus g is essentially the determinant of this matrix this g-muno matrix and this g-muno matrix essentially
+
+encodes the, instead of the light counts, since we are now describing sound, the sound counts. This means at each point of the spacetime, it tells you on what direction can sound propagate. It is related to the properties of the fluid. For instance, this flow represents the density, this C, the local speed of sound, and this V, the velocity of the fluid.
+
+So this is the way in which we can describe sound propagating on curved spacetime. And this is the second equation is the way in which it relates to the substratum that we have to the kind of fluid on top of which it is propagating. So all of this of analog gravity for what, you may ask. Let me just discuss a little an example of the success of this analog gravity program. And for that purpose, I'm going to tell you very fast about Hawking radiation.
+
+As I told you just a couple of minutes ago, it's possible in vacuum that particles create and destroy continuously as allowed by the Heisenberg uncertainty principle. Imagine that this occurs very close to the horizon, to the event horizon of a black hole. One of the particles may fall and the antiparticle can escape to infinity. So someone that is sitting very far like Kermit from the black hole will perceive a flow of particles.
+
+Actually, if you can perform the detailed computation, it's a thermal spectrum with a temperature which goes, roughly speaking, with the inverse of the mass of the black hole. Here, I input in h bar equal one, c equal one, every pi equal one also. So the issue is that when you plug real numbers here, you plug, for instance, a solar mass black hole.
+
+this temperature is ridiculously small. It's orders and orders of magnitude much smaller than the CMB, than the microwave background. So there is no hope to measure this thing on astrophysical black holes. But in analog gravity, we have the same ingredients that we need to be able to have Hawking radiation. This means it's possible to simulate geometries that have a behavior like that of a black hole.
+
+and essentially we can measure and we can try to measure this on a setup like a laboratory system in which we can control all the parameters of the theory as many of you have said many times astrophysics is not experimental it's observational this means that you cannot reproduce the conditions that you want a lot of times to perform an experiment so this is a benefit for analyzing this hawking radiation
+
+Essentially, this was a proposal that was done in the 80s, but then they realized that the standard fluids are very dirty. This means there is a lot of noise, so you cannot measure Hogan radiation there. But then the 90s came, people discovered Bose-Instant condensation, and someone very smart decided that it's a good idea to use this Bose-Instant condensation, these quantum fluids, which are much more clean since you lower the temperature until microkelvin, nanokelvin scales.
+
+they are much more clean there is not a lot of noise there and you can try to use them for this analogy you do it and there was a proposal in the in the 2000 and some years later well these are the standard picture of a von seinstein condensate and some years later
+
+Steinhauer, which is a researcher and experimentalist, was able to measure this Hawking radiation in 2016. So this is one of the successes of analog gravity, something that we cannot study in astrophysical scales because we are limited by the kind of observations that we can make and the scales that we play with, can be reproduced in a laboratory and you can get a lot of information from there.
+
+So given this, I hope this motivates why I think it's interesting to study analog gravity. And now I come to the work that we've been doing recently, this paper that was submitted to the archive, which is the electronic preprint version in January of this year.
+
+So this was a work that was done with Carlos, which is sitting there, and Joaquin and Jill, which are collaborators. Actually, Jill did his PhD thesis here like 15 years ago, maybe? Okay, so 13 years ago. And we've done this work. Essentially, we tried, since in this kind of analog gravity setups, superluminal dispersion relations are something that usually appears, we thought, okay, so we have superluminality.
+
+this is enough to be the time machine can we build a time machine so this is the idea of this work actually we we thought we wouldn't probably do it but as i said before it's interesting to to check to push your theory to the limit so let me take a step zero and tell you something about closed time like course that will be relevant later a closed time like curve is one such that your time coordinate
+
+can be used as periodic this means you have this point you go through the loop and when you come back to this point obviously you need to identify this coordinate to be a good coordinate like an angle when you rotate two pi through a circle you need to identify back this phi so essentially a closed timeline curve a space-time containing one is such that you have a time coordinate which is periodic this is something that will be relevant later
+
+second let me make a very stupid observation which is that in one plus one space time dimensions this means one time and one space i don't i no longer have a kind of light cone in the sense that i just have two legs representing the direction in which information can flow whether i call these two directions the vertical directions time and the horizontal ones space is a convention i could
+
+essentially do the same with replacing time and space. This is a very stupid observation and it's relevant for what I'm going to say now. Imagine that I tell an experimentalist, that is a friend of mine, to put a fluid on a circle. A circle that evolves with time, the fluid propagating on that circle, on a ring. So essentially from the point of view of space-time, this is a cylinder because it's a circle plus time.
+
+what the experimentalist would do is say okay i have a configuration of the fluid on a ring this pink ring that i have at a given time my time flow is flowing upwards so essentially what i will do is make a perturbation here and analyze how it evolves to the future the issue is that if he's very uh i don't know if he doesn't feel right that day with working with a ring that experiment can be equivalently explained as follows imagine that he puts the fluid on a line
+
+and lets it evolve it and evolves it in a period in a way such that it is periodic this mean in time it's a periodic signal because essentially he just has he just had decided to call the outer part of the light cone what the time instead of following this convention here this means as if the light cones were completely tilted so this very stupid observation is simply to tell you that
+
+these are closed time-like curves but they are very stupid and trivial closed time-like curves and are equivalent to this kind of time-like eternal time-like curves that we have in that i described before for instance these ones these ones that pass okay i have to go a lot back this one this one that pass through every point
+
+So essentially, this kind of closed timeline curves can be simulated in a laboratory, but they are very, I don't know how to say it, stupid. Again, in that sense that they are simply a matter of an experimentalist doing fancy things. Now, let me go to the most interesting case for us and for Kermit, which is engineering a chronological horizon. So what's a chronological horizon? As I said before, a chronological horizon is somewhere
+
+where you have, it's the boundary of the region that causally behaves well. This means you have an ordinary space that at some point you engineer a time machine and that point at which you engineer the time machine is a chronological horizon. This means from the perspective of coordinates and how we describe this.
+
+there is a this chronological horizon corresponds to the place at which an angular coordinate which is phi for instance an angle becomes a time coordinate in the same way that what happens at the black hole is that time and space exchange the nature here happens also something very similar this phi coordinate this space coordinate exchanges its role and the time
+
+So essentially, in matrix form, this is represented by, in the ordinary situation, we have that the metric has a negative sign for the t-coordinate of this GTT component, and G55 is positive. When you go to the chronological horizon, this becomes zero. And actually, when you go beyond it and you go to the region in which you have time-like curves, this becomes negative again, meaning that an observer that is moving along those directions is not violating locality.
+
+So this is a chronological horizon. Now it comes to the point to see what happens in an analog gravity setup in which you essentially want to identify these components of the inverse metric, which is the equation I wrote before. The sound cones are identified with physical parameters of the system. For instance, the velocity of the fluid, the sound speed, the density, all these things. You essentially can do the math, and since I don't want to annoy you a lot,
+
+you end up finding that velocities, for instance, if you are using an analog system, which is a fluid, become infinite. The velocities, the speeds of sound. If you are using an optical analog, which means the electric medium, you will essentially find divergent permittivities and divergent susceptibilities and all that. So this essentially tells us that if someone wants to engineer the machine in a laboratory,
+
+will not be able because he will have to have infinite fluid velocities. For instance, an example is one geometry that we studied, which was a version of Godel geometry that we sort of modified in order to have just a chronological horizon and closed timelike curves from a point on. This means not eternal closed timelike curves. And whenever you try to do this, you find that the velocities.
+
+of the fluid and the sound speeds get divergent so unfortunately the answer is no we cannot engineer time machines in a lab so let me just conclude the messages that i want you to take home first of all whenever you hear black hole mimicker compact object quantum field theory lawrence variance violations it's me talk to me so the second one is
+
+In general relativity, closed time-like curves seem not to be a possibility, macroscopic ones at least. So time tourism is not a good business. The second, the last ones are strictly related to the work that I've presented. Essentially, the first one is that we can simulate these eternal closed time-like curves, but they are trivial.
+
+They are actually harmless. We don't care much about them, but we can simulate it just in case someone is interested on them. And the very interesting case for us, which is simulating a chronological horizon, which is building a time machine, something that we cannot do. So fortunately, the answer is that we cannot build it. And finally, I just want to emphasize that this is not just a sci-fi thing, which it is also, but the aim of studying these things is not just that
+
+You might one day be able to time travel, but the issue is that when you prove the scales at which you need to prove physics to make a time machine, you are actually unraveling the structure of your space-time. What happens in the fluid, for instance, is when you go up in the velocity, you will end up noticing that your fluid is no longer a fluid.
+
+so imagine that we are able to try to build a time i mean it's no longer a fluid you resolve the atomic molecular structure of the fluid if we do the same with ordinary time machines we may end up finding what's the nature of space time itself so this is one of the things that we need to further investigate and this is all thanks for your attention permit acknowledges you for coming
+
+okay thank you Gerardo for this nice talk and for all your efforts to make accessible to everyone these complicated concepts by using analogies kermits and pandas that's really fun so the the session is open for questions for the people in zoom please raise your hands virtually and for the people here raise your hands physically so don't be shy okay we have one question here in the room
+
+I speak to the microphone. Okay. Thank you for the talk. I hope I will understand something. Let's see. My question is related to the loop where you see that time machine building in space-time. Can you show the picture? That one. Yeah. I was wondering the space-time through the loop. is the same one as in the previous part before making the time machine or is a complete different space time due to the you said we require negative energy so applying this thing equation the metric is going to change right okay thanks for the question morha actually the issue with space time is that
+
+you need to see as a holistic thing as a whole. This means that the space time is the whole thing with the year and everything. The issue is that typically what you do is not think of the space time as a whole, but just having one slice. This means to cut through a constant time surface and evolve that. That's what you typically do. So in a sense, the space time as a whole is the evolution of this surface that you evolve.
+
+And yes, the issue is that you need negative energies at some point to engineer this time machine, but the space-time is something as a whole. I don't know if that answers your question. So it would be a perturbation in the spectrum of the metric. So how do you represent that part? I was trying to wonder. Representing? Yeah. How can you connect, let's say, physics in that part of the loop with the other thing? Because you're not having the loop, for instance, in the left part. Yeah.
+
+But it happens too, I mean, at the same place or just where the, I don't know how to call it, where you have locally negative energy. Is that a thing that I don't understand? I mean, this is a local part in the space time where you have negative energy or as a whole. Yeah, sure. Okay, now I understand your point. Here in this region in which you glue the air, actually in the region in which you glue it, that's where you have negative energies. In this part, you don't need to have negative energies.
+
+So I don't know if that's okay. Einstein equations here have a diminu that has negative energies. And here you can have whatever you want to have. But that's, I don't know if that answers your question. Okay. Sorry, I didn't understand. Any other questions? Either in Zoom or in the room here. Okay, don't be shy. Later you will not be able to travel back in time to ask questions. So do it now. Okay, no one in Zoom or here. Okay, then let's thank Gerardo again. Thank you for your talk. Okay, and we are closing now the session. I think, Bruno, you're going to stop recording. Okay.

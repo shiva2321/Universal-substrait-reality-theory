@@ -1,0 +1,32 @@
+
+==============================================================================
+P1. Dimensional estimate: what does k <~ 1e-61 GeV^3 allow?   [guess: k = c E_d^3 is a dimensional estimate, not the papers' derivation]
+==============================================================================
+    Limit: k <~ 1e-61 GeV^3  [Kaloper & Mattingly 2006].   Planck energy E_P = 1.221e+19 GeV.
+    With c = 1, the allowed discreteness scale is E_d <~ k^(1/3):
+      E_d <~ 4.6e-21 GeV = 4.6e-12 eV   (length > 4.3e+04 m)   -> far larger than any lab scale
+    For a discreteness scale E_d, the coefficient c must satisfy c <~ k_bound / E_d^3:
+      E_d                          E_d^3 (GeV^3)    required c
+      Planck energy                        1.82e+57      5.5e-119
+      Jacobson spacing 3.2 l_P (E59)       5.55e+55      1.8e-117
+      bounce spacing 2.27 l_P (E65)        1.56e+56      6.4e-118
+      GUT scale 1e16 GeV                   1.00e+48      1.0e-109
+      1 TeV                                1.00e+09       1.0e-70
+      1 GeV                                1.00e+00       1.0e-61
+    So a Planck-scale causal set with an O(1) swerve coefficient overshoots the limit by about 118 orders of magnitude.
+    [guess] The escape routes are a hugely suppressed coefficient, a non-local wave operator that does not swerve, or fields that
+    do not move as point particles on the set.  None has been derived here; Dowker et al. and Philpott et al. discuss the
+    non-locality route, and I have not re-derived it.
+
+==============================================================================
+P2. The two surviving pictures, side by side (E80, E140, this entry)
+==============================================================================
+    Picture A: spatial substrate with a rest frame (E57/E59/E140)
+      + isotropy and photon scattering pass with cell-geometry couplings (E59)
+      - species speeds must be tuned equal to ~1e-23 (E80, computed)
+      - UHE photon threshold: ruled out if a proton component exists above 1e19 eV; open otherwise (E140)
+    Picture B: points random in spacetime, a causal set (E80, E140)
+      + one light cone by symmetry, rapidity statistics frame-free p = 0.61 (E80, computed)
+      + dark energy comes out without tuning of its order, but wanders: disfavoured ~1.5-2 sigma by DESI DR2 (E140)
+      - swerves: naive Planck-scale coefficient overshoots the relic-neutrino limit by ~118 orders (this entry, dimensional estimate)
+    Neither is established.  Each has one unresolved cost: A's tuning or UHE photons, B's swerves.

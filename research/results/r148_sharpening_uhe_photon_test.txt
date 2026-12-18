@@ -1,0 +1,79 @@
+
+
+==============================================================================
+U1. Allowed grain size with the simulated light dispersion
+==============================================================================
+  Auger (arXiv:2112.06773, alternative scenario with protons above 1e19 eV): delta_gamma,2 > -1e-58 eV^-2  ->  |eta_gamma| < 0.0149 (photon only).
+  Light on the random grain (r147): beta_photon = 0.034 (scalar 0.0426).  eta_gamma = -2 beta (a/lP)^2.
+  At Jacobson's spacing a = 3.15 lP: eta_gamma = -0.67  (r145 assumed -0.83); ratio to the bound: 45.
+
+   r = eta_e/eta_g  |eta_g| bound  a_max (lP)  N_s max (Jacobson)  excluded at a = 3.15?
+               0.0         0.0149        0.47                 2.2                    YES
+               0.5         0.0170        0.50                 2.5                    YES
+               1.0         0.0199        0.54                 3.0                    YES
+               2.0         0.0298        0.66                 4.4                    YES
+               3.0         0.0596        0.94                 8.9                    YES
+               3.5         0.1192        1.32                17.7                    YES
+  r = 1 means the electron's coefficient equals the photon's (same cell geometry; electrons on the grain not yet simulated [guess]).
+  r >= 4: the threshold shifts cancel and the test loses all power; that needs an electron three times more sluggish than the photon.
+  For r in 0-2 the bound is a < 0.5-0.6 lP, i.e. at most ~2-3 field species in Jacobson's G (the Standard Model has ~100).
+
+==============================================================================
+U2. Photon-flux boost if the universe becomes transparent (toy)
+==============================================================================
+  l_gamma(GR) from r145 (CMB only).  l_loss(E_p = 10 E_gamma) typed: 3e+19:3000, 4e+19:1500, 6e+19:400, 1e+20:130, 2e+20:45, 3e+20:28, 1e+21:12
+  E_gamma (eV)  l_GR (Mpc)  l_loss(10E) (Mpc)    B, a=0.3 lP    B, a=0.5 lP    B, a=1.0 lP   B, a=3.15 lP
+       6.0e+18        1.59                400           50.5          252.6          252.6          252.6
+       1.0e+19        2.49                130           53.2           53.2           53.2           53.2
+       2.0e+19        4.60                 45           10.8           10.8           10.8           10.8
+       4.0e+19        8.54                 23            3.7            3.7            3.7            3.7
+       8.0e+19       15.95                 14            1.9            1.9            1.9            1.9
+
+  B is the factor by which cosmogenic photons are brighter than in Einstein's picture; it saturates once l_gamma >> l_loss.
+  Consistency check with Auger: the reference scenario (13 % H, no protons above ~1e19.5) shows NO photon bound even for
+  delta -> -infinity, i.e. B_max x f_GR < limit.  With f_GR ~ limit/10-30 ('1-1.5 orders below the sensitivity', arXiv:2210.12959)
+  that needs B_max <~ 10-30.  Toy: B(1e19) = 53, B(2e19) = 11, B(4e19) = 4: right order, at the high edge
+  at 10 EeV (l_loss uncertain by 2x: with l_loss x0.5 the 10 EeV boost is ~27).
+
+==============================================================================
+U3. The test is a threshold in photon flux, not in spacing: what decides it
+==============================================================================
+  Transparency onset: the CMB stops absorbing photons of energy E once the pair threshold (3 |eta| E^3 / (16 E_P^2), r = 1) exceeds
+  ~10 kT_CMB.  The smallest |eta| that makes the universe transparent at E:
+      E (eV)   |eta| for transparency   spacing a (lP), beta=0.034   substrate at 3.15 lP  x above onset
+       6e+18                 8.64e-03                         0.36                   0.67             78
+       1e+19                 1.87e-03                         0.17                   0.67            361
+       2e+19                 2.33e-04                         0.06                   0.67           2891
+       4e+19                 2.92e-05                         0.02                   0.67          23128
+  => at 10 EeV every grain larger than ~0.2 lP already makes the universe transparent; the substrate (3.15 lP) overshoots by a factor ~300.
+  The CMB tail makes the switch-on sharp (E^3 threshold against an exponential), so the result does NOT depend on beta, on r (unless
+  r -> 4) or on the exact spacing: the test is binary.  The only thing that matters is whether photons then exceed the limits.
+
+  Exclusion rule: f_GR(E) x B(E) > limit(E) / X, f_GR = Einstein's predicted photon fraction above E, X = improvement of the limit.
+  Baseline photon fraction that Einstein must predict for the substrate to be excluded today (X = 1):
+    E > 1e+19 eV: limit 1.6 %, boost 53  ->  f_GR > 3.0e-04  (l_loss x2 / x0.5: 1.5e-04 .. 5.9e-04)
+    E > 2e+19 eV: limit 1.2 %, boost 11  ->  f_GR > 1.1e-03  (l_loss x2 / x0.5: 5.8e-04 .. 2.0e-03)
+    E > 4e+19 eV: limit 3.2 %, boost 4  ->  f_GR > 8.7e-03  (l_loss x2 / x0.5: 5.0e-03 .. 1.4e-02)
+  Most sensitive: >10 EeV, f_GR* = 3.0e-04 with a factor-2 band from the proton energy-loss length.
+  Composition link: f_GR = f_p x phi_1, f_p = proton fraction above ~1e19.5 eV, phi_1 = photon fraction for a pure-proton population
+  (Gelmini et al. 2007: 1e-4 to a few % above 10 EeV depending on source spectrum, E_max, radio background).
+
+     f_p    phi_1      f_GR      X=1      X=3     X=10
+    0.05    1e-04   5.0e-06  allowed  allowed  allowed
+    0.05    1e-03   5.0e-05  allowed  allowed EXCLUDED
+    0.05    1e-02   5.0e-04 EXCLUDED EXCLUDED EXCLUDED
+    0.13    1e-04   1.3e-05  allowed  allowed  allowed
+    0.13    1e-03   1.3e-04  allowed EXCLUDED EXCLUDED
+    0.13    1e-02   1.3e-03 EXCLUDED EXCLUDED EXCLUDED
+    0.31    1e-04   3.1e-05  allowed  allowed EXCLUDED
+    0.31    1e-03   3.1e-04 EXCLUDED EXCLUDED EXCLUDED
+    0.31    1e-02   3.1e-03 EXCLUDED EXCLUDED EXCLUDED
+    1.00    1e-04   1.0e-04  allowed  allowed EXCLUDED
+    1.00    1e-03   1.0e-03 EXCLUDED EXCLUDED EXCLUDED
+    1.00    1e-02   1.0e-02 EXCLUDED EXCLUDED EXCLUDED
+  Reading: with an Auger-like proton fraction (13-31 %) and a mid-range phi_1 ~ 1e-3 the substrate sits right at today's limit; a 3x better
+  limit (AugerPrime lifetime, if the background stays at zero) excludes it unless phi_1 < ~3e-4 or protons are below ~10 %.
+  The decisive measurement is therefore the proton fraction at 1e19.5-1e20 eV, which AugerPrime's muon-resolving upgrade measures directly.
+  Caveat: Auger's own scan reports its bound at delta = -1e-58 (eta = -0.015); my kinematic onset for >10 EeV is ~2e-3.  The scan grid
+  is coarse (decades) and its photon spectra include cascades; I cannot tell which is the actual edge.  It does not change the verdict
+  at the Jacobson spacing (a = 3.15 lP) where |eta| = 0.67 is 45x above even Auger's number.

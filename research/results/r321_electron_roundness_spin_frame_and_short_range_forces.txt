@@ -1,0 +1,44 @@
+
+==============================================================================
+A. The electron's roundness: |d_e| < 4.1e-30 e cm
+==============================================================================
+  d_e/e < 4.1e-32 m: the centre of the electron's charge is displaced from its spin axis by less than this.
+    compared with the Compton length 3.86e-13 m: 1.1e-19
+    compared with the electron size limit 2.8e-19 m (LEP): 1.5e-13   -> any structure of size R >~ 1e-19 m must be round to 1 part in 7e+12
+    compared with the Planck length 1.62e-35 m: 2.5e+03 Planck lengths
+  Standard-model prediction (CKM phase, four loops) is ~1e-44 to 1e-38 e cm [typed]: unobserved, 8+ orders below the bound.
+
+  What the medium picture says:
+   * An EDM along the spin needs parity AND time-reversal violation (CP) at the electron: d.S is odd under both.
+   * Candidate A's flow (a polar, T-odd vector) coupled to the spin (axial, T-odd) gives S.v, which is P-odd but T-EVEN: it is not an EDM.  The medium
+     itself is not CP-odd; the electron's roundness is not a problem for A or B unless the electron-as-defect (E267) is CP-odd by construction.
+   * E267's point/orientation defect has a preferred axis; its charge centre would sit on the axis only if CP-odd terms exist.  Round to 1e-13 of its size: natural.
+   * The effective field 23 GV/cm in HfF+ is a RELATIVISTIC-chemistry number.  Schiff's theorem: in a non-relativistic system of point charges the electron's
+     EDM is completely screened and has no observable effect; it is unscreened only because the valence electron moves at a sizeable fraction of c near the heavy
+     nucleus (Hf: Z alpha = 0.53; the enhancement grows like Z^3 alpha^2, the same relativistic physics that makes gold yellow, r317).
+     Compared with the best laboratory field (~1e5 V/cm) the molecule's effective field is 2e+05 times larger: molecules are the best electron-shape probes BECAUSE the electron is relativistic in them.
+
+==============================================================================
+B. The electron's spin and the medium: |b~| <= 1.5e-31 GeV
+==============================================================================
+  If the medium has a rest frame with 4-velocity u (candidate A), the electron's spin may couple to it through the CPT-odd term b_mu = eps m_e u_mu.
+  In the lab, which moves at beta = 1.23e-03 through the CMB frame, b_J = eps m_e beta_J.  Heckel et al. bound b~ <= 1.5e-31 GeV (1 sigma).
+  eps < 1.5e-31 / (5.110e-04 GeV x 1.23e-03) = 2.4e-25.
+  So A's rest frame may couple to the electron's spin at no more than 2e-25 of m_e.  No symmetry forces this to vanish (the operator has dimension 3 and violates CPT only;
+  a Lorentz-breaking rest frame has no reason to respect CPT's selection), so it is one more tuning for A, of the same kind as the species-speed tuning (E80, E160).
+  B has no frame and no b_mu.  The test cannot be improved much by chemistry; the strongest results come from comagnetometers (He-Xe, Rb), also atomic physics.
+  [Not computed: the mapping from b_mu to b~ has O(1) factors, and torsion-pendulum and clock bounds use different combinations; check Kostelecky-Russell data tables for the latest.]
+
+==============================================================================
+C. Forces at 0.1-1 nm: the H2 dissociation energy
+==============================================================================
+  D0(H2): experiment 35 999.582 834(11) - theory 35 999.582 820(26) = 14e-6 cm^-1 +- 28e-6  (relative 3.9e-10 +- 7.8e-10).
+  Energy window for any extra interaction: |dE| < 3.5e-09 eV (1 sigma).
+  Strength alpha_5 of an extra attractive Yukawa force between the two protons at the equilibrium distance (crude: V(R)-V(inf) at R = 0.74 A, electron terms ignored):
+    range   0.1 A: alpha_5 < 2.2e-09   (EM alpha = 7.3e-3; gravity between two protons: alpha_G = 5.9e-39)
+    range   0.3 A: alpha_5 < 1.6e-11   (EM alpha = 7.3e-3; gravity between two protons: alpha_G = 5.9e-39)
+    range   1.0 A: alpha_5 < 2.8e-12   (EM alpha = 7.3e-3; gravity between two protons: alpha_G = 5.9e-39)
+    range   3.0 A: alpha_5 < 1.7e-12   (EM alpha = 7.3e-3; gravity between two protons: alpha_G = 5.9e-39)
+    range  10.0 A: alpha_5 < 1.4e-12   (EM alpha = 7.3e-3; gravity between two protons: alpha_G = 5.9e-39)
+  So any medium-mediated force between nucleons at Angstrom ranges must be below ~1e-10 of the strength of electromagnetism: the flux channel of E202 (a Gauss-law, charge-coupled force) is
+  already EM itself and is included in QED; gravity-like couplings sit 29 orders below the bound.  Nothing to see here for either candidate.

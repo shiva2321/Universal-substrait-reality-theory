@@ -1,0 +1,54 @@
+r215 - budgets for 'cosmic events stirring the medium'.  Inputs typed by hand are marked [typed].
+
+==============================================================================
+B1. ENERGY: how much energy have all cosmic events produced, against the energy sitting in the CMB?
+==============================================================================
+CMB:  T0 = 2.72548 K [typed],  energy density u = 4.175e-14 J/m^3  (Omega_gamma = 5.45e-05),  n_gamma = 4.107e+08 /m^3
+      baryons n_b = 0.251 /m^3  ->  1.64e+09 photons per baryon;   CMB energy per baryon = 1.04 MeV
+
+EBL [typed, Driver+2016 ApJ 827,108]: COB 24+-4 + CIB 26+-5 = 50+-6.4 nW/m2/sr  ->  u = 4 pi I / c = 2.096e-15 J/m^3 = 5.0% of CMB
+Stars formed over all time [Madau-Dickinson 2014, typed]: 8.06e+08 Msun/Mpc^3;  core-collapse SNe per Msun (Salpeter, 8-100 Msun) = 0.0074
+  -> 5.98e+06 SNe per Mpc^3;  neutrino energy 3e46 J each [typed]  ->  u today = 2.901e-15 J/m^3 = 6.9% of CMB
+SN ejecta kinetic energy 1e44 J each [typed]  ->  2.035e-17 J/m^3 = 0.05% of CMB (it ends up as heat in gas, not as photons)
+AGN: rho_BH = 4.2e+05 Msun/Mpc^3, eta = 0.1 [typed]  ->  u = 1.420e-16 J/m^3 = 0.34% of CMB (already partly inside the EBL)
+Extra helium made by stars: dY = 0.025+-0.008 [typed] x 6.68 MeV per baryon  ->  0.167 MeV/baryon = 16% of CMB energy (upper bound: not redshifted)
+   To power the CMB by H -> He you would need dY = 0.16, i.e. helium mass fraction 0.40 against 0.27 observed.
+GW background, PTA band: h_c(1/yr) = 2.4e-15 [typed NANOGrav15]  ->  Omega_gw = 2 pi^2 f^2 h_c^2 / (3 H0^2) = 7.99e-09   u = 6.12e-18 J/m^3 = 0.015% of CMB
+
+Generous total (EBL + SN neutrinos + SN ejecta + both GW bands; AGN and fusion are already inside the EBL) = 5.024e-15 J/m^3 = 12.0% of CMB
+==> The CMB holds 8.3 times more energy than everything the events of cosmic history have put out (stars and black holes included).
+    Per baryon: CMB 1.04 MeV vs events 0.12 MeV.
+    If the EBL were 3x larger (some direct measurements sit above the galaxy-count value; disputed): total = 22% of the CMB, still 4.5x short.
+    Thermalisation (literature, not recomputed): a blackbody this clean (|mu| < 9e-5, rms < 50 ppm of the peak, FIRAS, Fixsen+ 1996) can only be made by photon-number-changing
+    processes that work at z >~ 1e6 (Sunyaev & Zeldovich 1970; Hu & Silk 1993), when the universe was a million times denser; no event after nucleosynthesis can do it.
+
+==============================================================================
+B2. MOMENTUM: how fast could all supernovae and black-hole winds push the matter in a 100 Mpc sphere?
+==============================================================================
+Sphere R = 100 Mpc: volume 4.19e+06 Mpc^3, matter 3.31e+47 kg (1.7e+17 Msun)
+  Supernovae in it, all history: N = 2.50e+13;  terminal momentum each 3e5 Msun km/s [typed] = 5.97e+38 kg m/s
+  (a) ALL pushing the same way (impossible: a spherical explosion has zero net momentum): v = N p / M = 45.2 km/s
+  (b) random directions:                                                          v = sqrt(N) p / M = 9.03e-06 km/s
+  Black-hole growth: radiated energy 3.49e+58 J; push p = 20 E/c (generous wind boost [typed]) -> ALL one way: v = 7.0 km/s
+Observed: CMB dipole 3.3621 mK [typed, Planck 2018] -> Sun moves at 369.8 km/s relative to the CMB; Watkins+2023 bulk flow 387+-28 km/s (150 Mpc/h) [typed]
+  Fully coherent supernovae reach 12% of the dipole speed, black-hole winds 2%, a realistic random sum 2.4e-08 of it.
+Kinetic energy in that motion: 1.84e-16 J/m^3 = 0.44% of the CMB energy
+
+==============================================================================
+B3. WAVES: how restless is the texture, how much could it shift light, and what if the medium were a thermal gas at 2.7 K?
+==============================================================================
+Measured restlessness (NANOGrav 15-yr, h_c = 2.4e-15 at 1/yr, f^-2/3 [typed]): rms strain in 2-100 nHz = 1.3e-14
+  A wave of strain h shifts the frequency of light by about h (that is how pulsar timing sees it): shift ~ 1e-14.  Needed for z = 0.5: 0.5.
+  Shortfall: 4e+13 x.
+Largest background allowed for all gravitational waves present at BBN/CMB: Omega_gw < 5.6e-6 x 0.3 / h^2 = 3.7e-06  (7% of the CMB energy)
+  At the Hubble frequency 3.5e-19 Hz that allows strain h_c <= 4.7e-03 (the CMB temperature fluctuations themselves are only ~1e-5).
+  Even the maximum allowed stirring shifts light by at most ~5e-03, far below the O(1) of the redshift.
+If the medium's two texture polarisations were a thermal gas at the CMB temperature: Delta N_eff = 1/0.2271 = 4.40
+  Measured N_eff = 2.99 +- 0.17 [typed] vs standard 3.044 -> excluded at 26 sigma.  The medium's waves can be at most 0.51 of the CMB temperature.
+
+==============================================================================
+SUMMARY
+==============================================================================
+B1 energy:   everything events produced = 12% of the CMB.  The CMB cannot be made by events (factor 8 short, before asking for a blackbody).
+B2 momentum: random explosions give 9e-06 km/s, even a fully one-way push gives <= 45 km/s, against the 370-390 km/s seen.
+B3 waves:  the texture is restless, but at strain ~1e-14 (measured) and at most ~5e-3 (BBN bound).  A thermal medium at 2.7 K is excluded (Delta N_eff = 4.4).

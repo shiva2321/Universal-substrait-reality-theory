@@ -1,0 +1,57 @@
+r178 / E173 -- symmetric ring of folds: what mass patterns are possible?
+
+==============================================================================
+A. Exact bound for the evenly spaced (Z3-symmetric) ring
+==============================================================================
+  s_k^2 = a + 2b cos(phi_k), phi_k=(theta+2 pi k)/3, a=t_a^2+t_b^2, 2b=2 t_a t_b <= a, sum_k cos(phi_k)=0
+  => sum s^2 = 3a and s_max^2 <= a(1+2b/a) <= 2a  => s_max^2 / sum s^2 <= 2/3  (equality: t_a=t_b, phi=0)
+  scan of 2,000,000 (t_b/t_a, theta) points: max f = 0.666667 (bound 2/3 = 0.666667); min f = 0.3333
+  leptons: m_tau^2/sum m^2 = 0.99648   (if physical mass = s)
+           m_tau  /sum m   = 0.94362   (if physical mass = s^2, bound is then s^2_max/sum s^2 <= 2/3 too)
+  -> the leptons exceed the bound by 1.49x and 1.42x. Any evenly spaced
+     ring is excluded, whatever the flux theta and the two hopping sizes. [proved + scanned]
+  Physical reason: the Z3 symmetry forces the three states to be Fourier modes of one ring, and a
+  nearest-neighbour ring cannot put almost all of its 'mass squared' in one mode.
+
+==============================================================================
+B. Next-neighbour hopping cannot rescue a symmetric ring
+==============================================================================
+  Circulant with t_2: lambda_k = t_a + t_b z_k + t_2 z_k^2 can be ANY triple (3 complex Fourier numbers),
+  but t_2 joins folds two apart: t_2 ~ kappa e^{-M(g1+g2)} ~ kappa t^2. Scan kappa<=10, t = e^{-x}:
+  decay exponent M g =  3.0 (t = 5.0e-02): max f = 0.931302  (symmetric bound 0.666667)
+  decay exponent M g =  5.0 (t = 6.7e-03): max f = 0.711050  (symmetric bound 0.666667)
+  decay exponent M g =  8.0 (t = 3.4e-04): max f = 0.668827  (symmetric bound 0.666667)
+  decay exponent M g = 12.0 (t = 6.1e-06): max f = 0.666706  (symmetric bound 0.666667)
+  -> the bound can be exceeded only when t is not small: by 0.26 at M g = 3, 0.04 at 5, 0.002 at 8,
+     4e-5 at 12. The electron's exponent is ~50 (E71), where the exceedance is ~1e-20: the bound is exact.
+     (the leptons need 0.9965; reaching it with t_2 would need M g < ~2, i.e. no hierarchy at all.)
+
+==============================================================================
+C. How much Z3 breaking do the leptons need?
+==============================================================================
+  six gaps g_j = g_mean + eps * p_j (p_j random, unit rms, zero mean), flux theta random;
+  f = m_max^2/sum m^2 where m = singular values; 4000 random rings per eps
+  eps = 0.00/M : f median 0.6216  (10-90%: 0.5297 .. 0.6647)
+  eps = 0.25/M : f median 0.6524  (10-90%: 0.5899 .. 0.7016)
+  eps = 0.50/M : f median 0.7187  (10-90%: 0.5959 .. 0.8273)
+  eps = 1.00/M : f median 0.8477  (10-90%: 0.6100 .. 0.9657)
+  eps = 1.50/M : f median 0.9311  (10-90%: 0.6487 .. 0.9949)
+  eps = 2.00/M : f median 0.9685  (10-90%: 0.6815 .. 0.9993)
+  eps = 3.00/M : f median 0.9956  (10-90%: 0.7377 .. 1.0000)
+  eps = 4.00/M : f median 0.9991  (10-90%: 0.8135 .. 1.0000)
+  eps = 6.00/M : f median 1.0000  (10-90%: 0.8846 .. 1.0000)
+  lepton value f = 0.9965: reached by the median ring at eps ~ 3.3/M and by the lucky 10% well before
+  -> gaps must differ by a few decay lengths (1/M), i.e. the folds must be uneven by a
+     few percent of the spacing at the electron's exponent (~50). This confirms E172's 8%.
+
+==============================================================================
+D. Koide's Q and the structure it needs
+==============================================================================
+  leptons: Q = 0.6666645 +- 5.1e-06   (2/3 = 0.6666667; difference -0.4 sigma)
+  symmetric ring, mass = s : Q ranges 0.3333 .. 0.4867; fraction of the family within 1e-4 of 2/3: 0.0e+00
+  symmetric ring, mass = s^2: Q ranges 0.3333 .. 0.4996; fraction of the family within 1e-4 of 2/3: 0.0e+00
+  Koide as structure: sqrt(m_k) = a + 2b cos(delta + 2 pi k/3) with 2b/a = 1.41421 (sqrt2 = 1.41421)
+     phase delta = 0.222225 +- 0.000006 rad;  2/9 = 0.222222  (+0.4 sigma)   [Brannen 2006 numerology]
+  A ring with hops between adjacent folds gives m^2 (or s) = a + 2b cos(...) with 2b/a <= 1 (section A).
+  Koide is the SAME form for sqrt(m) but with 2b/a = sqrt2 > 1: not reachable by nearest-neighbour
+  tunnelling. It would need the mass operator to be the SQUARE of a circulant. No mechanism found here.

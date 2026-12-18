@@ -1,0 +1,159 @@
+# tactiq.io free youtube transcript
+# The Impossible Equation Behind String Theory's 26 Dimensions
+# https://www.youtube.com/watch/w6229Ivy_Lo
+
+00:00:00.160 Thank you to Odoo for supporting PBS. Add up every positive whole number—one
+00:00:04.880 plus two plus three plus four etc —and eventually you get infinity. And yet, if you do some careful
+00:00:11.440 mathematical trickery, a very different number appears: minus one twelfth. Maybe you saw this
+00:00:17.760 strange result do the rounds of the internet a few years ago. Maybe you also correctly surmised
+00:00:22.080 that it’s just some mathematical sleight of hand. But maybe you didn’t know that exactly this way
+00:00:27.520 of extracting finite numbers from infinities is at the heart of some famous results in physics.
+00:00:34.000 Some of them are even equal to minus a twelfth.
+00:00:43.000 They say, The mind, once stretched by a new idea,
+00:00:47.120 never regains its original dimensions. Which means, after watching enough Space Time, your
+00:00:51.840 brain is apparently ruined forever. So celebrate the good damage with our new Space Time shirt and
+00:00:56.080 hoodie, featuring a psychedelic astronaut and one of our favorite descriptions of
+00:00:59.920 what learning actually does to you. Links to the merch store in the description.
+00:01:03.520 When you add an infinite list of numbers together, sometimes the result settles down
+00:01:07.600 to a finite value. For example, a half plus a quarter plus an eighth and so on equals one. As
+00:01:13.600 long as we’re careful about ensuring convergence, then an infinite sum can equal a finite number.
+00:01:20.160 But many infinite series do not converge—their result really is infinity. And it is pretty
+00:01:26.560 obvious that the sum of the natural numbers is such a divergent series. 1+2+3+
+00:01:31.760 etc equals infinity. So why were people going around saying that it equals -1/12?
+00:01:37.840 It takes a bit of mathematical hocus pocus,The OG viral video on this is on Numberphile,
+00:01:45.200 and their “proof” does some rather loose arithmetic with a few different
+00:01:49.440 infinite series. And by loose, I mean not mathematically valid. It’s linked below,
+00:01:53.680 as well as my favorite debunking video. Now, to be fair to Numberphile, that video was trying to give
+00:01:59.360 an intuitive description of a much more rigorous argument based on the Riemann zeta function.
+00:02:05.680 This is a famous function—subject of the famous Riemann hypothesis, which as of this recording
+00:02:12.000 hasn’t been solved by AI yet.It can be written as
+00:02:16.400 sum-over-n-from-one-to-infinity of 1/n^s. As long as s is greater than 1, the function converges. In
+00:02:26.000 fact, the infinite series itself only defines the zeta function for values of s greater than one.
+00:02:32.720 But a creative mathematician can rewrite the same function in other forms that agree perfectly with
+00:02:38.720 that series wherever it converges, and those new expressions continue smoothly into values
+00:02:46.240 where the original sum diverges. That process is analytic continuation. At s=-1, this analytically
+00:02:55.280 continued zeta function has the value minus one twelfth. 3blue1brown has an amazing video
+00:03:02.400 on this stuff, also linked below.None of this means that 1+2+3+..
+00:03:06.800 et cetera equals -1/12. It doesn’t. That fraction is the zeta-regularized part of a
+00:03:14.320 genuinely divergent sum. But this also isn’t just a cheap maths trick. This result really
+00:03:22.160 does show up in physics. And in physics it's actually been measured. With the Casimir effect.
+00:03:28.720 So, in 1948 Hendrik Casimir figured out a way to delete part of the quantum vacuum.
+00:03:36.400 As you may have heard, empty space isn’t really empty. Quantum field theory describes it as being
+00:03:41.200 filled with quantum fields in their vacuum state. Each field supports an enormous range
+00:03:46.240 of possible vibrational modes, and even when none of those modes contains a real particle,
+00:03:51.360 each still retains an irreducible amount of quantum fluctuation at every allowed wavelength.
+00:03:57.280 OK, now take a pair of conducting plates and put them extremely close together. The plates exclude
+00:04:03.280 a bunch of modes in the quantum electromagnetic field in particular. Only EM waves whose nodes
+00:04:10.000 line up with the plates are allowed—and that means those for which an integer number of
+00:04:16.320 half-wavelengths fit exactly in the gap width. It’s just like a guitar string—its sound is the
+00:04:23.040 combination of those notes whose half-wavelengths fit between the fixed ends of the string. That’s
+00:04:29.200 a 1-D analogy, but even with the Casimir effect, one dimension gives the right idea.
+00:04:34.720 We can also think in terms of frequency instead of wavelength. There’s a smallest
+00:04:39.040 allowed frequency and then only frequencies that are an integer multiple of this are allowed,
+00:04:47.280 but all such frequencies are allowed. The energy of each mode is proportional to its frequency,
+00:04:54.480 so if you want the total energy in allowed EM modes between Casimir
+00:04:58.880 plates you get some base energy times 1+2+3 etc.That sum should now sound very familiar. It sounds
+00:05:09.120 like it predicts that there's infinite energy in the vacuum between our Casimir plates. And that’s
+00:05:15.520 after excluding certain modes—which means there should be infinity … plus? energy outside the
+00:05:22.320 plates. This “prediction” of infinite energy in the quantum vacuum is not something we can take
+00:05:28.000 literally. To compare the vacuum within the plates to the vacuum without them, we introduce a cutoff
+00:05:35.280 that temporarily stops us from adding arbitrarily high-frequency modes. For real metal plates this
+00:05:41.840 even has a physical motivation: at sufficiently high frequencies the metal stops behaving like a
+00:05:47.360 perfect reflector, so those modes barely notice that the plates are there. But cutoff or no,
+00:05:53.280 as long as this background energy is the same between one location and another,
+00:05:57.440 it feels like there’s nothing there. We only detect differences in energy. Which is why
+00:06:02.400 those excluded modes between the Casimir plates are important. Both the inside and outside of the
+00:06:08.320 plates appear to add up to infinite or very large energy, but after regulating them in the same way,
+00:06:16.080 the vacuum energy with the plates is slightly lower than the reference vacuum outside them.
+00:06:22.240 There’s a process for comparing infinities to find their finite difference. The trick,
+00:06:27.200 as I hinted, is to separate the varying finite part of the sum from a shared infinite part.
+00:06:33.920 That latter part can be expressed as a shared high-energy cutoff. This process of introducing
+00:06:39.520 a cutoff to deal with divergent terms is one way to do what we call regularization. Zeta
+00:06:45.760 regularization, which involves the analytic continuation I mentioned, is another way.
+00:06:51.680 So, in the Casimir effect, we figure out what divergent part is shared by
+00:06:56.000 the interior and exterior of the plates and subtract that. We end up with a Casimir energy
+00:07:02.720 of pi-hbar-c/d * ½ * -1/12. The first factor sets the energy scale of the fundamental mode,
+00:07:12.000 where (d) is the distance between the plates, ½ comes from the zero point energy of the quantum
+00:07:16.560 oscillator. And then there’s the -1/12. And yes, it’s back. And it’s back for the same
+00:07:22.240 reason—we plucked a finite part of an infinity.Here the minus sign really matters because it
+00:07:28.640 tells us that energy gets even lower as the plates move closer together. The system therefore lowers
+00:07:34.400 its energy by shrinking the gap—and that means an attractive force. The resulting
+00:07:40.960 force has been successfully measured, and the Casimir effect has been verified, and it’s
+00:07:45.920 exactly what we expect from the weird maths.The real three-dimensional electromagnetic
+00:07:52.000 calculation is more complicated because the modes can also carry momentum parallel to the plates and
+00:07:57.600 because the electromagnetic field has multiple polarizations. But the same basic logic works,
+00:08:03.040 though the -1/12 is instead +1/120. But yeah, the infinite sum really does
+00:08:10.720 sometimes come out to -1/12 or something, but only in the context of regularization
+00:08:16.560 and renormalization, which I’ll come back to.But first it’s time for some string theory—which
+00:08:22.640 may or may not have anything to do with nature. But our -1/12 shows up here too,
+00:08:28.560 and actually gives us one of string theory’s weirdest properties.
+00:08:32.559 So, string theory replaces point particles with tiny filaments vibrating across multiple
+00:08:37.600 compact dimensions. Just like a guitar string, a quantum string can vibrate in
+00:08:42.960 different modes, and those modes determine the properties of the emergent particles.
+00:08:48.320 In the guitar string and Casimir, the allowed modes come from the fact that their ends are fixed
+00:08:54.400 in place. Quantum strings also have a boundary condition, but in the case of closed strings,
+00:09:00.000 which we’ll focus on, it’s because the strings are loops. Every oscillation has to match up
+00:09:05.200 with itself when traced around the loop. But the result is the same. Allowed frequency and energy
+00:09:10.880 modes are every integer multiple of the base mode. Which means we once again have a divergent sum.
+00:09:17.920 In the case of the quantum string, regularization involves introducing a cutoff. However,
+00:09:24.640 this cutoff feels less ad hoc than in regular QFT. The thing we want to calculate based on
+00:09:30.720 these stringy oscillations is the overall energy spectrum of the string. What are the possible
+00:09:35.760 global oscillations? The shortest-wavelength modes may correspond to extreme energies. But at those
+00:09:42.800 tiny scales, such a fluctuation only sees an infinitesimal patch of the total string—it
+00:09:49.840 doesn't know about the global periodicity.Those high-frequency contributions are at both
+00:09:55.520 local and constant all around the string, and don’t contribute to the string’s energy
+00:10:00.320 spectrum that we’re trying to calculate. We can ignore them in the same way that we can
+00:10:05.280 regularize away the high-frequency modes between the Casimir plates when those tiny fluctuations
+00:10:11.520 have no idea the plates are even there.So again we have a cutoff for our infinite
+00:10:17.680 sum and lets us figure out the size of the finite component of the string’s vibrations.
+00:10:22.880 A couple of things for perfect precision. First, I’ve been talking about oscillations around a
+00:10:27.520 1-D loop. Really, we think of the string’s loop as sweeping out a 2-D surface over time that we
+00:10:34.800 call a worldsheet. Second, all of this stuff—the string, its worldsheet—are embedded within some
+00:10:41.920 larger number of spatial dimensions. Could be 3 like our universe, could be more. We’ll say
+00:10:46.960 it’s D dimensions for now and see what happens.Once we account for the redundancies in how we
+00:10:54.000 describe the surface of the worldsheet, the genuinely physical vibrations of the string
+00:10:59.440 are transverse to the string’s direction of motion. That leaves D-2 independent transverse
+00:11:06.560 directions in which the string can oscillate. In ordinary four-dimensional spacetime that
+00:11:12.800 would leave two physical transverse directions, but more if D is larger.
+00:11:19.680 And every one of those directions has its own infinite tower of modes. So
+00:11:24.880 the total zero-point contribution is proportional to the energy is this:
+00:11:29.489 \frac{D-2}{2} (1+2+3+4+\ldots).Now use the same regulation trick
+00:11:32.240 as we used for the Casimir effect to get rid of the inconsequential high energy modes. In
+00:11:37.440 the quantized string this shows up as a shift in the string’s energy spectrum—the so-called
+00:11:43.040 normal-ordering constant. We again use the Riemann zeta function to replace the infinite
+00:11:48.720 sum with -1/12, giving us:-\frac{D-2}{24}.
+00:11:53.920 And this is where the -1/12 has some crazy consequences. Now I have to get a bit hand-wavey
+00:11:59.840 here, so please forgive me. If we bring in relativity and force the quantum theory on
+00:12:05.040 the worldsheet to preserve Lorentz symmetry, the D-2/24 part has to equal one. This is the only
+00:12:13.120 relationship consistent with our non-negotiable symmetries. But this is only possible if D equals
+00:12:19.920 26. And D is the number of dimensions. So yeah, if you’ve heard that string theory requires lots
+00:12:25.680 of hidden dimensions, it’s because that -1/12 is forcing string theory’s hand.
+00:12:32.080 D here is the famous critical dimension of bosonic string theory. Now, bosonic
+00:12:36.240 string theory itself is not a realistic theory of nature. Among other problems,
+00:12:40.000 it doesn’t naturally have fermions, which are needed for actual matter. Modern string theories
+00:12:45.680 do include fermionic vibrations on the worldsheet, and these partially cancel the bosonic vibrations,
+00:12:52.080 reducing the number of dimensions needed. But the basic idea survives: regulate the infinite quantum
+00:12:58.240 fluctuations, keep track of their finite quantum contribution, and demand that the symmetries of
+00:13:03.680 the theory remain intact. Now for superstrings that consistency condition gives ten spacetime
+00:13:09.840 dimensions rather than twenty-six. But the same minus-one-twelfth-style regularization
+00:13:16.080 is still hiding inside the calculation.So this brings us back to the original
+00:13:20.880 mathematical trick. In the physics examples, regularization gives us a controlled way to
+00:13:26.000 handle an infinite mode sum, and renormalization tells us which divergent parts are universal or
+00:13:31.360 unobservable and can be subtracted away. Zeta regularization—the mathematical procedure that
+00:13:38.160 got us our 1+2+3..=-1/12 - is related to this. But instead of introducing a cutoff,
+00:13:45.520 it uses analytic continuation to assign a finite value to the divergent series.
+00:13:50.720 And, in fact, for the one-dimensional Casimir example and the simplest bosonic-string
+00:13:56.640 calculation, we can literally use this as the Riemann zeta function to regularize
+00:14:03.200 the same divergent sum. Minus one twelfth is notwhat you get by adding all the positive integers.
+00:14:10.400 It's what can be left after the universal infinity has been stripped away,
+00:14:15.760 and knowing this lets us tame the infinite quantum fluctuations of empty spacetime.
+00:14:23.120 Thank you to Odoo for supporting PBS.Odoo was created because running any kind of business,
+00:14:27.760 like an agency, a distribution company or even a production studio, can be a challenge. And keeping
+00:14:34.080 information organized across people, teams, and different software can be a big part of that.
+00:14:39.440 With Odoo, your business applications are brought together on a single platform. Odoo centralizes
+00:14:45.120 company data and operations across applications including CRM, accounting, sales, and inventory.
+00:14:52.640 Odoo’s applications share data across the platform, which can help reduce common issues like
+00:14:58.080 manually entering the same data multiple times or having different information across teams.
+00:15:03.680 You can also add applications over time, so as your company scales, Odoo can provide additional
+00:15:09.680 functionality. If you’re already running a business or looking to start one, you can book
+00:15:14.720 a free consultation with an Odoo expert or start a 15-day free trial, with no credit card required.

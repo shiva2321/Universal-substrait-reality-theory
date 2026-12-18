@@ -1,0 +1,42 @@
+  H0 = 6.89e-11 per year (Hubble time 14.5 Gyr)
+
+  Drift of constants, in units of the Hubble rate (what fraction of H0 a constant is allowed to drift today, 1 sigma + |central|):
+    alpha: 2.1e-18 /yr = 3.0e-08 H0
+    mu   : 4.4e-17 /yr = 6.4e-07 H0
+  Quasar methanol (z = 0.89, lookback 7.5 Gyr): |Delta mu/mu| < 2.3e-07  ->  average drift < 3.1e-17 /yr = 4.4e-07 H0
+
+==============================================================================
+A. If the electron's mass is set by a medium quantity that tracks the dark-energy density (E190/E191 coincidence)
+==============================================================================
+  Write m_e proportional to rho_L^p (p = 1/4 for 'mass of a bag with B = rho_L').  The dark energy changes as d ln rho/dt = -3 H (1 + w).
+  The drift bound gives p < 4.4e-17 / (3 H0 |1+w|).
+   |1+w| today   p bound (clock)    p bound (quasar, avg over 7.5 Gyr)
+          0.30           7.1e-07                               4.9e-07
+          0.10           2.1e-06                               1.5e-06
+          0.03           7.1e-06                               4.9e-06
+          0.01           2.1e-05                               1.5e-05
+  p = 1/4 (a bag's mass at B = rho_L) needs |1+w| < 8.5e-07 (clock) or < 5.9e-07 (quasar); for a true cosmological constant (w = -1 exactly) there is no drift and no bound.
+  So: a medium whose dark-energy-like term is exactly constant (A or B's 'constant plus small ripple') may set a lepton mass; a dynamical dark energy may not.
+  DESI DR2 + CMB + SN hints at w0 = -0.7..-0.9 with evolution [typed]: that would exclude B = rho_DE as the lepton mass scale, by ~5 orders.
+
+  Version B's noise (E250-E255): constant Lambda plus a ripple with coupling up to ~0.01, so |d ln rho/dt| ~ 0.01 H0 at most.
+    for a ripple of relative size 0.01: p < 6.4e-05.  The natural coupling p = 1/4 is excluded by a factor 4e+03.
+
+==============================================================================
+B. E70/E71: m = M e^(-x) with x = M l / 2 = 51.  The exponent amplifies any drift of the hidden loop
+==============================================================================
+  d ln m / d ln l = -x = -51: a fractional drift of the hidden loop's length (or of any quantity in the exponent) moves the electron mass 51 times as much.
+    clock bound   : |d ln l/dt| < 8.6e-19 /yr = 1.3e-08 H0
+    quasar bound  : |Delta ln l| < 4.5e-09 over 7.5 Gyr
+  A hidden modulus with Hubble-scale drift (m_modulus < H0) is excluded by 8 orders; the loop length must be locked by a modulus of mass
+  >~ a few H0 that tracks a fixed minimum, with no dependence on the matter density at the 1e-8 level (a chameleon-type response would show up).
+  This is a real constraint on E70/E71's mechanism (it needs a stabilised hidden loop), not a new prediction.
+  For dimensional transmutation m = Lambda e^(-8 pi^2/(b g^2)) the exponent is ~51 as well: the coupling g must be constant to 5e-09.
+
+==============================================================================
+C. Does the medium's own clock rate (the lapse) change the electron mass?  Gravitational-potential coupling
+==============================================================================
+  c^2 d ln mu/dPhi = 7(45)e-8 -> |k_mu| < 5.2e-07; c^2 d ln alpha/dPhi = 14(11)e-9 -> |k_alpha| < 2.5e-08   [checked, Lange 2021]
+  In the medium picture the clock rate IS the lapse: Phi = c^2 (N - 1).  So these are bounds on how the electron's mass can depend on the local clock rate.
+  E262 already gave |k_e - k_nucleon| < 2.1e-10 from MICROSCOPE (a force test), 100-2500 times tighter.  The clock bounds add nothing, but they agree and
+  they cover alpha (the coupling strength) as well, which the equivalence-principle test only reaches through nuclear and electromagnetic binding energy.

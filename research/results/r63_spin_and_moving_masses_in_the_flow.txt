@@ -1,0 +1,115 @@
+
+==============================================================================
+P1  One spinning mass: inflow + swirl.  Is it vacuum?  (exact sympy, spherical coordinates)
+==============================================================================
+metric: ds^2 = -dt^2 + (dr + sqrt(2M/r) dt)^2 + r^2 dtheta^2 + r^2 sin^2(theta) (dphi - (2J/r^3) dt)^2   (space exactly flat)
+Ricci = 0 to first order in J (exact symbolic): True
+non-zero Ricci components (all start at order J^2 = M^2 a^2):
+   R_tt = 18*M**2*a**2*(-4*M**2*a**2*sin(theta)**2 + 2*M*r**3 - r**4)*sin(theta)**2/r**10
+   R_tr = 18*sqrt(2)*M**(5/2)*a**2*sin(theta)**2/r**(13/2)
+   R_tphi = 36*M**3*a**3*sin(theta)**4/r**7
+   R_rr = 18*M**2*a**2*sin(theta)**2/r**6
+   R_phiphi = -18*M**2*a**2*sin(theta)**4/r**4
+=> the swirling river is EXACT GR to first order in spin, for any M (horizon included).  At order J^2 the swirl's own
+   shear acts like a source (R_rr = 18 M^2 a^2 sin^2/r^6): something beyond flow (strain of space or a changed clock) must
+   cancel it.  Literature: Kerr has no slicing with flat space, with or without unit lapse, and not even a conformally flat
+   one (Valiente Kroon 2004 PRL 92 041101; Garat & Price 2000 PRD 61 124011; summary in Visser & Liberati 2022, arXiv:2210.11057).
+   So an exactly rotating black hole cannot be 'flat space + flow + clock field'; the medium needs a strain (tensor) part,
+   the same conclusion E56 reached from gravitational-wave polarisations.
+Earth: swirl speed at the equator 2GJ/(c^2 R^2) = 2.144e-07 m/s  (inflow sqrt(2GM/R) = 11186 m/s);
+       the order-J^2 terms are ~5.1e-31 of c^2-scale -> irrelevant for every Solar-System test.
+
+==============================================================================
+P2  Gyroscopes in the swirling flow (geodesic + parallel transport, Cartesian, numerical)
+==============================================================================
+M/r = 1.0e-03: geodetic rate / (3/2)M^1.5 r^-2.5 = 1.00075;   frame-dragging rate / (J/2r^3) = 0.99796
+M/r = 5.0e-04: geodetic rate / (3/2)M^1.5 r^-2.5 = 1.00038;   frame-dragging rate / (J/2r^3) = 0.99930
+M/r = 2.5e-04: geodetic rate / (3/2)M^1.5 r^-2.5 = 1.00019;   frame-dragging rate / (J/2r^3) = 0.99973
+M/r = 1.0e-04: geodetic rate / (3/2)M^1.5 r^-2.5 = 1.00008;   frame-dragging rate / (J/2r^3) = 0.99991
+Both ratios approach 1 as M/r -> 0 (residuals scale like M/r, i.e. next-order GR terms).  Earth orbit: M/r ~ 1e-9.
+Idealised GP-B (circular polar orbit, r = R_E + 642 km, no J2): geodetic 6637.8 mas/yr, frame dragging 41.1 mas/yr
+GP-B team's full GR prediction (real orbit, J2, guide-star geometry): 6606.1 and 39.2 mas/yr; we use those below,
+because the flow metric IS the GR metric at this order (P1), so its prediction is theirs.
+
+Swirl models vs Gravity Probe B (Everitt et al. 2011): measured geodetic 6601.8 +- 18.3, frame dragging 37.2 +- 7.2 mas/yr
+  no swirl (medium not dragged by rotation)                  amplitude x0: predicts 0 mas/yr -> -5.2 sigma (GP-B); -10 sigma (LAGEOS 10 %)
+  GR swirl 2GJ sin(th)/(c^2 r^2)                             amplitude x1: predicts 39.2 mas/yr -> +0.28 sigma (GP-B); +0 sigma (LAGEOS 10 %)
+  no-slip viscous drag (Stokes rotlet, Omega R^3 sin/r^2)    amplitude x2.17e+09: predicts 8.495e+10 mas/yr -> +1.2e+10 sigma (GP-B); +2.2e+10 sigma (LAGEOS 10 %)
+  geodetic (from inflow, same in all three): 6606.1 vs 6601.8 -> +0.23 sigma
+Note: the no-slip rotlet has exactly the GR SHAPE (sin(theta)/r^2, both solve the vector Laplace equation), but an amplitude
+2.17e+09 times too large.  The medium must be dragged by rotation, but only by ~GM/(c^2 R) ~ 1e-9 of full sticking.
+
+==============================================================================
+P3  One moving mass: what GR demands of the medium (exact symbolic, first order in the speed W)
+==============================================================================
+O(W) part of the medium-frame space metric at a test point, as a function of the relabelling k: [0, 0, -6*179**(1/4)*sqrt(5)*(k + 1)/179, 0, 14*179**(1/4)*sqrt(5)*(k + 1)/179, -44*179**(1/4)*sqrt(5)*(k + 1)/179]
+=> k = -1 makes the medium's own time slices exactly flat at O(W) (the boost's tilt of the slice is a pure relabelling).
+   delta s_x / W = 4*M*x*sqrt(r**2 - x**2 - y**2)/r**3
+   delta s_y / W = 4*M*y*sqrt(r**2 - x**2 - y**2)/r**3
+   delta s_z / W = 2*M*(r**2 - 2*x**2 - 2*y**2)/r**3
+   delta(alpha^2) / W = 2*sqrt(2)*sqrt(M)*sqrt(r**2 - x**2 - y**2)/r**(3/2)
+closed forms verified: delta s = (2GM/c^2 r)[2(W.rhat)rhat - W]: True;   alpha^2 = 1 - 2 beta.W/c^2: True
+RESULT (GR rewritten, not yet a substrate derivation).  When a mass moves at W through the medium, on the medium's flat
+slices GR requires, besides the translated river beta(x - W t):
+  (i)  a CLOCK DIPOLE: alpha = 1 - beta.W/c^2 = 1 + sqrt(2GM/r)(rhat.W)/c^2  -> the medium's wave speed is higher in front of
+       the mass than behind it, at order sqrt(GM/r) W / c^2;
+  (ii) a DRAG FLOW: delta s = (2GM/(c^2 r)) [2 (W.rhat) rhat - W], order GM W/(c^2 r): the medium is partly carried.
+
+==============================================================================
+P4  The undragged medium (river slides along with the mass, clocks unchanged): exact force law and kill
+==============================================================================
+Slow test particle in ds^2 = -alpha^2 dt^2 + |dx - s dt|^2: L ~ -alpha + |xdot - s|^2/2  =>
+   xddot = d_t s + grad(|s|^2/2) - grad(alpha) - xdot x curl(s)          (exact for alpha = 1 at this order)
+Undragged: s = beta(x - W t), alpha = 1, curl beta = 0  =>  xddot = grad(beta^2/2) - grad(beta.W)
+   = Newton + an extra dipole force F = -grad(beta.W), with |F|/F_Newton ~ 2 W / |beta| = 2 W / sqrt(2GM/r).
+With the P3 clock dipole, -grad(alpha) = +grad(beta.W) cancels it exactly.  So the undragged medium fails at the first order
+that involves motion, not at some subtle post-Newtonian level.
+Earth's inflow at the Moon: 1440 m/s;  Sun's inflow at the Earth: 42122 m/s;  Earth-Sun relative speed 29780 m/s
+Best case over ALL choices of the medium's rest frame: Earth at 983 m/s, Sun at 28797 m/s relative to it;
+   extra force / Newton = 1.37 on the Moon's orbit AND on the Earth's orbit.  (Galactic motion makes it worse.)
+   Lunar laser ranging fits the Moon's orbit to centimetres with Newton + GR; an extra force of ~1x Newton is excluded
+   by more than 10 orders of magnitude.  VERDICT: the undragged medium is RULED OUT.  (This also covers binary pulsars,
+   where the two stars move at ~300 km/s relative to each other: ratio >> 1.)
+Simulation (90 days, Earth at 983 m/s through the medium): undragged -> Moon's distance ranges 1016-405997 km
+   (start 384,400 km circular);  with the P3 clock dipole -> relative change 8.8e-13 (numerical noise; circular orbit kept).
+
+==============================================================================
+P5  Do the drag flows of moving pieces add up to frame dragging?  (superpose P3's delta s over a spinning ball)
+==============================================================================
+uniform ball, M = 1, R = 1, Omega = 1: J = 0.40005 (exact 0.4)
+   r =  3, theta = 1.57: summed drag swirl / Lense-Thirring swirl = 0.49994
+   r = 10, theta = 1.57: summed drag swirl / Lense-Thirring swirl = 0.49999
+   r = 20, theta = 0.79: summed drag swirl / Lense-Thirring swirl = 0.50000
+   r = 20, theta = 1.57: summed drag swirl / Lense-Thirring swirl = 0.50000
+(The phi-component is used because an axisymmetric gradient - a relabelling of time - cannot change it.)
+Analytic check: curl(delta s) = 2GM W x r / (c^2 r^3), half of the 4GM W x r/(c^2 r^3) of linearised GR.
+RESULT [computed here]: simply adding the drag of every moving piece gives EXACTLY HALF of the measured frame dragging
+   (19.6 mas/yr for GP-B: -2.4 sigma; LAGEOS/LARES at 10 %: -5 sigma).  The other half has to come
+   from the way the pieces' inflows combine (the non-additivity found in E53).  [interpretation = guess: the flat-slice
+   bookkeeping of each piece differs at order sqrt(m) and the cross terms are what restore the factor 2]
+
+==============================================================================
+P6  Could a Bernoulli medium produce the clock dipole by itself?  (conditional algebra)
+==============================================================================
+Assume (as in E54/E55) the clock rate alpha is the local wave speed c_s, and c_s depends only on the local density, which a
+Bernoulli medium sets from the local flow speed in the frame where the flow is steady (the mass's frame): v = beta - W.
+Then alpha = F(|beta - W|^2 - W^2) = F(beta^2 - 2 beta.W) for one function F, with F(0) = 1.  Expand: alpha ~ 1 + F'(0)(beta^2 - 2 beta.W).
+   still mass, outside (E53/E54, PG slicing): alpha = 1 for every beta  ->  F'(0) = 0
+   moving mass (P3): alpha = 1 - beta.W                                 ->  F'(0) = 1/2
+CONTRADICTION.  So if the medium's clocks are set locally by its own flow speed, the P3 dipole cannot appear.
+STATUS: conditional kill.  It assumes PG slicing outside the mass; E55's one-parameter family uses a different slicing with
+c_s != c outside, so the same test must be repeated there (open).  Loophole: the clock rate must 'know' the source's velocity,
+i.e. the source coupling must transform like a Lorentz boost while the medium underneath is Galilean.
+
+==============================================================================
+Summary
+==============================================================================
+1. Spin: inflow + swirl = exact GR to first order in J; gyroscopes give GP-B's numbers (geodetic +0.23 sigma, frame
+   dragging +0.28 sigma, prediction minus measurement). No swirl: -5.2 sigma. No-slip drag: off by 2e9. Exact Kerr needs strain of space, not just flow.
+2. A mass sliding through an undragged medium: extra force >= 1.4x Newton on the Moon or the Earth in ANY rest frame: ruled out.
+3. GR's moving mass = translated river + clock dipole (alpha = 1 - beta.W/c^2) + drag flow (2GM/c^2 r)[2(W.r)r - W].
+4. Adding up the drags of moving pieces gives exactly 1/2 of frame dragging; the rest must come from how flows combine.
+5. A Bernoulli medium whose clocks follow its local flow speed cannot make the dipole (conditional; E55 slicing open).
+Two-body 1PN (EIH) and the pulsar periastron advance therefore hinge on the combination law (Q1); not testable yet.
+
+runtime 13 s

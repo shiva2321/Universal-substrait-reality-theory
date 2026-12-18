@@ -1,0 +1,29 @@
+
+==============================================================================
+1. Isotropic solid: c_L^2/c_T^2 = (K + 4G/3)/G = 2(1-nu)/(1-2nu); only two distinct speeds
+==============================================================================
+mass ratio       2 with mass ~ c^1: (c_L/c_T)^2 = 4, K/G = 2.667, Poisson ratio nu = 0.33333333
+mass ratio       2 with mass ~ c^2: (c_L/c_T)^2 = 2, K/G = 0.6667, Poisson ratio nu = 0.00000000
+mass ratio     207 with mass ~ c^1: (c_L/c_T)^2 = 4.285e+04, K/G = 4.285e+04, Poisson ratio nu = 0.49998833
+mass ratio     207 with mass ~ c^2: (c_L/c_T)^2 = 207, K/G = 205.7, Poisson ratio nu = 0.49757282
+mass ratio    3477 with mass ~ c^1: (c_L/c_T)^2 = 1.209e+07, K/G = 1.209e+07, Poisson ratio nu = 0.49999996
+mass ratio    3477 with mass ~ c^2: (c_L/c_T)^2 = 3477, K/G = 3476, Poisson ratio nu = 0.49985616
+So an isotropic medium gives ONE ratio (L:T), never three masses; 207 needs K/G~4e4 for s=1 (near incompressible), and the third lepton has no mode left.
+
+==============================================================================
+2. Cubic crystal, generic direction: three distinct speeds
+==============================================================================
+200000 stable random cubic crystals/directions; largest speed ratio found 113; fraction with c_max/c_min > 3477: 0.00e+00, > 59 (s=2 needs (c ratio)^2=3477): 3.94e-03
+mass ~ c^1: reproduce BOTH 207 and 3477 within 5 %: 0/200000 = 0.00e+00; also Koide within 1e-3: 0
+mass ~ c^2: reproduce BOTH 207 and 3477 within 5 %: 3/200000 = 1.50e-05; also Koide within 1e-3: 0
+Two near-instability tunings (C44 -> 0 and C11 - C12 or C11+2C12 -> 0) are needed for 207 and 3477 at once; each costs the ratio itself, i.e.
+about log2(207)+log2(3477) = 19.5 bits of tuning, plus a direction that is generic.
+With C11, C12/C11, C44/C11 and two direction angles (5 free numbers) and only 3 targets (207, 3477, Koide) the fit is trivially possible: no prediction.
+
+==============================================================================
+3. Structural checks (no computation needed)
+==============================================================================
+Acoustic phonons are Goldstone modes of broken translation: omega = c k, rest energy 0.  A solid's three sound branches are massless.
+A mass needs a gap (optical branch, or a Higgs-like pinning), and the gaps are set by something other than the elastic constants.
+Three distinct speeds = three light cones.  GW170817: |c_gw - c_light|/c < ~1e-15; E=mc^2 needs one cone (E80); chemistry gives 3 % at the loosest.
+Polarisations of sound are spin 0 (L) and spin 1-like (T), not spin 1/2; elastic or solid space is already on the ruled-out list (section 7 of THEORY_CURRENT).

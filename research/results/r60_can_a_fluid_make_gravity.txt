@@ -1,0 +1,89 @@
+
+==============================================================================
+P0. Check of the machinery: Painleve-Gullstrand (Om = 1, c_s = 1, v = sqrt(2M/r)) is Ricci-flat
+==============================================================================
+    max |R_ab| (symbolic) = 0   -> the code reproduces Schwarzschild in river form.
+    But PG needs rho/c_s = const and c_s = const, so rho = const; Bernoulli then forces v^2/2 = const, i.e. v = const, not
+    sqrt(2M/r).  A medium can carry the PG river only if an EXTERNAL force -GM/r^2 pushes it: gravity put in by hand.
+
+==============================================================================
+P1. Conserved substrate (Gamma = 0), any equation of state, no external force: is any acoustic metric Ricci-flat?
+==============================================================================
+    Continuity: v = Mdot/(rho r^2).   Bernoulli: c_s^2 = Mdot**2*(r*Derivative(a(r), r) + 2)*exp(-2*a(r))/(r**5*Derivative(a(r), r))
+    Vacuum needs R_tr = R_rr = R_thth = 0 (R_tt is proportional to R_tr here): three ODEs for ONE function rho(r).
+    Eliminating a''' and then a'' (resultant) leaves:
+      -Mdot**2*p**6*r**6*(p*r + 2)**10*(32*p**7*r**7 + 304*p**6*r**6 + 1264*p**5*r**5 + 2924*p**4*r**4 + 3940*p**3*r**3 + 2899*p**2*r**2 + 854*p*r - 49)
+    So r rho'/rho = x must be a CONSTANT (a power law rho ~ r^x), with x = 0, x = -2, or a root of the degree-7 factor:
+      roots: [-2.147427, -1.144521, 0.048754, (-1.7174545292151895-1.0743060256146468j), (-1.7174545292151895+1.0743060256146468j), (-1.4109481611015453-1.059795372779762j), (-1.4109481611015453+1.059795372779762j)]
+    A power law must also satisfy the two reduced equations:  F1 ~ Mdot*x**3*(x + 1)*(x + 2)**3*(2*x + 5)    F2 ~ -2*x**2*(x + 2)**3*(x + 4)
+    Common roots of F1 and F2: [0, -2] ; none of the degree-7 roots is among them.
+    x = 0 (rho const) makes Bernoulli demand v v' = 0 with v ~ r^-2: only Mdot = 0, flat space.
+    x = -2 makes v constant and c_s^2 = 0 (no sound): degenerate.
+    RESULT (exact): no conserved, barotropic, irrotational, force-free steady medium has the acoustic geometry of a mass.
+    The static case fails too: with v = 0, Bernoulli gives h(rho) = const, so rho, c_s and the metric are uniform.
+    (Visser 1998 states the PG-form version: 'impossible to obtain an acoustic metric identical to Schwarzschild'.)
+
+==============================================================================
+P2. A Lorentz-invariant medium with sound speed c: can its flow tilt the sound cones?
+==============================================================================
+    Relativistic acoustic metric (Bilic 1999; Moncrief 1980):  G_mn = (n / (c_s w)) [ eta_mn + (1 - c_s^2) u_m u_n ]
+    With c_s = c:  G - eta = 0 for ANY flow u (cones = background cones)
+    RESULT: if the medium is relativistic underneath and its sound speed is c, no flow can bend its cones: no gravity.
+    E54 found c_s = c exactly outside matter, so the substrate must be Galilean (non-relativistic) underneath, with a rest
+    frame, and c is an emergent sound speed (as in Volovik's helium-3 picture).  The preferred frame must stay hidden (Q2).
+
+==============================================================================
+P3. Allow the substrate to vanish (Gamma != 0): exact solutions
+==============================================================================
+    Write exact Schwarzschild with a general time slicing t = T + f(R) whose slices are conformally flat: F(R) = g_RR on a
+    slice; then  r: dr/r = sqrt(F) dR/R,  Om = R^2/r^2,  c_s^2 = 1/(F Om),  v^2 = (1/F - 1 + 2M/R)/Om,  rho = Om c_s.
+    The geometry is then Schwarzschild by construction.  The medium's Bernoulli law is the ONE extra condition:
+      dF/dR = (M*(2*F**(5/2) - 3*F**2) - R*(F**(5/2) - F**2))/R**2    (one first-order ODE: a one-parameter family)
+    Far away: F = 1 + 2M/r - (1/2) sqrt(kappa M / r) + ..., so v^2 = sqrt(kappa M)/(2 sqrt r), and rho - 1 = -(1/4) sqrt(kappa M/r).
+    kappa is the family's constant.  It is dimensionless, so ONE value of kappa gives the SAME equation of state c_s(rho) for
+    every mass (the solutions depend on R/M only).  Only kappa > 0 gives a density that falls monotonically (a valid P(rho)).
+
+    kappa   Mach at R=2.0001M   rho falls monotonically   rho range         c_s/c range      inflow r^2 rho v at R = 1e4, 100, 10, 3 M
+      0.01   0.9999              True                    0.9289-1.0000   0.2165-1.0007    2.24e+06, 698, 10.7, 0.779
+      1.00   0.9999              True                    0.8385-0.9998   0.5548-1.0672    7.15e+06, 2.41e+03, 42.2, 3.58
+    100.00   1.0000              True                    0.3789-0.9975   1.0075-3.8237    2.48e+07, 1.52e+04, 603, 111
+      0.00   0.9998              False                   0.9196-1.0000   0.1736-1.0000    5.78e+03, 56.2, 4.36, 0.528
+    * The acoustic horizon (flow speed = local sound speed) sits exactly at the Schwarzschild radius in every member.
+    * kappa = 0 is excluded: its density rises above the far value and then falls (a double-valued equation of state).
+    * The inflow through a sphere GROWS outward (~ r^(7/4) far away): substrate must vanish at every radius, not at the mass.
+
+    How fast must it vanish?  Compare the required loss rate Gamma with rho * div v (the rate at which the converging flow
+    would otherwise squeeze it):
+    kappa    R/M      Gamma/(rho div v)   flow speed v/c_s   (PG river speed sqrt(2M/R))
+      0.01  100000.0   1.0000              0.0126            (0.0045)
+      0.01    1000.0   1.0002              0.0399            (0.0447)
+      0.01      30.0   1.0015              0.1012            (0.2582)
+      0.01       5.0   1.0109              0.2502            (0.6325)
+      0.01       2.5   1.0292              0.6150            (0.8944)
+      1.00  100000.0   1.0002              0.0397            (0.0045)
+      1.00    1000.0   1.0023              0.1247            (0.0447)
+      1.00      30.0   1.0126              0.2917            (0.2582)
+      1.00       5.0   1.0286              0.5238            (0.6325)
+      1.00       2.5   1.0336              0.8022            (0.8944)
+    100.00  100000.0   1.0023              0.1246            (0.0045)
+    100.00    1000.0   1.0230              0.3539            (0.0447)
+    100.00      30.0   1.1163              0.6258            (0.2582)
+    100.00       5.0   1.2139              0.8030            (0.6325)
+    100.00       2.5   1.2495              0.9320            (0.8944)
+    Weak field: Gamma = rho div v to <0.3 %: the substrate vanishes just as fast as the converging flow would compress it,
+    so its density stays almost uniform.  This is NOT an exact law: Gamma = rho div v exactly would force rho = const, which
+    P0 excluded; near the horizon it is off by 3-25 % (kappa = 0.01-100).
+    The flow is not the escape-speed river: far away v ~ r^(-1/4) (faster than PG), near the mass slower; gravity is shared
+    between the flow, the sound speed and the density.
+
+==============================================================================
+P4. Numbers (SI), far-field formulas: v^2/c^2 = (sqrt(kappa)/2) sqrt(GM/(c^2 r)),  Gamma/rho = (7/4) v / r
+==============================================================================
+    Earth, at its surface    GM/c^2r = 6.96e-10   substrate flow v =    1089 km/s x kappa^(1/4)   loss rate Gamma/rho = 2.99e-01 /s x kappa^(1/4)
+    Sun, at 1 AU             GM/c^2r = 9.87e-09   substrate flow v =    2113 km/s x kappa^(1/4)   loss rate Gamma/rho = 2.47e-05 /s x kappa^(1/4)
+    Sun, at its surface      GM/c^2r = 2.12e-06   substrate flow v =    8092 km/s x kappa^(1/4)   loss rate Gamma/rho = 2.04e-02 /s x kappa^(1/4)
+    For comparison the cosmic expansion creates volume at 3H = 6.6e-18 /s.
+    None of these flows is observable to matter that only feels the acoustic metric (the metric is exactly Schwarzschild);
+    they matter only if something couples to the substrate's own rest frame.
+
+Runtime 5.6 s

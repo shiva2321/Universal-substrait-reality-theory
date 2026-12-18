@@ -1,0 +1,125 @@
+
+==============================================================================
+P0. Exact checks of the operator
+==============================================================================
+    2D: sum_n W[n] = 0 exactly, and the mean of 'sum_y W[n_y]' on a constant field is -sum_n W[n] psi(n+1)  (since the expected
+    number of ancestors with n points between is ln(rho L^2/2) - psi(n+1)); the equation B phi = 0 on phi = 1 needs this to be 1.
+      eps      sum W          -sum W psi(n+1)
+       0.50   -2.2e-16      1.000000000000
+       0.20   +6.7e-17      1.000000000000
+       0.10   +9.3e-17      1.000000000000
+       0.05   +1.1e-16      1.000000000000
+       0.02   +4.9e-17      1.000000000000
+    -> exactly 1: the mean of the smeared operator reproduces the ordinary wave operator, at every eps.   [proved]
+    3+1 D: exact mean of B_eps on cos(kappa z) from the hyperboloid integral (Bessel K1), divided by -kappa^2, for the prefactor 4/sqrt6:
+      eps    ratio(kappa=0.03)  ratio(kappa=0.1)   ratio * sqrt(eps)  (kappa=0.03)
+      0.50       1.4092             1.3769             0.9964
+      0.30       1.8176             1.7668             0.9956
+      0.10       3.1399             3.0060             0.9929
+      0.03       5.7060             5.3269             0.9883
+    -> the 3+1 D operator with prefactor 4/sqrt6 gives eps^(-1/2) times the wave operator; the right smeared prefactor is
+       sqrt(eps)*4/sqrt6 (= 4/(sqrt6 l_k^2), l_k = l eps^(-1/4)); the residual 1-2% is the nonlocal form factor ~ (kappa l_k)^2.   [computed]
+
+==============================================================================
+P1. Noise of one application of B_eps (2D): the 'random mass' V = sum_y W[n_y] - 1 on phi = 1
+==============================================================================
+    Collect ancestors out to a depth D back in time; the variance of V (per point) is:
+      eps     D=5     D=10    D=20    D=40    D=80    D=160    (mean V over all D within +-0.05: the mean is zero)
+      0.30    2.079   2.423   3.225   4.305   4.655   5.208     mean V = -0.016
+      0.10    0.257   0.350   0.501   0.608   0.740   0.822     mean V = -0.012
+      0.03    0.021   0.065   0.107   0.140   0.167   0.194     mean V = +0.006
+    Growth with depth: slope of Var V against ln D over D = 20..160:
+      eps=0.30: Var V = +0.681 + 0.909 ln D   (Var(160)/Var(20) = 1.61)
+      eps=0.10: Var V = +0.031 + 0.158 ln D   (Var(160)/Var(20) = 1.64)
+      eps=0.03: Var V = -0.016 + 0.042 ln D   (Var(160)/Var(20) = 1.82)
+    Var V(D=160) ~ eps^1.42;  rms V ~ eps^0.71  (noise per point), slowly (log) rising with depth.   [computed]
+
+==============================================================================
+P2. Retarded evolution of a right-moving packet (k0 = 0.12 l^-1, sigma = 30 l, 3 seeds per eps)
+==============================================================================
+    Observable: s(t) = rms of (field - best-fit multiple of the exact packet) / rms of the packet, on a time slab of width 2,
+    point-level and after averaging in x-bins of width 12 (the two agree: the scrambling is long-wavelength, not UV sampling noise).
+      eps   N points   s(t=2)   s(26)   s(50)   s(98)   s(146)   | kappa [1/l] (fit of ln s over t>=30, mean +- sem)   t_1 [l] (s=1)
+      0.300   75666     4.24 2208.45 1009223.70 38596147032.61 247414318965163.81   |  0.2007 +- 0.0056             2
+      0.200   75632     1.98  100.00 2298.74 869023.69 40101715.16   |  0.0998 +- 0.0051             6
+      0.140   74904     1.23   13.91   63.03 1190.91 15926.04   |  0.0613 +- 0.0033             6
+      0.100   75413     0.85    5.13   14.79  140.65 1215.89   |  0.0409 +- 0.0054            14
+      0.070   75916     0.66    1.93    3.83    9.47   24.42   |  0.0204 +- 0.0008            18
+      0.050   75452     0.51    0.96    1.77    3.54    4.46   |  0.0128 +- 0.0029            42
+      0.035   75403     0.40    0.92    1.68    2.58    2.64   |  0.0075 +- 0.0023            34
+      0.025  130167     0.30    0.59    0.73    1.25    1.41   |  0.0049 +- 0.0018            82
+      0.018  129170     0.26    0.40    0.55    0.75    0.63   |  0.0039 +- 0.0009           nan
+    Power-law fit kappa = A eps^p over eps <= 0.2:  p = 1.43 +- 0.08,  A = 1.00
+    With p fixed to 1.5:  kappa = 1.17 eps^1.5  (per l).  The wave amplitude e-folds in 1/kappa; energy in 1/(2 kappa).   [computed]
+    The projection of the field onto the exact packet stays near 1: the packet is not amplified, the field AROUND it grows.
+
+==============================================================================
+P3. Does the growth rate depend on the wavelength of the wave, or on the slab depth t0?   (eps = 0.07)
+==============================================================================
+      k0 [1/l]   wavelength   sigma   t0    kappa (mean +- sem, 3-4 seeds)
+       0.015         419     200   20    0.0247 +- n/a (1 seed)
+       0.030         209     100   20    0.0332 +- 0.0060
+       0.060         105      60   20    0.0266 +- 0.0001
+       0.120          52      30   10    0.0221 +- 0.0013
+       0.120          52      30   20    0.0204 +- 0.0008
+       0.120          52      30   40    0.0318 +- 0.0065
+       0.240          26      30   20    0.0221 +- 0.0034
+       0.480          13      30   20    0.0218 +- 0.0048
+    Over a factor 32 in wavenumber (t0 = 20) kappa varies between 0.020 and 0.033:
+    no sign of switching off for long waves (if anything it rises slowly, like a log).  Slab depth t0 10 -> 40 changes it by ~1.5x (log-like).   [computed]
+
+==============================================================================
+P4. Where does the scrambled power sit in momentum space?  (k0 = 0.12; NUDFT of the field minus packet on a time slab)
+==============================================================================
+      eps  seed  t     excess power in |k|<0.5 / total(|k|<2)   within 0.1 of k0   peak k   mean k   width
+      0.10  0    10     0.75                           0.30            -0.15    -0.00    0.26
+      0.10  0    50     1.01                           0.45            -0.04    +0.00    nan
+      0.10  0    98     0.72                           0.21            +0.00    -0.00    0.23
+      0.10  1    10     0.89                           0.40            -0.07    -0.00    0.15
+      0.10  1    50     0.81                           0.31            -0.04    +0.00    0.19
+      0.10  1    98     1.16                           0.24            +0.00    -0.00    0.22
+      0.05  0    10     0.57                           0.08            -0.19    -0.01    0.36
+      0.05  0    50     1.22                           0.56            -0.07    +0.00    0.13
+      0.05  0    98     1.03                           0.33            -0.09    -0.00    0.21
+      0.05  1    10     0.78                           0.27            -0.01    +0.00    0.20
+      0.05  1    50     0.93                           0.19            +0.00    -0.00    0.08
+      0.05  1    98     0.77                           0.23            +0.00    -0.00    0.12
+    (fractions slightly above 1 come from the white-floor subtraction; the 'width' is nan when that subtraction leaves a negative second moment.)
+    Median: 85% of the scrambled power lies in |k| < 0.5 (the packet's own k0 = 0.12), 28% within 0.1 of k0;
+    it is centred on k ~ 0 (mean k = -0.00), width ~ 0.20.  So the packet's power leaks into a random
+    long-wavelength field, not into a shifted copy of the packet.  In swerve language: <dk> = 0, <dk^2> grows; no preferred direction.   [computed]
+
+==============================================================================
+P5. The same one-step noise in 3+1 dimensions (phi = 1, bracket of B_eps, ancestors collected out to depth T)
+==============================================================================
+      eps    T=3      T=4.5    T=6      T=8     (std of the bracket; mean is 0 once T > ~4 l_k)       std ~ T^a (T=4.5..8)
+      0.30    5.831  10.596  16.083  22.432                                    a = 1.30
+      0.10    1.588   3.206   4.695   6.495                                    a = 1.23
+      0.03    0.337   1.032   1.471   2.209                                    a = 1.32
+    B_eps noise rms = sqrt(eps) * 4/sqrt6 * std:
+      eps=0.30:    5.215   9.477  14.385  20.064     noise/(eps^1.5 T) at T=8: 15.3
+      eps=0.10:    0.820   1.656   2.425   3.354     noise/(eps^1.5 T) at T=8: 13.3
+      eps=0.03:    0.095   0.292   0.416   0.625     noise/(eps^1.5 T) at T=8: 15.0
+    So in 3+1 D the point noise rises as a POWER of the depth, std ~ T^1.3 over T = 4.5..8 (a straight T^1 is the large-T expectation; the range is too short to separate them),
+    against ln-like growth in 2D (variance x1.6 for 8x the depth).  At T = 8 the B_eps noise is 15 eps^1.5 (T/l) l^-2 (13-15 for all three eps).
+    Cause: ancestors that sit near the light cone far away are infinitely many in a Lorentz-invariant sprinkling (infinite valency,
+    Bombelli-Lee-Meyer-Sorkin 1987); their number grows like the hyperbolic volume ~ e^((d-2) eta), a power of the depth in 3+1 D, only ln in 2D.   [computed + known]
+
+==============================================================================
+P6. What this means for candidate B  (every line here is a [guess]: it extends a 2D toy to the real world)
+==============================================================================
+    Travel length 13.8 Gyr = 8.1e+60 l_P.  If the discreteness length is l = l_P and the 2D toy law kappa = 1.17 eps^1.5 / l held:
+      require 2 kappa T <~ 1 (energy of a wave must not grow by more than ~e over the age of the Universe):
+      eps <~ 1.4e-41   ->  l_k = l eps^(-1/2) >~ 2.7e+20 l_P = 4.3e-15 m
+    A nonlocal d'Alembertian with l_k that long changes propagation at energies ~ hbar c / l_k:
+      l_k = 4.3e-15 m  ->  E ~ 4.58e+07 eV
+      l_k = 1.0e-19 m  ->  E ~ 1.97e+12 eV
+      l_k = 1.0e-17 m  ->  E ~ 1.97e+10 eV
+    Collider-type tests of locality reach ~TeV (l_k <~ 2e-19 m).  The toy needs l_k >~ 2e+04 times that.   [guess: 2D toy, retarded B eps phi = 0]
+    Same exercise with the 3+1 D point noise, taking std linear in T (over-strict: in the 2D toy the evolution is far milder than 'noise > signal at a point'):
+      visible light (500 nm)  : l_k >~ 6.1e-16 m
+      1 TeV gamma ray         : l_k >~ 8.2e-20 m
+    [guess] Either way the smearing scale l_k must be many orders longer than the Planck length (the spacing), i.e. candidate B also needs one
+    large dimensionless ratio (l_k / l_P ~ 1e20 in the toy), comparable in size to the 1e-23 species tuning of candidate A (E80).
+    What is NOT shown here: a 3+1 D evolution (too big for this container), other regularisations, particles rather than waves,
+    gauge (derivative-coupled) fields, where a constant field is pure gauge and the k ~ 0 growth seen here may not appear.

@@ -1,0 +1,53 @@
+
+==============================================================================
+r337 / E332  Induced (compositeness) couplings: can the grain's matter loops be the forces?
+==============================================================================
+A. what each measured 1/alpha_i(M_Z) is made of  (one loop, grain = Planck mass, ln(M_Pl/M_Z) = 39.44)
+   1/alpha_i(M_Z) = 1/alpha_i(M_Pl) + (b_matter/2 pi) ln + (b_self/2 pi) ln         [GUT normalisation for hypercharge]
+   group        grain value   matter running   self-interaction running   total     measured
+   U(1)_Y (5/3)     33.3         +25.7              +0.0                     59.0       59.0
+   SU(2) weak       49.5         +26.2             -46.0                     29.6       29.6
+   SU(3) strong     52.4         +25.1             -69.0                      8.5        8.5
+   (one-loop sum differs from the measured by up to 1 unit; two-loop terms and thresholds)
+   -> the strong force is strong because its own gluons eat 69 of its 78 units of inverse coupling; the weak force loses 46; U(1) loses none.
+   -> matter always adds (screens): +26, +26, +25.  Only the self-interaction of a non-abelian group can make a force stronger as one goes down.
+
+B. the induced hypothesis: 1/alpha_i(Lambda) = 0, matter loops only
+   cutoff Lambda_i needed for each group to give its measured 1/alpha_i(M_Z) = (b_matter/2 pi) ln(Lambda_i/M_Z):
+     U(1)_Y (5/3) b_matter =  4.10  -> ln(Lambda/M_Z) =   90.4,  Lambda = 1.7e+41 GeV  (1.4e+22 M_Pl)
+     SU(2) weak   b_matter =  4.17  -> ln(Lambda/M_Z) =   44.6,  Lambda = 2.2e+21 GeV  (1.8e+02 M_Pl)
+     SU(3) strong b_matter =  4.00  -> ln(Lambda/M_Z) =   13.3,  Lambda = 5.5e+07 GeV  (4.5e-12 M_Pl)
+   three groups, three different cutoffs spread over 33 orders of magnitude: no single grain scale works.
+
+   with the project's cell size (r21: 4-6 Planck lengths, Lambda = M_Pl/5):
+     U(1)_Y (5/3) induced 1/alpha(M_Z) =   24.7   measured   59.0   (ratio 0.42)
+     SU(2) weak   induced 1/alpha(M_Z) =   25.1   measured   29.6   (ratio 0.85)
+     SU(3) strong induced 1/alpha(M_Z) =   24.1   measured    8.5   (ratio 2.84)
+   (the SU(2) number lands within 15 % by accident; U(1) is 2.4 times too strong, SU(3) is 2.8 times too weak)
+   induced weak mixing angle: sin^2 theta_W = b2/(b2 + (5/3) b1) = 3/8 = 0.375 for fermions alone (complete SU(5) multiplets), 0.379 with the Higgs;
+   it does not run, since both induced couplings share the same logarithm.  Measured: 0.2312.  Off by 0.15.
+   -> verdict: the induced hypothesis fails for all three groups.  Non-abelian groups cannot be induced from matter at all (gluon and W
+      self-interaction enters with the opposite sign: b_self = -7.3, -11.0), and the abelian group would need Lambda_1 above the Landau pole.
+
+C. induced QED alone: 1/alpha(0) from the charged fermions and W of the Standard Model
+   Lambda = M_Pl   : fermions   75.4,  W + charged Higgs  -44.1,  total 1/alpha(0) =   31.4   (measured 137.0)
+   Lambda = M_Pl/5 : fermions   72.7,  W + charged Higgs  -42.3,  total 1/alpha(0) =   30.4   (measured 137.0)
+   Lambda = M_Pl/50: fermions   68.8,  W + charged Higgs  -39.7,  total 1/alpha(0) =   29.1   (measured 137.0)
+   (light quarks enter at 0.3-0.45 GeV: +-2 in 1/alpha.  Higher-order terms are +-2.)
+   -> the Standard Model's own charged content, with a Planck-scale cutoff, makes electromagnetism about 4 times too strong
+      (1/30 with the W loops, 1/75 for the fermions alone, against 1/137): 'EM is weak because there are many charged species'
+      is the right kind of statement, not a derivation.
+
+D. how many species would be needed?
+   scaling the charged fermions by a factor x (extra generations or dark-sector charged fields) so that f x + w = 137:  x = 2.47 at Lambda = M_Pl/5
+   i.e. 7.4 generations of Standard-Model-like charged fermions instead of 3, no extra W.
+   The project's gravity side (r21/r22: 118 Standard-Model degrees of freedom against 180-370 needed) also asks for about 2-3 times more
+   species than the Standard Model has.  Both gaps point the same way (more species than we see), by factors of 2-4 - a common 'dark
+   sector' of about as many charged and neutral fields as the visible one would close both.  That is a suggestion (two sums that agree
+   within a factor of 2), not a test; the two factors depend on different things (gravity: all fields count; EM: only charge-squared).
+
+SUMMARY (computed here)
+   * The strengths are NOT induced: a single cutoff cannot give all three (required cutoffs differ by 33 orders), sin^2 theta_W comes out 3/8 not 0.23.
+   * The right reading is: the couplings at the grain are weak and finite (about 1/50, r335), and the low-energy pattern is built by
+     running: matter adds 25-43 units of inverse coupling, gluon/W self-interaction removes 0, 46 or 69.
+   * Induced QED with SM charges lands at 1/30 (with W loops) to 1/75 (fermions only): right order, wrong number; it would need about 2.5 times the charged content.

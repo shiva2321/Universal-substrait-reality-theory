@@ -1,0 +1,269 @@
+{
+  "metadata": {
+    "video_id": "72cM_E6bsOs",
+    "url": "https://www.youtube.com/watch?v=72cM_E6bsOs",
+    "title": "The Crisis in Cosmology",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1084,
+    "upload_date": "20190124",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 17.81,
+  "created_at": "2026-12-15T03:00:54.748391+00:00",
+  "text": "The search for a single number, the Hubble constant, the rate of expansion of our universe, has consumed astronomers for generations. Finally, two powerful and independent methods have refined its measurement to unprecedented precision. The only problem is that they don't agree. This calls into question some of the most basic assumptions about the universe. In 1929, Edwin Hubble discovered the universe. He gave us our first incontrovertible proof that there are galaxies outside the Milky Way by measuring the distances to the spiral nebulae. They were many millions of light years from us, far outside the Milky Way, and so must be galaxies in their own right. Combined with the Doppler shift velocity measurements of Vesto Slipher, Hubble revealed that the galaxies are not only receding from us, but they are receding at a rate proportional to their distance. An impossibly vast universe had been discovered beyond the Milky Way, and at the same time that universe was revealed to be expanding. The galaxies appear to be racing away from us because the intervening space is expanding. We encapsulate the expansion of the universe with a single number called the Hubble constant, H0. It tells us how fast the galaxies appear to be retreating from us, dependent on their distance apart. But more fundamentally, H0 tells us the rate of expansion of the universe in the modern era. Ever since Hubble's great discovery, the search for H0 has been the all-consuming obsession of thousands of astronomers across the generations. And understandably, the rate of expansion of the universe combined with the gravitational effect of the matter and energy it contains can be used to determine its entire expansion history from the Big Bang to its final fate. And it's fundamental for interpreting our observations of the distant universe, whose light has traveled billions of years through this expanding cosmos. You can imagine the alarm when the two most powerful methods used to measure this fundamental parameter, the Hubble constant, gave different results. But before we get to that, let's talk about the great quest to measure the Hubble constant. Until the new millennium, the best we could do was to estimate H0 to within a factor of two, somewhere between 50 and 100 kilometers per second per megaparsec. These strange units warrant some explanation. Kilometers per second, that's for the recession speed of a given galaxy. Megaparsecs is for its distance, with 1 megaparsec being around 3.3 million light years. If the Hubble constant were, say, 75 kilometers per second per megaparsec, then for every 1 megaparsec distance, we expect the galaxy to be retreating from us at an additional 75 kilometers per second. Historically, measurement of the Hubble constant meant measuring the recession velocity and distance for as many galaxies as possible. The velocity part is relatively easy. Just do what Vesto-Sleifer did and measure redshift. This is the lengthening of the wavelengths of light from that galaxy which was stretched as it travels to us through an expanding universe. But distance, that's tricky. Hubble used Cepheid variables, giant stars that are in the last phases of their lives. They pulsate with a period that's related to their true brightness, as discovered by Henrietta Leavitt. Measuring Cepheid periods in other galaxies gave Hubble their true brightnesses as though undimmed by distance. Cepheids became what we call standard candles, objects of known luminosity, whose observed brightness therefore tells us their distance. But this calculation involves assumptions and uncertainties. For one thing, the Cepheid period-luminosity relationship first had to be calibrated based on nearby Cepheids whose distances can be figured using stellar parallax, tracking their tiny motions on the sky as Earth orbits the Sun. This stepwise determination of astronomical distances is called the cosmic distance ladder. With each step on the ladder, uncertainties compound. Add this to our uncertainties in the behavior and observation of Cepheids themselves, and the precise measurement of the Hubble constant has been a slow, laborious process. As larger telescopes and more expansive surveys were completed, we gradually whittled down the errors in H0. An important advance was the development of new standard candles. Cepheids are good, but can only be seen out to a certain distance. Supernovae can be seen much further, and type 1a supernovae are the key. These result when white dwarfs, ancient remnants of dead stars, absorb too much material from a binary partner. Runaway fusion causes them to detonate. The resulting explosion has highly predictable brightness, making them excellent standard candles. In the 1990s, astronomers were using these supernovae to better nail down the Hubble constant. They inadvertently discovered that the expansion of the universe is actually accelerating, revealing the existence of dark energy. One of the Nobel Prize winning researchers behind this discovery is Adam Rees. Ries has continued the quest to refine our measurement of H0 to ever greater precision. A big part of his work is to improve the calibration of Type Ia supernovae as standard candles. Ries's Supernova H0 for the Equation of State project, SHOES, uses the Hubble Space Telescope to match old supernova observations with new, more reliable Cepheid variables. By improving this rung on the cosmic distance ladder, All past supernova distances also improve. Recent teams have now narrowed down the Hubble constant to 73.5 ± 1.7 km per second per megaparsec. That 2%-ish uncertainty is a hell of a lot better than the old factor of 2 uncertainty. So where's the crisis? In order to fully believe a measurement like this, we'd prefer it to be made through independent methods. The SHOES project measures the recession of galaxies up to around 2 billion light-years away, so it's a more or less direct measurement of the current expansion rate. But there's another way to go. What if we could measure the expansion rate of the universe at the very beginning? Then we could figure out what its current expansion rate should be, given our best understanding of all the gravitational influences that affected that expansion since the Big Bang. So we'd better hope that it does give the same result or there is a big problem with either our supernova measurements or with our understanding of how the universe evolved. Spoiler, there is a problem. There's another reason to try to calculate H0 from observation of the early universe. It's that that observation I'm referring to is far more reliable than Cepheids and supernovae. I'm talking about the cosmic microwave background radiation, the CMB. This is a topic we've been over, so for now just the TLDR. The cosmic microwave background is the remnant heat glow of the universe's initial hot, dense state, released around 400,000 years after the Big Bang, when the universe had finally cooled down enough to become transparent to light. We still see it today, now stretched by a factor of 1100 by its near 14 billion year journey through an expanding universe. This is the map of the CMB across the entire sky, created by the Planck satellite. The speckles are tiny differences in temperature, corresponding to tiny differences in density. The blue regions are a factor of 1 in 100,000 cooler than the red regions, and also slightly more dense. These over densities would go on to collapse into the vast clusters of galaxies of the modern universe. So how can the CMB tell us the Hubble constant? The key is the sizes of those speckles. In the era just before the release of the CMB, matter and light were trapped together. Matter wanted to collapse under its own gravity, while light generated a powerful pressure to resist that collapse. These counteractive forces produced oscillations, really vast sound waves that rippled across the universe. These are the baryon acoustic oscillations, and they occurred on all different size scales, sloshing between high and low density over those 400,000 years. Then, the release of the CMB meant that light and matter were no longer coupled together, and so those oscillations stopped. The state of the oscillations at the moment of that release is imprinted on the CMB in those speckles. We usually show the distribution of speckle sizes with what we call a power spectrum, which basically shows the abundance of speckles of different sizes. The location of these peaks tells us which oscillation modes just happened to be at their peaks at the moment the CMB was released. This in turn depends on the density of matter and radiation as well as the expansion rate of the universe in that early epoch. So how do you get the Hubble constant, the current expansion rate, from all of this? Well first you figure out what starting cosmological parameters could give the power spectrum observed by Planck. Those parameters include the starting combination of both dark and light matter and radiation, as well as the initial expansion rate. And then you figure out how the universe described by these parameters should evolve to the present day. This sounds involved, but the Planck power spectrum is so rich with information that the Planck team claimed to have calculated H0 to even better precision than shoes. The problem is the results don't agree. The Planck H0 is 66.9 plus or minus 0.6 kilometers per second per megaparsec compared to the supernova result of 73.5 plus or minus 1.7. Now they're actually remarkably close given we figured them out from data at the opposite ends of time, but they also seem irreconcilably different. 3.7 sigma difference, in fact, which means a 1 in 7,000 chance that that level of difference could have happened through random errors. This is the crisis in cosmology. This discrepancy first emerged in 2016 when Reese's new calibration of the supernova-derived H0 revealed it to be in real conflict with the Planck result from a couple of years earlier. Since then, calibrations have been improved, results have been rechecked, and independent methods have been used to calibrate the supernova as standard candles. The difference is real, and in fact the error bars are only getting smaller. Okay, before we declare all cosmology broken, let's think about the two main possible sources of this discrepancy. First, there are unknown systematic sources of uncertainty in either the supernova or Planck measurements, biases that are driving one or the other to be too high or too low. Perhaps we don't understand Cepheid variables like we thought, or perhaps gravitational lensing alters the Planck's speckles differently to how we thought. Ongoing efforts are ruling out systematic errors one by one, but it's possible there's still something we haven't thought of yet. Second, there's some unknown physics that needs to be taken into account for the CMB calculation. This is the most exciting possibility. There are a few options, so let's start a new list. One, a new type of very fast-moving particle in sufficient numbers could skew the energy balance of the early universe and mess up the calculation. That particle could be the sterile neutrino, a hypothetical non-interacting neutrino that isn't part of the standard model. Two, dark matter particles behave differently to how we thought. Perhaps dark matter interacts more strongly with matter and radiation, which would shift the sizes of those CMB speckles. Dark energy isn't constant. The current calculations assume that dark energy is described by the cosmological constant, which by definition doesn't change. But if dark energy increases, that could explain why we observe a higher H0 in the modern universe than is predicted by extrapolating from the early universe. The answer will depend on whether the more correct measurement of the Hubble constant comes from Planck Or shoes. New observations and new telescopes will refine these numbers even further. Independent methods like using gravitational lensing or gravitational waves will weigh in on one side or the other. Perhaps the uncertainties will be refined and the two results will converge. That'd be cool. The near century-long quest to measure the expansion rate of the universe will be concluded. Or perhaps the discrepancy will persist. That would be even cooler. We'll have a new tool to investigate the mysterious physics of dark energy, dark matter, or of unknown particles beyond the standard model. For now, we continue our obsessive quest for H0 and for what it'll tell us of the origin and fate of our expanding spacetime. In today's comment responses we need to catch up on two episodes. First it's our journal club on Dr. Jamie Farnes' paper about negative mass dark fluid as a unifying explanation of both dark matter and dark energy. Then we'll get to comments on our CPT symmetry episode. So a friend of a friend of Dr. Farnes chimed in. Leo Staley's friend says that Dr. Farns doesn't necessarily believe the claims of his paper, but rather its purpose was to spark interesting ideas among physicists. Okay, I totally respect that motivation to publish even quite fringe ideas. And he certainly sparked a conversation. I mean, look, I'm still talking about it. Andrew Palfreyman points out that the gravitational lensing measurements of dark matter will give the exact opposite results if dark matter is due to this negative mass fluid than if it's actual positive mass matter. And my intuition tells me that this is right. Gravitational lensing is the bending of light by a gravitational field. We see it in the warping of images of distant objects due to the gravitational fields of more nearby galaxies. We can use that warping to measure masses. And yeah, those masses tell us that dark matter has positive mass. I'd need to do the simulations, but I have a feeling that we wouldn't even see this sort of strong gravitational lensing if the effect of dark matter was due to this dark fluid. Merrick Zilbermann's distaste for negative masses is that they produce perpetual motion machines and paradoxes left and right. Exactly what I thought. When a theory leads to these sort of pathological predictions, it's a big red flag. And we're actually going to do a challenge question episode to explore these paradoxes. Stay tuned. Okay, let's move on to our episode on the ultimate symmetry of nature, the simultaneous reversal of charge, parity, and time. First up, a few of you asked questions about time reversal, so I want to clarify. The T in CPT symmetry isn't a literal rewinding of the clock. It's best thought of as a reversal of all motion, both linear and angular momentum. Everything reverses direction. If the universe has this sort of t-symmetry then if you reverse all motion the universe will evolve exactly backwards to its initial state. Turns out that's not the case as demonstrated by the different forward-backward reaction rates in certain quantum interactions. But the universe is symmetric under full CPT inversion. Now, a CPT inverted universe is not the same as this universe, but the laws of physics are the same. The point is that you can't tell which of the two you're in. TinyFoxTom asks whether mass would be inverted under CPT symmetry. And I guess you're referring to the idea that time reversed energy has its sign flipped. So the simple answer is no, because the T in CPT isn't a true time reversal. But in the case of a true time reversal, the answer is essentially yes. A negative mass particle moving backwards in time is mathematically the same as a positive mass particle moving forward in time. That notion makes sense in the math and is used in, for example, Feynman's path integral formulation of quantum mechanics. But it's not so obvious whether this idea corresponds to anything physical. Rishit Vohra asks how a t-inversion would affect a black hole. Well, a true time reversal that included the interior of the black hole should transform it into a white hole. Everything that ever fell in would come rushing out and presumably reassemble itself into the stars, spaceships, monkeys that originally fell in. As for the motion reversal symmetry of the T in CPT, frankly I'm not sure, because we don't know the state of matter in the black hole. But at any rate, remember that T-symmetry is broken. Both the T of CPT and true time reversal symmetry. So a rewound black hole shouldn't revert exactly to whatever it formed from. That doesn't mean information is lost, just that it ends up in a different form. And back to dark fluid for a sec. Mr. Nation has his own unified theory of the dark sector. He reveals to us that dark energy equals dark matter times the speed of dark squared. Genius on so many levels. Not only scientific levels, but still levels.",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 33.37,
+      "text": "The search for a single number, the Hubble constant, the rate of expansion of our universe, has consumed astronomers for generations. Finally, two powerful and independent methods have refined its measurement to unprecedented precision. The only problem is that they don't agree. This calls into question some of the most basic assumptions about the universe. In 1929, Edwin Hubble discovered the universe."
+    },
+    {
+      "start": 33.48,
+      "end": 42.68,
+      "text": "He gave us our first incontrovertible proof that there are galaxies outside the Milky Way by measuring the distances to the spiral nebulae."
+    },
+    {
+      "start": 42.95,
+      "end": 72.35,
+      "text": "They were many millions of light years from us, far outside the Milky Way, and so must be galaxies in their own right. Combined with the Doppler shift velocity measurements of Vesto Slipher, Hubble revealed that the galaxies are not only receding from us, but they are receding at a rate proportional to their distance. An impossibly vast universe had been discovered beyond the Milky Way, and at the same time that universe was revealed to be expanding. The galaxies appear to be racing away from us because the intervening space is expanding."
+    },
+    {
+      "start": 72.42,
+      "end": 100.6,
+      "text": "We encapsulate the expansion of the universe with a single number called the Hubble constant, H0. It tells us how fast the galaxies appear to be retreating from us, dependent on their distance apart. But more fundamentally, H0 tells us the rate of expansion of the universe in the modern era. Ever since Hubble's great discovery, the search for H0 has been the all-consuming obsession of thousands of astronomers across the generations."
+    },
+    {
+      "start": 100.68,
+      "end": 114.04,
+      "text": "And understandably, the rate of expansion of the universe combined with the gravitational effect of the matter and energy it contains can be used to determine its entire expansion history from the Big Bang to its final fate."
+    },
+    {
+      "start": 114.18,
+      "end": 135.77,
+      "text": "And it's fundamental for interpreting our observations of the distant universe, whose light has traveled billions of years through this expanding cosmos. You can imagine the alarm when the two most powerful methods used to measure this fundamental parameter, the Hubble constant, gave different results. But before we get to that, let's talk about the great quest to measure the Hubble constant."
+    },
+    {
+      "start": 135.85,
+      "end": 149.18,
+      "text": "Until the new millennium, the best we could do was to estimate H0 to within a factor of two, somewhere between 50 and 100 kilometers per second per megaparsec. These strange units warrant some explanation."
+    },
+    {
+      "start": 149.32,
+      "end": 171.94,
+      "text": "Kilometers per second, that's for the recession speed of a given galaxy. Megaparsecs is for its distance, with 1 megaparsec being around 3.3 million light years. If the Hubble constant were, say, 75 kilometers per second per megaparsec, then for every 1 megaparsec distance, we expect the galaxy to be retreating from us at an additional 75 kilometers per second."
+    },
+    {
+      "start": 171.94,
+      "end": 196.22,
+      "text": "Historically, measurement of the Hubble constant meant measuring the recession velocity and distance for as many galaxies as possible. The velocity part is relatively easy. Just do what Vesto-Sleifer did and measure redshift. This is the lengthening of the wavelengths of light from that galaxy which was stretched as it travels to us through an expanding universe. But distance, that's tricky."
+    },
+    {
+      "start": 196.42,
+      "end": 222.8,
+      "text": "Hubble used Cepheid variables, giant stars that are in the last phases of their lives. They pulsate with a period that's related to their true brightness, as discovered by Henrietta Leavitt. Measuring Cepheid periods in other galaxies gave Hubble their true brightnesses as though undimmed by distance. Cepheids became what we call standard candles, objects of known luminosity, whose observed brightness therefore tells us their distance."
+    },
+    {
+      "start": 222.8,
+      "end": 247.07,
+      "text": "But this calculation involves assumptions and uncertainties. For one thing, the Cepheid period-luminosity relationship first had to be calibrated based on nearby Cepheids whose distances can be figured using stellar parallax, tracking their tiny motions on the sky as Earth orbits the Sun. This stepwise determination of astronomical distances is called the cosmic distance ladder."
+    },
+    {
+      "start": 247.14,
+      "end": 274.91,
+      "text": "With each step on the ladder, uncertainties compound. Add this to our uncertainties in the behavior and observation of Cepheids themselves, and the precise measurement of the Hubble constant has been a slow, laborious process. As larger telescopes and more expansive surveys were completed, we gradually whittled down the errors in H0. An important advance was the development of new standard candles. Cepheids are good, but can only be seen out to a certain distance."
+    },
+    {
+      "start": 274.95,
+      "end": 303.35,
+      "text": "Supernovae can be seen much further, and type 1a supernovae are the key. These result when white dwarfs, ancient remnants of dead stars, absorb too much material from a binary partner. Runaway fusion causes them to detonate. The resulting explosion has highly predictable brightness, making them excellent standard candles. In the 1990s, astronomers were using these supernovae to better nail down the Hubble constant."
+    },
+    {
+      "start": 303.59,
+      "end": 316.31,
+      "text": "They inadvertently discovered that the expansion of the universe is actually accelerating, revealing the existence of dark energy. One of the Nobel Prize winning researchers behind this discovery is Adam Rees."
+    },
+    {
+      "start": 316.36,
+      "end": 342.02,
+      "text": "Ries has continued the quest to refine our measurement of H0 to ever greater precision. A big part of his work is to improve the calibration of Type Ia supernovae as standard candles. Ries's Supernova H0 for the Equation of State project, SHOES, uses the Hubble Space Telescope to match old supernova observations with new, more reliable Cepheid variables. By improving this rung on the cosmic distance ladder,"
+    },
+    {
+      "start": 342.02,
+      "end": 367.64,
+      "text": "All past supernova distances also improve. Recent teams have now narrowed down the Hubble constant to 73.5 ± 1.7 km per second per megaparsec. That 2%-ish uncertainty is a hell of a lot better than the old factor of 2 uncertainty. So where's the crisis? In order to fully believe a measurement like this, we'd prefer it to be made through independent methods."
+    },
+    {
+      "start": 367.69,
+      "end": 393.4,
+      "text": "The SHOES project measures the recession of galaxies up to around 2 billion light-years away, so it's a more or less direct measurement of the current expansion rate. But there's another way to go. What if we could measure the expansion rate of the universe at the very beginning? Then we could figure out what its current expansion rate should be, given our best understanding of all the gravitational influences that affected that expansion since the Big Bang."
+    },
+    {
+      "start": 393.67,
+      "end": 412.19,
+      "text": "So we'd better hope that it does give the same result or there is a big problem with either our supernova measurements or with our understanding of how the universe evolved. Spoiler, there is a problem. There's another reason to try to calculate H0 from observation of the early universe."
+    },
+    {
+      "start": 412.33,
+      "end": 439.73,
+      "text": "It's that that observation I'm referring to is far more reliable than Cepheids and supernovae. I'm talking about the cosmic microwave background radiation, the CMB. This is a topic we've been over, so for now just the TLDR. The cosmic microwave background is the remnant heat glow of the universe's initial hot, dense state, released around 400,000 years after the Big Bang, when the universe had finally cooled down enough to become transparent to light."
+    },
+    {
+      "start": 439.73,
+      "end": 460.83,
+      "text": "We still see it today, now stretched by a factor of 1100 by its near 14 billion year journey through an expanding universe. This is the map of the CMB across the entire sky, created by the Planck satellite. The speckles are tiny differences in temperature, corresponding to tiny differences in density."
+    },
+    {
+      "start": 461.19,
+      "end": 486.75,
+      "text": "The blue regions are a factor of 1 in 100,000 cooler than the red regions, and also slightly more dense. These over densities would go on to collapse into the vast clusters of galaxies of the modern universe. So how can the CMB tell us the Hubble constant? The key is the sizes of those speckles. In the era just before the release of the CMB, matter and light were trapped together."
+    },
+    {
+      "start": 486.85,
+      "end": 511.03,
+      "text": "Matter wanted to collapse under its own gravity, while light generated a powerful pressure to resist that collapse. These counteractive forces produced oscillations, really vast sound waves that rippled across the universe. These are the baryon acoustic oscillations, and they occurred on all different size scales, sloshing between high and low density over those 400,000 years."
+    },
+    {
+      "start": 511.33,
+      "end": 518.65,
+      "text": "Then, the release of the CMB meant that light and matter were no longer coupled together, and so those oscillations stopped."
+    },
+    {
+      "start": 518.95,
+      "end": 542.29,
+      "text": "The state of the oscillations at the moment of that release is imprinted on the CMB in those speckles. We usually show the distribution of speckle sizes with what we call a power spectrum, which basically shows the abundance of speckles of different sizes. The location of these peaks tells us which oscillation modes just happened to be at their peaks at the moment the CMB was released."
+    },
+    {
+      "start": 542.29,
+      "end": 554.94,
+      "text": "This in turn depends on the density of matter and radiation as well as the expansion rate of the universe in that early epoch. So how do you get the Hubble constant, the current expansion rate, from all of this?"
+    },
+    {
+      "start": 555.14,
+      "end": 584.63,
+      "text": "Well first you figure out what starting cosmological parameters could give the power spectrum observed by Planck. Those parameters include the starting combination of both dark and light matter and radiation, as well as the initial expansion rate. And then you figure out how the universe described by these parameters should evolve to the present day. This sounds involved, but the Planck power spectrum is so rich with information that the Planck team claimed to have calculated H0 to even better precision than shoes."
+    },
+    {
+      "start": 584.81,
+      "end": 607.99,
+      "text": "The problem is the results don't agree. The Planck H0 is 66.9 plus or minus 0.6 kilometers per second per megaparsec compared to the supernova result of 73.5 plus or minus 1.7. Now they're actually remarkably close given we figured them out from data at the opposite ends of time, but they also seem irreconcilably different."
+    },
+    {
+      "start": 608.13,
+      "end": 630.75,
+      "text": "3.7 sigma difference, in fact, which means a 1 in 7,000 chance that that level of difference could have happened through random errors. This is the crisis in cosmology. This discrepancy first emerged in 2016 when Reese's new calibration of the supernova-derived H0 revealed it to be in real conflict with the Planck result from a couple of years earlier."
+    },
+    {
+      "start": 631.05,
+      "end": 653.37,
+      "text": "Since then, calibrations have been improved, results have been rechecked, and independent methods have been used to calibrate the supernova as standard candles. The difference is real, and in fact the error bars are only getting smaller. Okay, before we declare all cosmology broken, let's think about the two main possible sources of this discrepancy."
+    },
+    {
+      "start": 653.41,
+      "end": 681.02,
+      "text": "First, there are unknown systematic sources of uncertainty in either the supernova or Planck measurements, biases that are driving one or the other to be too high or too low. Perhaps we don't understand Cepheid variables like we thought, or perhaps gravitational lensing alters the Planck's speckles differently to how we thought. Ongoing efforts are ruling out systematic errors one by one, but it's possible there's still something we haven't thought of yet."
+    },
+    {
+      "start": 681.29,
+      "end": 694.52,
+      "text": "Second, there's some unknown physics that needs to be taken into account for the CMB calculation. This is the most exciting possibility. There are a few options, so let's start a new list."
+    },
+    {
+      "start": 694.92,
+      "end": 725.05,
+      "text": "One, a new type of very fast-moving particle in sufficient numbers could skew the energy balance of the early universe and mess up the calculation. That particle could be the sterile neutrino, a hypothetical non-interacting neutrino that isn't part of the standard model. Two, dark matter particles behave differently to how we thought. Perhaps dark matter interacts more strongly with matter and radiation, which would shift the sizes of those CMB speckles."
+    },
+    {
+      "start": 725.22,
+      "end": 751.87,
+      "text": "Dark energy isn't constant. The current calculations assume that dark energy is described by the cosmological constant, which by definition doesn't change. But if dark energy increases, that could explain why we observe a higher H0 in the modern universe than is predicted by extrapolating from the early universe. The answer will depend on whether the more correct measurement of the Hubble constant comes from Planck"
+    },
+    {
+      "start": 751.94,
+      "end": 779.0,
+      "text": "Or shoes. New observations and new telescopes will refine these numbers even further. Independent methods like using gravitational lensing or gravitational waves will weigh in on one side or the other. Perhaps the uncertainties will be refined and the two results will converge. That'd be cool. The near century-long quest to measure the expansion rate of the universe will be concluded. Or perhaps the discrepancy will persist."
+    },
+    {
+      "start": 779.17,
+      "end": 799.19,
+      "text": "That would be even cooler. We'll have a new tool to investigate the mysterious physics of dark energy, dark matter, or of unknown particles beyond the standard model. For now, we continue our obsessive quest for H0 and for what it'll tell us of the origin and fate of our expanding spacetime."
+    },
+    {
+      "start": 799.69,
+      "end": 820.25,
+      "text": "In today's comment responses we need to catch up on two episodes. First it's our journal club on Dr. Jamie Farnes' paper about negative mass dark fluid as a unifying explanation of both dark matter and dark energy. Then we'll get to comments on our CPT symmetry episode. So a friend of a friend of Dr. Farnes chimed in."
+    },
+    {
+      "start": 820.29,
+      "end": 840.89,
+      "text": "Leo Staley's friend says that Dr. Farns doesn't necessarily believe the claims of his paper, but rather its purpose was to spark interesting ideas among physicists. Okay, I totally respect that motivation to publish even quite fringe ideas. And he certainly sparked a conversation. I mean, look, I'm still talking about it."
+    },
+    {
+      "start": 841.13,
+      "end": 858.14,
+      "text": "Andrew Palfreyman points out that the gravitational lensing measurements of dark matter will give the exact opposite results if dark matter is due to this negative mass fluid than if it's actual positive mass matter. And my intuition tells me that this is right."
+    },
+    {
+      "start": 858.28,
+      "end": 877.66,
+      "text": "Gravitational lensing is the bending of light by a gravitational field. We see it in the warping of images of distant objects due to the gravitational fields of more nearby galaxies. We can use that warping to measure masses. And yeah, those masses tell us that dark matter has positive mass."
+    },
+    {
+      "start": 877.66,
+      "end": 897.31,
+      "text": "I'd need to do the simulations, but I have a feeling that we wouldn't even see this sort of strong gravitational lensing if the effect of dark matter was due to this dark fluid. Merrick Zilbermann's distaste for negative masses is that they produce perpetual motion machines and paradoxes left and right. Exactly what I thought."
+    },
+    {
+      "start": 897.38,
+      "end": 922.87,
+      "text": "When a theory leads to these sort of pathological predictions, it's a big red flag. And we're actually going to do a challenge question episode to explore these paradoxes. Stay tuned. Okay, let's move on to our episode on the ultimate symmetry of nature, the simultaneous reversal of charge, parity, and time. First up, a few of you asked questions about time reversal, so I want to clarify."
+    },
+    {
+      "start": 923.01,
+      "end": 933.98,
+      "text": "The T in CPT symmetry isn't a literal rewinding of the clock. It's best thought of as a reversal of all motion, both linear and angular momentum."
+    },
+    {
+      "start": 934.28,
+      "end": 954.07,
+      "text": "Everything reverses direction. If the universe has this sort of t-symmetry then if you reverse all motion the universe will evolve exactly backwards to its initial state. Turns out that's not the case as demonstrated by the different forward-backward reaction rates in certain quantum interactions."
+    },
+    {
+      "start": 954.34,
+      "end": 969.75,
+      "text": "But the universe is symmetric under full CPT inversion. Now, a CPT inverted universe is not the same as this universe, but the laws of physics are the same. The point is that you can't tell which of the two you're in."
+    },
+    {
+      "start": 969.86,
+      "end": 999.26,
+      "text": "TinyFoxTom asks whether mass would be inverted under CPT symmetry. And I guess you're referring to the idea that time reversed energy has its sign flipped. So the simple answer is no, because the T in CPT isn't a true time reversal. But in the case of a true time reversal, the answer is essentially yes. A negative mass particle moving backwards in time is mathematically the same as a positive mass particle moving forward in time."
+    },
+    {
+      "start": 999.46,
+      "end": 1017.11,
+      "text": "That notion makes sense in the math and is used in, for example, Feynman's path integral formulation of quantum mechanics. But it's not so obvious whether this idea corresponds to anything physical. Rishit Vohra asks how a t-inversion would affect a black hole."
+    },
+    {
+      "start": 1017.32,
+      "end": 1043.13,
+      "text": "Well, a true time reversal that included the interior of the black hole should transform it into a white hole. Everything that ever fell in would come rushing out and presumably reassemble itself into the stars, spaceships, monkeys that originally fell in. As for the motion reversal symmetry of the T in CPT, frankly I'm not sure, because we don't know the state of matter in the black hole."
+    },
+    {
+      "start": 1043.3,
+      "end": 1072.7,
+      "text": "But at any rate, remember that T-symmetry is broken. Both the T of CPT and true time reversal symmetry. So a rewound black hole shouldn't revert exactly to whatever it formed from. That doesn't mean information is lost, just that it ends up in a different form. And back to dark fluid for a sec. Mr. Nation has his own unified theory of the dark sector. He reveals to us that dark energy equals dark matter times the speed of dark squared."
+    },
+    {
+      "start": 1073.35,
+      "end": 1079.32,
+      "text": "Genius on so many levels. Not only scientific levels, but still levels."
+    }
+  ]
+}

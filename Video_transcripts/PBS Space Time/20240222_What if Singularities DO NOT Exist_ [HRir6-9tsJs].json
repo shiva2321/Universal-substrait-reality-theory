@@ -1,0 +1,204 @@
+{
+  "metadata": {
+    "video_id": "HRir6-9tsJs",
+    "url": "https://www.youtube.com/watch?v=HRir6-9tsJs",
+    "title": "What if Singularities DO NOT Exist?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 940,
+    "upload_date": "20240222",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 22.569,
+  "created_at": "2026-12-14T20:00:59.185817+00:00",
+  "text": "It's not too often that a giant of physics threatens to overturn an idea held to be self-evident by generations of physicists. Well, that might be the fate of the famous Henro's Singularity Theorem, if we're to believe a recent paper by Roy Kerr. Long story short, the terrible singularity at the heart of the black hole may be no more. A few hundred years ago, Isaac Newton figured out how gravity works. Suddenly, a lot of mysterious things made a lot more sense, from the reason apples fell from trees to the motions of the planets and the stars. But this discovery also birthed a new and stranger mystery. It hinted at the possibility that the gravity of a sufficiently dense object could produce an event horizon, a surface of no escape, able to hold prisoner light itself. It raised the specter of black holes, whose paradoxical nature plagues physics to this day. Einstein's update to Newtonian gravity seemed to confirm the theoretical prospect of black holes, and it also revealed something even more challenging to physics. The first solution to the equations of general relativity, the Schwarzschild solution, hinted that at the very centre of the black hole there is a singularity. At this hypothetical point of infinite density and infinite gravity, GR comes into terrible conflict with quantum mechanics. At the size scale of the singularity, our two supreme theories of the physical world prove themselves mutually incompatible. Many, and perhaps most physicists, were seriously uncomfortable with the idea of black hole singularities. And they got even more uncomfortable when, in 1965, British physicist Sir Roger Penrose showed that singularities really are unavoidable in general relativity. His Henro singularity theorem, for which he won the 2020 Nobel Prize, claims that as long as an event horizon exists, so must a singularity. Perhaps the most important implication of the singularity theorem is to show that general relativity really is in fundamental conflict with quantum mechanics. If that's the case, then the only salvation from the paradox of the singularity is some greater theory, combining quantum mechanics and general relativity, in which the singularity will evaporate away, as if it was just a bad dream of ignorant 20th century physicists. But just recently, we've had a ray of hope from a completely unexpected direction. In a paper released in December, Roy Kerr, one of the greatest black hole theorists of all time, may have shown that we could avoid the black hole singularity without quantum mechanics after all. In order to get to this radical new result, we need to build up some understanding. So, let's refresh our knowledge of black holes and review the Penrose singularity theorem of which we have a previous episode. Then maybe we can decide if Roy Kerr really did destroy the singularity. So, to start with, Roger Penrose didn't exactly prove the existence of singularities, not explicitly anyway. He demonstrated that spacetime paths must terminate inside a black hole. Anything moving in spacetime under only gravity follows something called a geodesic. This is a path through spacetime that minimizes the combined spatial and temporal distance traveled. Before the Penrose singularity theorem, it was generally held that geodesics had no end. An object might travel along a segment of a geodesic, for example, a ball being thrown on a parabola. But the geodesic itself can be traced both backwards and forwards beyond the ball's trajectory, forever forward into the expanding universe or backwards to the beginning of the universe. Roger Penrose showed that, inside a black hole, geodesics have to converge at the center and end there. When a spacetime admits geodesics which don't go on forever, we say the spacetime is geodesically incomplete. You can imagine geodesics as gridlines of spacetime forming a smooth, if sometimes quite warped fabric on which the laws of physics work nicely. Geodesic incompleteness means that there are pinched off regions where infinities appear and the laws of physics break down. So, the argument of Penrose was that geodesic incompleteness means singularity, but Kerr has an objection to the argument and it depends on the subtle interpretation of geodesic incompleteness. So, let's dig a little deeper. When Penrose said that a geodesic captured by a black hole ends at the black hole center, he meant something very specific mathematically. He meant that the geodesic parameter is bounded. So the mathematical variable we use to describe the evolution of something along the geodesic terminates. Similar to how your latitude terminates if you travel to the South Pole. You can't go further south once your southness is maxed out. For the geodesics describing the paths of matter, the geodesic parameter can be, and usually is, taken to be the proper time. That's just the time measured by someone moving along that trajectory. So, if the parameter for a matter geodesic is bounded, That would imply a singularity, because there's no way to trace the flow of time through that point. There's no meaningful way to define after the singularity in either space or time. These are dead ends in spacetime. Now, Penrose constructed his argument using the paths of light, not of matter. And it turns out the difference is actually crucial, as we'll see. However, the general argument that geodesic incompleteness equals a singularity was convincing enough that for nearly 60 years, almost all of us agreed that pure general relativity demands singularities. Stephen Hawking even used Penrose's arguments to show that in pure GR, the Big Bang was also a singularity. All geodesics traced backwards in time had to converge and end. But Roy Kerr had his doubts. Put it mildly, Kerr is a New Zealand physicist who, in 1963, came up with the Kerr metric, the mathematical description of a rotating black hole. This was only the second black hole solution to the Einstein equations to be discovered, and it was 47 years after Carl Schwarzschild's solution, and that one just describes the much simpler case of a non-rotating black hole. Now, we have good reason to believe that essentially all real black holes have some rotation, so the Kerr solution is kind of a big deal, as is Roy Kerr, and Roy Kerr vehemently disagrees that singularities exist, nor even that the Penrose singularity theorem has anything to say about their existence. Let's finally get to the heart of the objection. So, I told you that geodesic incompleteness has been taken to mean that spacetime paths terminate, which in turn has been taken to mean that singularities are real. But there's a catch to this argument. Penrose constructed his argument using a particular type of geodesic, the null geodesic. These are the spacetime paths travelled by massless light speed objects. A null geodesic represents the shortest path between two points in curved space. Okay, so what does that mean for a null geodesic to terminate? It means its geodesic parameter has to be bounded and not increase forever. In the case of massive particles, we used proper time to trace these regular geodesics. But things travelling at the speed of light don't experience time. Their clocks remain frozen and so proper time doesn't increase along a null geodesic. To describe the geodesic motion of light, we need a different measure. We use something called an affine parameter, which is a slightly complicated thing, but the main thing is that this parameter increases in a nice clean way to track progress along a null geodesic. Penrose's theorem shows very convincingly that affine parameters are bounded inside black holes, and so null geodesics end. He then took this to infer the inevitability of singularities as dead ends in the grid of spacetime. But Kerr points out that these affine parameters don't track time in a meaningful way and so don't imply that the grid of spacetime falls apart at the termination of a null geodesy. To illustrate this crudely, the affine parameter could be an exponential of coordinate time. This function is bounded from below even though time can go from minus to plus infinity. So that limit of the affine parameter doesn't mean that time itself comes to a halt, argues Roy Kerr. He also argues that this invalidates any arguments about the inevitability of singularities due to coordinate system dead ends. Kerr's paper is quite fun to read. He is snarky, to put it mildly. Exauriating the physics community over and over for blindly following a conclusion that he states is built on a foundation of sand. I link the paper in the description for your amusement. Another important part of Kerr's argument is about the difference between real black holes and the idealized black holes analyzed in the Penrose paper. Essentially all, and perhaps literally all, real black holes must have some rotation. Real astrophysical black holes will obey the Kerr metric, not the Schwarzschild. And the same argument can be extended for charged black holes. Kerr black holes do not have a point-like singularity in their centre. In the Kerr metric, the point singularity is stretched down into a ring singularity, a looped strand of infinite curvature. But Kerr insists that even this isn't a real singularity. The other cool thing about the Kerr metric is that collapse towards a singularity is not inevitable as it is in the Schwarzschild metric. There's a region just below the Kerr event horizon where collapse really is unavoidable. Across the event horizon all paths lead down, just like in the Schwarzschild black hole, but not to the center. In a rotating black hole, The centrifugal effect of the spinning spacetime counteracts gravity, resulting in this inner region of almost normal spacetime. In the Kerr black hole, there's an inner horizon and once you cross it, you're free to move in any direction, even back up. So what's this ring singularity? Kerr implies that it's a mathematical fiction, it's just a convenient way to represent the gravitational field generated by a rotating object, and he suggests that a true collapsed star would exist as an extended physical form inside the inner horizon of the Kerr metric. Kerr nails down his argument by demonstrating that Contrary to the conclusion of the Penrose singularity theorem, not all null geodesics terminate at the singularity in the Kerr black hole, even if their affine parameter is finite. He reveals these families of geodesics that pass the inner horizon of the Kerr black hole and continue to exist forever and trace out really any path inside the black hole without having to hit the supposed singularity and stop existing. This is contrary to the previous belief that light crossing any black holes event horizon has to end up at the supposed singularity in the centre. That's if this ring singularity in the Kerr black hole even exists as a meaningful entity rather than a mathematical convenience as Roy Kerr believes. So, what does all of this really mean for the existence of singularities? Well, it's important to understand that Kerr's argument isn't necessarily saying that singularities don't exist. It's saying that the conclusions of the singularity theorem proof may be incorrect. It's saying that bounded, affine parameters for null geodesics don't necessarily imply a singularity, contrary to the common interpretation of the Penrose singularity theorem. Not too many physicists really believe that black hole singularities do exist. But most of them thought that we would have to bring quantum mechanics into the picture to figure out why. That's why Kerr's paper is a surprise. It may give us a path to defeating the singularity without having to wait for that elusive theory of quantum gravity. There's still work to be done to see if Kerr's ideas hold up to scrutiny, and we have no doubt that there will be some excited arguments from both sides. But in the meantime, we now have reason to be less scared of the interiors of black holes from a theoretical standpoint. Without singularities, perhaps we can start to formulate sensible physics about what happens in their interiors. Perhaps, with Roy Kerr's new ideas, physicists can travel a bit safer in theoretical space, thanks to a singularity-free space-time. Thank you to the community who support this show, whether it's buying merch from the merch store or simply liking, commenting and subscribing. But in particular, we want to say thank you to our long-time Patreon supporters. Patreon supporters are a huge reason why we've been able to make the show as it is. So, as a special thank you, we're adding in a permanent 10% merch store discount to Patreon members of all levels. And we'll be opening our next Patreon livestream AMA to all paid Patreon levels. And of course, if you join us on Patreon, you'll have access to the Spacetime Discord to talk Spacetime 24-7. There's a link in the description if you'd like to join, so thank you.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 24.73,
+      "text": "It's not too often that a giant of physics threatens to overturn an idea held to be self-evident by generations of physicists. Well, that might be the fate of the famous Henro's Singularity Theorem, if we're to believe a recent paper by Roy Kerr. Long story short, the terrible singularity at the heart of the black hole may be no more."
+    },
+    {
+      "start": 29.32,
+      "end": 58.65,
+      "text": "A few hundred years ago, Isaac Newton figured out how gravity works. Suddenly, a lot of mysterious things made a lot more sense, from the reason apples fell from trees to the motions of the planets and the stars. But this discovery also birthed a new and stranger mystery. It hinted at the possibility that the gravity of a sufficiently dense object could produce an event horizon, a surface of no escape, able to hold prisoner light itself."
+    },
+    {
+      "start": 58.76,
+      "end": 86.23,
+      "text": "It raised the specter of black holes, whose paradoxical nature plagues physics to this day. Einstein's update to Newtonian gravity seemed to confirm the theoretical prospect of black holes, and it also revealed something even more challenging to physics. The first solution to the equations of general relativity, the Schwarzschild solution, hinted that at the very centre of the black hole there is a singularity."
+    },
+    {
+      "start": 86.92,
+      "end": 112.12,
+      "text": "At this hypothetical point of infinite density and infinite gravity, GR comes into terrible conflict with quantum mechanics. At the size scale of the singularity, our two supreme theories of the physical world prove themselves mutually incompatible. Many, and perhaps most physicists, were seriously uncomfortable with the idea of black hole singularities."
+    },
+    {
+      "start": 112.39,
+      "end": 123.74,
+      "text": "And they got even more uncomfortable when, in 1965, British physicist Sir Roger Penrose showed that singularities really are unavoidable in general relativity."
+    },
+    {
+      "start": 124.17,
+      "end": 145.11,
+      "text": "His Henro singularity theorem, for which he won the 2020 Nobel Prize, claims that as long as an event horizon exists, so must a singularity. Perhaps the most important implication of the singularity theorem is to show that general relativity really is in fundamental conflict with quantum mechanics."
+    },
+    {
+      "start": 145.38,
+      "end": 170.91,
+      "text": "If that's the case, then the only salvation from the paradox of the singularity is some greater theory, combining quantum mechanics and general relativity, in which the singularity will evaporate away, as if it was just a bad dream of ignorant 20th century physicists. But just recently, we've had a ray of hope from a completely unexpected direction."
+    },
+    {
+      "start": 171.27,
+      "end": 200.92,
+      "text": "In a paper released in December, Roy Kerr, one of the greatest black hole theorists of all time, may have shown that we could avoid the black hole singularity without quantum mechanics after all. In order to get to this radical new result, we need to build up some understanding. So, let's refresh our knowledge of black holes and review the Penrose singularity theorem of which we have a previous episode. Then maybe we can decide if Roy Kerr really did destroy the singularity."
+    },
+    {
+      "start": 201.19,
+      "end": 227.32,
+      "text": "So, to start with, Roger Penrose didn't exactly prove the existence of singularities, not explicitly anyway. He demonstrated that spacetime paths must terminate inside a black hole. Anything moving in spacetime under only gravity follows something called a geodesic. This is a path through spacetime that minimizes the combined spatial and temporal distance traveled."
+    },
+    {
+      "start": 227.85,
+      "end": 242.65,
+      "text": "Before the Penrose singularity theorem, it was generally held that geodesics had no end. An object might travel along a segment of a geodesic, for example, a ball being thrown on a parabola."
+    },
+    {
+      "start": 242.82,
+      "end": 261.53,
+      "text": "But the geodesic itself can be traced both backwards and forwards beyond the ball's trajectory, forever forward into the expanding universe or backwards to the beginning of the universe. Roger Penrose showed that, inside a black hole, geodesics have to converge at the center and end there."
+    },
+    {
+      "start": 262.12,
+      "end": 288.54,
+      "text": "When a spacetime admits geodesics which don't go on forever, we say the spacetime is geodesically incomplete. You can imagine geodesics as gridlines of spacetime forming a smooth, if sometimes quite warped fabric on which the laws of physics work nicely. Geodesic incompleteness means that there are pinched off regions where infinities appear and the laws of physics break down."
+    },
+    {
+      "start": 288.68,
+      "end": 315.07,
+      "text": "So, the argument of Penrose was that geodesic incompleteness means singularity, but Kerr has an objection to the argument and it depends on the subtle interpretation of geodesic incompleteness. So, let's dig a little deeper. When Penrose said that a geodesic captured by a black hole ends at the black hole center, he meant something very specific mathematically."
+    },
+    {
+      "start": 315.33,
+      "end": 338.33,
+      "text": "He meant that the geodesic parameter is bounded. So the mathematical variable we use to describe the evolution of something along the geodesic terminates. Similar to how your latitude terminates if you travel to the South Pole. You can't go further south once your southness is maxed out."
+    },
+    {
+      "start": 338.41,
+      "end": 355.64,
+      "text": "For the geodesics describing the paths of matter, the geodesic parameter can be, and usually is, taken to be the proper time. That's just the time measured by someone moving along that trajectory. So, if the parameter for a matter geodesic is bounded,"
+    },
+    {
+      "start": 355.81,
+      "end": 382.81,
+      "text": "That would imply a singularity, because there's no way to trace the flow of time through that point. There's no meaningful way to define after the singularity in either space or time. These are dead ends in spacetime. Now, Penrose constructed his argument using the paths of light, not of matter. And it turns out the difference is actually crucial, as we'll see."
+    },
+    {
+      "start": 383.24,
+      "end": 412.54,
+      "text": "However, the general argument that geodesic incompleteness equals a singularity was convincing enough that for nearly 60 years, almost all of us agreed that pure general relativity demands singularities. Stephen Hawking even used Penrose's arguments to show that in pure GR, the Big Bang was also a singularity. All geodesics traced backwards in time had to converge and end."
+    },
+    {
+      "start": 412.54,
+      "end": 443.0,
+      "text": "But Roy Kerr had his doubts. Put it mildly, Kerr is a New Zealand physicist who, in 1963, came up with the Kerr metric, the mathematical description of a rotating black hole. This was only the second black hole solution to the Einstein equations to be discovered, and it was 47 years after Carl Schwarzschild's solution, and that one just describes the much simpler case of a non-rotating black hole."
+    },
+    {
+      "start": 443.21,
+      "end": 469.37,
+      "text": "Now, we have good reason to believe that essentially all real black holes have some rotation, so the Kerr solution is kind of a big deal, as is Roy Kerr, and Roy Kerr vehemently disagrees that singularities exist, nor even that the Penrose singularity theorem has anything to say about their existence. Let's finally get to the heart of the objection."
+    },
+    {
+      "start": 469.45,
+      "end": 498.3,
+      "text": "So, I told you that geodesic incompleteness has been taken to mean that spacetime paths terminate, which in turn has been taken to mean that singularities are real. But there's a catch to this argument. Penrose constructed his argument using a particular type of geodesic, the null geodesic. These are the spacetime paths travelled by massless light speed objects. A null geodesic represents the shortest path between two points in curved space."
+    },
+    {
+      "start": 498.66,
+      "end": 528.7,
+      "text": "Okay, so what does that mean for a null geodesic to terminate? It means its geodesic parameter has to be bounded and not increase forever. In the case of massive particles, we used proper time to trace these regular geodesics. But things travelling at the speed of light don't experience time. Their clocks remain frozen and so proper time doesn't increase along a null geodesic. To describe the geodesic motion of light, we need a different measure."
+    },
+    {
+      "start": 529.03,
+      "end": 557.63,
+      "text": "We use something called an affine parameter, which is a slightly complicated thing, but the main thing is that this parameter increases in a nice clean way to track progress along a null geodesic. Penrose's theorem shows very convincingly that affine parameters are bounded inside black holes, and so null geodesics end. He then took this to infer the inevitability of singularities as dead ends in the grid of spacetime."
+    },
+    {
+      "start": 558.25,
+      "end": 585.11,
+      "text": "But Kerr points out that these affine parameters don't track time in a meaningful way and so don't imply that the grid of spacetime falls apart at the termination of a null geodesy. To illustrate this crudely, the affine parameter could be an exponential of coordinate time. This function is bounded from below even though time can go from minus to plus infinity."
+    },
+    {
+      "start": 585.41,
+      "end": 609.98,
+      "text": "So that limit of the affine parameter doesn't mean that time itself comes to a halt, argues Roy Kerr. He also argues that this invalidates any arguments about the inevitability of singularities due to coordinate system dead ends. Kerr's paper is quite fun to read. He is snarky, to put it mildly."
+    },
+    {
+      "start": 610.09,
+      "end": 629.88,
+      "text": "Exauriating the physics community over and over for blindly following a conclusion that he states is built on a foundation of sand. I link the paper in the description for your amusement. Another important part of Kerr's argument is about the difference between real black holes and the idealized black holes analyzed in the Penrose paper."
+    },
+    {
+      "start": 630.12,
+      "end": 657.98,
+      "text": "Essentially all, and perhaps literally all, real black holes must have some rotation. Real astrophysical black holes will obey the Kerr metric, not the Schwarzschild. And the same argument can be extended for charged black holes. Kerr black holes do not have a point-like singularity in their centre. In the Kerr metric, the point singularity is stretched down into a ring singularity, a looped strand of infinite curvature."
+    },
+    {
+      "start": 658.18,
+      "end": 687.29,
+      "text": "But Kerr insists that even this isn't a real singularity. The other cool thing about the Kerr metric is that collapse towards a singularity is not inevitable as it is in the Schwarzschild metric. There's a region just below the Kerr event horizon where collapse really is unavoidable. Across the event horizon all paths lead down, just like in the Schwarzschild black hole, but not to the center. In a rotating black hole,"
+    },
+    {
+      "start": 687.33,
+      "end": 708.54,
+      "text": "The centrifugal effect of the spinning spacetime counteracts gravity, resulting in this inner region of almost normal spacetime. In the Kerr black hole, there's an inner horizon and once you cross it, you're free to move in any direction, even back up. So what's this ring singularity?"
+    },
+    {
+      "start": 708.77,
+      "end": 731.51,
+      "text": "Kerr implies that it's a mathematical fiction, it's just a convenient way to represent the gravitational field generated by a rotating object, and he suggests that a true collapsed star would exist as an extended physical form inside the inner horizon of the Kerr metric. Kerr nails down his argument by demonstrating that"
+    },
+    {
+      "start": 731.72,
+      "end": 760.57,
+      "text": "Contrary to the conclusion of the Penrose singularity theorem, not all null geodesics terminate at the singularity in the Kerr black hole, even if their affine parameter is finite. He reveals these families of geodesics that pass the inner horizon of the Kerr black hole and continue to exist forever and trace out really any path inside the black hole without having to hit the supposed singularity and stop existing."
+    },
+    {
+      "start": 760.9,
+      "end": 785.66,
+      "text": "This is contrary to the previous belief that light crossing any black holes event horizon has to end up at the supposed singularity in the centre. That's if this ring singularity in the Kerr black hole even exists as a meaningful entity rather than a mathematical convenience as Roy Kerr believes. So, what does all of this really mean for the existence of singularities?"
+    },
+    {
+      "start": 785.96,
+      "end": 815.45,
+      "text": "Well, it's important to understand that Kerr's argument isn't necessarily saying that singularities don't exist. It's saying that the conclusions of the singularity theorem proof may be incorrect. It's saying that bounded, affine parameters for null geodesics don't necessarily imply a singularity, contrary to the common interpretation of the Penrose singularity theorem. Not too many physicists really believe that black hole singularities do exist."
+    },
+    {
+      "start": 815.69,
+      "end": 842.07,
+      "text": "But most of them thought that we would have to bring quantum mechanics into the picture to figure out why. That's why Kerr's paper is a surprise. It may give us a path to defeating the singularity without having to wait for that elusive theory of quantum gravity. There's still work to be done to see if Kerr's ideas hold up to scrutiny, and we have no doubt that there will be some excited arguments from both sides."
+    },
+    {
+      "start": 842.47,
+      "end": 867.99,
+      "text": "But in the meantime, we now have reason to be less scared of the interiors of black holes from a theoretical standpoint. Without singularities, perhaps we can start to formulate sensible physics about what happens in their interiors. Perhaps, with Roy Kerr's new ideas, physicists can travel a bit safer in theoretical space, thanks to a singularity-free space-time."
+    },
+    {
+      "start": 868.77,
+      "end": 894.2,
+      "text": "Thank you to the community who support this show, whether it's buying merch from the merch store or simply liking, commenting and subscribing. But in particular, we want to say thank you to our long-time Patreon supporters. Patreon supporters are a huge reason why we've been able to make the show as it is. So, as a special thank you, we're adding in a permanent 10% merch store discount to Patreon members of all levels."
+    },
+    {
+      "start": 894.28,
+      "end": 911.51,
+      "text": "And we'll be opening our next Patreon livestream AMA to all paid Patreon levels. And of course, if you join us on Patreon, you'll have access to the Spacetime Discord to talk Spacetime 24-7. There's a link in the description if you'd like to join, so thank you."
+    }
+  ]
+}

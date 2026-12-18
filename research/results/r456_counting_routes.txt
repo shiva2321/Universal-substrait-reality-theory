@@ -1,0 +1,28 @@
+== route 1: Sakharov, SM content ==
+  SM, Higgs xi=0 (4 real scalars)                N_eff= 25  a=1/L = 0.81 l_P  (L=1.23 M_Pl)
+  SM, Higgs xi=1/6 (conformal)                   N_eff= 21  a=1/L = 0.75 l_P  (L=1.34 M_Pl)
+  SM + 3 nu_R (48 Weyl)                          N_eff= 28  a=1/L = 0.86 l_P  (L=1.16 M_Pl)
+  SM, Higgs xi=-10                               N_eff=265  a=1/L = 2.65 l_P  (L=0.38 M_Pl)
+  SM w/o gauge bosons (sign problem ignored)     N_eff= 49  a=1/L = 1.14 l_P  (L=0.88 M_Pl)
+  scheme note: momentum cutoff / lattice change the coefficient by O(1) and can flip signs; so a/l_P = 0.5-2 is the honest band
+
+== route 2: area law ==
+  1 bit/cell   cell area a^2 = 4 s l_P^2 -> a = 1.67 l_P (square cell)
+  1 nat/cell   cell area a^2 = 4 s l_P^2 -> a = 2.00 l_P (square cell)
+  2 bits/cell  cell area a^2 = 4 s l_P^2 -> a = 2.35 l_P (square cell)
+  1 trit/cell  cell area a^2 = 4 s l_P^2 -> a = 2.10 l_P (square cell)
+  Frolov-Fursaev: per scalar S=A/(48 pi eps^2); N_eff=25 -> eps=0.81 l_P (same as route 1 by construction)
+
+== route 3: Lambda amplitude ==
+  alpha=0.0100 ADGS-fit low           -> l/l_P = 0.59
+  alpha=0.0200 ADGS-fit high          -> l/l_P = 0.84
+  alpha=0.0286 exact match 0.72/8pi   -> l/l_P = 1.00
+  alpha=0.1000                        -> l/l_P = 1.87
+  alpha=1.0000 'natural' O(1)         -> l/l_P = 5.91
+
+KEY: if l=l_P is *assumed* the Lambda size match is l-free (l cancels); it constrains l/l_P only via the amplitude alpha, which the model leaves free.
+
+SUMMARY: a/l_P from the three routes: 0.8 (Sakharov), 1.7-2 (area law), 0.6-5.9 (Lambda). Window 0.6-6. None gives a in metres independently of G.
+
+== what 'G derived' needs ==
+dimensionless target G m_p^2/(hbar c) = (m_p a/hbar c)^2 * (l_P/a)^2 :  second factor 0.03-3 (above); first factor = exp(-2*2pi/(b0 alpha_G)) -> r455 (needs 1/alpha_G=53.0+-1.1 for factor 2^2 in G)

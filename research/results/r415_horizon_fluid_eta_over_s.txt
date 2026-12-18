@@ -1,0 +1,51 @@
+== 1. Membrane paradigm numbers (Damour 1978; Thorne-Price-Macdonald 1986) [IDENTITIES]
+eta_H = c^3/16piG = 8.0313e+33 kg/s ; zeta_H = -8.0313e+33
+s_H = k/(4 lP^2) = 1.3213e+46 J/K/m^2
+eta/s = 6.07831e-13 ; hbar/(4 pi k) = 6.07831e-13 ; ratio = 1.000000000000
+surface resistivity 4pi/c (Gaussian) -> 4 pi /c *Z0/ (4pi eps0 ...) ~ 376.73 ohm (377)
+
+== 2. Layer of medium that reproduces the horizon fluid (INPUT: 1 bit per Planck cell, KSS viscosity)
+thickness needed to match eta: 0.2500 lP ; to match s: 0.2500 lP  (both = 1/4: ratio fixed by KSS, not a new test)
+  bits per Planck vol=1: d = 0.250 lP
+  bits per Planck vol=0.25: d = 1.000 lP
+  bits per Planck vol=4: d = 0.062 lP
+
+== 3. Kinetic limit: quasiparticle (Boltzmann, massless, RTA) medium eta/s = k T tau/(5 hbar) * (hbar/k)
+KSS requires k T tau/hbar = 0.398  -> width Gamma=hbar/tau = 2.51 kT  (>~ kT: quasiparticles no longer defined)
+  weak coupling QCD tau kT/hbar >> 1 gives eta/s >> KSS; only strongly coupled / no-quasiparticle media approach it
+
+== 4. Data (typed in, with sources) in units of KSS = 1/4pi = 0.0796
+  QGP near Tc (Bayesian, arXiv 2006.12499, 90% CI): eta/s=0.17+-0.05  = 2.14 x KSS (min 1.51)
+  QGP 300 MeV: eta/s=0.23+-0.15  = 2.89 x KSS (min 1.01)
+  Unitary Fermi gas near Tc (order of; Cao 2011, Schaefer review): eta/s=0.4+-0.2  = 5.03 x KSS (min 2.51)
+  Helium/water minima ~ order 10x / hundreds x KSS (from memory, KSS 2005 plot; not re-checked)
+  => no measured fluid is below KSS; the best ones are 1.5-3 x KSS. Horizon = exactly 1.
+
+== 5. Gauss-Bonnet gravity: eta/s = (1-4 lam)/4pi, causality lam<=9/100 (Brigante et al 2008)
+  lam=0: eta/s = 1.00 x KSS
+  lam=0.05: eta/s = 0.80 x KSS
+  lam=0.09: eta/s = 0.64 x KSS
+  -> bound 0.64 KSS in that class; 1/N corrections to N=4 SYM raise it. KSS is 'universal' only for 2-derivative Einstein gravity.
+
+== 6. Padmanabhan equipartition E = (1/2) N k T, N = A/lP^2, T = hbar g/(2 pi c k)  [IDENTITY check]
+  M=1.989e+30 kg R=1.0Rs: E/(Mc^2)=1.000000000000
+  M=1.989e+30 kg R=2.0Rs: E/(Mc^2)=1.000000000000
+  M=1.989e+30 kg R=1000.0Rs: E/(Mc^2)=1.000000000000
+  M=5.972e+24 kg R=1.0Rs: E/(Mc^2)=1.000000000000
+  M=5.972e+24 kg R=2.0Rs: E/(Mc^2)=1.000000000000
+  M=5.972e+24 kg R=1000.0Rs: E/(Mc^2)=1.000000000000
+  M=1.670e-27 kg R=1.0Rs: E/(Mc^2)=1.000000000000
+  M=1.670e-27 kg R=2.0Rs: E/(Mc^2)=1.000000000000
+  M=1.670e-27 kg R=1000.0Rs: E/(Mc^2)=1.000000000000
+  holds at ANY radius (Newtonian g, Komar): it is an identity of G, hbar, c definitions; it needs no horizon and no medium.
+
+== 7. Viscous correction to an analogue (sound) horizon in the medium: delta ~ nu*kappa/c^2
+  r_h=1.0e-03 m: nu kappa/c^2 = 6.43e-34  (Planck-density medium; negligible)
+  r_h=1.0e+00 m: nu kappa/c^2 = 6.43e-37  (Planck-density medium; negligible)
+  r_h=3.0e+03 m: nu kappa/c^2 = 2.14e-40  (Planck-density medium; negligible)
+  r_h=1.5e+11 m: nu kappa/c^2 = 4.29e-48  (Planck-density medium; negligible)
+  r_h=1.0e+26 m: nu kappa/c^2 = 6.43e-63  (Planck-density medium; negligible)
+
+== 8. Gravity-wave check: sound vs graviton (counting) [IDENTITIES]
+  Navier-Stokes sound: 1 scalar mode (+2 shear per direction); GR graviton: 2 tensor polarisations, no scalar. Different field content in the bulk.
+  Membrane has dimension d-1=2 fluid for a d=4 spacetime: fluid lives ON the horizon, not in the bulk.

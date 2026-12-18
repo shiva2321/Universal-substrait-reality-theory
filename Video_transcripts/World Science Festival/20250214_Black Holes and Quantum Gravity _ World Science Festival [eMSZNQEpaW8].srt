@@ -1,0 +1,1043 @@
+1
+00:00:09,450 --> 00:00:14,940
+Hey everyone, welcome to today's conversation where we are going to be focusing upon
+
+2
+00:00:15,110 --> 00:00:43,450
+black holes and things that you may have heard of to do with black holes, having to do with the information paradox, photon orbits, holography, and various ideas that are related really to the cutting edge of trying to get as firm a grip as we can on issues in general relativity and quantum physics and how they may come together in some of the cutting edge ideas that people are developing. And our guest today,
+
+3
+00:00:43,750 --> 00:00:53,470
+is Andy Strominger, who I've known for really decades. I first learned of Andy's seminal works when I was just a graduate student. He wrote...
+
+4
+00:00:53,610 --> 00:01:18,140
+one of the key papers in trying to make semi-realistic models of string theory using so-called compactifications, an idea that we've spoken about in some of these programs. Andy, together with Philip Candeles, Gary Harwitz, and Edwards Witten, wrote this paper which introduced the idea of Calabiao compactifications into string theory.
+
+5
+00:01:18,140 --> 00:01:36,250
+and those are these beautiful shapes that you probably have seen which may constitute the extra dimensions in string theory and i did my graduate work exploring kalabiao shapes and spent many years many wonderful years trying to elucidate some of their structure as many others have as well
+
+6
+00:01:36,450 --> 00:01:59,650
+And of course, Andy, as I just mentioned, started that whole subject in its own right. He's done an enormous number of works, groundbreaking works in so many areas. So I'm thrilled to have him. So Andy Strominger is the Will E. York Professor of Physics at Harvard University, where he serves as the director of the Simons Collaboration on Celestial Holography, an idea that I
+
+7
+00:01:59,650 --> 00:02:26,810
+think that we'll get to at least by the end of the conversation. And he is the Associate Director for Theory at the Black Hole Initiative. Among his many awards is the 2017 Breakthrough Prize in Fundamental Physics. And Andy is joining us from his office at Harvard in Cambridge, Massachusetts. So welcome, Andy. Thank you for joining us today. Pleasure to be here, Brian. So I wanted to jump right in, if we could, onto some of the
+
+8
+00:02:27,400 --> 00:02:54,460
+issues of black hole physics. And again, many people who watch these programs are familiar with some of these ideas. I thought it would be nice if we start with some of the history and then sort of walk through to the cutting edge ideas that you and many of your colleagues are developing. So where does the black hole story begin? Would you start with Carl Schwarzschild or further back? Where would you jump in with it?
+
+9
+00:02:54,460 --> 00:03:24,920
+Well, we could go further back, but I would start there. And it's an incredible, fascinating history in itself, and one that we're still at midway, the beginning of. We're not to the end of this story. And it starts more than 100 years ago when Einstein wrote down his field equations, which it is said he thought no one would ever find an exact solution of.
+
+10
+00:03:25,190 --> 00:03:54,910
+And Schwarzschild proved him wrong only a few months later. And he wrote down the Schwarzschild solution, which we now know describes the black hole. But the solution had so many strange qualities that it took 50 years to understand what it meant. And I recently was at a lecture by a historian of science.
+
+11
+00:03:55,170 --> 00:04:17,400
+who quoted an amazing number of completely wrong statements made by the great man Einstein himself, including a paper in 1938, you know, decades later, saying that black holes don't exist. And so...
+
+12
+00:04:18,180 --> 00:04:46,430
+Just understanding what a classical black hole was took 50 years. And there was a great renaissance in the study of general relativity, which took place in Oxford and Princeton in the 50s and 60s, early 70s. People like Penrose, Bondi, John Wheeler, Stephen Hawking, Brandon Carter, great scientists.
+
+13
+00:04:46,500 --> 00:05:15,480
+I had to go on. And they finally understood what a classical black hole is. Of course, Oppenheimer. Oppenheimer and Snyder. Yeah. So before you get to that part of the story, which is vital, so just hold that train of thought. I want to go right there. But people may be surprised to hear that Einstein got so much wrong about solutions to Einstein's equations, right? He didn't write down the solution. Schwarzschild did. But where did Einstein go wrong?
+
+14
+00:05:15,750 --> 00:05:46,970
+Well, general relativity is a very subtle theory. And Einstein, I teach general relativity here, and Einstein would not pass all our graduate students understand general relativity. It's not that he wasn't a smart fellow. It was just that, you know, it takes a whole world.
+
+15
+00:05:47,110 --> 00:06:16,340
+decades to vet an idea that deep and to understand what it really means. And he really did not understand what the basic principle, of course, he understood many things in his own way, but the basic principle of coordinate invariance, you cannot read those papers and think that he understood it. So would you say that part of the subtlety is you have these equations, but trying to really interpret what
+
+16
+00:06:16,340 --> 00:06:29,660
+combination of the symbols really reflects something in the external world and which combination of the symbols is just the vagaries of how you happen to express the mathematical system and drawing the distinction is not easy.
+
+17
+00:06:30,090 --> 00:06:52,380
+Absolutely. Absolutely. It's the physical interpretation of the equations that he got wrong. And let's also remember that the number of people working on general relativity, the first half of the 20th century was about quantum mechanics and quantum field theory. And that's what everybody was working on.
+
+18
+00:06:52,870 --> 00:07:22,110
+People didn't really, he never got a Nobel Prize for, there was never a Nobel Prize in the 20th century for any aspect of general relativity. There were dozens for, so there were only a small number of people working on it until the 50s or 60s. And then all of a sudden, people started working on it. And they came to some
+
+19
+00:07:22,730 --> 00:07:45,720
+Rather precise understanding of it, including the work that Penrose got the Nobel Prize for a few years ago, which showed that absolutely gave a rigorous mathematical proof that Einstein was wrong in his statements.
+
+20
+00:07:45,830 --> 00:08:07,550
+Not only was Einstein wrong, but it was inevitable that black holes must form. Pieces of that were there before Penrose, Oppenheimer and Snyder, but they must form in the physical universe. That is a definite, unassailable prediction of the theory. This, by the way, was still.
+
+21
+00:08:08,740 --> 00:08:36,470
+And practically 50 years before we saw them, in a sense, really saw a picture of them in the sky. That happened only five years ago. We had many kinds of indirect evidence, but there's nothing like seeing. Yeah. So we still continue.
+
+22
+00:08:36,550 --> 00:08:49,690
+Einstein's theory of general relativity is the gift that never stops giving if you are a physicist. There are still properties of that theory, deep properties, not...
+
+23
+00:08:50,120 --> 00:09:12,790
+not adding commas and crossing your T's, deep structural properties of the theory that we're still struggling with today and learning more about. Many things that we've learned. And so the image that we're referring to, and I think we even have it from the Event Horizon Telescope, I think you said about five years ago, that's just about right, I think it was 2019 or so.
+
+24
+00:09:12,840 --> 00:09:42,230
+that they took the first image of the supermassive black hole in M87. Do we have that? If we can bring that up for a second, just so we can remind ourselves what black holes actually look like once you actually can image them with this consortium of radio telescopes. So, I mean, when you saw this image, I mean, did you have, I mean, did you have a particular response? Was like, yeah, okay, of course, now we finally see them, or is it sort of more than that?
+
+25
+00:09:42,340 --> 00:10:11,030
+I cried when I saw that. Oh, really? Because, you know, there's nothing like seeing a picture. And as you know, I've spent the last 30 many decades thinking about black holes. And there was this, I didn't realize it until I saw the picture, but there was this kind of nagging thing. What if these aren't even up there?
+
+26
+00:10:11,750 --> 00:10:36,310
+I remember on a panel that you were leading a conversation, and we were discussing this, and this was one or two years before this picture, and the great Steve Weinberg said, well, you know, I'm never interested in black holes. I didn't really think they exist. Maybe they exist, but we're never going to see them.
+
+27
+00:10:36,710 --> 00:10:58,780
+But they're here. And I think that this image, which reportedly was seen by 4 billion people, has ignited in the scientific world, both on observationalists and theorists like myself.
+
+28
+00:10:59,050 --> 00:11:27,800
+What are these things? There's a picture of it. What's inside it? We don't understand how they work. So, you know, it's just a fantastic time to be a scientist. Now, mathematically, one can have a certain sympathy with Einstein's reluctance to believe in the existence of black holes, even notwithstanding all the more subtle issues that you're describing in terms of, you know.
+
+29
+00:11:27,940 --> 00:11:55,100
+coordinate systems versus invariants versus things that are artifacts of your mathematical representation versus real physical things there is a real issue about black holes about you know the mathematics that einstein wrote down people often say it sows the seeds of its own destruction because at the center of a black hole the mathematics doesn't make any sense at least as einstein would have formulated it so
+
+30
+00:11:55,560 --> 00:12:26,910
+What do you make of that, and how should we think about that? Well, my take on that is slightly different than other physicists would describe it, but we expect every theory ultimately to break down. That doesn't mean the theory is wrong. Newton's theory of gravity, Einstein didn't show that Newton was wrong.
+
+31
+00:12:27,460 --> 00:12:58,840
+He just showed that there are small corrections to the equations which Newton wrote down, which are at that time were almost never measurable. And we need a better theory. And of course, that's our bread and butter as physicists, improving our laws of our knowledge of the laws of nature. And so I would say it's.
+
+32
+00:12:59,330 --> 00:13:26,070
+So if you start with some theory and you use its equations to see how things evolve, you might run into a regime where the theory itself breaks down. And that's good because it's good for physicists because if it breaks down, then we can look at how it breaks down and find the better thing that replaces it. Yeah.
+
+33
+00:13:26,310 --> 00:13:56,600
+And so there really is nothing weird about general relativity breaking down. The weird thing is that Maxwell's theory doesn't break down. We know quantum electrodynamics breaks down. It predicts its own destruction under, for the experts, the so-called Landau Bowl. And Einstein somehow didn't want general relativity to do this.
+
+34
+00:13:56,710 --> 00:14:21,530
+And many people followed him in that. And that was one of the reasons he didn't like black holes, because they said that they did do this. Now, the oddity here is that it breaks down only inside a black hole, probably. That hasn't been rigorously proven, but probably only inside a black hole where we can't see the breakdown.
+
+35
+00:14:21,930 --> 00:14:34,650
+And that's disappointing. Right. But I have the following question. Yeah. And again, it's a weird kind of counterfactual because now it's kind of beyond any real.
+
+36
+00:14:35,850 --> 00:14:59,100
+you know skepticism that black holes are certainly out there but if a student walked into your office and started with you know equations in some theory called general relativity or whatever else and you look at the solution that they present you with and the solution itself has a singularity wouldn't your inclination be to send the students back to
+
+37
+00:14:59,170 --> 00:15:27,450
+do something else? Because it's the solution itself that they're presenting you that has a singularity. Wouldn't that make you skeptical that the solution itself was reasonable or valid? Well, the nature of these singularities is that you start with some sort of configuration in which there aren't any singularities. And then you use the equation to evolve it.
+
+38
+00:15:27,940 --> 00:15:51,350
+to move it forward in time and to see what happens. And no, I wouldn't be disturbed. I would just say, okay, these equations work up to some point. And then we get into some regime where we need better equations. Let's find them. Right, right. And that's...
+
+39
+00:15:52,520 --> 00:16:21,530
+that's where we're still we still are at that point that's where we are let's find out right right yeah yeah and so given that these solutions you know notwithstanding their singularity within their center and perhaps worth noting oftentimes people think of the singularity as a position in space it's more a moment in time so to speak you know when you actually more it's more a moment in time right if you if you have a star that collapse
+
+40
+00:16:21,890 --> 00:16:52,990
+collapses, it forms a black hole. And then later on, after it collapses, there's a singularity inside there. So stars above a certain mass limit, when they burn out, the pressure isn't enough to stop the gravitational pull. They'll eventually collapse, and then you'll get a singularity, which will be inside the black hole.
+
+41
+00:16:53,800 --> 00:17:16,890
+There's nothing disturbing about that. It's incredibly interesting, but not disturbing. In fact, it's wonderful that we have this interesting kind of situation going on that we can try to understand theoretically, and we could even now, you know, take pictures of...
+
+42
+00:17:17,570 --> 00:17:45,850
+aspects of it and probe it in other ways. Yeah. And so one of the thoughts in terms of going the next step is famously general relativity is a purely classical theory. It doesn't involve any of the ideas of quantum mechanics. And one might think that putting quantum mechanics in the story might help to resolve these singularities, take these ideas to the next step. And Stephen Hawking was one of the earliest.
+
+43
+00:17:46,090 --> 00:18:11,460
+attempts, his work, to try to bring quantum physics into the story. And other people from different perspectives, Jacob Bekenstein, who was working with John Wheeler in the 1970s, began to probe mathematically the edge, if you will, of a black hole and found some very interesting things that have occupied people now for decades. So maybe take us a little bit through.
+
+44
+00:18:11,460 --> 00:18:43,740
+Just when everybody was feeling kind of happy that they understood what a classical black hole was, Stephen Hawking had the idea, well, okay, but the real world is quantum mechanical. And a black hole has an edge, and it's called the horizon. And classically, light can't...
+
+45
+00:18:43,880 --> 00:19:13,590
+get out of that edge but in quantum mechanics we have the uncertainty principle and so and that is applies to everything including the horizon so you don't know you can't know quantum mechanics forbids you from knowing exactly where the horizon is and that allows things to sneak out and so
+
+46
+00:19:14,020 --> 00:19:48,890
+Hawking gave an astonishingly simple formula, which makes almost no assumptions, that makes only very reasonable, simple assumptions. Ultimately, a very simple argument combined with a very precise formula of exactly what comes out.
+
+47
+00:19:48,930 --> 00:20:17,240
+And what the probability of something coming out with a certain energy or frequency of all kinds of things, a universal formula, it's now inscribed on his headstone in Westminster Abbey. I consider it one of the most important formulas of the 20th century. And this is the black hole entropy formula?
+
+48
+00:20:17,510 --> 00:20:45,730
+This is the black hole entropy formula or the formula for the temperature. It's the temperature formula. They're closely related. It's the temperature formula. You have to combine his temperature formula with Boltzmann's entropy formula, which is also on his head. It's on Tombstone too, right? A lot of... Tombstone. Yeah. You got to have a really great formula. I'll ask you later what's going to be on yours. I don't have a worthy one.
+
+49
+00:20:45,730 --> 00:21:16,280
+We can actually show you that, show the audience. Obviously, you don't need to show you. But why don't you bring up the entropy formula for a black hole, just so people can sort of see the structure of what that formula combines Hawking's temperature together with Boltzmann's formula. Yeah. So this formula is a formula for, we can think of it, read on the left.
+
+50
+00:21:16,390 --> 00:21:46,710
+the number of gigabytes, how many gigabytes you could fit into a black hole, how much information it can store. And it's proportional to the area of the black hole times Boltzmann's constant times the speed of light cubed divided by four times Newton's gravitational constant times h-bar, which is Planck's quantum constant.
+
+51
+00:21:46,950 --> 00:22:05,750
+So this is a very unusual formula. In a way, no formula has ever appeared like this in the history of physics because it essentially relates every...
+
+52
+00:22:05,830 --> 00:22:34,390
+large area of modern physics. It's got relativity, it's got gravity, it's got statistical mechanics, it's got geometry, and it's a relationship between all these things. And it's universal. It applies to any black hole of any shape or size, moving around with charge, with angular momentum. And it's simple.
+
+53
+00:22:34,790 --> 00:23:07,450
+And the best thing about it is, you know, this formula was not, you know, if I take my smartphone here and I want to know how many gigabytes it stores, there's two ways I could do it. I could start loading photos on here, you know, one gigabyte a piece. And at some point it would tell you memory full.
+
+54
+00:23:07,780 --> 00:23:30,360
+But that way wouldn't tell me how the information was being stored. The other thing I could do would be I could, well, there's no screws on here, but I could try to take it apart, find the chips and count them.
+
+55
+00:23:30,630 --> 00:23:58,430
+And if I could count all the chips there, I would know and I would understand how the chips work. That's what it would mean to really understand that I've got however many it is, 16 gigabytes on my phone here. What Hawking did was the analog of just, he inferred this formula. It was the analog of just putting...
+
+56
+00:23:58,630 --> 00:24:23,450
+It was a Gedanken experiment, but it was the analog of just seeing how long it takes to fill the iPhone up. And therefore, the information storage constant must be whatever it is, this area law. And we need to take the thing apart.
+
+57
+00:24:23,780 --> 00:24:41,050
+How is this information being held inside the black hole? And doing so is, you know, a central goal in modern physics. And one of the key things about the form of beyond your noting.
+
+58
+00:24:41,090 --> 00:25:10,750
+The amazing fact that it blends so many different areas of fundamental physics through those constants on the right hand side, on the far right hand side. But the fact that the information, the gigabytes, the storage capacity that you made reference to scales like the area of the black hole, whereas like you'd think most people intuitively think that the amount you can store in something scales like volume. Right. So the first thing you know is if you want to double
+
+59
+00:25:10,790 --> 00:25:34,680
+The number of gigabytes, you have to have twice as much volume in here. It's not the surface area of the phone. Well, of course, the phone's very flat. Yeah, it's a little bit misleading. The phone's very flat, but it's not the surface area of the phone. It's the volume. If you're trying to stuff more chips in, you need more volume, not more area. And that is going to...
+
+60
+00:25:34,730 --> 00:25:46,110
+bring us and it is very weird it's as if the black hole only allows you to put chips on its surface yeah as if there isn't an inside to the black hole
+
+61
+00:25:46,180 --> 00:26:08,880
+And that is going to later get us into the holographic principle. But I think. Well, I'd love to get there now, but we have a little visual which illustrates what you just described in terms of information storage on the surface here of the black hole. If we could maybe just take a quick look at it. And it kind of follows the.
+
+62
+00:26:08,880 --> 00:26:26,940
+a gedanken like a thought experiment like much as you've made reference to Andy where you know if you have a black hole and you sort of throw you know one additional piece of information in like that little yellow dot like one piece of information the area should grow you know by one plank unit
+
+63
+00:26:27,010 --> 00:26:54,740
+And then just to illustrate the point that you were making, if we sort of cover the left black hole with a grid where each of those little squares is storing one unit of information, so to speak, if we explode that surface and paint it on the slightly larger black hole, which we believe expanded its area to accommodate one more unit of information, when we try to...
+
+64
+00:26:54,740 --> 00:27:25,180
+put all those little squares on it they should get really close to filling the surface area but miss by one because it grew you know by one square unit in the units that we're talking about they illustrate that point so in essence that's sort of what what hawking was showing yeah um and and so so the the natural question is then is the one that you're asking you know how far so hawking inferred this it was sort of a brilliant
+
+65
+00:27:26,020 --> 00:27:54,070
+tour de force to put together, you know, ideas of quantum mechanics and general relativity and statistical mechanics, you know, into this one beautiful and information theory, in essence, into one beautiful formula. But for decades, people struggle to identify exactly, or at least in some more rudimentary way, where the degrees of freedom are being stored and how they were stored. And that really takes us to work that you and Qumran Vafa did.
+
+66
+00:27:54,280 --> 00:28:24,890
+which was really the huge breakthrough using string theory to give insight into the basis of this formula. So if you can just give a sense of what you and Krummer and Waffa did. Well, so if you want to, you see, this formula has an h-bar in it and it has a Newton's constant in it. So clearly, if you're going to really understand it, count the chips, you're going to have to have a theory which is fully consistent.
+
+67
+00:28:24,970 --> 00:28:57,050
+with both quantum mechanics and general relativity. And string theory, I would argue, I would not argue that we know string theory is a theory of nature, but I would argue that there's overwhelming evidence that it's a consistent mathematical theory which contains general relativity and quantum mechanics.
+
+68
+00:28:57,700 --> 00:29:29,240
+Now, we've understood this more or less since that it was a consistent theory since the early 70s and before either of us were physicists. But sometime in the 90s, so if it's a fully consistent quantum theory of gravity, it better, and you can understand everything,
+
+69
+00:29:29,730 --> 00:29:51,480
+it better reproduce this formula. You better be able to see where the chips are and count them and see that Hawking got it right. And the problem was, it's a mathematically very difficult problem, but over the decades, starting in the early 70s,
+
+70
+00:29:51,690 --> 00:30:22,550
+we just gained more and more in leaps and bounds mathematical control over the theory. And sometime in the mid-90s, it became clear that we understood enough that we were going to be able to calculate this. And, you know, I realized this in the early 90s and was just like, okay, we got to do this because if it doesn't agree with what Hawking said it has to be,
+
+71
+00:30:22,690 --> 00:30:48,920
+something is really wrong, you know, strictly would be wrong, or I don't know what. And, and if it does, it, you know, then we can understand something about Hawking's mysterious formula. And of course it did. And we did look at black holes, which occur.
+
+72
+00:30:49,130 --> 00:31:19,740
+certain kinds of black holes which appear in string theory. And we were able to really tease them apart. And depending on where we go, I can talk about more about what we found there. But yeah, I wish you I wish you would, because I think it has it sets us up well for the developments in holography and one model in his work and conformity theory and things like that. Right. Okay. So we found
+
+73
+00:31:19,970 --> 00:31:49,180
+First of all, string theory contains other kinds of objects other than strings. So strings are one-dimensional extended objects. And around this period, we learned that the theory also contains as solutions, just like a black hole is a solution of Einstein equation, things that are membranes.
+
+74
+00:31:49,220 --> 00:32:21,430
+and various kinds of extended objects of higher and higher dimension. These all played an important role. And now it's entirely possible, as most people are familiar with in everyday life, that a single phenomena, a single object can be described differently. Like to take a ridiculously simple
+
+75
+00:32:21,640 --> 00:32:50,170
+example, my cup of tea here, we could say, well, you can't see, but we could say it's 10% full, or we could say it's 90% empty. Those are the same statement. And before I got to the end of that statement, you could realize they were the same statement. But there can be examples, and indeed are examples, in which
+
+76
+00:32:50,210 --> 00:33:17,720
+It takes hundreds of people working for a decade to understand that there's two different equivalent descriptions of the same object. That's known as a duality. And so Kumran Wafa and I showed that for these certain stringy black holes, they could be understood as a kind of bound collection of these extended objects.
+
+77
+00:33:17,960 --> 00:33:48,440
+But more importantly, they were formed in such a way that it was a two-dimensional, one space, one time dimensional object known as a conformal field theory. So a conformal field theory is a system which lives in one space and one time dimensions. It's fully quantum mechanical.
+
+78
+00:33:48,930 --> 00:34:08,600
+It's fully consistent with special relativity. And these are ubiquitous objects in modern physics. They're seen in laboratories where, for some reason, you can have the dynamics.
+
+79
+00:34:08,770 --> 00:34:33,880
+which are confined to one spatial dimension, like a wire. If you have electrons moving up and down a wire, that's described by a conformal field theory. So they occur in many kinds of systems, and they have an incredibly rich mathematical structure. If you look...
+
+80
+00:34:33,930 --> 00:35:04,380
+at my bookshelf back there, I would say there are at least 10 textbooks that are each this thick on the properties of conformal field theory. They're the thing that we understand the most about. And so it's really exciting for us to take a black hole and show that it had an equivalent description.
+
+81
+00:35:04,450 --> 00:35:32,570
+as the very kind of mathematical object that we know the most amount. And this was the first example of what's now known as ADS-CFT duality, where you describe, you have two descriptions of the same thing, which just look wildly different, but it...
+
+82
+00:35:32,610 --> 00:35:58,520
+took decades to sort this out. And in the case of the black hole, we had the simplest of the examples. And this not only reproduced Hawking's formula for the entropy of the black hole, but it reproduced answers to other questions, like if you throw something in a black hole, how does it bounce off?
+
+83
+00:35:58,730 --> 00:36:26,230
+How does the black hole evaporate? All kinds of things were answered. So it was a very, very rich example of two equivalent, two inequivalent description of the same object, which started from different points of view. Yeah. And so in your calculation with Cumberbatch, when you...
+
+84
+00:36:26,370 --> 00:36:56,150
+got Hawking's formula to, you know, to reproduce it through a very sophisticated but wonderfully straightforward counting argument. You know, you built the black hole in essence out of the ingredients that you made reference to, strings and D-brains. And in essence, you just showed how to count up the degrees of freedom and it equaled the value that Hawking wrote down. We just bulldozed through it, but...
+
+85
+00:36:56,200 --> 00:37:18,550
+Having bulldozed through it, as the years went by afterwards, there were all kinds of important, that often happens in physics. The first time you do something, you just, you don't quite know which way to go. You know, it's like Lewis and Clark, you know, Lewis and Clark going to, trying to get to them.
+
+86
+00:37:19,110 --> 00:37:35,710
+to the west coast you know they go they go around the mountains and and they went down and then they went back up and when they got there they met the i think it was the shoshone indians that they they told them you know what uh the place you were three weeks ago is only two days walk
+
+87
+00:37:35,750 --> 00:38:04,410
+through the past there, you know? And so that's what Corbin and I did. We took the long route, but now we have learned where the passes are. And there are a lot of interesting, you know, conceptual developments that came out of that. And one of the ones that's worth spending a moment on is one that people still argue about, which is this so-called
+
+88
+00:38:04,420 --> 00:38:29,430
+information, black hole information paradox or puzzle or mystery. Again, that relates very tightly to Stephen Hawking's work. And what is that like? And where do you stand on it? Yeah, let me let me back up and say a few words about the information puzzle. So Hawking.
+
+89
+00:38:30,020 --> 00:38:56,060
+There were really two puzzles, and they were in two different papers, really, that came out of Hawking's work. The first was just understanding how a black hole could store so much information. That's counting the gigabytes. Then the question is, the harder question is how the information gets out.
+
+90
+00:38:56,130 --> 00:39:23,230
+That is trying to understand how my iPhone is connected to the internet. How do I get a text message? And Hawking argued that a black hole will evaporate. And there is a description of that evaporation process.
+
+91
+00:39:23,430 --> 00:39:48,540
+in which the stuff that comes out is boiling off the surface and doesn't know anything about what's inside the black hole. And therefore, all the information that goes in the black hole, after the black hole evaporates and disappears, all that information is lost. Now, okay.
+
+92
+00:39:49,090 --> 00:40:18,650
+Doesn't sound so bad at first, but when you think about it a little while, it is a complete unmitigated disaster. Because what it really means is that there are not laws of physics, not exact ones, because there's a random nature of what happens. So physicists, by and large, I think one would have to say, are a rather arrogant bunch.
+
+93
+00:40:18,890 --> 00:40:44,250
+And we at least work on the premise that if we knew everything about the present and all the laws of physics, that we could predict the future and retrospect the past. And there isn't some random stuff that just happens that isn't governed by the laws. We like to think that...
+
+94
+00:40:44,390 --> 00:41:02,750
+We don't think we've gotten there, but we like to think that in principle, physics can explain everything. Now, maybe that's wrong, but that's the premise we all are working under. And we really don't know what to do if somebody says, well, you know, once in a while, we're just going to kind of...
+
+95
+00:41:03,940 --> 00:41:16,120
+It just gets messed up and something else happens and there's no explanation for it. And one way of thinking about that randomness, presumably, is I could have two black holes formed from completely different...
+
+96
+00:41:16,260 --> 00:41:44,410
+historical processes that ultimately give rise to exactly the same statistical radiation because that radiation doesn't remember anything, doesn't know anything about how the black hole forms and just boiling off from the surface. Yeah. Yeah. So a peculiar thing about black holes is that every, according to Einstein's theory, before you take into account quantum mechanics, every black hole.
+
+97
+00:41:44,580 --> 00:42:04,790
+is not every black hole of the same mass and spin is not just similar, they are literally identical. John Wheeler phrased this by saying black holes have no hair. There's no...
+
+98
+00:42:04,870 --> 00:42:30,840
+identifying features of a black hole. And that is very different from a star. You know, stars are composed of a lot of molecules. You find two stars with the same mass and spin. They'll have different chemical composition, different, you know, they'll be different in innumerable ways. Not so with black holes. So when a star collapses into a black hole,
+
+99
+00:42:32,130 --> 00:42:59,350
+They're basically all the same. And then after it collapses into black hole, it starts to hawking evaporate. According to Hawking, the evaporation only depends on the mass and the spin and maybe charge of the black hole. So that's what's called the information problem.
+
+100
+00:42:59,620 --> 00:43:29,310
+We have some insights in string theory, but I hasten to add that there's still a big jump from string theory black holes to M87 star and other. They're a kind of different stripe of black hole. Maybe we'll get to that later. So even with the information storage, we have a lot to understand. But the information puzzle...
+
+101
+00:43:29,700 --> 00:44:00,540
+The history of that is just kind of fantastic. At least once a year, somebody claims to solve it. Nobody believes them. There's some arguments. People have really strong feelings. It's all over the map. And I think the space of possibilities, I don't mean to say that we haven't learned a lot about.
+
+102
+00:44:00,650 --> 00:44:30,140
+how the information problem might eventually be solved. There is consensus on some proposals definitely being wrong, but there is no consensus now and there's no clear solution of the information paradox. There are people out there who believe that
+
+103
+00:44:30,950 --> 00:44:59,870
+They have some understanding, which is close to a final answer, but we don't know yet. We don't know where the story ends. Presumably, do you have any doubt that the information is preserved? Is that a question in your mind at all? Well, okay, so two things happen. Hawking, of course, famously...
+
+104
+00:45:00,840 --> 00:45:31,190
+argued that information was destroyed, and that is just a fact of the real world. But you can't just say that information is destroyed. You have to say, well, what do we do now? We just close down physics departments? And there aren't laws of physics? Or we need some other way of writing down laws? We can't use Schrodinger's equation anymore. He's saying that Schrodinger's equation wasn't good. And there was never an alternative, even in the 50 years,
+
+105
+00:45:31,690 --> 00:46:02,910
+He proposed an alternative to quantum mechanics in which information can be destroyed, a so-called dollar matrix. That was quickly proven to be inconsistent. He dropped it. Nobody discusses it anymore. And I would say there was actually a vote taken at a conference. When was that? Early 90s in Santa Barbara. Do you think information is destroyed or not? And it was.
+
+106
+00:46:03,110 --> 00:46:34,300
+not far from 50-50. I think the tide turned around the string theory developments, not just what VAFA and I did, but what the ADS-CFT, Maldicena's contributions and so on, the tide turned. If you've shown that the black holes, why should the black holes bother to be able to...
+
+107
+00:46:34,470 --> 00:47:03,160
+store precisely the amount of information that is required, but not ever let it out in or out that by Occam's razor, if that works, you would think that the information would come back out. So I would, you know, I wouldn't quite say I, you know, physicists have to bet, you know, you have to bet on, you have to guess.
+
+108
+00:47:03,530 --> 00:47:32,190
+And, you know, I would say there's maybe a thousand people in the world who have thought about this long enough and hard enough to have an opinion on it. And it was 50-50 in 1990. And now there's two people who at least confess to thinking that information is destroyed. And the other 998, which would include me.
+
+109
+00:47:33,610 --> 00:47:55,960
+I don't want to spend my time thinking about how you might reformulate physics if information is destroyed, because I think it probably doesn't go that way. But that's very different from knowing. You know, people are, I wouldn't say, yeah, I've made my bet. I'm betting my...
+
+110
+00:47:56,100 --> 00:48:19,710
+lifetime's work on the guess that the information does come back out, because there's been a lot of indicators. You would have predicted if you thought that there's been a lot of sharp calculations, but no.
+
+111
+00:48:20,550 --> 00:48:37,150
+No proof. And for me, one of the most convincing arguments, and I wonder if it ranks as high for you, if you used, just speaking slightly technical for a moment, this ADS-CFT duality that you made reference to before.
+
+112
+00:48:37,220 --> 00:49:04,310
+where you can do variations on that theme, of course, that you know well, where you can have a black hole in the volume part, in the bulk, as people often describe it. And when you look at the dual description, your 10% full and 90% empty duality, scaled up to this more sophisticated realm, the dual description of that is just some ordinary quantum field theory at finite temperature, which...
+
+113
+00:49:04,390 --> 00:49:30,330
+we know well doesn't have any information loss problems. And if these two things are the same, obviously there aren't black holes in the real world, but then it's such a tight argument showing that the information must be preserved. There's two things there. There's there's whether you think that it's preserved in ADS black holes.
+
+114
+00:49:30,630 --> 00:49:56,120
+anti-desiderate black holes in string theory, that seems very hard to disagree with. But then a lot happens when you try to go from, there's some qualitative differences between that problem and the MA87 problem. But I think that that intuition is...
+
+115
+00:49:56,360 --> 00:50:25,230
+very likely basically correct it. That's why I bet on, yeah. So we'll get to some of the attempts that you and your colleagues have made to take this holographic idea, you know, physics that takes place on a boundary somehow being the dual description of physics that takes place in the volume. You know, evidence already comes from what you explained already. If information in a black hole is somehow stored on its surface, then we have a surface theory somehow describing things.
+
+116
+00:50:25,230 --> 00:50:54,610
+in the interior in some sense. And you and your colleagues have tried to push that idea from the domain in which it has been formulated, say, by Juan Maldesan and Antidesider space, trying to push that to flat space. So we'll come to that a bit later. But I want to return to these more real black holes like M87 or Sagittarius H star, the black hole in the center of our galaxy. Because, in fact, why don't we bring up, you know, one of the photos of the Event Horizon Telescope.
+
+117
+00:50:54,610 --> 00:51:22,980
+because you've spent some time with the event horizon telescope team in fact you're collaborating now to sort of deeply understand the image and to even do better to try to understand things such as the so-called photon orbits that happen in these environments so maybe you can take us through you know some of the inspiration from the image and we have you know some nice animation that you provided us that we can get to in photon orbits as you describe it
+
+118
+00:51:22,980 --> 00:51:52,890
+So this is the photo that my colleagues here took. And what we're seeing here is hot swirling gases that are going around a black hole. And the black hole is in the middle of that photo. And of course, it's an incredible...
+
+119
+00:51:52,970 --> 00:52:21,630
+Those guys, they're amazing. You know, they were driving to mountain peaks in Mexico, sometimes being held up by robbers, waiting for good weather. They had so much data they had to transfer. They were running around in suitcases. And I mean, these guys are great experimentalists. And they took a great photo that, you know.
+
+120
+00:52:22,340 --> 00:52:55,230
+Didn't seem like it was going to be possible, but they did it, and they did it on a shoestring for an astronomy. But in the end, from this photo, the question that they asked me, you know, with the photo taken, how can we learn about the actual black hole in the middle? Like, if we look harder and harder at this photo,
+
+121
+00:52:55,400 --> 00:53:21,530
+how are we going to learn, you know, the prize here is the black hole that's in the middle. And we don't want to, of course, astronomers or scientists are interested in everything. We'd like to know what those gases are and what the temperature is and how the jets formed. All those questions are fabulous deep science. But I think the real prize is the black hole in the middle.
+
+122
+00:53:21,640 --> 00:53:43,960
+And how are we going to learn about that? How are we going to see the curvature of space-time? And one sharp question is how are we going to see what the spin of that thing is? And that turned out to be a question which, you know, a team of...
+
+123
+00:53:44,650 --> 00:54:12,600
+theorists here, you know, working with the observers, came up with an answer, and maybe we'll get back to this later, but in my mind, you know, it's also gave us new ways to think about these quantum questions, you know, just the interaction between observers and theorists. And so that's when we...
+
+124
+00:54:12,740 --> 00:54:45,590
+analyzed the structure of, we did find this question, how do we learn about the curvature of space around the black hole, has a very beautiful answer. And even more surprisingly, it can actually probably be measured. And the experiment required to do it
+
+125
+00:54:45,800 --> 00:55:06,550
+looks just barely doable. So we're pushing the edge of, you know, modern technology. And so what is the experiment and what will it seek to measure? Okay, so there's something called the photon ring.
+
+126
+00:55:06,820 --> 00:55:32,410
+And maybe do you have a... I think we do have an animation that we can bring up. Yeah. So it turns out that space is so... This looks like it could be an animation of, you know, planets orbiting the sun. But these are actually beams of light which are orbiting a black hole.
+
+127
+00:55:32,580 --> 00:56:00,350
+The yellow region there is the region of spacetime, which contains these orbiting photons. That's known as the photon shell. And I just want to mention, space has to be really curved for this to happen. You know, what Eddington saw, he saw light not going in a straight line, you know, 100 years ago, but he saw light.
+
+128
+00:56:00,970 --> 00:56:22,430
+Light rays whose orbits were deflected by one part in, I think, 100 million. These things are going around in circles. The universe is very different in this region of space-time. And now here we're seeing all the difference.
+
+129
+00:56:22,730 --> 00:56:49,950
+And these orbits are results of calculations using Einstein's theory of general relativity. And the structure of these orbits follows from Einstein's equation. But turning it the other way around, if you see the orbits, you can...
+
+130
+00:56:50,120 --> 00:57:12,670
+build back up, it contains all the information about the curvature of the space-time. So if you can see these orbits, it's very different than just looking at more details of the swirling gas around the black hole. These are the things that we want to see, photons that have...
+
+131
+00:57:12,740 --> 00:57:42,870
+rays of lights that have been on these orbits. Now to see it, obviously those photons at some point have to be released. Right, right, right. And maybe that's in your next... Yeah, I think, do we have a... Yeah. Yeah, okay. So we have a black hole there and we can see there's a black hole that's light rays like what Eddington saw, just slightly deflected, but they can be deflected a lot.
+
+132
+00:57:43,490 --> 00:58:13,880
+And in fact, they can orbit some number of times. Here we've got it orbiting around. And they appear in a little ring that is inside the direct image that the Event Horizon Telescope. So this bright ring here has not been seen, but it was close to being seen. If you had...
+
+133
+00:58:14,120 --> 00:58:38,520
+five orders of magnitude better resolution, not five, a factor of five better resolution, you would see this ring. And so we want to see that ring. So to really see that black hole, you want to see that ring. Those are the photons that are almost orbited.
+
+134
+00:58:38,820 --> 00:59:08,600
+some number of times. And in fact, there's a whole nested sequence of rings of photons that orbited different numbers of times. And there's a huge, everything you want to know, and this was what we worked out, everything you want to know about the geometry around the black hole is encoded in the ratios of
+
+135
+00:59:08,770 --> 00:59:39,610
+uh the sizes of those rings and that's a purely general relativistic classical analysis or that's a purely general relativistic classical analysis so let me give an analogy um if you are in a department store trying some clothes on and uh you go to a mirror you look in the mirror you can see whether you uh
+
+136
+00:59:39,810 --> 01:00:08,570
+the likelihood glows, okay? You learn how you look. But now imagine you're in one of these things. So black hole itself is a mirror because light from your head can head to the black hole and go around and come back. But it can go any number of times and come back. So it's like one of those three-sided department store mirrors where you see an infinite number of images.
+
+137
+01:00:09,220 --> 01:00:38,460
+And now if you look at the relationships of the different images, it doesn't matter whether it's you looking at the mirror, me looking at the mirror, any of our audience looking at the mirror, you'll come up with the same conclusion. You know, the clothes might look better on you than on me, but we'll agree on, we'll come up with the same conclusion about
+
+138
+01:00:38,570 --> 01:00:54,970
+the structure of the mirror and how light moves around in them. And so that is what we need to do to learn to really see the geometry.
+
+139
+01:00:55,460 --> 01:01:28,470
+of the black hole. And this is the sharpest, simplest way of getting at that information? This is the only way that we know of, of getting at that information. Now, we need to get better resolution. And to get good resolution, you need a big telescope. And just to see the donut picture you showed,
+
+140
+01:01:28,680 --> 01:01:59,550
+in a few minutes ago, you needed a telescope the size of the Earth. If the Earth had been half as big, you couldn't have done this. And even more interestingly, it turns out that M87 star is twice as big as they thought before this picture. If it had been...
+
+141
+01:02:00,170 --> 01:02:29,400
+the size that was expected, we still wouldn't have a really good picture of a black hole. So this was just on the edge of what was achievable. And in order to see it, you had to use the whole Earth as a telescope. Now, there's no radio dish over our heads right now. We didn't turn the whole Earth into a telescope, but we did something just as good, or they did something just as good.
+
+142
+01:02:29,570 --> 01:02:58,430
+which is they synchronized many of the radio telescopes on Earth and networked them, coordinated them using atomic clocks. Fantastic experiment. Coordinated them using atomic clocks. And that was just enough to see this. How are we going to get the other factor? How are we going to see that photon ray?
+
+143
+01:02:58,470 --> 01:03:31,420
+So, you know, theorists love to come up with amazing things you could measure, but usually they're not measurable. So to me, when I first saw this, okay, oh, this is so cool, the way these flip dots orbit, this is never going to be measured. But my observer friends in a team led by Michael Johnson said, hey,
+
+144
+01:03:31,650 --> 01:03:54,390
+Let's put a telescope in space. Okay, but then how far do you have to go out in space? Maybe you have to go out to the next star. What do you have to do? Well, it turns out that 22,000 kilometers is enough to see the first ring. And if you go to the moon, you can see the second room.
+
+145
+01:03:54,570 --> 01:04:23,250
+If you go to where the James Webb telescope is, you see the third ring. So not only is there a beautiful way to see this, but it's just at the edge of what might be doable with current day technology. And one additional receiver at those distances is potentially adequate to get the data that you need to see the rings? Okay, so...
+
+146
+01:04:23,250 --> 01:04:54,110
+You know, we wrote this paper about how to do this five years ago. I was waiting for somebody to come along and say, oh, you're not going to be able to see this. I mean, another obstacle here is, you know, for the Event Horizon Telescope, they didn't send the data around on the Internet. They had trucks with hard drives in them that they drove and brought them to.
+
+147
+01:04:54,210 --> 01:05:25,080
+brought them here and analyzed the data. How are you going to get this information down from space? Well, you got to beam it down with a laser six, you know, something like, you know, 64 gigabytes per second, you know, a lot. So I was waiting for somebody to say, okay, you know, that's really cool, but you know, you're never going to measure this, but it's been five years now and it actually looks like it's going to happen. So I think this is going to be one of the most.
+
+148
+01:05:25,410 --> 01:05:47,830
+exciting experiments, you know, in a long time. Is this the first time that you've had something that made a direct observational prediction that someone is actually going out to try to measure? They're also trying to measure my predictions of...
+
+149
+01:05:48,200 --> 01:06:16,990
+of the gravitational spin memory, which came out of the celestial holography. But I've wanted to, you know, I've wanted to, I've wanted to make predictions. Actually, I made some other predictions for the Event Horizon Telescope about the polarization structure. And, but they were, you know, that's what usually happens. You know, they were five orders of magnitude away from.
+
+150
+01:06:17,090 --> 01:06:23,100
+OK, I've made I've made I've made, you know, probably dozens of.
+
+151
+01:06:24,070 --> 01:06:49,680
+of predictions, a dozen maybe predictions that were, and of course, predictions from string theory, which are, you know, 30 orders of magnitude away from being measurable. But, you know, I've made some, I've done better than that. You know, I've done five orders of magnitude, but five orders of magnitude is too much. One order of magnitude, you can hope to get it.
+
+152
+01:06:49,680 --> 01:07:12,030
+And so, so, you know, I, I, I, it's very exciting for me. It's very, very exciting for me. And so what's the status of actually building the device and launch? Is there a timeline for, um, well, we have, we have, you know, uh, the, the, the, the, the black hole explorer, uh, um,
+
+153
+01:07:12,360 --> 01:07:27,710
+collaboration you know we have a proposal we're we're shopping around if any of the audience wants to write a very very big check we'll we'll take it um uh seriously yeah but um
+
+154
+01:07:27,880 --> 01:07:49,110
+You know, NASA is very interested. We're submitting a proposal. I mean, what is the price tag? I don't have a good sense. Is it how many figures is it? Is it like nine figures or? Well, OK, so here's.
+
+155
+01:07:49,160 --> 01:08:19,420
+I learned a lot of interesting facts. Sending a dedicated satellite mission, it's a million dollars a pound. And so, or a million dollars a kilogram maybe. And, you know, our experiment will be, you know, hundreds of kilograms. So, you know, it'll be hundreds of millions of dollars.
+
+156
+01:08:20,040 --> 01:08:48,950
+just to see the first ring. But of course, that's a lot of money. But also, it's interesting because, you know, it's on the cutting edge of technology doing all these things. And so there's a lot of interest in doing things in space.
+
+157
+01:08:50,570 --> 01:09:21,180
+When you want to do something in space, which I never have before, it seems the price tag goes up by a factor of 100. And the interest also goes up by a factor of 100. So, yeah, it's a lot of fun. I mean, I've heard something people throw around the number, you know, in 2031 was a target for launch. Is that still a number that your collaboration?
+
+158
+01:09:21,220 --> 01:09:53,150
+is anticipating yeah yeah yeah 2031 if if our proposal if there's no snags and um you know nasa um you know we have to do a study right um yeah of how much it's really going to cost and and again is there some is there some something you know refrigerator won't go low enough and there'll be too much noise or whatever you know um and i i haven't you know in previous
+
+159
+01:09:54,020 --> 01:10:23,990
+In previous scientific explorations, I haven't interacted with this kind of... Well, I did build an experiment as an undergraduate, but I haven't interacted with this kind of... And these people are amazing. They're dedicated. They're brilliant. It's just inspiring to see. But maybe that guy who's in charge of the incoming Department of Government Deficiency could...
+
+160
+01:10:25,090 --> 01:10:45,820
+That's right. That's right. That's right. Well, we probably, yeah, we have to launch a satellite. Yeah. Right. Right. You know, you mentioned earlier how conformal field theory, this idea of transformations that change the scale.
+
+161
+01:10:45,860 --> 01:11:12,600
+But preserve angles is one way of sort of thinking about this. It's sort of a ubiquitous idea. I mean, certainly anyone who's looked at the basics of string theory knows you immediately encounter conformal field theory in the first semester of a course on string theory. It's there and in so many other places, both in the real world and in theoretical undertakings. I have not had time to study it, but I have heard. And so maybe you can just give a few words on it.
+
+162
+01:11:12,840 --> 01:11:37,080
+that you've also been studying conformal transformations of these photon orbits and relating that to transformations of the ring down of a disturbed black hole. Maybe just say a few words about that. So the classic interaction between theorists and observers is, you know, a theorist makes a prediction.
+
+163
+01:11:37,320 --> 01:12:08,120
+And observer goes out and experimental goes out and measure it or experimental finds something weird and the theorist explains it. But more important than that, or as important as that, is much more indirect kinds of interactions where you're talking to one another, trying to explain things to one another. And it inspires you in your own questions that you're after.
+
+164
+01:12:08,330 --> 01:12:37,340
+And that's definitely happened here because one of the huge problems, so we had this successful, which we've talked about in string theory with understanding how the information is stored. But we think that this number of gigabytes...
+
+165
+01:12:37,340 --> 01:13:05,850
+This formula gives the right number of gigabytes for M87 star. And we don't know if our world is described by string theory. And even if it is described by string theory, it doesn't seem right that we should have to use string theory to explain it. We should be able to understand it from some sort of more basic...
+
+166
+01:13:05,850 --> 01:13:35,800
+Hawking made his derivation just assuming quantum mechanics and general relativity. We should be able to derive a method to count the gigabytes just using quantum mechanic and general relativity and their properties. And one of the outstanding problems is how do we understand the...
+
+167
+01:13:36,650 --> 01:14:07,260
+the formula, the entropy for Hawking's entropy formula for M87 star. And we can't use string theory because we don't know if string theory is describing our world. And even within string theory, there's some black holes that we don't know how to do the computation for, and that would include the Schwarzschild black holes, which are themselves. So we can't really use string theory for this.
+
+168
+01:14:07,590 --> 01:14:38,430
+But we can use intuition from string theory. In other words, the trick of going, you know, especially now that we know how to go through the passes instead of going following the river all the way along, we should be able to use intuition from string theory. And it might be that, you know, M87 star also has a hologram. It's surrounded by a hologram.
+
+169
+01:14:39,650 --> 01:15:08,220
+And the question, and these holograms are usually, the emergence of the hologram is usually related to a conformal symmetry. Now, it turns out that I talked to you about these different orbits and these different photon rings corresponding to different orbits. We recently showed that they are...
+
+170
+01:15:08,330 --> 01:15:34,040
+related by a conformal symmetry. And there is a conformal symmetry, which we mathematically proved X, its structure is a little different than the stringy black holes. X, not at the horizon, but at the photon ring. And so could this conformal symmetry...
+
+171
+01:15:35,050 --> 01:16:04,670
+be related to the understanding the quantum structure of any real black you know any astrophysical black hole and moreover does so i don't think we mentioned where the word holographic comes from it comes from hologram do you have a hologram and you shine a laser through it and that produces the image
+
+172
+01:16:05,250 --> 01:16:37,500
+And a black hole, according to Hawking's formula, seems like a hologram where the information about the image is stored on the surface of the black hole. And the black hole interior and the space-time itself emerges as the holographic image. So we thought, whoa, this photon ring, we'd never thought about it much before.
+
+173
+01:16:38,120 --> 01:17:06,200
+But if you look at some of these simulations of, you know, the LIGO simulations of merging black hole, this photon ring is like the important surface, the interesting surface that's outside the black hole. So the question, a natural question is, does the hologram, the holographic plate, is the photon ring the holographic plate?
+
+174
+01:17:06,340 --> 01:17:29,880
+And that is a mathematical question that, you know, the theorists can run with. We don't have the answer to that question. I don't want to be advertising this as something that we understand. I'm advertising it more as a fun question and as example. You know, you ask and you explore a hundred questions like this and one of them works. Right.
+
+175
+01:17:30,120 --> 01:17:49,850
+you know so i'm not advertising this is the new way to think about but it's an example of how a wonderful example of how talking to people outside your intellectual sphere jogs your mind and brings you to think about you know interaction
+
+176
+01:17:49,890 --> 01:18:19,960
+cross-disciplinary interactions can really be just incredibly stimulating. And just to give people a sense, just to have an image in mind, I gather for a Schwarzschild black hole, the photon ring would be at about one and a half Schwarzschild radii, right? So you'd have the event horizon, and then one and a half times that radius is where this other surface would be located, this photon ring. Would be one and a half times, yeah.
+
+177
+01:18:20,200 --> 01:18:44,220
+the radius yeah and for a rotating black hole it's too complicated a formula for me to have in mind it's got too many cosines in it but there's some other well-known mathematical formula for where this other surface would be outside of a yeah yeah yeah well when it rotates at the maximal rotation it goes right to the yeah right it it it touches the yep
+
+178
+01:18:44,580 --> 01:18:58,170
+And so that's exciting that there are these observations which may actually connect with these mathematical ideas you've been developing. But one of the other things that also potentially has a...
+
+179
+01:18:58,210 --> 01:19:27,040
+observational, experimental import that you made reference to is this idea of trying to push this idea of holography, which, again, famously, many people were responsible for it. You had critical insights, you know, Lenny Susskind, Gerarda Tuft. You know, often people look at Juan Maldicena as as the sort of culminating, putting it all together in the more the most precise mathematical way at the time, 1997, you know, that there's this.
+
+180
+01:19:27,040 --> 01:19:55,540
+relationship between uh anti-desider space you know in the bulk and conformal field theory on the boundary but you know famously we don't live in anti-desider space the the observations suggest maybe we live in desider space you know negative versus you know positive vacuum energy but you know it could be that the dark energy decays over time maybe you know in the far future it's just you know flat space or asymptotically flat space or
+
+181
+01:19:55,540 --> 01:20:24,990
+Or we could just think about, I mean, right. So just to restate, so we came to an astonishingly detailed and compelling understanding, not just of how black holes were consistent with the holographic principle, but how a whole universe could have a holographic description.
+
+182
+01:20:25,220 --> 01:20:56,570
+where you have a conformal field theory in some different number of dimensions, actually, that doesn't have gravity, that serves as the holographic plate, and the whole space-time emerges. It's a spectacularly precise and beautiful construction, of which Maldicino was the... Many people contributed, of course, but, you know.
+
+183
+01:20:56,710 --> 01:21:26,270
+was the prime originator and um but it it only um describe it does describe a whole universe which is a holographic holographically emergent and it's such a a precise and beautiful picture one would like it this holographic principle it would be weird if it
+
+184
+01:21:26,730 --> 01:21:58,040
+applied to, I'm big on Occam's razor, you know, it applies to black holes and it applies to whole anti-desider universes. Shouldn't the holographic principle somehow be a basic principle of what happens, that space-time is emergent in any situation, including, you know, our own universe? How can we understand it for our own universe?
+
+185
+01:21:58,280 --> 01:22:27,420
+which is, to a very good approximation, flat. So we could be just discussing our own universe. We didn't know it wasn't flat until, you know, whatever, 20 years ago. And in other words, we didn't know that there wasn't, we knew it wasn't flat, but we didn't know that there was dark energy until 20 years ago. And so...
+
+186
+01:22:28,290 --> 01:22:49,880
+So it's an important and very difficult problem to understand what is the general statement of the holographic principle? How does it apply in, you know, universes like our own?
+
+187
+01:22:50,180 --> 01:23:14,330
+or any universe that isn't anti-DeSitter space. And this, to me, seems like not only is it a pressing and important problem, but one that we are beginning to develop tools that we have a sharp way of thinking about. And not just...
+
+188
+01:23:14,500 --> 01:23:45,370
+Yeah, so universes like Ohm, which are consistent quantum theories of gravity, and without assuming that the world is made of strings, which it might be. I'd be very happy if it is. But it doesn't seem like this holographic principle. One would like to think that the holographic principle is sort of even deeper and more fundamental than string theory, you know, that we don't.
+
+189
+01:23:45,730 --> 01:24:05,630
+we that we can understand it without using string theory some from some first principles just as hawking who i regard that as the beginning of the holographic principle just as he derived that um before string theory was even really understood yeah and so if if
+
+190
+01:24:06,470 --> 01:24:37,880
+this holographic idea is as general as you imagine, and it would be a beautiful thing if it is, you know, I'm asked all the time when I, you know, give some lecture general context that mentions the word holography, they always, the question is where is this holographic surface? You know, if, if, if it works here in our universe, tell me where that surface is. Yeah. Um, right. Well, okay. So, um, uh,
+
+191
+01:24:39,170 --> 01:25:09,080
+We don't know, but there's been a promising guess recently. And the sort of step zero, which was step zero in ADS-CFT, is identifying the symmetries. So the symmetries...
+
+192
+01:25:09,160 --> 01:25:38,940
+Both sides have to have the duality. So there's two dualities. There's the image and there's the plate. They both have to have the same set of symmetries. Otherwise, there's no hope that they describe the same fundamental object. And that was not only step zero. If you look at Moldecina's paper,
+
+193
+01:25:39,170 --> 01:26:10,590
+That gets most of the mileage. You get almost to the end of the paper just by, this is symmetries, this is the only way it could work. Now, in the subsequent 25 years, there was just an insane number of precise calculations that show that that's the way it is work. But in the beginning, it was like, what else can happen?
+
+194
+01:26:10,950 --> 01:26:45,980
+It turns out, just in the last 10 years, it's been shown that quantum gravity in flat space, and this demonstration does not invoke string theory in any way. It invokes some theorems. There are a precious few...
+
+195
+01:26:46,250 --> 01:27:13,880
+theorems that you can prove that must apply to any theory which consistently incorporates quantum mechanics and general relativity in flat space. And the very first of those, it's called a soft graviton theorem, the very first of those was famously
+
+196
+01:27:14,150 --> 01:27:43,030
+proven by steve weinberg again right yeah yeah he's a great uh i was it was a privilege to share the stage with you at you and him and um he proved this theorem in 1965 he says i don't know what solves the problem of quantum gravity so i'd like to follow weinberg i'd like to i'd like to start every paper with i don't know what solves the quantum
+
+197
+01:27:43,270 --> 01:28:14,490
+Problem of quantum gravity. But whatever it does, whatever it does, it must obey this soft graviton theorem. And he proved that theorem. And there's a lot of interesting stuff to say about that theorem. But Freddie, can you jump in for a split second almost as a footnote? You know, soft gravitons, you know, just maybe the description of low energy and what that's all about. Okay. So.
+
+198
+01:28:14,760 --> 01:28:47,930
+A graviton is to gravity what a photon is to light, to electromagnetism. It's the quantum particle of gravity. And soft is a word that physicists use for something with a very low amount of energy. Now, the way that physicists often like to characterize a theory is by what's called
+
+199
+01:28:48,290 --> 01:29:18,430
+is they like to scatter particles. So you start out, so this is what you do at accelerators. You start out with electrons or protons and you throw them at each other. Something very complicated happens and then you measure what comes out. And those are called scattering amplitudes. And this is what is done at accelerators, scatter particles. Now it turns out that
+
+200
+01:29:18,530 --> 01:29:51,030
+If you know everything about scattering amplitudes, you're kind of done. You've understood everything. That incorporates all the information about, there are other kinds of questions you can ask, but they can all be transformed into a question about scattering amplitudes. So we'd really like to understand these scattering amplitudes. And now you can ask the question, suppose one of the scattering particles, scattered particles is a, you have an incoming, I'm in a little trouble with the camera here.
+
+201
+01:29:51,080 --> 01:30:25,430
+It's backwards. Okay, so... Chiral symmetry. It was just reversed, yes. So if one of the incoming particles is a graviton, and now let's consider sending in a particle with less and less energy. That's called a soft particle. And then you consider the limit where the energy of that particle goes to zero.
+
+202
+01:30:27,210 --> 01:30:55,740
+So this Weinberg soft graviton theorem was a pretty non-trivial formula which relates the scattering amplitude in the limit where the graviton becomes very soft to the scattering amplitude without a graviton at all. And because the energy is so low of the graviton,
+
+203
+01:30:55,880 --> 01:31:27,510
+It doesn't matter what happens in the middle. It's true for every theory you could write down, only assuming it's consistent. It's kind of magic. And what led Steven Weinberg to be thinking about a question like that in the 60s? Well, you know, I asked him that question. And he always had a kind of side interest in gravity. But beyond that...
+
+204
+01:31:29,860 --> 01:32:00,670
+This soft graviton theorem was discovered at roughly the same time in a completely different language by general relativists in the UK, Bondi, Metzner, and Sachs. And they wrote down a formula which is identical.
+
+205
+01:32:01,160 --> 01:32:30,230
+to Weinberg's but in unrecognizably different notation and I showed only 10 years ago 50 years later that these were the same formula and I asked Steve how is it that you and these relativists came up with the same formula at the same time and
+
+206
+01:32:30,310 --> 01:32:52,760
+It didn't know it. We weren't even talking to each other. It didn't even know you'd done the same thing. And his answer was, you know, at that time, everybody was thinking about symmetry and you just wanted to use symmetry to answer every question, every way you could push it.
+
+207
+01:32:53,670 --> 01:33:23,030
+And so that's why he was doing that. And is that related to the, I mean, you mentioned BMS, is that related to the BMS symmetries of, you know, asymptotically flat space? It is the BMS symmetry. In other words, you can derive BMS symmetry from the soft graviton theorem and you can drive the soft graviton theorem from BMS. But that took 50 years to understand. Right.
+
+208
+01:33:23,690 --> 01:33:57,530
+And by the way, these long timescales, like 50 years, are the timescales in this kind of basic research. So if you have a friend who's a basic scientist, especially a theoretical physicist, and you see them, and then you see them again a week later, don't ask them, what's new this week?
+
+209
+01:33:57,700 --> 01:34:30,010
+And if you're, you know, these things take a long, long time to understand. And once you understand it, you know, it's like the, once you understand it, it sometimes all seems ridiculously simple. And you often can't understand why it is you didn't understand it before.
+
+210
+01:34:30,250 --> 01:35:04,440
+But that's just the way it goes. Sure. Anyway, so Weinberg proved this theorem about the limit. And then about 10 years ago, Freddy Cachazzo and I proved a theorem about the first correction to the limit. And this first correction to the limit.
+
+211
+01:35:04,900 --> 01:35:36,830
+So I just told you that the soft graviton theorem was really, Weinberg's soft graviton theorem was a symmetry in disguise. He didn't understand that what he, and by the way, he loved it when this was all put together. And he didn't understand that it was a symmetry, but it is just a symmetry in different notation.
+
+212
+01:35:38,890 --> 01:36:11,290
+And so when we found this sub-leading, a sub-leading correction, another universal theorem that had the property that you could say, I don't care how you, whether it's string theory or loop gravity or whatever, I don't care what the quantum theory of gravity is, it must obey, it must have this symmetry. And so this sub-leading...
+
+213
+01:36:12,100 --> 01:36:46,840
+thing that Cachazzo and I found had this property. So now if we're going to find the dual to quantum gravity and flat space, it better also have this symmetry. And we know one and only one thing that has this symmetry. And what it is, is again, the two-dimensional conformal symmetry. And it acts that where is their two-dimensional surface?
+
+214
+01:36:47,300 --> 01:37:17,150
+Well, the two-dimensional surface is what's called the celestial sphere. It's what you see out at infinity when you look up in the sky. You know, it's the sphere of the heavens. It's out at infinity. And so one can think about that as sort of the end point of a light ray that's traveling. Of light rays traveling from a point in any direction.
+
+215
+01:37:17,250 --> 01:37:49,910
+That's the celestial sphere. We didn't make up that word. That is what's called the celestial sphere. And there's a really rich irony here, which is if you go back, you know, to the ancient Greeks and so on. Sorry. So the idea is that the dual, the holographic plate must have this symmetry and therefore.
+
+216
+01:37:49,990 --> 01:38:13,560
+The hypothesis of what has come to be called celestial holography is that the dual holographic plate from which our four-dimensional flat space-time emerges is a conformal field theory that lives on the celestial sphere.
+
+217
+01:38:14,730 --> 01:38:35,670
+Okay, this might be, certainly the theorem is a theorem of it. These symmetries are symmetries. Whether or not we can really understand the holographic principle this way and make it more concrete, this is work in progress. Be claiming something we haven't understood.
+
+218
+01:38:35,880 --> 01:39:05,500
+I can objectively say a lot of people are excited about it, but a lot of people get, including me. I've been really excited about many things which turned out to be wrong. So, you know, might or might not fly. But there's a really rich irony in this because, you know, the ancient Greeks thought that the rules of the universe...
+
+219
+01:39:05,540 --> 01:39:37,150
+were written in the heavens. You know, astrology, that to understand that that's where it all came from. The celestial sphere, that's why, you know, for thousands of years, people were tracking the stars with incredible precision. Somehow to really understand the universe, you had to understand the celestial sphere. And then there was a huge paradigm shift in which
+
+220
+01:39:37,540 --> 01:40:05,910
+uh you know starting in the last couple hundred years you know okay so there's some stars out there but the really interesting questions are the small ones you know molecules and molecules are made of atoms and atoms are made of you know electrons and protons and then those are made of quarks and maybe they're so there's been this kind of march and they were going to shorter and shorter distances and now
+
+221
+01:40:06,600 --> 01:40:26,750
+Now we're back out to where, after a long route, we're back out to where the ancient Greeks were a thousand years. I think we understand some things that they didn't. But, you know, science doesn't...
+
+222
+01:40:27,460 --> 01:40:48,250
+always go, if you try to follow the truth, it doesn't always lead to where you think it's going to. So you gave adequate caveats about the possibility of it not being ripened, which I hugely appreciate. But just for the moment, assuming that this or some closely related idea is correct.
+
+223
+01:40:48,420 --> 01:41:13,200
+The idea would be that you could describe all the comings and goings, all the to and froings in the world around us would have a description on the celestial sphere using this conformal field theory description. There'd be an absolutely identical in terms of its predictions description, but the language would be radically different from the language that we've...
+
+224
+01:41:13,200 --> 01:41:46,110
+typically formulated the comings and goings within Newton or Einstein or quantum field theory. A wild repackaging of all the things we see around us in a different mathematical format, which contains the same information. I'd like to add one thing to connect to what we were saying a little earlier. There is a connection with experiment here.
+
+225
+01:41:46,440 --> 01:42:13,370
+And another thing that we showed is that Weinberg's soft graviton theorem is related to something called the gravitational memory effect. And LIGO hopes that they'll be able to measure that within five years of running.
+
+226
+01:42:13,410 --> 01:42:45,180
+of advanced LIGO. So we're going to see that. And certainly LISA, these gravity wave experiments in orbit, they're going to see that. And it's going to be, okay, I don't know. You don't know to see it, but it will be shocking if you don't see that. But this new way we have of understanding thing in this leading soft graviton theorem also makes a prediction for LIGO and for LISA.
+
+227
+01:42:45,250 --> 01:43:16,950
+And there was just and there's interest in measuring that. It's called spin memory. And and there was just a review published in the last year about what the prospects are for measuring this effect. And, you know, OK, it's maybe an order of magnitude harder than the leading term. And but seems quite.
+
+228
+01:43:17,830 --> 01:43:49,210
+Could be seen at LIGO. Seems like the thing, the kind of thing that might be seen, you know, in our lifetimes. Yeah. And at least it will be a very good place to see it. So we aren't assuming, you know, it's, you know, so there's a direct connection with observational, between these observational programs and cutting edge.
+
+229
+01:43:50,150 --> 01:44:15,350
+theoretical ideas about the quantum nature of space-time. And again, just for people who may not have heard of gravitational memory, the idea of being a gravitational wave when it rolls by can leave an imprint on the state of the geometry that it wafted through as opposed to the geometry returning to exactly what it was beforehand. Yeah, so another way of saying what you're saying, when a gravitational wave goes by...
+
+230
+01:44:15,650 --> 01:44:45,530
+space gets filled with a lot of these soft gravitons, which have no energy, but that's what the footprint is. So you're still in a vacuum because there's no energy there, but there's a bunch of soft gravitons around. Right, right. Beautiful. So I want to do two more things if you have patience before we wrap up. I'm fine. You and I, I don't know if you remember this, but you had dinner at
+
+231
+01:44:45,570 --> 01:45:01,910
+my apartment some years ago my wife yeah and the reason i bring it up is because you know in that kind of setting no one's listening and it turned out that we had radically different views on quantum mechanics
+
+232
+01:45:01,960 --> 01:45:25,500
+And you forcefully almost castigated me for some of the things that I say about quantum. There was a bottle of wine in between. There was a few bottles of wine involved. And so I'm just wondering, just to get a sense. So I still am of the mindset that the quantum measurement problem.
+
+233
+01:45:25,640 --> 01:45:48,160
+you know, this idea of, you know, how we go from, you know, the Schrodinger equation description of superpositions and the various weirdnesses that most people in our audience have at least heard about. It all relies upon this probability wave having, you know, non-zero support, non-zero values at different locations and one way of thinking about it. But when you make a measurement.
+
+234
+01:45:48,160 --> 01:46:10,300
+we all agree that you get one definite outcome so somehow there's a transition from the fuzzy haze of probabilities to the definite outcome of everyday experience and it feels to me and certainly many others that there's a real issue of trying to bridge the gap between those two descriptions because schrodinger's equation doesn't allow that to happen you seem to be less bothered
+
+235
+01:46:10,410 --> 01:46:40,060
+by at least my understanding from that many bottles of wine dinner was that you were less bothered than I was by that gap, if you will, in our understanding. Is that a correct assessment? Yeah, and I'll tell you why. You know, somebody was asking me about, this was a few years ago now, about building a quantum computer.
+
+236
+01:46:40,520 --> 01:47:11,070
+And they were, you know, the head of a big company and they wanted to build a quantum computer. And they asked me if it mattered whether they used the many worlds or the Copenhagen interpretation. Which should they be using many worlds or Copenhagen interpretation? I said, I promise you, if you have two teams and one of them uses many worlds and the other uses Copenhagen.
+
+237
+01:47:11,270 --> 01:47:38,110
+they're both going to come up with the same results. Of course, there might be better people on one team, but, you know, you don't need to know. So, and the people who, you know, outside the hall there, we've got the formula 16 digits of, you know, the anomalous.
+
+238
+01:47:38,340 --> 01:48:10,490
+Moment of the electron. Probably not 16. A lot, though, but 16? Yeah, if you include the... Not that it matters. Yeah, it depends on whether you're taking the minus two. Yeah, okay. Okay, but... The correction. Anyway, so there's been fantastic agreement between theory and experiment, and...
+
+239
+01:48:11,080 --> 01:48:43,610
+I know some of the theorists who did the calculation, and they never discussed whether they were using the many worlds or Copenhagen interpretation of quantum mechanics. Right. So to me, it's not a question that if somebody came to me and said, look, there's an experiment we can do, or even a Gedanken experiment we can do, and we need to...
+
+240
+01:48:43,690 --> 01:49:17,430
+say how we understand the collapse of the waveform, then I would be very interested. But to me, it's about the words that you say when you do the calculation. And we can use whatever words you want. At the end of the day, you come up with a number. And that's it. And, you know, people often make the statement, and I think,
+
+241
+01:49:17,890 --> 01:49:36,920
+I think in one of your books, you quote Feynman on this as saying that nobody understands quantum mechanics. But I don't agree with that. Okay, I guess I'm also disagreeing with Feynman.
+
+242
+01:49:37,890 --> 01:50:06,140
+If you can calculate to 14 decibels, to me, that's the definition of understanding something. And I wouldn't know how to say what was right unless one gave the right answer and the wrong answer. Now, that isn't to say that I think the questions are uninteresting. You know, there are lots of questions. I mean, philosophy is incredibly interesting. And I have friends with philosophers and I enjoy the discussions and they're like really interesting. But there's some questions that...
+
+243
+01:50:06,250 --> 01:50:36,280
+And we never are sure which one there are, right? I mean, it could be that for some funny reason, in some context, it does matter. It's especially, I think, it might be much more relevant when we want to talk about cosmology, the whole universe, when you can't have an external observer.
+
+244
+01:50:36,360 --> 01:51:00,220
+You know, I'm not going to be shocked if somebody tells me we need to have an interpretation of quantum mechanics to make some prediction. But so far, that hasn't happened. And so it's not that I don't like philosophy, but I, you know, it's interesting.
+
+245
+01:51:00,710 --> 01:51:22,590
+I am attracted to questions that I can have some hope of answering and that I can produce an answer that everybody will agree on. But I guess along those lines, two quick things. You know, there are proposed solutions to the measurement problem, which in principle do have an experimental.
+
+246
+01:51:22,590 --> 01:51:50,300
+footprint like for instance grw theory if you're familiar with this idea of putting spontaneous collapse theories uh changing the equations of quantum mechanics actually having an actual collapse of the wave function but describing that mathematically not just with words which you know at least in principle uh do yield testable consequences they're they're hard to test but at least they're testable but the other thing that comes to mind is and this is sort of the more important point
+
+247
+01:51:52,290 --> 01:52:15,160
+What's the goal of science? So you described it as, you know, once you can make predictions that match experiment to however many decimal points, you've kind of done it. I don't think there is a goal. I think there's scientists, but I don't think there's a goal of science because every scientist...
+
+248
+01:52:16,450 --> 01:52:30,910
+does and should have their own set of goals. Good. Some scientists want to cure diseases. They don't want to understand how the gene is.
+
+249
+01:52:31,300 --> 01:52:57,530
+the phenotypes of the gene or, you know, some, some scientists, you know, want to, you know, build supercomputers or make nano switches and others want to understand the interpretation of, of quantum mechanics and, and they're all, they're all good. And moreover, it's, I think it's really important that.
+
+250
+01:52:57,930 --> 01:53:20,220
+We don't have some scientists. This should be their goal. We're explorers, and every explorer should be exploring in a different direction. We don't want everybody going in this. I totally agree with that, and I appreciate that. So maybe I'll make it more specific. To the particular explorer that I'm looking at right now, angiostrometer, I would have thought.
+
+251
+01:53:20,330 --> 01:53:47,100
+that you wouldn't be satisfied with what amounts to an algorithm for getting a prediction from quantum mechanics. And you want to tell the story, the full narrative of what's going on. And without a solution to the measurement problem, you call it an interpretation, which to my mind kind of denigrates the problem a little bit. Oh, it's just an interpretation. But isn't it really part of the narrative that we would want to be able to tell?
+
+252
+01:53:47,140 --> 01:54:22,810
+So we have a complete story of what's going on? Well, of course, I think that the narratives I like to tell are the ones that are spun out of some hard calculation that nobody will dispute. And I want to know some things for sure. And of course, you know,
+
+253
+01:54:23,270 --> 01:54:51,670
+I, yeah, of course I spend lots of time, you know, I would, I spend lots of time thinking about all kinds of things that I won't be able to prove. And is it, what does many worlds really mean? Or what, you know, is that, is that, you know, and sort of in wonderment about it, but I don't, I don't think I'm ever going to have anything hard to say, you know, and, and.
+
+254
+01:54:52,770 --> 01:55:25,210
+And as you know, we spent many hours discussing it. So, you know, I, you know, enjoy talking about it. We're talking about it now. You know, I think it's interesting. And also, you know, what I've been doing recently, you know, everybody has a different way of their approaching science. You know, there's some people, you know,
+
+255
+01:55:25,770 --> 01:55:55,740
+What I've been doing recently with trying to take the holographic principle and apply it to flat space and not assume string theory, it's a very different game than many of my colleagues have been engaged in. And that is to start from some mathematically completely precise context of string theory and see what you can get out of that.
+
+256
+01:55:56,550 --> 01:56:23,230
+I'm exploring what happens if you give that up and start with some lesser set of things. And I'm not hoping to find string theory in principle could be a theory of everything. I'm not trying to find that. I'm not trying to find.
+
+257
+01:56:23,430 --> 01:56:43,870
+the theory of i mean i am i work on that sometimes but i'm not trying to find the theory of quantum gravity that describes our world i'm trying to understand what we know about our world um tells us about possibilities for quantum gravity and how far can we get you know
+
+258
+01:56:44,100 --> 01:57:10,270
+Yeah. Seems like we're getting farther than we have any right to, you know? Yeah. So, but getting back to the, you know, these are, these are interesting questions. They're not my questions and you, you about, you know, how the interpretation of quantum mechanics and the reason for that is I, I like to have, you know, the me that's not being interviewed by you when the screen goes off.
+
+259
+01:57:10,440 --> 01:57:29,820
+I'm going to be struggling with my equations in my paper and trying to get some, you know, results out of that, that from which I can say something, you know, really definite. Yeah. Yeah. Yeah, absolutely. And, and, you know, look, you know.
+
+260
+01:57:30,090 --> 01:57:56,860
+What you're doing is fascinating. I mean, it's unexpected, I think, to many of us that the words quantum mechanics and gravity in the same sentence might yield ideas that are at least within the ballpark of observational physics, which is a sort of wonderful linkage that we've all been searching for in one way or another for decades. So, look, it's been a fascinating conversation.
+
+261
+01:57:56,860 --> 01:58:19,000
+um if i didn't have to run i'd keep going for another hour or two so maybe we'll pick this up at some other point you know in public or maybe we'll get a couple more bottles of wine and continue the uh all right so thanks so much for joining us and it's been a great conversation okay no doubt we'll cross paths sometime soon yeah okay bye

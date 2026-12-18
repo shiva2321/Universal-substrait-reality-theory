@@ -1,0 +1,38 @@
+
+==============================================================================
+A. Gap from a hidden thickness d: waves confined across the medium
+==============================================================================
+  scalar wave, walls at 0 and d: transverse gaps m_n d = 3.1338, 6.2675, 9.4011, 12.5345, 15.6678  (n pi = 3.1416, 6.2832, ...)
+  tower ratios m_n/m_1 = 1.000, 2.000, 3.000, 4.000, 5.000
+  spin-1/2 wave confined by mass walls (M_out d = 200): m_n d = 1.5621, 4.6862, 7.8101, 10.9338  (bag limit (n+1/2) pi = 1.5708, 4.7124, ...)
+  tower ratios = 1.000, 3.000, 5.000, 6.999
+  dispersion along the medium E(k) vs sqrt(k^2 + m^2): max deviation 3.5e-07 -> exactly relativistic with the SAME c (gap from confinement keeps one light cone)
+  If the electron mass were this gap: d = 6.07e-13 m (spin-1/2) / 1.21e-12 m (scalar); first partner at 3.00 m_e = 1.53 MeV
+  No charged partner of the electron exists at 1.5 MeV: excited-electron searches exclude m(e*) < 103 GeV by pair production at LEP (PDG, typed from memory).
+  -> the electron cannot be the lowest mode of a trap whose size is its own Compton length; a geometric gap must be >= ~100 GeV, i.e. 2e5 x the electron mass.
+
+==============================================================================
+B. Muon/tau as overtones of the trapped electron wave?
+==============================================================================
+  E1 radiative rate of an excited trapped state (dipole ~ muon Compton length 1.87e-15 m): 1.5e+21 s^-1  (lifetime 6.5e-22 s)
+  measured: muon lives 2.197e-06 s and BR(mu -> e gamma) < 3.1e-13 -> rate < 1.4e-07 s^-1
+  overtone picture overshoots by 1e+28: generations are NOT overtones of one trap; they need a conserved label (a winding/topological number or a separate field) that forbids decay.
+  (Even a dipole 1000x smaller leaves 1e+22.)
+
+==============================================================================
+C. Light spin-1/2 modes on a pair of domain walls (Jackiw-Rebbi / Kaplan)
+==============================================================================
+  wall separation L (units 1/M):       2      4      6      8     10     12     14     16     18     20     22     24
+  lightest mass / M:               1.4e-01  1.8e-02  2.3e-03  3.1e-04  4.1e-05  5.4e-06  7.2e-07  9.6e-08  1.3e-08  1.7e-09  2.2e-10  3.0e-11
+  next level (heavy tower) / M:    1.001  1.001  1.001  1.001  1.001  1.001  1.001  1.001  1.001  1.001  1.001  1.002
+  fit: m_light = 1.00 M exp(-1.0101 M L)   (continuum overlap of the two Jackiw-Rebbi zero modes decays as e^-ML; the 1% excess slope is the lattice spacing a = 0.02/M)
+  electron/Planck = 4.2e-23 needs M L = 51.0; heavy tower stays at ~M: a 10^22 hierarchy from an O(50) number, no fine tuning
+  The light mode keeps E^2 = k^2 + m^2 (same construction as A) and is a spinor: spin 1/2.
+
+==============================================================================
+D. Spin carried by a trapped wave
+==============================================================================
+  scalar wave on a ring, angular momentum x frequency / energy (= spin per quantum, units hbar):
+   l=0: -0.000, l=1: 1.001, l=2: 2.003, l=3: 3.004
+  -> integer only (single-valued field); spin 1/2 cannot come from a trapped scalar wave.
+  A 2-component (Weyl/Dirac) wave turns into minus itself under a 2pi rotation: exp(-i pi sigma_z) = [-1. -1.] -> spin 1/2 is native to spinor waves (r41's Weyl modes).

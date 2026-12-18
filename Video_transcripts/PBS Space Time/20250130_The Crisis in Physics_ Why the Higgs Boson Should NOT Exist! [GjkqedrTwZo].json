@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "video_id": "GjkqedrTwZo",
+    "url": "https://www.youtube.com/watch?v=GjkqedrTwZo",
+    "title": "The Crisis in Physics: Why the Higgs Boson Should NOT Exist!",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1139,
+    "upload_date": "20250130",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 31.149,
+  "created_at": "2026-12-14T19:47:40.008159+00:00",
+  "text": "Thank you to Anydesk for supporting PBS. According to quantum physics, the universe should have collapsed on itself in the instant after the big bang due to all particles being 100 billion times heavier. But recent observations of the universe existing suggest that this may not have happened. Even more recent observations at the Large Hadron Collider have Failed to find out why. In particular, why the Higgs boson is light enough to allow the universe to exist. This is part of something known as the hierarchy problem, and some consider it to be the most important unsolved problem in physics. Hey everyone, quick update before we start. We've observed that the YouTube algorithm isn't promoting our episodes within the community as much, and so we're conducting an experiment. Over the next few episodes we'll test whether increasing likes and comments impacts sharing. If you'd like to be a data point in this experiment, hit like and or leave a comment. And if you're new and enjoying this, subscribe and please press the bell. We'll analyze the results and report back after a few episodes. The standard model of particle physics is a pretty humble name for one of the pinnacle achievements of 20th century physics. It takes the mathematical formalism of quantum field theory and uses it to describe every known particle in the universe. But when first developed, the standard model had a pretty major issue. In its early form, none of the particles, and even the matter particles, had any mass. A particle without mass is obliged to travel exactly at the speed of light all the time and never slower. The standard model predicted a universe in which all particles acted like radiation, which would imply no atoms or what we think of as matter. Maybe such a universe exists out there, but it's not this one. Apparently. The particles of matter, the electrons, quarks, etc, do have mass, so the builders of the standard model needed a mechanism to give it to them. And the best candidate for the job was a mechanism developed simultaneously by several people in the early 60s. That mechanism is driven by what we now call the Higgs field, after one of those several. With that field also came the inevitability of a new particle, the Higgs boson. Now, if we could just detect this particle, we would verify this mass-granting mechanism and wrap up the standard model. So, the Large Hadron Collider was built, fired up, and in 2012 the Higgs boson obediently appeared with the right mass to make sense of the masses of the other known particles. Nice work, standard model achieved. Of course, mysteries still remain. Dark matter, dark energy, the matter-antimatter asymmetry, neutrino masses, how gravity fits into the picture. Quite a few issues actually. But the discovery of the Higgs really did close out the standard model as a fully self-consistent theory. But there was one particular detail to sort out with regards to the Higgs. An eye to dot, so to speak. If the Higgs gives mass to the particles of the Standard Model, what gives mass to the Higgs? And more importantly, why does the Higgs have the specific mass that it does? It turns out that just as we needed the Higgs to explain the masses of the Standard Model particles, we needed a whole family of new particles to explain why the Higgs has its mass. In particular, why it has such a low mass in the range of the other Standard Model particles. So the LHC kept powering up. Physicists expected these new particles to pop out. But there was nothing. It's now been over a decade since the discovery of the Higgs boson, and it's the only new elementary particle that the LHC has found. This seems like a relatively minor problem, nothing that a little more theorizing can't fix. But it's considered such a serious issue by many that it's been called The crisis in physics. Today I want to convey why some think of this as such a big deal. It all comes down to one question. Why is the mass of the Higgs boson so small? In particular, why is it so much smaller than the current version of the standard model predicts it to be? This episode is a follow-on from our two recent ones on the quantum structure surrounding the electron and how that defines the electron's mass. If I stop making sense at any point today maybe go and check those out and come back or just absorb all the science words and hope for the best. Let's go step by step. First, the origin of mass. We covered how the Higgs field grants mass to the particles of matter a long time ago. For now, it's enough to know that due to the unusual nature of the Higgs field, it exists in a state of non-zero energy everywhere in the universe. Particles that interact with this field absorb some of that energy and this becomes their mass. Or at least part of it. Once a particle has mass from the Higgs field, it will also gain even more mass from the cloud of quantum fluctuations that surround the particle. We covered that in a lot of detail in the last episode in this series. The mass of the electron comes from both its so-called bare mass as well as the mass of the swarm of matter-antimatter pairs flickering around it. That leads to quantum corrections to the bare mass, resulting in what we call the dressed mass. Those quantum corrections come from literally every quantum field the particle can interact with, and every energy scale that these interactions can happen at. If we just keep adding up those quantum corrections with no upper limit to the energy scale, we get that the particle has infinite mass. Particles don't have infinite mass. So what's up? Well, it's possible to cancel out some of these quantum corrections because some of them add positive energy, some add negative energy. If the quantum corrections are basically random, then the cancellation in general won't be perfect except by extreme luck. So imagine we discover a particle that has a tiny mass, and we can only explain that tininess as being due to many enormous quantum corrections cancelling out almost perfectly by pure chance. That would seem... Unnatural. The mass should really be around the scale of the largest of those corrections. We also call such unnatural cancellations finely tuned because it seems like someone went in and twiddled the knobs of these otherwise unrelated quantum corrections to make the cancellation work. If we see that a particle's mass looks unnaturally small or finely tuned, we typically assume that we've missed something. And we're typically right. There are a few cases where we found some sort of new physics that enables the cancellation of those quantum corrections. This new physics typically works above a certain energy scale, suppressing quantum corrections above that scale. For a given particle, its mass will still receive contributions from random quantum corrections up to that scale. In general, this means the measured mass of any particle will be at around the energy scale where the new physics gets started with its cancellation. In the case of the electron, we figured out that most of the mass cancellation comes from a particular virtual interaction involving the electron's antimatter counterpart. This works all the way down to the low measured mass of the electron. See the previous episode for the DEETS. An important point is that this works for the electron because it's a spin-half particle, a fermion, which means that it has an antimatter counterpart to assist in its cancellation. More formally, the electron has an extra symmetry, chiral symmetry, that wants to pull the mass down to zero just as the quantum fluctuations want to increase it. So new physics that appears that a particular energy can give us a way to avoid piling on virtual mass up to infinity. This phenomenon is seen for other particles too. There are a couple of cases involving mesons, which are combinations of a quark and antiquark pair. For example, the kaon, which is a strange quark combined with either an up or a down quark. The masses of the kaon subtypes are very close to each other. However, when the kaon was first discovered, We tried to calculate that mass difference and found that it should be much larger than expected, and that large predicted mass difference was due to large quantum corrections. This felt unnatural, and so physicists guessed that there must be some unknown physics at a very particular lowish energy. To keep the K-on masses in check, they figured that the energy had to be a few giga electron volts. Shortly afterwards, the charm quark was discovered at 1.5 GeV, and adding the charm to the quantum correction calculations gave us the correct mass difference for the K-on. So new physics appeared at right around the necessary energy to protect the K-on from being unnatural. Something similar is true for the pion, another meson whose mass difference is protected by the rho meson, which has exactly the right energy to keep the pion in check. Okay, great. So if the particle mass is small, then we expect to find new physics at an energy scale not too much greater than the particle's mass in order to suppress large quantum corrections. Now back to the Higgs. The Higgs boson is particularly vulnerable to having its mass blown up because of its unusual status as the only spin-zero particle in the standard model. It doesn't have the natural protection that the electron and the quarks have by virtue of their additional symmetries. The Higgs is its own antiparticle, so it doesn't have the same self-cancelling virtual interactions as the electron, for example. Based on the standard model as we currently know it, there is no mechanism to protect the Higgs's low mass at any known energy. Now, we know that the standard model is for sure incomplete. It fails at a certain very high energy. That's the energy of the Planck scale, 10 to the power of 17 times more energetic than the Higgs boson. This is also the scale at which we think gravity and spacetime themselves become quantum. We don't know what happens above this scale, but At the very least we expect fluctuations so energetic that they curve the fabric of spacetime. For sure there could be mechanisms above that scale to prevent the Higgs mass from becoming literally infinite, but before we even get close to those we expect there to be fluctuations that should drive the Higgs mass close to the Planck scale. So maybe these extreme quantum corrections get eliminated by chance cancellations. But the chance to randomly tune that cancellation to one part in 100 million billion is low, to say the least. It would be the biggest fine-tuning problem in physics. Because of that, physicists expect that other non-random mechanisms are at work at lower energy scales to do the necessary cancellations. In the 1970s, physicists came up with an elegant system to do just that, called supersymmetry, or SUSI. SUSI postulates that every particle, both the fermions that constitute matter and the bosons that transmit forces, have a supersymmetric counterpart. For every fermion there's a supersymmetric boson, and for every boson a counterpart fermion. If these SUSI particles have the right energies, they cleanly cancel out the diverging quantum corrections of the Higgs. And to do the job that they needed for, the lightest of these SUSI particles would have to have masses not too much greater than the Higgs itself. In which case the LHC should have found them by now. Which it didn't. So what went wrong and what does it mean? First up, let me say that supersymmetry might still be right. The LHC has probed up to a particular energy range, and that includes the range where the most parsimonious version of SUSI was expected to reveal the first particles. But there still could be SUSI particles at higher energies, and those could still serve to protect the Higgs mass. The problem is that even if LHC finds its first SUSI particle in the next year, its mass will be too high to completely avoid some fine-tuning of the Higgs mass. This has led to a lot of effort to come up with new theories that explain the low mass of the Higgs. I can't go into them all now, so I'll just mention a couple of the prominent ones. There are various models that describe the Higgs as a composite particle arising from a slightly more complicated quantum field than the usual Higgs field, but which does the same job of granting mass. This field is fermionic, which means its excitations have spin half, and it behaves somewhat like the strong force in the way its particles bind via confinement in pairs to give the spin zero composite Higgs particle. But the mass of this particle is dynamical, meaning it arises from the interaction, not as a fundamental property of the individual particles. And those individual particles have their own tiny masses protected in the same way as other fermions. That means this composite Higgs is safe from being blown up in the same way that an elementary Higgs would be. This family of theories are called technicolor as a play on the color charge of the strong force, although this would really be a different force and field altogether. The idea of a composite Higgs isn't new, and it predates the so-called crisis in physics. In fact, many technicolor models were ruled out by the discovery of the Higgs, and more have been ruled out since. However, there are still versions that could work and perhaps solve the hierarchy problem. Maybe the most controversial solution is that it's genuinely, crazily unlikely to have such a small Higgs mass. Maybe those random cancellations really did happen to line up just by chance. Well, if this were the only universe, then that would indeed be a ridiculous stroke of good fortune. But what if there are many universes, each with a slightly different physics, and so the Higgs mass takes on different values across this multiverse? Most of these universes would have a Higgs particle with a ginormous mass and these would instantly collapse. Only a few would last any time at all. And there'd be fewer still with a Higgs mass and other standard model parameters that were amenable to the formation of stars and planets and life. And if that's the case, well, which universe do you think that we'd find ourselves in? One that can produce us, probably. This is the so-called anthropic principle, and it's a perfectly reasonable argument. It's also strongly disliked by many physicists because it means that the whole idea of naturalness sort of dies as a tool for advancing physics. We've talked about the anthropic principle before and we will again. It's a deep subject and often mischaracterized. And that's why I won't say any more about it now. The Higgs hierarchy problem is actually just one facet of a more global hierarchy problem related to other extreme differences in the scales of nature. The difference between the Higgs mass and the Planck scale, but also the difference between the strength of gravity and the strength of the quantum forces, and the weakness of dark energy compared to the theoretical prediction from, again, the expected large quantum fluctuations approaching the Planck scale. In upcoming videos we'll talk more about the hierarchy problem and why it's considered such a deep mystery and why it may point the way to even deeper physics. In the meantime, let's just be grateful for the lightness of the Higgs boson which apparently did not port the Big Bang and re-collapse spacetime. Thank you to Anydesk for supporting PBS. Scientists often find themselves in some of the remote corners of the world, and whether you're in a remote location or just working from home, the need for reliable, secure communication and data transfer remains important. With Anydesk, file transfer functionality allows for fast, secure and direct file transfers, bypassing the cloud entirely. With coverage all over the world, AnyDesk remains fast and reliable with over 99% uptime. And when you're working on that groundbreaking research, you don't want any distractions. Thankfully, AnyDesk features a clean user interface and a simple user experience as well as compatibility across multiple computing and mobile platforms. So even if your astronomical data set is still running on Windows XP9, AnyDesk still has you covered with backwards compatibility. Anydesk is available for personal use, but if your research requires a lot of global communication, Anydesk offers custom-tailored business plans. To learn more about Anydesk, go to anydesk.com or check out the link in the description. Hey everyone, before we go, we wanted to let you know we're celebrating the 50th anniversary of the Space Shuttle patent with some limited edition merch in the merch store. There's multicolored hoodies and t-shirts featuring the original patent, the first ever spacetime notebook, as well as a re-release of the multifunctional spacetime pen in new colors. You can check it out at pbsspacetime.com slash shop. There's a link in the description.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 21.75,
+      "text": "Thank you to Anydesk for supporting PBS. According to quantum physics, the universe should have collapsed on itself in the instant after the big bang due to all particles being 100 billion times heavier. But recent observations of the universe existing suggest that this may not have happened. Even more recent observations at the Large Hadron Collider have"
+    },
+    {
+      "start": 21.86,
+      "end": 55.55,
+      "text": "Failed to find out why. In particular, why the Higgs boson is light enough to allow the universe to exist. This is part of something known as the hierarchy problem, and some consider it to be the most important unsolved problem in physics. Hey everyone, quick update before we start. We've observed that the YouTube algorithm isn't promoting our episodes within the community as much, and so we're conducting an experiment."
+    },
+    {
+      "start": 55.65,
+      "end": 84.75,
+      "text": "Over the next few episodes we'll test whether increasing likes and comments impacts sharing. If you'd like to be a data point in this experiment, hit like and or leave a comment. And if you're new and enjoying this, subscribe and please press the bell. We'll analyze the results and report back after a few episodes. The standard model of particle physics is a pretty humble name for one of the pinnacle achievements of 20th century physics."
+    },
+    {
+      "start": 84.75,
+      "end": 109.47,
+      "text": "It takes the mathematical formalism of quantum field theory and uses it to describe every known particle in the universe. But when first developed, the standard model had a pretty major issue. In its early form, none of the particles, and even the matter particles, had any mass. A particle without mass is obliged to travel exactly at the speed of light all the time and never slower."
+    },
+    {
+      "start": 109.99,
+      "end": 133.85,
+      "text": "The standard model predicted a universe in which all particles acted like radiation, which would imply no atoms or what we think of as matter. Maybe such a universe exists out there, but it's not this one. Apparently. The particles of matter, the electrons, quarks, etc, do have mass, so the builders of the standard model needed a mechanism to give it to them."
+    },
+    {
+      "start": 134.09,
+      "end": 159.9,
+      "text": "And the best candidate for the job was a mechanism developed simultaneously by several people in the early 60s. That mechanism is driven by what we now call the Higgs field, after one of those several. With that field also came the inevitability of a new particle, the Higgs boson. Now, if we could just detect this particle, we would verify this mass-granting mechanism and wrap up the standard model."
+    },
+    {
+      "start": 160.55,
+      "end": 185.82,
+      "text": "So, the Large Hadron Collider was built, fired up, and in 2012 the Higgs boson obediently appeared with the right mass to make sense of the masses of the other known particles. Nice work, standard model achieved. Of course, mysteries still remain. Dark matter, dark energy, the matter-antimatter asymmetry, neutrino masses, how gravity fits into the picture."
+    },
+    {
+      "start": 186.09,
+      "end": 200.79,
+      "text": "Quite a few issues actually. But the discovery of the Higgs really did close out the standard model as a fully self-consistent theory. But there was one particular detail to sort out with regards to the Higgs. An eye to dot, so to speak."
+    },
+    {
+      "start": 201.22,
+      "end": 228.61,
+      "text": "If the Higgs gives mass to the particles of the Standard Model, what gives mass to the Higgs? And more importantly, why does the Higgs have the specific mass that it does? It turns out that just as we needed the Higgs to explain the masses of the Standard Model particles, we needed a whole family of new particles to explain why the Higgs has its mass. In particular, why it has such a low mass in the range of the other Standard Model particles."
+    },
+    {
+      "start": 228.61,
+      "end": 259.03,
+      "text": "So the LHC kept powering up. Physicists expected these new particles to pop out. But there was nothing. It's now been over a decade since the discovery of the Higgs boson, and it's the only new elementary particle that the LHC has found. This seems like a relatively minor problem, nothing that a little more theorizing can't fix. But it's considered such a serious issue by many that it's been called"
+    },
+    {
+      "start": 259.08,
+      "end": 285.95,
+      "text": "The crisis in physics. Today I want to convey why some think of this as such a big deal. It all comes down to one question. Why is the mass of the Higgs boson so small? In particular, why is it so much smaller than the current version of the standard model predicts it to be? This episode is a follow-on from our two recent ones on the quantum structure surrounding the electron and how that defines the electron's mass."
+    },
+    {
+      "start": 286.05,
+      "end": 298.36,
+      "text": "If I stop making sense at any point today maybe go and check those out and come back or just absorb all the science words and hope for the best. Let's go step by step."
+    },
+    {
+      "start": 298.44,
+      "end": 321.56,
+      "text": "First, the origin of mass. We covered how the Higgs field grants mass to the particles of matter a long time ago. For now, it's enough to know that due to the unusual nature of the Higgs field, it exists in a state of non-zero energy everywhere in the universe. Particles that interact with this field absorb some of that energy and this becomes their mass. Or at least part of it."
+    },
+    {
+      "start": 322.09,
+      "end": 350.36,
+      "text": "Once a particle has mass from the Higgs field, it will also gain even more mass from the cloud of quantum fluctuations that surround the particle. We covered that in a lot of detail in the last episode in this series. The mass of the electron comes from both its so-called bare mass as well as the mass of the swarm of matter-antimatter pairs flickering around it. That leads to quantum corrections to the bare mass, resulting in what we call the dressed mass."
+    },
+    {
+      "start": 350.66,
+      "end": 373.59,
+      "text": "Those quantum corrections come from literally every quantum field the particle can interact with, and every energy scale that these interactions can happen at. If we just keep adding up those quantum corrections with no upper limit to the energy scale, we get that the particle has infinite mass. Particles don't have infinite mass. So what's up?"
+    },
+    {
+      "start": 374.02,
+      "end": 403.64,
+      "text": "Well, it's possible to cancel out some of these quantum corrections because some of them add positive energy, some add negative energy. If the quantum corrections are basically random, then the cancellation in general won't be perfect except by extreme luck. So imagine we discover a particle that has a tiny mass, and we can only explain that tininess as being due to many enormous quantum corrections cancelling out almost perfectly by pure chance. That would seem..."
+    },
+    {
+      "start": 403.69,
+      "end": 430.46,
+      "text": "Unnatural. The mass should really be around the scale of the largest of those corrections. We also call such unnatural cancellations finely tuned because it seems like someone went in and twiddled the knobs of these otherwise unrelated quantum corrections to make the cancellation work. If we see that a particle's mass looks unnaturally small or finely tuned, we typically assume that we've missed something."
+    },
+    {
+      "start": 430.63,
+      "end": 452.77,
+      "text": "And we're typically right. There are a few cases where we found some sort of new physics that enables the cancellation of those quantum corrections. This new physics typically works above a certain energy scale, suppressing quantum corrections above that scale. For a given particle, its mass will still receive contributions from random quantum corrections up to that scale."
+    },
+    {
+      "start": 452.77,
+      "end": 461.63,
+      "text": "In general, this means the measured mass of any particle will be at around the energy scale where the new physics gets started with its cancellation."
+    },
+    {
+      "start": 462.53,
+      "end": 489.31,
+      "text": "In the case of the electron, we figured out that most of the mass cancellation comes from a particular virtual interaction involving the electron's antimatter counterpart. This works all the way down to the low measured mass of the electron. See the previous episode for the DEETS. An important point is that this works for the electron because it's a spin-half particle, a fermion, which means that it has an antimatter counterpart to assist in its cancellation."
+    },
+    {
+      "start": 489.35,
+      "end": 508.73,
+      "text": "More formally, the electron has an extra symmetry, chiral symmetry, that wants to pull the mass down to zero just as the quantum fluctuations want to increase it. So new physics that appears that a particular energy can give us a way to avoid piling on virtual mass up to infinity."
+    },
+    {
+      "start": 508.87,
+      "end": 529.01,
+      "text": "This phenomenon is seen for other particles too. There are a couple of cases involving mesons, which are combinations of a quark and antiquark pair. For example, the kaon, which is a strange quark combined with either an up or a down quark. The masses of the kaon subtypes are very close to each other. However, when the kaon was first discovered,"
+    },
+    {
+      "start": 529.01,
+      "end": 555.99,
+      "text": "We tried to calculate that mass difference and found that it should be much larger than expected, and that large predicted mass difference was due to large quantum corrections. This felt unnatural, and so physicists guessed that there must be some unknown physics at a very particular lowish energy. To keep the K-on masses in check, they figured that the energy had to be a few giga electron volts."
+    },
+    {
+      "start": 556.49,
+      "end": 576.51,
+      "text": "Shortly afterwards, the charm quark was discovered at 1.5 GeV, and adding the charm to the quantum correction calculations gave us the correct mass difference for the K-on. So new physics appeared at right around the necessary energy to protect the K-on from being unnatural."
+    },
+    {
+      "start": 576.74,
+      "end": 602.11,
+      "text": "Something similar is true for the pion, another meson whose mass difference is protected by the rho meson, which has exactly the right energy to keep the pion in check. Okay, great. So if the particle mass is small, then we expect to find new physics at an energy scale not too much greater than the particle's mass in order to suppress large quantum corrections. Now back to the Higgs."
+    },
+    {
+      "start": 602.5,
+      "end": 626.11,
+      "text": "The Higgs boson is particularly vulnerable to having its mass blown up because of its unusual status as the only spin-zero particle in the standard model. It doesn't have the natural protection that the electron and the quarks have by virtue of their additional symmetries. The Higgs is its own antiparticle, so it doesn't have the same self-cancelling virtual interactions as the electron, for example."
+    },
+    {
+      "start": 626.82,
+      "end": 656.57,
+      "text": "Based on the standard model as we currently know it, there is no mechanism to protect the Higgs's low mass at any known energy. Now, we know that the standard model is for sure incomplete. It fails at a certain very high energy. That's the energy of the Planck scale, 10 to the power of 17 times more energetic than the Higgs boson. This is also the scale at which we think gravity and spacetime themselves become quantum. We don't know what happens above this scale, but"
+    },
+    {
+      "start": 656.61,
+      "end": 677.08,
+      "text": "At the very least we expect fluctuations so energetic that they curve the fabric of spacetime. For sure there could be mechanisms above that scale to prevent the Higgs mass from becoming literally infinite, but before we even get close to those we expect there to be fluctuations that should drive the Higgs mass close to the Planck scale."
+    },
+    {
+      "start": 677.38,
+      "end": 705.75,
+      "text": "So maybe these extreme quantum corrections get eliminated by chance cancellations. But the chance to randomly tune that cancellation to one part in 100 million billion is low, to say the least. It would be the biggest fine-tuning problem in physics. Because of that, physicists expect that other non-random mechanisms are at work at lower energy scales to do the necessary cancellations."
+    },
+    {
+      "start": 705.86,
+      "end": 734.84,
+      "text": "In the 1970s, physicists came up with an elegant system to do just that, called supersymmetry, or SUSI. SUSI postulates that every particle, both the fermions that constitute matter and the bosons that transmit forces, have a supersymmetric counterpart. For every fermion there's a supersymmetric boson, and for every boson a counterpart fermion. If these SUSI particles have the right energies, they cleanly cancel out the diverging quantum corrections of the Higgs."
+    },
+    {
+      "start": 735.49,
+      "end": 753.95,
+      "text": "And to do the job that they needed for, the lightest of these SUSI particles would have to have masses not too much greater than the Higgs itself. In which case the LHC should have found them by now. Which it didn't. So what went wrong and what does it mean?"
+    },
+    {
+      "start": 754.25,
+      "end": 769.56,
+      "text": "First up, let me say that supersymmetry might still be right. The LHC has probed up to a particular energy range, and that includes the range where the most parsimonious version of SUSI was expected to reveal the first particles."
+    },
+    {
+      "start": 769.67,
+      "end": 797.02,
+      "text": "But there still could be SUSI particles at higher energies, and those could still serve to protect the Higgs mass. The problem is that even if LHC finds its first SUSI particle in the next year, its mass will be too high to completely avoid some fine-tuning of the Higgs mass. This has led to a lot of effort to come up with new theories that explain the low mass of the Higgs. I can't go into them all now, so I'll just mention a couple of the prominent ones."
+    },
+    {
+      "start": 797.99,
+      "end": 825.4,
+      "text": "There are various models that describe the Higgs as a composite particle arising from a slightly more complicated quantum field than the usual Higgs field, but which does the same job of granting mass. This field is fermionic, which means its excitations have spin half, and it behaves somewhat like the strong force in the way its particles bind via confinement in pairs to give the spin zero composite Higgs particle."
+    },
+    {
+      "start": 825.73,
+      "end": 846.84,
+      "text": "But the mass of this particle is dynamical, meaning it arises from the interaction, not as a fundamental property of the individual particles. And those individual particles have their own tiny masses protected in the same way as other fermions. That means this composite Higgs is safe from being blown up in the same way that an elementary Higgs would be."
+    },
+    {
+      "start": 847.21,
+      "end": 875.55,
+      "text": "This family of theories are called technicolor as a play on the color charge of the strong force, although this would really be a different force and field altogether. The idea of a composite Higgs isn't new, and it predates the so-called crisis in physics. In fact, many technicolor models were ruled out by the discovery of the Higgs, and more have been ruled out since. However, there are still versions that could work and perhaps solve the hierarchy problem."
+    },
+    {
+      "start": 876.77,
+      "end": 899.07,
+      "text": "Maybe the most controversial solution is that it's genuinely, crazily unlikely to have such a small Higgs mass. Maybe those random cancellations really did happen to line up just by chance. Well, if this were the only universe, then that would indeed be a ridiculous stroke of good fortune."
+    },
+    {
+      "start": 899.3,
+      "end": 918.2,
+      "text": "But what if there are many universes, each with a slightly different physics, and so the Higgs mass takes on different values across this multiverse? Most of these universes would have a Higgs particle with a ginormous mass and these would instantly collapse. Only a few would last any time at all."
+    },
+    {
+      "start": 918.31,
+      "end": 937.59,
+      "text": "And there'd be fewer still with a Higgs mass and other standard model parameters that were amenable to the formation of stars and planets and life. And if that's the case, well, which universe do you think that we'd find ourselves in? One that can produce us, probably."
+    },
+    {
+      "start": 937.7,
+      "end": 959.48,
+      "text": "This is the so-called anthropic principle, and it's a perfectly reasonable argument. It's also strongly disliked by many physicists because it means that the whole idea of naturalness sort of dies as a tool for advancing physics. We've talked about the anthropic principle before and we will again. It's a deep subject and often mischaracterized."
+    },
+    {
+      "start": 959.56,
+      "end": 987.2,
+      "text": "And that's why I won't say any more about it now. The Higgs hierarchy problem is actually just one facet of a more global hierarchy problem related to other extreme differences in the scales of nature. The difference between the Higgs mass and the Planck scale, but also the difference between the strength of gravity and the strength of the quantum forces, and the weakness of dark energy compared to the theoretical prediction from, again, the expected large quantum fluctuations approaching the Planck scale."
+    },
+    {
+      "start": 987.2,
+      "end": 1004.86,
+      "text": "In upcoming videos we'll talk more about the hierarchy problem and why it's considered such a deep mystery and why it may point the way to even deeper physics. In the meantime, let's just be grateful for the lightness of the Higgs boson which apparently did not port the Big Bang and re-collapse spacetime."
+    },
+    {
+      "start": 1005.32,
+      "end": 1027.71,
+      "text": "Thank you to Anydesk for supporting PBS. Scientists often find themselves in some of the remote corners of the world, and whether you're in a remote location or just working from home, the need for reliable, secure communication and data transfer remains important. With Anydesk, file transfer functionality allows for fast, secure and direct file transfers, bypassing the cloud entirely."
+    },
+    {
+      "start": 1027.94,
+      "end": 1057.47,
+      "text": "With coverage all over the world, AnyDesk remains fast and reliable with over 99% uptime. And when you're working on that groundbreaking research, you don't want any distractions. Thankfully, AnyDesk features a clean user interface and a simple user experience as well as compatibility across multiple computing and mobile platforms. So even if your astronomical data set is still running on Windows XP9, AnyDesk still has you covered with backwards compatibility."
+    },
+    {
+      "start": 1057.67,
+      "end": 1072.47,
+      "text": "Anydesk is available for personal use, but if your research requires a lot of global communication, Anydesk offers custom-tailored business plans. To learn more about Anydesk, go to anydesk.com or check out the link in the description."
+    },
+    {
+      "start": 1072.47,
+      "end": 1099.58,
+      "text": "Hey everyone, before we go, we wanted to let you know we're celebrating the 50th anniversary of the Space Shuttle patent with some limited edition merch in the merch store. There's multicolored hoodies and t-shirts featuring the original patent, the first ever spacetime notebook, as well as a re-release of the multifunctional spacetime pen in new colors. You can check it out at pbsspacetime.com slash shop. There's a link in the description."
+    }
+  ]
+}

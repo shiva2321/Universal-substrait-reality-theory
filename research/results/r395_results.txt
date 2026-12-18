@@ -1,0 +1,42 @@
+mean DM density today: 2.261e-27 kg/m^3 (=1.269e+00 GeV/m^3)
+
+[1] Condensation radius (isothermal halo, kT=m sigma^2, BEC if n lambda^3>2.612)
+   r_c scales as sigma^-1/2 m^-2, so galaxy(150 km/s) vs cluster(1000 km/s) differ by only 2.58
+   m= 0.6 eV: dwarf(30)=   21245 kpc  L*(150)=    9501 kpc  cluster(1000)=    3680 kpc
+   m= 1.0 eV: dwarf(30)=    7648 kpc  L*(150)=    3420 kpc  cluster(1000)=    1325 kpc
+   m= 2.0 eV: dwarf(30)=    1912 kpc  L*(150)=     855 kpc  cluster(1000)=     331 kpc
+   m= 3.0 eV: dwarf(30)=     850 kpc  L*(150)=     380 kpc  cluster(1000)=     147 kpc
+   m= 5.0 eV: dwarf(30)=     306 kpc  L*(150)=     137 kpc  cluster(1000)=      53 kpc
+   m= 8.0 eV: dwarf(30)=     120 kpc  L*(150)=      53 kpc  cluster(1000)=      21 kpc
+   m=12.0 eV: dwarf(30)=      53 kpc  L*(150)=      24 kpc  cluster(1000)=       9 kpc
+   window with galaxy condensed out to 60 kpc AND cluster condensed only inside 300 kpc: m = 2.1 - 7.5 eV
+   same but cluster condensed only inside 100 kpc: m = 3.6 - 7.5 eV
+
+[2] Self-interaction needed to reach equilibrium (Gamma*t>=1, Gamma=rho (sigma/m) v)
+   L* galaxy @10 kpc  rho=5.64e-22 kg/m^3  need sigma/m >= 2.65e-02 m^2/kg = 0.27 cm^2/g
+   dwarf @3 kpc       rho=2.50e-22 kg/m^3  need sigma/m >= 2.98e-01 m^2/kg = 2.98 cm^2/g
+   cluster limits (Bullet Cluster etc., LITERATURE, recalled): sigma/m < ~0.5-1 cm^2/g at v~1000 km/s
+
+[3] Free streaming of a light DM particle (cold requirement)
+   comoving free-streaming length = 9.08e+05 Mpc x (v0/c)
+   to keep it below 0.1 Mpc need v0 < 33.0 m/s (today-equivalent)
+   a thermal relic (T~1.9 K => 1.7e-4 eV), m=1 eV has v0/c~3T/m=5.1e-04 -> lambda_fs ~ 463 Mpc (hot DM, ruled out)
+   => a 1-10 eV condensate must be made cold/coherent (axion-like), not thermal: one more hidden requirement
+
+[4] Frozen flow / any pressureless fluid with sound speed c_s: Jeans comoving k_J = sqrt(1.5) a H /c_s
+   CMB-peak scale 0.2/Mpc at equality       need c_s < 1.90e+07 m/s (= 6.3e-02 c)
+   Lyman-alpha 10 h/Mpc at z=3              need c_s < 1.40e+04 m/s (= 4.7e-05 c)
+   cluster scale 1/Mpc at z=1               need c_s < 7.39e+04 m/s (= 2.5e-04 c)
+   a medium whose perturbations move at c (c_s=c) has k_J ~ horizon: no structure growth. So frozen flow must have c_s ~ 0 AND P=0: that is already cold dark matter.
+
+[5] Excess grains
+   Planck density 5.16e+96 kg/m^3; DM/Planck = 4.4e-124  (one extra grain in 10^123)
+   in the flow rule only lumps (energy) source the flow (E150); the medium's own density does not (E190-193: bag pressure has rho+P=0, so a uniform excess acts like Lambda, not dust).
+
+[6] Point defects as DM (Kibble, ONE per horizon at formation = upper bound)
+   needed rho_DM/s = 4.39e-10 GeV
+   M=T_f=1e+19 GeV: Kibble rho/s=2.20e+20 GeV -> over the observed (x5.0e+29)
+   M=T_f=1e+15 GeV: Kibble rho/s=2.20e+04 GeV -> over the observed (x5.0e+13)
+   M=T_f=1e+11 GeV: Kibble rho/s=2.20e-12 GeV -> under the observed (x5.0e-03)
+   M=T_f=1e+07 GeV: Kibble rho/s=2.20e-28 GeV -> under the observed (x5.0e-19)
+   M=T_f that gives exactly the observed amount: 3.8e+11 GeV (~8 orders below Planck mass); Planck-mass defects need dilution of 10^30

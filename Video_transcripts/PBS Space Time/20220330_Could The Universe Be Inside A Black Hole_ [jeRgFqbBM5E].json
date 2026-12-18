@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "video_id": "jeRgFqbBM5E",
+    "url": "https://www.youtube.com/watch?v=jeRgFqbBM5E",
+    "title": "Could The Universe Be Inside A Black Hole?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 780,
+    "upload_date": "20220330",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 12.238,
+  "created_at": "2026-12-14T20:21:40.047236+00:00",
+  "text": "What is inside a black hole? Inevitable crushing doom? Gateways to other universes? Weird multidimensional libraries? If you've ever wanted to know then you might be in luck. Some physicists have argued that you are inside a black hole right now. Einstein's ridiculously successful general theory of relativity has never failed. But we know it must fail, at the centers of black holes and at the big bang. Both of these involve matter being packed to infinite densities. They are singularities where the mathematics of GR breaks down. Well it turns out that black holes and the big bang have more in common than vexing Einstein. They have mathematical similarities to each other that have led some physicists to believe that the big bang is in fact the singularity of an absurdly gigantic black hole. Let's figure out how crazy this proposition really is. First up, black holes. Collapse any chunk of matter far enough and it gets stuck in its own gravity. In general relativity that looks like a point of infinite density surrounded by an event horizon. We can think of the event horizon as the surface where the flow of space is like a river moving at the speed of light. Nothing can swim against that flow. From the outside, the black hole looks like an orb of blackness at a particular location in space due to the fact that nothing, not even light, can travel back out from below the event horizon. The universe also has a singularity and an event horizon. The singularity is the Big Bang. Which we think of as a point in time at the beginning of the universe when all matter was compressed to infinite density and all points in space overlapped. From the Big Bang space expanded and it's still expanding. That expansion gives us our event horizon. If space is expanding evenly everywhere, then there are distant regions of the universe that are being propelled away from us faster than the speed of light. That means there's a surface at a particular distance that represents the limit of our observations, in that we can never know about any event that happens beyond that surface. This is the cosmological event horizon. Now, it's somewhat more complicated. For example, we're still receiving light from objects that are now beyond that horizon because it was emitted by those objects before they crossed the horizon. Also, the accelerating expansion of the universe means that the cosmological event horizon is closer to us than the spot where the recession equals the speed of light. But the effects are the same. No events that happen now beyond that horizon can ever be seen. Complications aside, there are striking similarities between the black hole and the universe. The obvious difference is that the black hole singularity seems to us to be a point of infinite density in space, while the Big Bang singularity is a time of infinite density that included all space. But actually that difference isn't as different as it sounds. Both the big bang and the black hole singularities do occupy all space. The difference is that the big bang singularity exists in the past for all of space, while the black hole singularity exists in the future for all of the black hole's space. Okay, now that last part probably needs a little more explanation. We've talked about an idea called geodesic incompleteness in a couple of episodes, in our recent one on the center of the universe, and also when we asked what happened before the Big Bang. We're going to need that idea again, so here's a refresher. In general relativity, objects that are not being acted on by a force follow something called a geodesic. These are just the straightest paths that can be taken through a curved spacetime. In a sense, geodesics form the grid that defines the fabric of spacetime. It's possible to define a geodesic at some point in space and time, say the arc of a ball thrown through the air. Then you can trace that geodesic forwards and backwards. That trace will define the path of the thrown ball, but you can also extrapolate beyond the ball's trajectory. That would be the path that the ball would follow if it could pass through the planet. Or the path through the ground that could have brought the ball to its current position. And you can keep tracing the geodesic into the infinite future or all the way back to the Big Bang. It's defined for all past and future times independently of the ball. Geodesics generally don't just end except at singularities. In fact, in general relativity, singularities are defined as the endpoints of geodesics. All geodesics in the universe come together and terminate at the Big Bang. We call the Big Bang a past, space-like singularity because it occupies all space. In the past. A black hole contains a future space-like singularity, which means that all geodesics within a black hole's spacetime end at the singularity in the future. No, that doesn't mean that you are doomed to be crushed by a black hole. I mean you might, but you might not. The black hole singularity is the all-encompassing future for the spacetime that lives beneath the event horizon in the same way that the big bang is the encompassing past for the outside universe. So the black hole and the big bang singularities are starting to look more alike, with the difference being their residence in the future versus the past, and the fact that black holes are embedded within a greater universe while the big bang is the entire universe. How do we make a black hole look more like a universe? We'll need to make the black hole interior mathematically indistinguishable from a universe for somebody inside that black hole. The first step is to send that singularity to the past. A time-reversed black hole is easy enough. It's a white hole. And it's a valid solution to the Einstein equations. Naturally, we've discussed these before. The past space-like singularity of the white hole is surrounded by an event horizon that is the opposite to the black hole event horizon. It can only be crossed from the inside to the outside. Space flows at the speed of light across the event horizon from within. That's starting to look like our universe. A past space-like singularity and an event horizon that can't be crossed from the outside. But there still is an outside in which the white hole just appears as a bright but localized point in space. The outside region doesn't share the same singularity origin as the white hole. On the other hand, anyone inside the white hole wouldn't know that. So could they be fooled into thinking that they are in a regular universe? At first glance, despite the similarities, the interior of the white hole looks nothing like our universe. Now, the white hole was discovered by messing around with the coordinates of the OG black hole solution by Carl Schwarzschild. The same trick gave us wormholes and mirror universes, and we mapped those weird spaces in a previous episode. The interior of this type of white hole looks nothing like our universe. For one thing, it's made of pure spacetime, no matter included, and it's highly inhomogeneous. The curvature changes dramatically as you approach the singularity. But our universe appears to be highly homogeneous. Matter and energy are very evenly spread out. And it was even more evenly spread out in the early universe, and the spacetime curvature is nearly flat, so no crazy tidal forces like in a white or black hole. The spacetime of our universe is well described by the Friedman-Lemaître-Robertson-Walker metric, which we also talked about in the Center of the Universe episode. But there's actually a way to fit an FLRW metric inside a black hole white hole so those inside couldn't tell the difference. The first realistic mathematical description of a black hole formation was discovered in 1939 by Robert Oppenheimer of atomic bomb fame, along with his student Hartland Snyder. They approximated the collapse of a star by modeling it as a spherical cloud of matter with a perfectly homogeneous density and zero pressure. The thing collapses under its own gravity and an event horizon forms around it. But within the collapsing cloud, the matter remains homogeneous and the spacetime is flat until it becomes a singularity. Now, real stars don't look like this. They get denser towards the center and have plenty of pressure. But the Oppenheimer-Snyder solution gave our first insights into black hole formation. And it also showed another weird property. This assumption of homogeneity and zero pressure was the same assumption that Alexander Friedman made when he first solved the Einstein equations for the whole universe. And it's the assumption behind the FLRW metric. In fact, you can describe the spacetime of a collapsing star by patching one of these FLRW metrics inside a Schwarzschild metric for a black hole. And that's true even after the black hole's event horizon forms. So you can have what looks like a black hole from the outside, but looks like comfortably flat space inside the still collapsing star. If it works for the black hole, Then it should work for the white hole. Just flip the time axis and you have a white hole containing a bubble of expanding space that looks much like our universe. If such a white hole was big enough, it could look exactly like our universe. This was the basic proposal by Indian physicist Raj Patria in his black hole cosmology hypothesis back in 1972. As far as I've been able to tell, no one has convincedly shown that this can't be true. There's also the idea that universes are born as white holes produced after the collapse of a black hole. That's Cosmological Natural Selection by Lee Smolin. And yeah, we did an episode. In that case, black holes don't form singularities but rather bounce back outward to create new spacetimes from the resulting white hole, which itself creates new black holes, etc. Okay, so we need one last ingredient to be able to answer maybe to the question that we started with. Are we in a black hole? In 1999 Stephen Hawking showed that if a black hole is leaking its mass via Hawking radiation in perfect equilibrium with the radiation that it absorbs, for example from the cosmic microwave background, then the line between the white hole and the black hole becomes unclear that they could be the same object. If you lump all of this together, a very specific construction for white holes to make them look like our universe from within And Hawking's argument that equates white holes with black holes, then there's a roundabout way to argue that we might not not be in a black hole. So is the universe a black hole or a white hole? Well, probably not. But not absolutely not. There's no good reason to believe that this is the case, and so we shouldn't believe that the universe is a black hole. We need some deeper explanatory value to this hypothesis to really take it seriously. Cosmological natural selection might be a path to that, but we also need some evidence for that in order to proceed. However, if we are in a black hole then there is a huge upside. We now know what the interior of a black hole looks like. It looks like this. And there are indeed libraries in this black hole. Perhaps one day one of the books in these libraries will also answer the next question. If we're within the event horizon of a black-slash-white hole, what's on the outside? Maybe a universe inhabited by people asking the same question with the same answer that they are in a black hole, and so on ad infinitum in a series of black holes forming an infinitely nested spacetime.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 24.73,
+      "text": "What is inside a black hole? Inevitable crushing doom? Gateways to other universes? Weird multidimensional libraries? If you've ever wanted to know then you might be in luck. Some physicists have argued that you are inside a black hole right now. Einstein's ridiculously successful general theory of relativity has never failed."
+    },
+    {
+      "start": 24.77,
+      "end": 37.02,
+      "text": "But we know it must fail, at the centers of black holes and at the big bang. Both of these involve matter being packed to infinite densities. They are singularities where the mathematics of GR breaks down."
+    },
+    {
+      "start": 37.06,
+      "end": 67.03,
+      "text": "Well it turns out that black holes and the big bang have more in common than vexing Einstein. They have mathematical similarities to each other that have led some physicists to believe that the big bang is in fact the singularity of an absurdly gigantic black hole. Let's figure out how crazy this proposition really is. First up, black holes. Collapse any chunk of matter far enough and it gets stuck in its own gravity. In general relativity that looks like a point of infinite density surrounded by an event horizon."
+    },
+    {
+      "start": 67.3,
+      "end": 92.85,
+      "text": "We can think of the event horizon as the surface where the flow of space is like a river moving at the speed of light. Nothing can swim against that flow. From the outside, the black hole looks like an orb of blackness at a particular location in space due to the fact that nothing, not even light, can travel back out from below the event horizon. The universe also has a singularity and an event horizon. The singularity is the Big Bang."
+    },
+    {
+      "start": 92.85,
+      "end": 117.59,
+      "text": "Which we think of as a point in time at the beginning of the universe when all matter was compressed to infinite density and all points in space overlapped. From the Big Bang space expanded and it's still expanding. That expansion gives us our event horizon. If space is expanding evenly everywhere, then there are distant regions of the universe that are being propelled away from us faster than the speed of light."
+    },
+    {
+      "start": 117.67,
+      "end": 142.52,
+      "text": "That means there's a surface at a particular distance that represents the limit of our observations, in that we can never know about any event that happens beyond that surface. This is the cosmological event horizon. Now, it's somewhat more complicated. For example, we're still receiving light from objects that are now beyond that horizon because it was emitted by those objects before they crossed the horizon."
+    },
+    {
+      "start": 142.82,
+      "end": 165.82,
+      "text": "Also, the accelerating expansion of the universe means that the cosmological event horizon is closer to us than the spot where the recession equals the speed of light. But the effects are the same. No events that happen now beyond that horizon can ever be seen. Complications aside, there are striking similarities between the black hole and the universe."
+    },
+    {
+      "start": 165.86,
+      "end": 177.72,
+      "text": "The obvious difference is that the black hole singularity seems to us to be a point of infinite density in space, while the Big Bang singularity is a time of infinite density that included all space."
+    },
+    {
+      "start": 178.09,
+      "end": 198.39,
+      "text": "But actually that difference isn't as different as it sounds. Both the big bang and the black hole singularities do occupy all space. The difference is that the big bang singularity exists in the past for all of space, while the black hole singularity exists in the future for all of the black hole's space."
+    },
+    {
+      "start": 198.53,
+      "end": 213.11,
+      "text": "Okay, now that last part probably needs a little more explanation. We've talked about an idea called geodesic incompleteness in a couple of episodes, in our recent one on the center of the universe, and also when we asked what happened before the Big Bang."
+    },
+    {
+      "start": 213.35,
+      "end": 242.27,
+      "text": "We're going to need that idea again, so here's a refresher. In general relativity, objects that are not being acted on by a force follow something called a geodesic. These are just the straightest paths that can be taken through a curved spacetime. In a sense, geodesics form the grid that defines the fabric of spacetime. It's possible to define a geodesic at some point in space and time, say the arc of a ball thrown through the air."
+    },
+    {
+      "start": 242.69,
+      "end": 270.04,
+      "text": "Then you can trace that geodesic forwards and backwards. That trace will define the path of the thrown ball, but you can also extrapolate beyond the ball's trajectory. That would be the path that the ball would follow if it could pass through the planet. Or the path through the ground that could have brought the ball to its current position. And you can keep tracing the geodesic into the infinite future or all the way back to the Big Bang."
+    },
+    {
+      "start": 270.04,
+      "end": 299.83,
+      "text": "It's defined for all past and future times independently of the ball. Geodesics generally don't just end except at singularities. In fact, in general relativity, singularities are defined as the endpoints of geodesics. All geodesics in the universe come together and terminate at the Big Bang. We call the Big Bang a past, space-like singularity because it occupies all space."
+    },
+    {
+      "start": 299.91,
+      "end": 318.59,
+      "text": "In the past. A black hole contains a future space-like singularity, which means that all geodesics within a black hole's spacetime end at the singularity in the future. No, that doesn't mean that you are doomed to be crushed by a black hole. I mean you might, but you might not."
+    },
+    {
+      "start": 319.14,
+      "end": 346.54,
+      "text": "The black hole singularity is the all-encompassing future for the spacetime that lives beneath the event horizon in the same way that the big bang is the encompassing past for the outside universe. So the black hole and the big bang singularities are starting to look more alike, with the difference being their residence in the future versus the past, and the fact that black holes are embedded within a greater universe while the big bang is the entire universe."
+    },
+    {
+      "start": 346.54,
+      "end": 372.63,
+      "text": "How do we make a black hole look more like a universe? We'll need to make the black hole interior mathematically indistinguishable from a universe for somebody inside that black hole. The first step is to send that singularity to the past. A time-reversed black hole is easy enough. It's a white hole. And it's a valid solution to the Einstein equations. Naturally, we've discussed these before."
+    },
+    {
+      "start": 372.74,
+      "end": 396.15,
+      "text": "The past space-like singularity of the white hole is surrounded by an event horizon that is the opposite to the black hole event horizon. It can only be crossed from the inside to the outside. Space flows at the speed of light across the event horizon from within. That's starting to look like our universe. A past space-like singularity and an event horizon that can't be crossed from the outside."
+    },
+    {
+      "start": 396.39,
+      "end": 425.21,
+      "text": "But there still is an outside in which the white hole just appears as a bright but localized point in space. The outside region doesn't share the same singularity origin as the white hole. On the other hand, anyone inside the white hole wouldn't know that. So could they be fooled into thinking that they are in a regular universe? At first glance, despite the similarities, the interior of the white hole looks nothing like our universe."
+    },
+    {
+      "start": 425.64,
+      "end": 434.62,
+      "text": "Now, the white hole was discovered by messing around with the coordinates of the OG black hole solution by Carl Schwarzschild."
+    },
+    {
+      "start": 434.95,
+      "end": 463.79,
+      "text": "The same trick gave us wormholes and mirror universes, and we mapped those weird spaces in a previous episode. The interior of this type of white hole looks nothing like our universe. For one thing, it's made of pure spacetime, no matter included, and it's highly inhomogeneous. The curvature changes dramatically as you approach the singularity. But our universe appears to be highly homogeneous. Matter and energy are very evenly spread out."
+    },
+    {
+      "start": 463.79,
+      "end": 485.4,
+      "text": "And it was even more evenly spread out in the early universe, and the spacetime curvature is nearly flat, so no crazy tidal forces like in a white or black hole. The spacetime of our universe is well described by the Friedman-Lemaître-Robertson-Walker metric, which we also talked about in the Center of the Universe episode."
+    },
+    {
+      "start": 485.83,
+      "end": 507.8,
+      "text": "But there's actually a way to fit an FLRW metric inside a black hole white hole so those inside couldn't tell the difference. The first realistic mathematical description of a black hole formation was discovered in 1939 by Robert Oppenheimer of atomic bomb fame, along with his student Hartland Snyder."
+    },
+    {
+      "start": 508.2,
+      "end": 536.38,
+      "text": "They approximated the collapse of a star by modeling it as a spherical cloud of matter with a perfectly homogeneous density and zero pressure. The thing collapses under its own gravity and an event horizon forms around it. But within the collapsing cloud, the matter remains homogeneous and the spacetime is flat until it becomes a singularity. Now, real stars don't look like this. They get denser towards the center and have plenty of pressure."
+    },
+    {
+      "start": 536.38,
+      "end": 556.63,
+      "text": "But the Oppenheimer-Snyder solution gave our first insights into black hole formation. And it also showed another weird property. This assumption of homogeneity and zero pressure was the same assumption that Alexander Friedman made when he first solved the Einstein equations for the whole universe."
+    },
+    {
+      "start": 556.71,
+      "end": 584.85,
+      "text": "And it's the assumption behind the FLRW metric. In fact, you can describe the spacetime of a collapsing star by patching one of these FLRW metrics inside a Schwarzschild metric for a black hole. And that's true even after the black hole's event horizon forms. So you can have what looks like a black hole from the outside, but looks like comfortably flat space inside the still collapsing star. If it works for the black hole,"
+    },
+    {
+      "start": 584.85,
+      "end": 609.05,
+      "text": "Then it should work for the white hole. Just flip the time axis and you have a white hole containing a bubble of expanding space that looks much like our universe. If such a white hole was big enough, it could look exactly like our universe. This was the basic proposal by Indian physicist Raj Patria in his black hole cosmology hypothesis back in 1972."
+    },
+    {
+      "start": 609.19,
+      "end": 627.35,
+      "text": "As far as I've been able to tell, no one has convincedly shown that this can't be true. There's also the idea that universes are born as white holes produced after the collapse of a black hole. That's Cosmological Natural Selection by Lee Smolin. And yeah, we did an episode."
+    },
+    {
+      "start": 627.43,
+      "end": 648.41,
+      "text": "In that case, black holes don't form singularities but rather bounce back outward to create new spacetimes from the resulting white hole, which itself creates new black holes, etc. Okay, so we need one last ingredient to be able to answer maybe to the question that we started with. Are we in a black hole?"
+    },
+    {
+      "start": 648.81,
+      "end": 676.19,
+      "text": "In 1999 Stephen Hawking showed that if a black hole is leaking its mass via Hawking radiation in perfect equilibrium with the radiation that it absorbs, for example from the cosmic microwave background, then the line between the white hole and the black hole becomes unclear that they could be the same object. If you lump all of this together, a very specific construction for white holes to make them look like our universe from within"
+    },
+    {
+      "start": 676.19,
+      "end": 704.76,
+      "text": "And Hawking's argument that equates white holes with black holes, then there's a roundabout way to argue that we might not not be in a black hole. So is the universe a black hole or a white hole? Well, probably not. But not absolutely not. There's no good reason to believe that this is the case, and so we shouldn't believe that the universe is a black hole. We need some deeper explanatory value to this hypothesis to really take it seriously."
+    },
+    {
+      "start": 705.09,
+      "end": 725.82,
+      "text": "Cosmological natural selection might be a path to that, but we also need some evidence for that in order to proceed. However, if we are in a black hole then there is a huge upside. We now know what the interior of a black hole looks like. It looks like this. And there are indeed libraries in this black hole."
+    },
+    {
+      "start": 726.02,
+      "end": 751.29,
+      "text": "Perhaps one day one of the books in these libraries will also answer the next question. If we're within the event horizon of a black-slash-white hole, what's on the outside? Maybe a universe inhabited by people asking the same question with the same answer that they are in a black hole, and so on ad infinitum in a series of black holes forming an infinitely nested spacetime."
+    }
+  ]
+}

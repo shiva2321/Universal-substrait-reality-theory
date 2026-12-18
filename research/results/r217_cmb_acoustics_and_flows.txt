@@ -1,0 +1,74 @@
+r217 - CMB acoustics and flows with CAMB 2.0.5.  Inputs typed by hand are marked [typed].
+
+==============================================================================
+C1. THE CMB AS SOUND WAVES IN A FLUID
+==============================================================================
+Planck 2018 base parameters [typed]: H0 = 67.36, omega_b = 0.02237, omega_c = 0.12, n_s = 0.9649, A_s = 2.1e-9, tau = 0.0544.
+At decoupling z* = 1089.9 the photon-baryon fluid has baryon loading R = 3 rho_b / 4 rho_gamma = 0.62  ->  sound speed c_s = c / sqrt(3 (1+R)) = 0.453 c.
+Sound horizon r_s = 144.4 Mpc (distance a sound wave travelled before decoupling); comoving angular-diameter distance to z* = 13873 Mpc.
+Angle of the sound horizon: 100 theta* = 1.0412   (Planck 2018 measured 1.04109 +- 0.00031 [typed]).  NOTE: this uses Planck's own fitted densities, so it is a consistency check, not a prediction.
+Acoustic scale l_A = pi / theta* = 301.7; the peaks sit at about (n - phase) l_A with phase shifts from the driving by gravity.
+Independent cross-check of the fluid picture: the SAME sound horizon (r_drag = 147.1 Mpc here) is imprinted in the clustering of galaxies at z = 0.1-2.3 (BAO; BOSS, eBOSS, DESI), i.e.
+  the early stirring is seen by two unrelated probes.  Also the baryon density from the CMB peaks (omega_b = 0.02237 +- 0.00015) agrees with the one from primordial deuterium at
+  z~3 plus nuclear physics (0.02166 +- 0.00019, Cooke+ 2018 [typed]) to ~3%.  [not redone here]
+
+==============================================================================
+C2. COHERENT PEAKS (one starting instant) versus a SMOOTH spectrum (independent random events)
+==============================================================================
+Peak positions in the computed TT spectrum (D_l = l(l+1) C_l / 2 pi, microK^2):
+   peak 1: l =  220   D_l =    5732
+   peak 2: l =  536   D_l =    2593
+   peak 3: l =  813   D_l =    2540
+   peak 4: l = 1126   D_l =    1240
+   peak 5: l = 1421   D_l =     817
+   peak 6: l = 1726   D_l =     397
+   trough 1: l =  411   D_l =    1724
+   trough 2: l =  674   D_l =    1804
+   trough 3: l = 1018   D_l =    1042
+   trough 4: l = 1314   D_l =     720
+   trough 5: l = 1657   D_l =     386
+   Measured (Planck 2018 TT [typed, approximate]): first peak l ~ 220, second ~ 537, third ~ 811; 7 peaks are seen.  Positions not re-fitted here.
+   First peak / first trough = 3.3;  first peak / second peak = 2.2
+   best smooth curve, polynomial in ln(l) with  7 free numbers: chi2 =     33898 for 1464 multipoles (cosmic variance only, f_sky = 0.7)
+   best smooth curve, polynomial in ln(l) with 11 free numbers: chi2 =     15275 for 1460 multipoles (cosmic variance only, f_sky = 0.7)
+   best smooth curve, polynomial in ln(l) with 15 free numbers: chi2 =     14946 for 1456 multipoles (cosmic variance only, f_sky = 0.7)
+   best smooth curve, polynomial in ln(l) with 19 free numbers: chi2 =     10448 for 1452 multipoles (cosmic variance only, f_sky = 0.7)
+   best smooth curve, polynomial in ln(l) with 23 free numbers: chi2 =      2219 for 1448 multipoles (cosmic variance only, f_sky = 0.7)
+   ==> A smooth curve with 15 free numbers misses by chi2/dof = 10.3; it takes ~23 numbers (a polynomial that itself oscillates 7 times) to follow the peaks, against 6 for LCDM.
+       This is a parameter-count argument only, not proof: the real point is that a smooth spectrum has no reason to oscillate with these ratios.  [computed here; LCDM spectrum stands in for the data]
+   Independent random events (Poisson or clustered sources) give a smooth C_l with no preferred scale; oscillations need all modes to start together (same phase) and a fluid sound speed.
+
+==============================================================================
+C3. TEMPERATURE-POLARISATION CORRELATION: waves bigger than the horizon
+==============================================================================
+Comoving particle horizon at z* = 280 Mpc; distance to z* = 13873 Mpc -> horizon angle 1.16 deg  (l ~ 155).
+Computed TE correlation is NEGATIVE for l in [(53, 211)] (below l = 400), deepest at l = 152 (angle 1.18 deg, larger than the horizon angle).
+   The anticorrelation was measured by WMAP (Peiris+ 2003) and Planck at l ~ 50-200 [typed, literature].  Only fluctuations that were already there before the sound waves could
+   start (superhorizon, adiabatic, set at the very beginning) produce it (Spergel & Zaldarriaga 1997).  Events that happened later cannot.
+
+==============================================================================
+C4. MOTION OF MATTER: bulk flow from the early stirring (linear theory)
+==============================================================================
+sigma_8 = 0.811 from the CMB-fixed amplitude 2.1e-9 (the 1e-5 temperature ripples grown for 13.8 Gyr).  Measured by lensing/clusters: ~0.76-0.83 [typed, survey-dependent].
+Growth rate f = d ln D / d ln a = 0.528 at z = 0.   Velocity of a sphere of radius R (3D rms): sigma_v^2 = (100 f)^2 / (2 pi^2) integral P(k) W^2(kR) dk  (R in Mpc/h, k in h/Mpc).
+     R (Mpc/h)    rms bulk speed (km/s)   P(|V| >= 387 km/s) for a Maxwell distribution
+          5           500.1                 6.2e-01
+         10           465.9                 5.6e-01
+         20           411.0                 4.5e-01
+         50           308.1                 1.9e-01
+        100           219.2                 2.5e-02
+        150           168.8                 1.3e-03
+        200           136.9                 2.5e-05
+        300            99.1                 6.4e-10
+Observed [typed]: Sun relative to CMB 369.8 km/s (Planck 2018 dipole); Local Group 620 km/s; bulk flow of Cosmicflows-4 galaxies 387 +- 28 km/s (R = 150 Mpc/h) and 419 +- 36 km/s (200),
+   against an expectation the authors give of 139 and 120 km/s (Watkins+ 2023, arXiv:2302.02028), who quote <0.03 % and <0.003 % chance.  Other groups find the flow consistent
+   with LCDM once the survey's selection and distance errors are treated differently, so this is an open tension, not a settled one.
+Result: the early stirring (the CMB-sized ripples) alone gives 500 km/s at 5 Mpc/h (the Local Group is seen at 620) and 169 km/s at 150 Mpc/h (seen: 387 +- 28 by one analysis).
+   Explosions add at most 45 km/s even if every supernova pushed the same way (r215).  So the matter's motion is the record of the very early stirring, carried by gravity.
+
+==============================================================================
+SUMMARY
+==============================================================================
+The 'restlessness of the early medium' is real and is the CMB's anisotropy: sound waves in the photon-baryon fluid, started together at one instant, before the horizon had grown.
+It cannot be made by later events: peaks need all modes to start together; a smooth curve needs ~23 free numbers to mimic them (LCDM: 6); the TE anticorrelation is deepest at/beyond the horizon scale.
+It does explain how matter moves: the same primordial ripples grow under gravity into bulk flows of ~170 km/s at 150 Mpc/h up to ~500 km/s at 5 Mpc/h.

@@ -1,0 +1,151 @@
+1
+00:00:02,660 --> 00:00:38,300
+This episode is sponsored by Audible. The special theory of relativity tells us that one person's past may be another's future. When time is relative, paradoxes threaten. Today, we peer deeper into Einstein's theory to find that the immutable ordering of cause and effect emerges when we discover the causal geography of spacetime. Recently, we've been talking about the weirdness of spacetime in the vicinity of a black hole's event horizon.
+
+2
+00:00:38,530 --> 00:01:04,250
+Very soon, we'll be dropping below that horizon to peer at the interior of the black hole. There, space and time switch roles. But to truly understand that bizarre statement, we need to think a little bit more about how the flow of time is described in relativity. Today, we're going to look at the amazing geometric structure that time, or more accurately, causality, imprints on the fabric of spacetime.
+
+3
+00:01:04,710 --> 00:01:30,810
+First, let's recap a little bit of Einstein's special theory of relativity. There are two previous episodes in particular that will be useful here if you find you need more background. Special relativity tells us that our experience of both distance and time are, well, relative. If I accelerate my rocket ship to half the speed of light, the distance I need to travel to a neighboring star shrinks dramatically from my point of view.
+
+4
+00:01:31,080 --> 00:01:51,580
+An observer I leave behind with an amazing telescope observes me traveling the entire original distance, but will perceive my clock as having slowed. The combination of this length contraction and time dilation allows both moving and stationary observers to agree on how much older everyone looks at the end of the journey.
+
+5
+00:01:51,690 --> 00:02:06,870
+Everyone agrees on the number of ticks that occurred on everyone else's clock. They just don't agree on the duration of all of those ticks. Reminder, time measured by a moving observer on their own clock is called proper time.
+
+6
+00:02:07,210 --> 00:02:34,870
+But counting those clock ticks isn't the best way for everyone to agree on spacetime relationships. There's this thing called the spacetime interval that relates observer-dependent perspectives on the length and duration of any journey that all observers will agree on, even if they don't agree on the delta x and delta t of that journey. We've talked about it before, but it's a tricky concept to understand intuitively.
+
+7
+00:02:35,270 --> 00:03:02,620
+But we want that intuition because more than proper time, the spacetime interval defines the flow of causality. In relativity, 3D space and 1D time become a single 4D entity called spacetime. To preserve our sanity, we represent this on a spacetime diagram, plotting time and only one dimension of space. We'll see our causal geometry emerge plain as day even in this simplified picture.
+
+8
+00:03:03,080 --> 00:03:25,050
+There is no standing still on a spacetime diagram. If I don't move through space, I still travel forward in time at a speed of exactly one second per second according to my proper time clock. Motion at a constant velocity appears as a sloped line, and the time axis is scaled so that the speed of light is a 45-degree line.
+
+9
+00:03:25,130 --> 00:03:47,580
+Now, let's say we have a group of space-time travelers. They start at the origin where x and t equals zero. They race away to the left and the right for five seconds, according to their own watches. They all travel at different speeds, some close to the speed of light, but never faster. The path they cut through space-time is called their world line.
+
+10
+00:03:47,850 --> 00:04:05,880
+My world line is only through time, and the tick marks on the time axis correspond to my own proper time clock ticks. The faster a traveler moves, the longer their world line. That's not just because of their speed, though. To me, their clocks tick slow.
+
+11
+00:04:06,090 --> 00:04:27,190
+They time their journey on these slow clocks so I perceive them traveling for longer. Accounting for this, we find that our spacetime travelers are arranged on a curve that looks like this. This shape is a hyperbola. Drawing a connecting line at the tick of every traveler's proper time clock gives us a set of nested hyperbole.
+
+12
+00:04:27,530 --> 00:04:57,880
+But these aren't just a pretty pattern. These curves are kind of the contours defining the gradient of causality, down which time flows, and etched into spacetime by the equations of special relativity. But to understand why, we need to see how these proper time contours appear to other spacetime travelers. Instead of doing that with equations, we can see it with geometry. First, we need to draw the spacetime diagram from the perspective of one of the other travelers.
+
+13
+00:04:58,020 --> 00:05:28,190
+To transform the diagram, we need to figure out what they see as their space and time axes. Time is easy. They see themselves as stationary, so their time axis is just their own constant velocity world line. And their x-axis? Well, from my stationary point of view, I define my x-axis as a long string of space-time events at different distances, but that all occur simultaneously at time t equals zero.
+
+14
+00:05:28,450 --> 00:05:53,530
+To observe those points, I just wait around until their light has had time to reach me. At every future tick of my clock, a signal arrives from the left and the right, and I use that to build up a set of simultaneous events, defining my t equals 0 x-axis. Our traveler does the same thing, but from my point of view, their clock is slow, so I see them register signals at a different rate.
+
+15
+00:05:53,570 --> 00:06:17,880
+At the same time, they're moving away from the signals coming from the left and towards the ones originating on the right, affecting which signals are seen at a given instant. The traveler infers a set of simultaneous events that to me are not simultaneous, but there is no preferred reference frame. Their sloped x-axis is right for them.
+
+16
+00:06:18,090 --> 00:06:46,460
+Even just doing this graphically, we see that the traveller's x-axis is rotated by the same angle as their time axis. That comes from insisting that we all see the same speed of light, 45 degrees on the space-time diagram. Moving between these reference frames is now a simple matter of squaring up our traveller's axes. In fact, we grid up the diagram with a set of lines parallel to these new axes and square up everything.
+
+17
+00:06:46,660 --> 00:07:11,670
+While maintaining our intersection points. My world line is now speeding off to the left, while our traveler is motionless. We just performed a Lorentz transformation, but using geometry rather than math. This transformation allows you to calculate how properties like distance, time, velocity, even mass and energy shift between reference frames.
+
+18
+00:07:11,850 --> 00:07:39,830
+But check out what happens if I attach pens to all of the intersections when I transform between frames. They trace out our hyperbole. Those intersections represent locations of spacetime events relative to the origin. They will always land on the same hyperbola, no matter the observer's reference frame. I told you that these contours show where clocks moving from the origin reach the same proper time count.
+
+19
+00:07:40,070 --> 00:08:05,690
+But more generally, each represents a single value for the spacetime interval. The delta x and delta t of the event at the endpoint of a traveler's world line might change depending on who is watching, but the hyperbolic contour that they landed on, the spacetime interval, will not. This is because the spacetime interval itself comes directly from the Lorentz transformation.
+
+20
+00:08:05,730 --> 00:08:35,190
+As the only measurement of space-time separation that is unchanging or invariant under that transformation. Now we can finally get to why this thing is so important and what it really represents. It may seem counterintuitive that an event very close to the origin in both space and time can be separated from that origin by the same space-time interval as an event that is very distant in both space and time.
+
+21
+00:08:35,750 --> 00:09:02,940
+The hyperbolic shape seems to demand that. But remember, it takes the same amount of proper time to travel from the origin to a nearby, near-future event compared to a distant, far-future event on the same contour. From the point of view of a particle communicating some causal influence, those points are equivalent. The spacetime interval tracks this causal proximity.
+
+22
+00:09:02,980 --> 00:09:32,830
+We can think of these lines as contours on a sort of causal geography. The way I define the space-time interval, it becomes increasingly negative in the forward time direction. So we can represent this as a valley dropping away from me here at the origin. I naturally slide through time by the steepest path straight down. I can change that path by expending energy to change my velocity, although doing so realigns the contours, so I always slide down the steepest path.
+
+23
+00:09:33,130 --> 00:09:59,100
+There's no point anywhere downhill that I can't reach as long as I can get close enough to the speed of light. In fact, the nearest downhill contour defines the forward light cone for anyone anywhere on the spacetime diagram. But uphill is impossible as long as the cosmic speed limit is maintained. Breaking that speed limit and sliding uphill are equivalent.
+
+24
+00:09:59,240 --> 00:10:23,740
+To reverse the direction of your changing spacetime interval is to reverse the direction of causality, to travel backwards in time. The spacetime diagram we looked at today was for a flat or Minkowski space, in which faster than light travel is the only way to flip your spacetime interval. But in the crazy curved space within a black hole, it gets flipped for you.
+
+25
+00:10:24,070 --> 00:10:37,080
+We'll soon see how this requirement of a forward causal evolution leads to some incredible predictions when we try to calculate the sub-event horizon interval of spacetime.
+
+26
+00:10:37,290 --> 00:10:58,590
+A big thank you to Audible for sponsoring today's episode, and also for making it possible for me to research spacetime while riding crowded New York subways. Lately, I've been zoning out to Audible books from two other New Yorkers. Jan 11's Black Hole Blues is a wonderful take on the new window that gravitational waves are opening on our universe.
+
+27
+00:10:58,660 --> 00:11:25,370
+Also, Caleb Scharf's gravity's engines get into my favorite space things of all, quasars, and especially how important they are in the evolution of the universe. Check them out for free if you like at audible.com slash spacetime for your free 30-day trial. Spacetime is possible only through your support. Watching is, of course, a huge help, so thanks for tuning in.
+
+28
+00:11:25,610 --> 00:11:55,710
+But an extra thanks is warranted to our Patreon supporters, who throw in a few bucks each month to help us cover the costs. And an extra, extra thanks to David Nicholas, who's supporting us at the Big Bang level. David, we're naming an entire galaxy after you. It's a beautiful barred spiral galaxy in the Fornax cluster. It'll be called David. We skipped comments last week because I was at the beach. So today we're tackling both phantom singularity and quasars.
+
+29
+00:11:56,010 --> 00:12:22,110
+Michael Lloyd asks, is the calculated infinite density of the core of a black hole an artifact of the limitation of three-dimensional mathematics? Well, maybe, sort of. One way out of the mathematical singularity of the center of black holes is with string theory, which proposes that particles that we see in regular 4D spacetime result from oscillations within many more coiled dimensions, so-called strings.
+
+30
+00:12:22,180 --> 00:12:46,810
+One idea is that the inside of an event horizon is composed of a ball of raw strings, a so-called fuzzball, and that no infinite density exists. We'll get back to this another time. Jose Hernandez says that for a mathematician, infinity is just a number. For a physicist, it means madness. Not true. Everyone goes mad thinking about infinities.
+
+31
+00:12:46,850 --> 00:13:16,730
+Mathematician Georg Cantor invented set theory, the mathematics we use to study different types of infinity. He was in and out of sanitariums throughout his later life. Joan Yunus asks whether there's a spot near a quasar where a stable orbit could be created, and what would time dilation be like there? Well, the smallest stable orbit around a black hole is the so-called innermost stable circular orbit. It's three times the Schwarzschild radius for a non-rotating black hole.
+
+32
+00:13:17,160 --> 00:13:45,370
+Below that, accreting material spirals into the black hole very quickly. And yeah, time dilation would be significant there. We actually do see the effect of time dilation in some of the x-ray light coming from right near the black hole. Iron atoms, orbiting at around 10 times the Schwarzschild radius, undergo an extremely energetic electron transition that produces x-rays at a very particular frequency, the iron k-alpha emission line.
+
+33
+00:13:45,730 --> 00:13:56,470
+We see that these x-rays are stretched out as they climb out of the black hole's gravitational well. That gravitational redshift is the same thing as gravitational time dilation.
+
+34
+00:13:56,770 --> 00:14:26,100
+Mike Camiso asks whether nuclear fusion occurs inside accretion disks. Well, although quasar accretion disks can reach some pretty crazy temperatures, they aren't particularly dense. Stars are so good at fusion in part because they're cause of crazy high densities. That said, it may be that parts of the accretion disk sometimes become gravitationally unstable and collapse, in which case you might get some weird starburst-like activity and some fusion. But accretion disks
+
+35
+00:14:26,100 --> 00:14:32,220
+Are very poorly understood because they're too small to take images of. So this is all speculation.
+
+36
+00:14:32,420 --> 00:15:01,940
+Bikram Sow asks how large the original star must have been to produce a supermassive black hole. Well, the answer is probably very large, but nowhere near the mass of the SMBHs that we see today. These giant black holes have been growing since the dawn of time by accreting gas and by merging with other black holes. The original seed black holes may have been left over by the deaths of an insanely large first generation of stars.
+
+37
+00:15:01,940 --> 00:15:34,230
+Perhaps thousands of times the mass of the Sun. But by now, some of those have grown to billions of times the mass of the Sun. Sinistar Productions has a story for us. When my dad was in college, he needed one of those easy classes for credit, so he took a class on quasars and black holes in the universe. He was not a science student. He took the class on astrophysics because he thought it would be easy. Facepalm, I hear. And to all my students in Astronomy 101 this semester,
+
+38
+00:15:34,600 --> 00:15:48,700
+No, we're not learning about the star signs. Yes, it's going to be harder than you thought. Yes, there is a curve. No, watching spacetime doesn't count as extra credit. But it can't hurt, right?

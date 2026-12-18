@@ -1,0 +1,571 @@
+1
+00:00:00,000 --> 00:00:18,870
+Gravity from entropy is a new theory that quantifies the information content of the universe. It somehow challenges the reductionist approach. This is Ginestra Bianconi, professor of applied mathematics at Queen Mary University of London.
+
+2
+00:00:18,920 --> 00:00:37,950
+an architect of modern network science. Over the past few years, she went into the continuum despite coming from the discrete sector and published the radical paper, Gravity from Entropy. On this channel, I, Kirchai Mungal, interview researchers regarding their theories of reality with rigor and technical depth.
+
+3
+00:00:37,990 --> 00:01:09,560
+Today, Bianconi's case that gravity can be derived from entropy, how dark energy emerges from her equations on its own, always positive, not anti-desider. And we close with the advice she gives her PhD students. What keeps me awake at night is the second quantization of this theory. Maybe there is no single static solution of the black hole in gravity from entropy, and maybe this singularity is avoided. What is gravity? Well, uh...
+
+4
+00:01:09,700 --> 00:01:38,230
+I think we know that gravity is a fundamental force, and we know this since Newton. But it is a particular fundamental force because it somehow, from my perspective, challenges the reductionist approach. Because it is about geometry, and this is what we learn from Einstein. And geometry is what allows all the other fundamental forces to occur in nature.
+
+5
+00:01:38,280 --> 00:01:57,270
+So somehow, I think that gravity is about geometry and how geometry interacts with matter fields. And this is a general question. I mean, from my perspective, this question goes also behind gravity itself.
+
+6
+00:01:57,350 --> 00:02:16,600
+Because it is a problem of the interplane between, generally speaking, structure and dynamics that is at the fundamental mathematical level common to many different other fields. How did a network topologist like yourself get interested in gravity?
+
+7
+00:02:16,870 --> 00:02:35,960
+Yeah, so this is a nice question. In my career, I started doing research in this descript structure that are networks from nodes and links. And then I moved from networks to simplicial complex, which...
+
+8
+00:02:36,040 --> 00:03:05,520
+allows to capture a discrete geometry and topology of a lot of system and also real data that can be described with this system. I cannot maybe overstate that maybe in most of my research since now, I have always focused on the interplane between structure and dynamics. And this is very central, for instance, in network theory as well.
+
+9
+00:03:05,520 --> 00:03:29,790
+But, you know, there are important results in network science. So, for instance, how, you know, the presence, the topology of the network, so the presence of big ABO can affect epidemic spreading or things like that. But recently it is becoming clear that topology and geometry also play a fundamental role in shaping the interplane between structure and dynamics.
+
+10
+00:03:29,790 --> 00:03:57,630
+And I've been working a lot on how topology shapes dynamics in network, and this is an important mathematical problem that has implications for machine learning up to brain research. But if you want to build this theory, that is a theory that includes topology, geometry, and dynamics.
+
+11
+00:03:57,890 --> 00:04:21,270
+There are two aspects. One aspect is that you want to write a theory that captures this interplay using information theory, because ultimately you want to describe the system in terms of their information content. And maybe we can go back to that.
+
+12
+00:04:21,570 --> 00:04:51,150
+But on the other side, you don't have enough mathematics in the discrete. So also the notion of curvature is not well defined in the discrete setting. It's a very important proposal. I was giving a seminar at ICTP in Trieste in Italy, and somebody told me, but if you are doing this, why don't you do that in the continuum? Right. And I answered, no.
+
+13
+00:04:51,150 --> 00:04:57,820
+I will never go in the continuum. And then I reflected on this.
+
+14
+00:04:57,990 --> 00:05:25,560
+Yes, so the continuum of this theory has to do a lot with gravity. And then why don't facing the real challenging problem that is quantum gravity and gravity? Because, you know, somehow I think maybe a bit controversial to understand the brain is more difficult to understand quantum gravity.
+
+15
+00:05:25,960 --> 00:05:46,550
+I'd like to bring people up to your results to have them understand it. And one of the ways to do so is psychologically you had a resistance to going into the continuum. Why? Why did you say, no, I'm not going to go into the continuum? Because all my life I was working in the discrete and somehow I was...
+
+16
+00:05:46,920 --> 00:06:15,350
+raised with a belief that maybe also quantum gravity should be discrete or that nature should be discrete ultimately, which can be the case. But yes, so then we have Gauss, we have Riemann, they're all working in the continuum. So it's not that I will not think about...
+
+17
+00:06:15,490 --> 00:06:31,160
+turning gravity from entropy into a continuum in discrete theory. But for the moment, I like the continuum because the mathematical quantities are well-defined and conceptually I can focus on the innovation of the idea.
+
+18
+00:06:31,590 --> 00:06:59,260
+Okay, can you tell me what you were thinking about, what led you to think about gravity? So your friend or colleague said you need to go into the continuum, but into the continuum for what? Like, what were you trying to do such that the advice was to go to the continuum? Yes, so I was setting up a challenge that I think is urgent and emerging in the context of complexity and natural theory.
+
+19
+00:06:59,530 --> 00:07:15,580
+That is a comprehensive theory which includes that address the interplane between structure and dynamics using topology and geometry and viewing this under the lens of information theory.
+
+20
+00:07:16,170 --> 00:07:42,070
+So I strongly believe that the advance in this context will be very important for the theory of complexity. But I think that also, mathematically speaking, the problems are common with the interplane between geometry and matter field in gravity. Okay, so now, under your theory, under your new result, what is gravity?
+
+21
+00:07:42,690 --> 00:08:09,560
+So, gravity from entropy is a new theory that stems from an action. And this action quantifies the information content of what are the microscopic degree of freedom of the universe, essentially. And the idea is to describe this information content of this matter and geometrical degree of freedom using...
+
+22
+00:08:09,640 --> 00:08:30,650
+So you have two metrics, the true metric of space-time and the metric induced by the matter field and curvature. And the action, that is the gravity from entropy action, describes this interplane between matter and geometry by using as Lagrangian.
+
+23
+00:08:30,980 --> 00:08:59,130
+what I call a geometric quantum relative entropy between these two metrics. So you have a tension between these two metrics that try to be close to each other. So it's like the matter field telling the metric how they would like to see the true metric and the true metric telling the matter field how to move. And this is essentially, you know, it's building on our insight of Einstein equation.
+
+24
+00:08:59,240 --> 00:09:26,230
+But actually, Einstein equations have this interplane, as beautifully summarized by John Wheeler, but this interplane is not expressed at the level of the action. So instead, the gravity from entropy leveraged this principle of the interplane between matter and geometry already at the level of the action with this information theory Lagrangian.
+
+25
+00:09:27,170 --> 00:09:55,000
+Let me see if I can summarize for myself and for the audience. So there's entropy, which has various incarnations like Shannon entropy and von Neumann entropy and Boltzmann entropy and so on and so forth. Roughly speaking, they all earn the right to be named entropy by quantifying some distribution of what you don't know. Now, one of the various forms of entropy is called horizon slash boundary entropy, which is defining some screen.
+
+26
+00:09:55,110 --> 00:10:07,740
+where you're saying, I don't know what the heck is going on beyond this screen, and I'm going to attach a number to how much I don't know what's going on, to how many microstates are consistent with whatever's the macroscopic view.
+
+27
+00:10:07,810 --> 00:10:35,070
+is what Eric Verlinde and Ted Jacobson use. But there's another kind of entropy called relative entropy, which for the people who have watched Carl Fristen and heard about his free energy principle, it's roughly speaking that you have a model of the world, and then something happens, and then you want to know, how surprised should I be? How much information should I glean? How much should I learn? And if something is drastically surprising, then you should learn plenty.
+
+28
+00:10:35,170 --> 00:10:41,980
+But if your model of the world is pretty much correct because you're just a perfect person, well, then you don't have much entropy at all.
+
+29
+00:10:42,120 --> 00:11:09,440
+You take this other approach, this relative entropy approach. You take this relative entropy, put it in action, and then extremize it. Yes. So the concept of relative entropy is quite nice. The gravity from entropy action is quite innovative also from the point of view of statistical mechanics. So just to make things clear, right?
+
+30
+00:11:09,440 --> 00:11:20,090
+The entropy is usually, you know, Boltzmann's definition is the logarithm of the number of microstates compatible with the macrostate of a system.
+
+31
+00:11:20,390 --> 00:11:49,260
+And this is huge, right? Because the entropy described the second law of thermodynamics, which is, of course, one of the building blocks of physics. And because the entropy defined in this way never decreases, so as the tendencies of increasing. And people are usually quite impressed by this second law of thermodynamics and things like that.
+
+32
+00:11:49,260 --> 00:12:17,340
+But for my perspective, it's just a measure of quantifying what you know about the system in terms of information theory. So the relative entropy is a different concept, right? It's when you want to compare two different states, for instance, two different quantum states, and express how much information in a quantum state is codified in the other quantum state.
+
+33
+00:12:17,540 --> 00:12:34,870
+So if one quantum state describes the real geometry and the other quantum state describes the geometry that kind of the matter and the curvature would like to see, right, this gravity from entropy action describes this tension between these two. And actually...
+
+34
+00:12:35,010 --> 00:13:04,190
+Another property of this action is that it treats, in some sense, very symmetrically the geometry and the matter field because they are just described in terms of two metrics and is comparing these two metrics with this geometric quantum relative entropy. So you have this tendency of these two metrics to try to be close to each other, to approximate each other. But actually, the gravity from entropy action...
+
+35
+00:13:04,190 --> 00:13:32,670
+It doesn't have only the Lagrangian, but has also the measure. And the measure actually plays also an important term, right? So conceptually, the gravity from entropy action wants to describe this tension between these two metrics, wanted to be close to each other. But at the same time, there is a nice mathematical aspect of it because these entropies define like the trace of a logarithm and one of the...
+
+36
+00:13:32,900 --> 00:14:01,400
+mathematical properties that the trace of the logarithm is the logarithm of the determinant. So when you express this relative entropy, conceptually the idea is that you have these two different entropy, but the idea is that this entropy also quantifies the numbers of the microscopic degree of freedom of this interplane between matter and geometry. So you have at the same time
+
+37
+00:14:01,960 --> 00:14:09,400
+you know, an understanding in terms of a relative entropy and an understanding as the Boltzmann-like entropy.
+
+38
+00:14:09,770 --> 00:14:35,900
+And I have a paper that is now in press in PRD, which shows that actually if you consider this action and you calculate this action over Friedman's universe, which are an approximation of the solution of the modified gravity equation, you find that actually this Lagrangian decreasing time so that, you know, you have this...
+
+39
+00:14:35,900 --> 00:15:05,180
+two metrics kind of trying to be close to each other, but actually they are integral. So the action which integrates over the measure and can be interpreted as an entropy increase in time. So the universe is consistent with an action that describes the total entropy that increases in time, while the relative entropy locally decreases in time. So that's an interesting aspect in terms of statistical physics.
+
+40
+00:15:06,020 --> 00:15:27,900
+I'll be placing links as well as visuals to your work on screen so that people can dive even deeper and then even earlier to some of what you're saying, like simplicial complexes and so forth. So if you're listening to this and you're driving and you're wondering what the heck does this correspond to in terms of what does it look like, you can feel free to watch the podcast safely as you drive. Don't do it while you're driving. Pull over.
+
+41
+00:15:28,360 --> 00:15:56,120
+Okay, what are these two metrics then? Like, what is one? Is one just flat, the flat case, and then the other is whatever the Einstein curvature would be? Like, it seems like it sounds, which is why I'm putting your work on screen, but it sounds like you're putting Einstein's equations in already to get out Einstein's equations. Like, if we're already motivated by, let's see, how matter would tell spacetime how to curve, well, then we have some idea of Einstein's equations going into it. That's what it sounds like. So dispel.
+
+42
+00:15:56,130 --> 00:16:25,080
+Tell me, what is going on with these two metrics? What are they? So now there is no assumption of any Minkowski background. Absolutely not. So the true metric is the true metric, the one that defines the Ritchie's color, the Riemann curvature. So it is the true metric as it is. And the metric induced by the matter field and curvature, it's a geometrization of the matter field. And this builds.
+
+43
+00:16:25,380 --> 00:16:47,320
+on a different inside. The first inside is Gauss, the first fundamental form of Gauss, which is practically, you know, in the simplest setting, you can say, you know, you have your manifold, which might be a curve or whatever, your general Lorentzian manifold.
+
+44
+00:16:47,400 --> 00:17:04,920
+And then you have, let's say, a scalar field, which defines an additional dimension. And then the scalar field, you can imagine as a surface defined on your original manifold, because it's a scalar field defined on the manifold.
+
+45
+00:17:05,000 --> 00:17:19,030
+Now, for this surface, there is a notion of metric induced by this function. And this is described by the first fundamental form of Gauss. And this is the metric induced by this field.
+
+46
+00:17:19,170 --> 00:17:48,750
+So the idea in Gravity from Entropy is that there is not only a scalar, but there is a higher order description of the matter field. So at each point you have a scalar, a one-form and a two-form, and here the whole setting of differential geometry comes about that is very fundamental for this theory. And then you define the metric induced by the matter field and curvature similarly as, you know.
+
+47
+00:17:48,750 --> 00:18:11,380
+extending somehow Gauss from the first fundamental form of Gauss. And this is an expression of this metric used by the matter field and curvature is inspired by the literature in von Neumann algebra. And, you know, there is a beautiful paper by Witten in Review Modern Physics.
+
+48
+00:18:11,380 --> 00:18:26,110
+discuss a closely related definition of entropy which is again a relative entropy which is called the Iraqi entropy for von Neumann algebra as a very important measure for
+
+49
+00:18:26,180 --> 00:18:50,540
+entanglement that can overcome the problems of entanglement entropy for quantum field theory that is ultraviolet divergent. So the connection is not established fully, but it's been very important for the formulation of this theory for me. And there are things to explore.
+
+50
+00:18:50,540 --> 00:19:13,150
+whether, again, what is the connection between the gravity from entropy action and entanglement and the Iraqi entropy. But the idea is that, yes, this action treats matter field and geometry on the same footing by geometrizing the matter field and the curvature. And from this aspect, it's much more symmetric.
+
+51
+00:19:13,150 --> 00:19:41,080
+than the Einstein-Hilbert action plus the matter field, right? Because the matter field, the matter action has only minimal coupling and there is no symmetric way of treating the two. While in gravity from entropy, it's fully symmetric and you treat them on the same footing and interpret them in the light of their mutual information content relation. And the beauty is that this action
+
+52
+00:19:41,990 --> 00:20:11,000
+leads to modified gravity equation. So it might lead to testable prediction that goes behind Einstein equation, but it reduced to Einstein equation in the low energy limit. So everything we know in the low energy limit remains valid. But of course, the gravity from entropy equation of motion can be used to probe the high energy limit.
+
+53
+00:20:11,330 --> 00:20:40,460
+I subscribe to The Economist. Their science and their AI coverage is among the best I've found anywhere. And I say that as someone who reads plenty of it. I'll give you some examples. They just ran an analysis on how attitudes towards science are changing in American politics and what this means for research and funding in scientific institutions moving forward. This sort of high-quality reporting is fantastic. They even covered how dark energy may be weakening over time.
+
+54
+00:20:40,460 --> 00:21:04,960
+Now, if that holds up, it completely changes our understanding of the universe's fate. If you watch this channel, those are exactly the kinds of questions that we explore every week. I subscribe to The Economist because their science and their AI reporting regularly surprises me with how deep it goes. And they're also, of course, known for global affairs, both political and economic reporting. They are top tier and interestingly and flatteringly...
+
+55
+00:21:04,960 --> 00:21:26,970
+Toa is one of the only podcasts that The Economist partners with. So as a listener, you get an exclusive 35% off. That's not a deal that they have just anywhere. Head to economist.com slash toe to subscribe. That's economist.com slash toe for 35% off.
+
+56
+00:21:27,240 --> 00:21:51,190
+Okay, one of the questions occurring in the audience's mind may be, okay, there are many different re-derivations of Einstein's field equations, or GR, and so then the question is, okay, so what? So what if we found some new formulation? You're saying the so what is at least that, well, matter and geometry are now on the same footing, whereas before they were seen as separate. You treat them both with mutual information.
+
+57
+00:21:51,300 --> 00:22:18,780
+Then another is that you get modified gravity, which will lead to testable interpretations. And furthermore, that this has implications for quantum gravity. Yes, so I mean, this aspect is very crucial because, you know, gravity from entropy action stems from this idea that you can treat the metric as quantum operator and practically write quantum relative entropy among them.
+
+58
+00:22:18,780 --> 00:22:47,550
+But it's still not in second quantization. So the program is there and I'm still working on, you know, even more high energy limit, right? Because it could be that this is a theory. Being classical, maybe it could be that, you know, if you really address the full second quantization aspect, you get still more effect.
+
+59
+00:22:47,720 --> 00:23:17,310
+Yes, this is extremely new, less than two years old. Your paper, I think, is from 2025, if I'm not mistaken. Yes. Someone also in December just took your work even further. Inflation without the inflaton, something like that. There is a paper that also acknowledged you. Yes, yes. This is a group based in China. They have started the challenging task to integrate this equation.
+
+60
+00:23:17,350 --> 00:23:41,560
+looked at this model and they showed that it might lead to inflationary behavior also in absence of a scalar field. Yeah, but I mean, it's also interesting. I mean, one of the predictions of the model, and this comes from my original paper, is actually that, you know, this modified gravity equation
+
+61
+00:23:41,770 --> 00:24:09,020
+are consistent with a dark energy term, which is a dynamical cosmological constant, which is always positive and vanishing in the low energy limit, but is dynamical and is expressed in terms of a new quantity, which I introduced, which is called the G field, which is an emergent field of the theory.
+
+62
+00:24:09,290 --> 00:24:25,210
+which encode this interplane between structure and dynamics and is responsible for this dark energy term. It's a bit like, you know, it's emerging mathematically as a Lagrangian multiplier of the theory.
+
+63
+00:24:25,250 --> 00:24:54,270
+But we know that Lagrangian multiplier in statistical mechanics can have a physical meaning. Like, for instance, the temperature is a Lagrangian multiplier of the energy and has a physical meaning. In the same time, in the same way, you know, this G field that is emerging as a Lagrangian multiplier, we want to give a physical meaning to that. And when we do that, you know, this action that it looks like the relative entropy.
+
+64
+00:24:54,270 --> 00:24:57,910
+When you express in terms of this G field,
+
+65
+00:24:57,990 --> 00:25:26,860
+becomes much closer to the Einstein action. And the differences are mainly two. One is that the metric is dressed by this G field. So it's like the true metric is not exactly what interacts with matter, but what interacts with matter is a dress metric with this G field. And you have a cosmological, a dark energy term, which is a dynamical cosmological constant that depends on this G field.
+
+66
+00:25:26,860 --> 00:25:55,290
+So an important test about prediction is to see if this can shed some light into, you know, the Hubble tension or other property. What do you mean when you say that the metric is dressed? Yeah, so practically, you know, this geometric relative entropy can be written in terms of this G field. And then there will be, in terms of the G field, it appears to have three terms.
+
+67
+00:25:55,490 --> 00:26:19,070
+One that you can identify with something closer to Einstein-Hilbert action is a sort of dress Ritchie scholar because it's formed by the Ritchie tensor contracts with this dress matrix and the Riemann tensor contracts with this dress matrix. And another term that is the matter action.
+
+68
+00:26:19,370 --> 00:26:40,280
+That, you know, is these things that comes from the geometric induced by the matter field and curvature. It is contracted with this stress metric. So it's just stress metric. Instead of the metric, you have the metric contracted with this G field. So it's like the matter feels this stress metric.
+
+69
+00:26:40,770 --> 00:26:57,910
+Earlier when talking about that there are disadvantages of discrete approaches, for instance, one was that curvature isn't well-defined. However, there are some discrete approaches to quantum gravity, like causal set theory and causal dynamical triangulations. Even Wolfram has an approach that's discrete.
+
+70
+00:26:57,990 --> 00:27:15,610
+So what are the errors in those approaches, in your opinion? There must be something that's not convincing about them. Well, I think one advantage of the gravity from entropy approach is that it leads to Einstein equation in the low energy limit.
+
+71
+00:27:16,200 --> 00:27:35,350
+This, to my understanding, is not always the case for many quantum gravity approaches, or at least might be quite difficult to obtain. And with respect to other modified gravity, there is huge literature on modified gravity.
+
+72
+00:27:35,620 --> 00:28:01,430
+But the gravity from entropy has the advantage that there is a motivation, there is a physical motivation for choosing this action, right? It's not just, you know, the next term in the Fourier series or things like that. There is this information theory and statistical mechanics understanding of the interplane between matter and geometry.
+
+73
+00:28:01,890 --> 00:28:31,480
+Respect to other, you know, approach using entropy, of course, the approach is fully statistical mechanics. So it embraces the microscopic degree of freedom. While, you know, approaches that are based on horizon entropy, they are typically thermodynamics in spirit. So they start with the area law, which is, of course, fundamental. But the area law, to my understanding, is mostly...
+
+74
+00:28:31,530 --> 00:28:53,050
+coming from a thermodynamics description of gravity. While I think it is important to have a microscopic description, and also in this respect, you know, people that try to do kind of an entropic approach to gravity, sometimes they are coming from the perspective of theoretical physics.
+
+75
+00:28:53,350 --> 00:29:07,930
+And they can try to be sympathetic with, you know, people that do research in statistical mechanics or, you know, condensed matter, which is of course seen as, you know, very applied.
+
+76
+00:29:08,130 --> 00:29:35,180
+But actually, I'm coming from complexity theory, natural theory, but I have a very solid statistical mechanics understanding. And from my perspective, actually, statistical mechanics and field theory are the same thing, right? It's just changing an eye in the big rotation, right? So statistical mechanics.
+
+77
+00:29:35,180 --> 00:30:02,240
+is a fundamental theory, actually. And it is possible to write an action that is a field theory action and at the same time a statistical physics action. It's not that if you want to go towards statistical physics, you need to go toward, you know, soft matter or things like that. Yes, right. Jacobson's paper is literally titled Einstein as an Equation of State or something like that.
+
+78
+00:30:02,240 --> 00:30:32,830
+which is a thermodynamic term. So why don't you spell out for the audience the difference between thermodynamics and statistical mechanics, why you see the latter as having an advantage here? So thermodynamics has been fundamental and, you know, it arises from the study of Ethan genes. So practically the efficiency of Ethan genes, it arises from very practical consideration.
+
+79
+00:30:33,060 --> 00:30:53,630
+during the Industrial Revolution. And of course, you know, there is this second law of thermodynamics, which is quite fundamental, but at the level of Clausius' result, we don't have any understanding of where it comes from. And this was the genius of Boltzmann.
+
+80
+00:30:53,670 --> 00:31:09,950
+which describes the H-theorem. The H-theorem shows that H, which is the definition of entropy, really is an increasing function. This is shown in a particular setting.
+
+81
+00:31:10,120 --> 00:31:38,850
+of what is called the ideal gas. So practically you have a particle bouncing around with given velocity and they have an interaction that is hardcore interaction. So when they bounce to each other, they scatter around. But then there is no interaction at all. And this ideal gas is our most profound understanding of the second principle of thermodynamics. And this entropy is the
+
+82
+00:31:38,850 --> 00:31:58,230
+number of microscopic configurations compatible with the macroscopic configuration of this gas, right? That's the beauty and the universality of statistical mechanics. So practically, you want to describe macroscopic law.
+
+83
+00:31:58,500 --> 00:32:15,190
+from a microscopic understanding of the degree of freedom. You don't need to know all the details of your system. You need to capture the important information theory content of the microscopic degree of freedom. And this has been...
+
+84
+00:32:15,300 --> 00:32:43,540
+fundamental and pervasive in all physics, I would say, and also behind. So practically, our understanding of phase transition or phase of matter comes from statistical mechanics, our understanding of classical and quantum phase transition, our understanding of also the building block of quantum information and quantum computation comes from
+
+85
+00:32:43,540 --> 00:33:06,590
+this rich interplane between statistical mechanics and information theory, and without mentioning AI, of course. And so the idea is that information theory is such a pervasive concept that is already a common language across many different disciplines.
+
+86
+00:33:06,760 --> 00:33:35,810
+And with gravity from entropy, this idea, this information idea, are reflected in an alternative action for gravity, which is the gravity from entropy action. And it's interesting, and I think it's quite stimulating, because, you know, in statistical mechanics, there are possibly two points of view, right? Or even three points of view. So one point of view is the one of emergence.
+
+87
+00:33:35,810 --> 00:33:50,010
+So it's the one that, of course, has been possibly the most fundamental approach to statistical mechanics is that from the microscopic degree of freedom, you explain what happens macroscopically.
+
+88
+00:33:50,050 --> 00:34:18,870
+has been fundamental coming from, you know, a pivotal paper by Phil Anderson. More is different. But then there is another thought, another line of idea, is that nature, the fundamental aspect of nature is information theory. And actually this has been put forward by John Wheeler, It From Bit. And so, you know, gravity from entropy.
+
+89
+00:34:18,980 --> 00:34:28,890
+comes from this kind of point of view, that actually maybe we can have a statistical mechanics theory for the fundamental.
+
+90
+00:34:29,160 --> 00:34:56,140
+degree of freedom of geometry and matter field. Of course, it might be that, you know, there is a next theory that builds on gravity from entropy and find that is an emergent theory. But for the moment, it is conceived as a fundamental theory of geometry. So instead, in here, I come back to what we were saying before. So gravity, instead of being a fundamental interaction,
+
+91
+00:34:56,140 --> 00:35:25,980
+In this reductionist approach in which you look at what happens when two particles interact, gravity is a reductionist theory in which the object is the geometry itself. So in this sense, it's similar also to network approach in which you want to study the interplane between geometry and dynamics.
+
+92
+00:35:26,410 --> 00:35:56,090
+What's the difference between entropy and information? So entropy can be used to quantify information. So in your theory, should it actually be gravity from information because information is the more fundamental quantity or substance or what? No, it's gravity from entropy because the action is an entropy. But the entropy captures the information content of the microscopic degree of freedom.
+
+93
+00:35:56,130 --> 00:36:25,530
+Ah, okay. So what do you suppose is actually existing then? Because entropy usually counts something. So what in your mind is going on? Yes. So in my mind, the metric, this true metric, are kind of encoding the degree of freedom of geometry and matter field. Does that mean that...
+
+94
+00:36:25,640 --> 00:36:55,100
+And information here means the degrees of freedom of the matter field or what? Information is both. The idea of gravity from entropy is that it captures the information content present in the true metric that can be codified by the metric induced by the matter field and curvature. So it is the interplane between the two kind of degree of freedom. The geometrical and the matter field degree of freedom are
+
+95
+00:36:55,100 --> 00:37:03,130
+described at the same time. So what would you say is the primary difference between your approach and Eric Verlinde's approach?
+
+96
+00:37:03,970 --> 00:37:32,730
+Well, my approach stems from an action and I don't use concepts related to holographic screen. So I want to capture the microscopic degree of freedom of geometry and matter field and their interplay. So I think in Verlinde approach, there is no focus at all in the interplay between geometry and matter field. It's very limited.
+
+97
+00:37:33,350 --> 00:38:03,130
+You mentioned early on that this interplay between structure and then dynamics is important to you. Can you please outline what is structure, what is dynamics, and what does it mean for them to interact? So in gravity, in gravity, my assumption is that what we know about structure is geometry. So is the metric. So of course, there can be theory or research meant to represent, you know.
+
+98
+00:38:03,530 --> 00:38:31,390
+where this metric comes from. But, you know, I assume there is a metric and that, you know, the structure is in some sense, the structure, like in quotation marks, is in some sense captured by the geometry. And the dynamics is just the matter field. You know, I use a bosonic matter field. I use more recently some fluids for cosmology.
+
+99
+00:38:31,460 --> 00:39:00,350
+The idea is that you can put there all matter fields. So the idea is that what I'm working on is that to formulate a gravity from entropy approach in which you can put the standard model there. Are you planning on going back to the discrete case or are you now happily living in the continuum? You know, I have my research agenda in networks, but for the moment in gravity from entropy, I would stay in the continuum.
+
+100
+00:39:00,650 --> 00:39:26,870
+What about complexity theory? You mentioned that briefly, but how does complexity theory enter into this? Yeah, so as I say, you know, information theory is so fundamental and so pervasive. And we got such impressive results using information theory and, you know, with quantum computation, we might see even more.
+
+101
+00:39:27,970 --> 00:39:55,130
+But actually, it is in many aspects perceived that information theory alone is not enough, and one needs to enrich that with geometry and topology. And so you really need for many different fields, starting from the brain to the eye, you really need an information theory that captures
+
+102
+00:39:55,270 --> 00:40:15,990
+the degree of freedom of geometry. So from this point of view, geometric quantum relative entropy could be used potentially to address questions also beyond gravity and addressing this need, a need of an information theory of geometry.
+
+103
+00:40:16,650 --> 00:40:27,320
+Kurt here. Note that if you'd rather listen to Toe, we're on Spotify, iTunes, everywhere with a podcast catcher. You can just search my name or theories of everything. And also remember to hit subscribe.
+
+104
+00:40:27,720 --> 00:40:48,600
+If I recall correctly, in 2021, you were speaking to the Network Science Institute and you said, I think you were working on this. And at that time, you said it wasn't physics yet. Let me know if I'm mistaken. And anyhow, the point, my question was, well, I was wondering when in your mind did it then cross over into physics? When did it become physics?
+
+105
+00:40:49,190 --> 00:41:19,740
+Yes, so it became physics practically immediately when I decided to go in the continuum. Because it's really strange, but in complex systems, most of the problems are in the discrete. So if you want to go to the continuum, gravity is the most likely way to go. And this came after a trip that I made in the States and also this seminar at the ICTP.
+
+106
+00:41:19,940 --> 00:41:30,300
+I felt the need to establish the relation between this theory that I was trying to formulate in complexity and something.
+
+107
+00:41:30,340 --> 00:41:57,080
+perceived as more fundamental. And this is the outcome. And I'm very happy because, you know, for me, I'm kind of new in gravity and, you know, traditional theoretical physics. And it is a fantastic playground. It's fantastic progress that's been made, you know, in gravity. Somehow there are so many different directions that you need to be guided.
+
+108
+00:41:57,540 --> 00:42:18,200
+by your physical understanding of the problem. But for me, it's a nice new direction at this point of my career, and I am embracing it and enjoying it. So what's the reception been like? Yeah, the reception has been open.
+
+109
+00:42:18,340 --> 00:42:47,070
+Yeah, so there are people, I think, mostly in cosmology are quite interesting and they feel the need to work on modified gravity approach. You know, there is this upward tension. There are different problems. There, of course, dark energy, somehow dark matter. So cosmologists are now becoming very welcoming for this theory.
+
+110
+00:42:47,070 --> 00:43:16,240
+And yes, I had a very nice conversation. Of course, you know, I'm not in the stream of thoughts that start with the holographic stream. So there is also some clash there of our understanding. Of course, I think that, you know, the area law is fundamental, but I think it's a macroscopic field. And what I want to say is that actually gravity from entropy to some extent
+
+111
+00:43:16,240 --> 00:43:30,010
+reproduce the area low from the microscopic degree of freedom. So practically, the Lagrangian is defined over volume. So if you integrate over a black hole...
+
+112
+00:43:30,090 --> 00:43:48,440
+you know, until the spur-shed radius, you find a dimensionality reduction. And this is essential because practically, holography has been, you know, a kind of explanation of the area law coming after Bekenstein. Bekenstein didn't use the holography.
+
+113
+00:43:48,770 --> 00:44:13,050
+And it's a very simple conceptual idea is that just if you have the entropy, which is the logarithm of the number of degree of freedom, typically the entropy scales like the volume. So in order to have it in such a way that it scales with the area, the degree of freedom must be only on the surface, on the horizon. But actually this assumption...
+
+114
+00:44:13,350 --> 00:44:26,750
+builds on the idea that, you know, the degree of freedom are the same in every point, you know, inside the black hole. And in Gravity from Entropy, because Gravity from Entropy...
+
+115
+00:44:26,790 --> 00:44:51,220
+It doesn't depend only on the Ricci tensor or Ricci's color, but it depends also on the Riemann tensor and so on, on the wave curvature. So what happens is that the degree of freedom in a black hole, right, the degree of freedom inside are not always the same. It depends on the distance from the origin.
+
+116
+00:44:51,220 --> 00:45:19,160
+When you integrate something that is not homogeneous, you can get a dimensionality reduction. So that's the beauty of gravity from entropy. And so for the moment, I don't feel the need to use a holographic screen. And I think that, you know, there are many important insights coming from the area law. But if we are looking for a fundamental theory, we need to go behind the area law.
+
+117
+00:45:19,690 --> 00:45:47,480
+So is this an emergent theory of gravity then? So gravity from entropy assumes that the geometry exists. And so it builds on Einstein's insight that gravity is a theory of geometry. But it provides a new understanding of the interplane between matter, field, and geometry. But it doesn't want to explain where geometry comes from.
+
+118
+00:45:47,810 --> 00:46:11,930
+This is not the goal of gravity from entropy. So as long as Einstein theory might not be considered emergent gravity, but in some sense it is because, you know, Newtonian forces come from geometry, also gravity from entropy is at the same level, right? So it assumes that the metric exists.
+
+119
+00:46:12,200 --> 00:46:40,380
+and capture the information content of this metric. And of course, you know, Newtonian gravity comes from the geometry, exactly as in Einstein gravity. Of course, a problem could be, you know, where geometry comes from, from the beginning, but this is not tackling gravity from entropy. What is emergent is instead this dark energy term.
+
+120
+00:46:40,930 --> 00:47:05,850
+That is dynamical and is new because it emerged from the theory and is driven by this G field. Right. And it's positive. And it's positive. And that's a positive thing. Yes. So what are some of the open problems that you're working on right now or some of your colleagues are working on or maybe your students? What's bothering you right now about this theory and you're tackling it?
+
+121
+00:47:06,890 --> 00:47:33,050
+Yeah, so of course there are the cosmological implications and the relation with prediction and, you know, possible experimental validation of the theory. Then there are aspects related to the second quantization and then there are aspects related to entanglement. So how this gravity from entropy...
+
+122
+00:47:33,130 --> 00:48:03,450
+action is related to entanglement and arachientropy. And then, of course, maybe if one wants to go, also going in the discrete. But what keeps me awake at night is the second quantization of this theory. What is second quantization? And why is it so difficult or tricky in this case? Yeah, so I mean, this is the real problem in quantum gravity, right? So to combine gravity with our...
+
+123
+00:48:04,360 --> 00:48:32,600
+field theory, second quantization approach of the other fundamental force. It is notoriously difficult. This is where the community has explored different directions. And of course, there might be the need to define the graviton, which mediates the gravitational interaction, but the quest is open, right?
+
+124
+00:48:32,710 --> 00:49:05,850
+many different approaches. The graviton would be emergent in your view? Probably not. It would be fundamental? Yeah, you know, it's also to be questioned if the graviton really exists, right? Maybe there is something else, right? Because the metric is described by Virbine, is described by, you know, spin connections. There are different options. It's not that you need to start from the metric itself.
+
+125
+00:49:06,090 --> 00:49:23,610
+I just spoke with Philip Manheim, who doesn't believe the graviton exists, actually. Did I hear you correctly that you use vial curvature as well? I used the entire Riemann tensor. So this includes all the components, also the one that vanished.
+
+126
+00:49:23,690 --> 00:49:38,200
+that do not contribute to the richest color. So this is an important aspect and this is what makes the entropy of the black hole non-trivial because practically in the empty space.
+
+127
+00:49:38,690 --> 00:50:04,370
+the gravity from entropy action is non-zero. Also, if the Ricci Scala is zero, the gravity from entropy action depends on all the components of the Riemann tensor, so it's non-zero. You can integrate over the volume, it is not homogeneous all over, and this is an important aspect. Another important aspect is actually that
+
+128
+00:50:04,370 --> 00:50:34,140
+This theory provides also some correction at the Planck scale also in flat geometry. Interesting. So the theory treating geometry together with matter field finds some correction at the Planck scale already in flat geometry. And what about what's going on at the singularity? Now, I know that's a question that's notoriously difficult. I'm asking you at the beginning of developing.
+
+129
+00:50:34,180 --> 00:50:36,190
+theory, but I'm curious.
+
+130
+00:50:36,840 --> 00:51:05,440
+Yeah, so the idea is that, you know, possibly the singularity would be avoided by the gravity from entropy theory because you have this G field that enters into the action and this G field is dynamical. So, for instance, for the Schwarzschild solution, the Schwarzschild solution is a good approximate solution to the black hole because, you know, it's a solution of the Einstein equation that are approximate the equation.
+
+131
+00:51:05,440 --> 00:51:38,270
+of the gravity from entropy theory. But actually, you know, close to the singularity, this G field becomes dynamical. So maybe there is no single static solution of the black holding gravity from entropy. And maybe, you know, this singularity is avoided. Professor, what advice do you give your PhD students consistently? One advice, which is, I think, easy to follow, is to read articles and to...
+
+132
+00:51:38,470 --> 00:52:07,640
+Another advice is to try to follow what you like. Try to express your vision of reality in what you do and enjoy what you do. Try to have fun. It's not always the case, but I think that's part of why we do science. We do because we want to enjoy it.
+
+133
+00:52:07,780 --> 00:52:28,920
+What's a piece of advice that you keep coming back to, that someone gave to you? So, for instance, one advice is, why don't you go in the continuum, right? This is an advice coming from a random person that was at my seminar. We didn't talk, we didn't discuss, but it was very important for me.
+
+134
+00:52:29,000 --> 00:52:57,760
+And another thing that I learned that possibly was not an advice, but, you know, try to explore and to go in other community and see what they do. So if you are in a big conference, you know, very interdisciplinary, try to pop up sometime in a session from another community and you will find answers to your question possibly.
+
+135
+00:52:57,760 --> 00:53:27,030
+think about your problem quite abstractly. So this has been very important for me to formulate gravity from entropy. I had this idea and I was at the DPG meeting, you know, speaking about my topology in networks. And then I went to listen at a session about gravity and information and it was inspiring and useful. So try to
+
+136
+00:53:27,560 --> 00:53:38,680
+to look at nature with surprise and maybe things will turn nice. Professor, thank you for spending so much time with me. Thank you.
+
+137
+00:53:39,270 --> 00:54:07,540
+Hi there, Kurt here. If you'd like more content from Theories of Everything and the very best listening experience, then be sure to check out my substack at kurtjaimungal.org. Some of the top perks are that every week you get brand new episodes ahead of time. You also get bonus written content exclusively for our members. That's C-U-R-T-J-A-I-M-U-N.
+
+138
+00:54:07,540 --> 00:54:37,040
+You can also just search my name and the word Substack on Google. Since I started that Substack, it somehow already became number two in the science category. Now, Substack, for those who are unfamiliar, is like a newsletter. One that's beautifully formatted. There's zero spam. This is the best place to follow the content of this channel that isn't anywhere else. It's not on YouTube. It's not on Patreon. It's exclusive to the Substack.
+
+139
+00:54:37,040 --> 00:55:06,240
+It's free. There are ways for you to support me on Substack if you want, and you'll get special bonuses if you do. Several people ask me, like, hey, Kurt, you've spoken to so many people in the field of theoretical physics, of philosophy, of consciousness. What are your thoughts, man? Well, while I remain impartial in interviews, this Substack is a way to peer into my present deliberations on these topics. And it's the perfect way
+
+140
+00:55:06,240 --> 00:55:34,860
+Oh, and I've received several messages, emails, and comments from professors and researchers saying that they recommend theories of everything to their students. That's fantastic. If you're a professor or a lecturer or what have you, and there's a particular standout episode that students can benefit from, or your friends, please do share.
+
+141
+00:55:34,860 --> 00:55:50,840
+And of course, a huge thank you to our advertising sponsor, The Economist. Visit economist.com slash toe toe to get a massive discount on their annual subscription. I subscribe to The Economist and you'll love it as well.
+
+142
+00:55:50,890 --> 00:56:15,200
+Toe is actually the only podcast that they currently partner with. So it's a huge honor for me. And for you, you're getting an exclusive discount. That's economist.com slash toe, T-O-E. And finally, you should know this podcast is on iTunes. It's on Spotify. It's on all the audio platforms. All you have to do is type in theories of everything and you'll find it.
+
+143
+00:56:15,200 --> 00:56:40,700
+I know my last name is complicated, so maybe you don't want to type in Jai Mangal, but you can type in theories of everything and you'll find it. Personally, I gain from re-watching lectures and podcasts. I also read in the comment that Toe listeners also gain from replaying. So how about instead you re-listen on one of those platforms like iTunes, Spotify, Google Podcasts, whatever podcast catcher you use, I'm there with you. Thank you for listening.

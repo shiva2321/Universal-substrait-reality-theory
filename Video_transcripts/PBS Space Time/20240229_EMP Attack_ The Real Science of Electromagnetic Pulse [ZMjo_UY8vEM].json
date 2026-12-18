@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "video_id": "ZMjo_UY8vEM",
+    "url": "https://www.youtube.com/watch?v=ZMjo_UY8vEM",
+    "title": "EMP Attack: The Real Science of Electromagnetic Pulse",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 926,
+    "upload_date": "20240229",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 25.2,
+  "created_at": "2026-12-14T20:00:36.596892+00:00",
+  "text": "It's the night of July 9th, 1962. On a small atoll in the Marshall Islands, the sky is clear, except for a thick band of clouds on the horizon. Suddenly, the eastern horizon lights up, but it's not sunrise. A white flash burns through the dense clouds and from that flash grows a vast sphere of green light. Nebulous white filaments leap from the ball and arch across the sky, before fading as a chain of circular shockwaves erupt from the side of the flash. It's over in less than a minute. But then a dull burning red glow grows across the eastern sky, cut with enormous white rainbows, and lasts for an hour and a half. If there was anyone from the Arctic present on that near equatorial island, they may have recognized the telltale patterns of aurora dancing in the sky. But this was no natural aurora. It was the result of a thermonuclear detonation in outer space, 400 kilometers above another small atoll, 1400 kilometers distant to the east. This was the Starfish Prime test, and its unexpected devastation helped usher in an era of nuclear peace. An era that may or may not persist. Starship Prime was the largest of the five thermonuclear tests that the United States conducted in space. There was a big bang, and there was radioactive fallout, which is its own troublesome tale. But today we're telling the story of the 10 to the power of 29 electrons that were produced in the explosion or released as gamma rays ionized the upper atmosphere. These particles spiraled along the Earth's magnetic field lines, causing those artificial auroras I described. But also leading to the creation of a new radiation belt, several orders of magnitude stronger than the Earth's natural belts, and they lingered for five years. A third of all low-Earth satellites were destroyed due to repeated passage through this belt. Admittedly, at that time, a third of LEO satellites was six satellites. But today, that would be thousands. And right after the explosion, a cascade of ionization caused an electromagnetic pulse, an EMP, that disrupted electronics over much of the Pacific Ocean. In Honolulu, 900km from the blast, hundreds of streetlights just went dark. Starfish Prime was a devastatingly clear demonstration of the destructive power of nuclear weapons in space. Clear enough that in 1963 the world's main nuclear powers ratified the Partial Nuclear Test Ban Treaty, banning space and under-ocean nuclear testing. This was followed in 1967 with the Outer Space Treaty. A broad agreement for the peaceful use of space, and which clearly bans any nuclear or other weapons of mass destruction being used or staged in space. But treaties are only as good as far as we obey them. In early February, there were media reports that US intelligence had evidence that Russia is developing a new space-based military nuclear capability. There was frustratingly little detail. We don't even know what type of facility this might be. But various pundits have speculated that it could be about developing the capacity to perform EMP attacks, either an actual EMP-generating satellite or the capability for destinating nuclear explosions in orbit, similar to starfish. This episode isn't about what Russia or any other nation may or may not be doing, but in light of the media rumor mill, it seems like a good time to bring science to one aspect of this issue. What would happen if we nuke space? What would happen if a starfish prime-like event happened today? Let's start with what's probably the best known effect of nuking space, the electromagnetic pulse, the EMP, because that's the main direct effect on the ground. EMPs are all over science fiction. They're great for when you want to shut down a spaceship without destroying it. They're also a handy way to obliterate modern technology to kickstart your post-apocalyptic drama. But EMPs aren't science fiction, real militaries are experimenting on real EMP generators, and as Starfish Prime showed us, space nukes can send powerful EMPs to the surface. So what exactly is an EMP and how dangerous are they? Let's start with the EM part of EMP. An EM wave, an electromagnetic wave, is a self-propagating ripple of electric and magnetic field caused when charged particles accelerate. EM waves travel at the speed of light because light is an EM wave. When such a wave encounters another charged particle, those rippling electric and magnetic fields cause that particle to jiggle, effectively transferring energy and information between two locations. The wavelength of the wave determines the scale of the jiggling. Microscopic wavelengths jiggle things on the scale of atoms. For example, electrons jumping between atomic energy levels in your computer screen creates EM waves several hundred nanometers in wavelength needed to jiggle electrons in your retina. This is visible light. But a current bouncing up and down on a distant antenna creates an EM wave from centimeters to meters in wavelength. Radio waves. And these cause electrons in your, say, cell phone's antenna to jiggle in unison. So what about an EM pulse? These are very short, very intense bursts of radio wavelength EM waves. They cause electrons to jiggle in wires just like any radio signal. The difference here is that the intensity is so strong that it causes a lot of electrons to move, potentially sending high currents through wires or even circuitry. Generating excess current in, say, computer circuitry will at best cause the computer to shut down, but current also causes heat, and heat melts wire. A large EM pulse will fry electronics. Generating too much excess current in a national power grid will melt transformer coils and shut down the grid. To make an artificial EMP, you basically need to apply an extremely high voltage across a conducting coil. The energy requirement typically means you can only do this for a very short time. The simplest EMP device would consist of a bank of capacitors connected to a high voltage power source and multiple loops of wire, with the circuit broken by a spark gap. Charge will build up in the capacitors until their sufficient voltage for the air between the charge gap to ionize and close the circuit. All those stored electrons will suddenly flow through the loops, generating an enormous magnetic field that kickstarts your EMP. It seems like you need a pretty specific set of conditioners to generate an EMP, and so it seems surprising that a giant explosion in the sky produces an EMP by basically the same mechanism. Where does the electrical current come from? Why is it moving in circles? And how does the resulting electromagnetic radiation pile up into such a sharp pulse? Let's start by remembering how nukes work. In general, we're talking about modern thermonuclear bombs here. These work by compressing a bunch of hydrogen to such a high density that it mimics the processes in the hearts of stars. Hydrogen fuses into helium and releases an enormous amount of energy in the process. A small fraction of this energy is released in the form of a very rapid burst of gamma rays, the highest energy electromagnetic radiation. None of that radiation makes it to the ground, thankfully. To gamma rays and also to X-rays, Earth's atmosphere is basically opaque, they can travel very little distance before bumping into some air molecule. But although the actual gamma ray photons don't make it to the ground, some of their energy does. When a gamma ray hits a molecule, it typically scatters off an electron. The energy of gamma rays is so extreme that the electron is knocked free out of its atom and sent hurtling downwards at roughly the same direction as the gamma ray, which itself continues on but with reduced energy. Now, that fast-moving electron finds itself in the presence of Earth's magnetic field, Earth's geomagnetic field. Magnetic fields exert a force on moving charges, and this charge is moving fast. The electron begins to spiral around the geomagnetic field lines. Remember how we made our artificial EMP by sending a huge current around a loop? Well, here's a current moving in a loop. The spiralling electron creates a minuscule EMP that travels in the same direction as the original gamma ray. This doesn't sound too dangerous yet, but remember that the EMP travels at the speed of light, the same speed as the gamma ray that created it. It keeps up with that photon and so further scattering events will add to the strength of this one narrow pulse. In fact, as the entire thin shell of gamma rays passes through the atmosphere, it gets converted one scattering event at a time into an increasingly powerful electromagnetic pulse that always keeps pace with the fading gamma ray shell. By the time the shell is gone, the pulse is powerful enough to do its damage. The potency and range of such an EMP depends on the size of the explosion and altitude. In general, any explosion from orbit will affect a continent-scale region, ultimately limited by the curvature of the Earth. The 400km high Starfish Prime explosion blew out Transformers 1400km away in Hawaii. It's estimated that a similar thermonuclear explosion above a large populated landmass would cause massive currents in the electrical cables that crisscross the continent, burning out hundreds of the insufficiently protected transformers connecting that network. This would result in blackouts across that continent, and it could take years to repair. The effect would be similar to us getting a direct hit from a major coronal mass ejection from the sun, a blast from a solar magnetic storm like the one that smacked us back in 1859 before we had an electrical grid to worry about, or that blacked out all of Quebec in 1989. Probably we should put more of the relatively cheap safeguards in place to avoid the multi-trillion dollar cost of repair after an electromagnetic incident, whether natural or otherwise. So, space nukes can make a mess on the ground. They're also not very good for space. I told you that the starfish prime test wiped out low earth orbit satellites. Let's see exactly how that happened. The EMP we just talked about is generated by electrons sparring along Earth's magnetic field lines. Those electrons don't go away after generating the pulse. As they get closer to the ground near the poles, the changing angle of the field lines means that the pitch of their loops relative to those field lines change. When the pitch is inverted, the magnetic force on those electrons pushes them in the opposite direction. They're reflected before they reach the ground, and they start travelling back up the field. This happens again when they reach the opposite end of the field on the opposite hemisphere. In this way, an electron can bounce back and forth until getting absorbed by the atmosphere or being knocked free by a solar photon. But until most of the electrons are so liberated, they remain bound in this band that traces the geomagnetic field. At the same time, east-west smearing of the electrons causes the band to form a toroidal belt around the whole earth – a radiation belt. Earth has two natural radiation belts, the Van Allent belts, discovered in 1958, only a few years before the starfish prime test. These are also made of charged particles bouncing along our geomagnetic field lines, but here they're mostly high energy electrons and protons from the solar wind, with some cosmic rays for good measure. They extend from around a couple of thousand to sixty thousand kilometres above the Earth, with a gap between them at around two to four Earth radii. We do not put satellites in the Van Allen belt because those satellites' electronics would degrade pretty quickly. We're lucky that geosynchronous orbits are in the safe zone between these belts. Low Earth orbit satellites are also safe if they stay below the inner belt, below around 2000km. And these days, that part of space is pretty densely packed with something like 5000 satellites. So you can imagine the problem if a starfish prime-like event happened today. A space nuke can target a very specific, if very large, region on the ground with an EMP. But it's indiscriminate in its damage to satellites. Low Earth orbit would gain a charged particle density similar to the Van Allen belt, perhaps wiping out a good fraction of satellites there. Hopefully this is a strong enough deterrent against such an attack by a nation that's also dependent on those satellites, which includes most nations capable of launching such an attack. There are ways to harden satellites against increased charged particle flux of a new starfish prime-like event, but that's expensive. The United States is moving more in the direction of redundancy, having just launched a prototype to test its proliferated warfighter space architecture. This program aims to blanket low Earth orbit with hundreds of small Starlink-like satellites. The philosophy is that it's harder to wipe out many small cheap satellites, whether with an artificial radiation belt or a targeted EMP, and they're also easier and quicker to replace. The effects of the Starfish Prime test were far more widespread and damaging than anyone expected. But the silver lining to this mushroom cloud is that the world came together to first ban the most irresponsible nuclear tests and then to commit to the peaceful use of space with the outer space treaty. But good intentions don't last forever. Given the global existential threat of putting nukes in space, we should choose our path carefully. Do we want to move into a new era of militarized space? Or do we reaffirm our commitment to our 60-year-long peaceful… Space Time.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 22.2,
+      "text": "It's the night of July 9th, 1962. On a small atoll in the Marshall Islands, the sky is clear, except for a thick band of clouds on the horizon. Suddenly, the eastern horizon lights up, but it's not sunrise. A white flash burns through the dense clouds and from that flash grows a vast sphere of green light."
+    },
+    {
+      "start": 22.28,
+      "end": 43.96,
+      "text": "Nebulous white filaments leap from the ball and arch across the sky, before fading as a chain of circular shockwaves erupt from the side of the flash. It's over in less than a minute. But then a dull burning red glow grows across the eastern sky, cut with enormous white rainbows, and lasts for an hour and a half."
+    },
+    {
+      "start": 44.49,
+      "end": 68.22,
+      "text": "If there was anyone from the Arctic present on that near equatorial island, they may have recognized the telltale patterns of aurora dancing in the sky. But this was no natural aurora. It was the result of a thermonuclear detonation in outer space, 400 kilometers above another small atoll, 1400 kilometers distant to the east."
+    },
+    {
+      "start": 68.33,
+      "end": 98.84,
+      "text": "This was the Starfish Prime test, and its unexpected devastation helped usher in an era of nuclear peace. An era that may or may not persist. Starship Prime was the largest of the five thermonuclear tests that the United States conducted in space. There was a big bang, and there was radioactive fallout, which is its own troublesome tale."
+    },
+    {
+      "start": 99.27,
+      "end": 128.41,
+      "text": "But today we're telling the story of the 10 to the power of 29 electrons that were produced in the explosion or released as gamma rays ionized the upper atmosphere. These particles spiraled along the Earth's magnetic field lines, causing those artificial auroras I described. But also leading to the creation of a new radiation belt, several orders of magnitude stronger than the Earth's natural belts, and they lingered for five years."
+    },
+    {
+      "start": 128.87,
+      "end": 143.99,
+      "text": "A third of all low-Earth satellites were destroyed due to repeated passage through this belt. Admittedly, at that time, a third of LEO satellites was six satellites. But today, that would be thousands."
+    },
+    {
+      "start": 144.36,
+      "end": 169.08,
+      "text": "And right after the explosion, a cascade of ionization caused an electromagnetic pulse, an EMP, that disrupted electronics over much of the Pacific Ocean. In Honolulu, 900km from the blast, hundreds of streetlights just went dark. Starfish Prime was a devastatingly clear demonstration of the destructive power of nuclear weapons in space."
+    },
+    {
+      "start": 169.22,
+      "end": 184.92,
+      "text": "Clear enough that in 1963 the world's main nuclear powers ratified the Partial Nuclear Test Ban Treaty, banning space and under-ocean nuclear testing. This was followed in 1967 with the Outer Space Treaty."
+    },
+    {
+      "start": 185.06,
+      "end": 214.17,
+      "text": "A broad agreement for the peaceful use of space, and which clearly bans any nuclear or other weapons of mass destruction being used or staged in space. But treaties are only as good as far as we obey them. In early February, there were media reports that US intelligence had evidence that Russia is developing a new space-based military nuclear capability. There was frustratingly little detail. We don't even know what type of facility this might be."
+    },
+    {
+      "start": 214.37,
+      "end": 244.47,
+      "text": "But various pundits have speculated that it could be about developing the capacity to perform EMP attacks, either an actual EMP-generating satellite or the capability for destinating nuclear explosions in orbit, similar to starfish. This episode isn't about what Russia or any other nation may or may not be doing, but in light of the media rumor mill, it seems like a good time to bring science to one aspect of this issue. What would happen if we nuke space?"
+    },
+    {
+      "start": 244.61,
+      "end": 270.2,
+      "text": "What would happen if a starfish prime-like event happened today? Let's start with what's probably the best known effect of nuking space, the electromagnetic pulse, the EMP, because that's the main direct effect on the ground. EMPs are all over science fiction. They're great for when you want to shut down a spaceship without destroying it. They're also a handy way to obliterate modern technology to kickstart your post-apocalyptic drama."
+    },
+    {
+      "start": 270.53,
+      "end": 289.98,
+      "text": "But EMPs aren't science fiction, real militaries are experimenting on real EMP generators, and as Starfish Prime showed us, space nukes can send powerful EMPs to the surface. So what exactly is an EMP and how dangerous are they? Let's start with the EM part of EMP."
+    },
+    {
+      "start": 290.12,
+      "end": 317.57,
+      "text": "An EM wave, an electromagnetic wave, is a self-propagating ripple of electric and magnetic field caused when charged particles accelerate. EM waves travel at the speed of light because light is an EM wave. When such a wave encounters another charged particle, those rippling electric and magnetic fields cause that particle to jiggle, effectively transferring energy and information between two locations. The wavelength of the wave determines the scale of the jiggling."
+    },
+    {
+      "start": 317.57,
+      "end": 343.19,
+      "text": "Microscopic wavelengths jiggle things on the scale of atoms. For example, electrons jumping between atomic energy levels in your computer screen creates EM waves several hundred nanometers in wavelength needed to jiggle electrons in your retina. This is visible light. But a current bouncing up and down on a distant antenna creates an EM wave from centimeters to meters in wavelength. Radio waves."
+    },
+    {
+      "start": 343.49,
+      "end": 356.6,
+      "text": "And these cause electrons in your, say, cell phone's antenna to jiggle in unison. So what about an EM pulse? These are very short, very intense bursts of radio wavelength EM waves."
+    },
+    {
+      "start": 356.93,
+      "end": 383.93,
+      "text": "They cause electrons to jiggle in wires just like any radio signal. The difference here is that the intensity is so strong that it causes a lot of electrons to move, potentially sending high currents through wires or even circuitry. Generating excess current in, say, computer circuitry will at best cause the computer to shut down, but current also causes heat, and heat melts wire. A large EM pulse will fry electronics."
+    },
+    {
+      "start": 384.1,
+      "end": 414.14,
+      "text": "Generating too much excess current in a national power grid will melt transformer coils and shut down the grid. To make an artificial EMP, you basically need to apply an extremely high voltage across a conducting coil. The energy requirement typically means you can only do this for a very short time. The simplest EMP device would consist of a bank of capacitors connected to a high voltage power source and multiple loops of wire, with the circuit broken by a spark gap."
+    },
+    {
+      "start": 414.28,
+      "end": 442.62,
+      "text": "Charge will build up in the capacitors until their sufficient voltage for the air between the charge gap to ionize and close the circuit. All those stored electrons will suddenly flow through the loops, generating an enormous magnetic field that kickstarts your EMP. It seems like you need a pretty specific set of conditioners to generate an EMP, and so it seems surprising that a giant explosion in the sky produces an EMP by basically the same mechanism."
+    },
+    {
+      "start": 443.01,
+      "end": 456.76,
+      "text": "Where does the electrical current come from? Why is it moving in circles? And how does the resulting electromagnetic radiation pile up into such a sharp pulse? Let's start by remembering how nukes work."
+    },
+    {
+      "start": 456.87,
+      "end": 484.89,
+      "text": "In general, we're talking about modern thermonuclear bombs here. These work by compressing a bunch of hydrogen to such a high density that it mimics the processes in the hearts of stars. Hydrogen fuses into helium and releases an enormous amount of energy in the process. A small fraction of this energy is released in the form of a very rapid burst of gamma rays, the highest energy electromagnetic radiation. None of that radiation makes it to the ground, thankfully."
+    },
+    {
+      "start": 485.06,
+      "end": 503.93,
+      "text": "To gamma rays and also to X-rays, Earth's atmosphere is basically opaque, they can travel very little distance before bumping into some air molecule. But although the actual gamma ray photons don't make it to the ground, some of their energy does. When a gamma ray hits a molecule, it typically scatters off an electron."
+    },
+    {
+      "start": 504.1,
+      "end": 534.07,
+      "text": "The energy of gamma rays is so extreme that the electron is knocked free out of its atom and sent hurtling downwards at roughly the same direction as the gamma ray, which itself continues on but with reduced energy. Now, that fast-moving electron finds itself in the presence of Earth's magnetic field, Earth's geomagnetic field. Magnetic fields exert a force on moving charges, and this charge is moving fast. The electron begins to spiral around the geomagnetic field lines."
+    },
+    {
+      "start": 534.31,
+      "end": 549.43,
+      "text": "Remember how we made our artificial EMP by sending a huge current around a loop? Well, here's a current moving in a loop. The spiralling electron creates a minuscule EMP that travels in the same direction as the original gamma ray."
+    },
+    {
+      "start": 549.51,
+      "end": 579.26,
+      "text": "This doesn't sound too dangerous yet, but remember that the EMP travels at the speed of light, the same speed as the gamma ray that created it. It keeps up with that photon and so further scattering events will add to the strength of this one narrow pulse. In fact, as the entire thin shell of gamma rays passes through the atmosphere, it gets converted one scattering event at a time into an increasingly powerful electromagnetic pulse that always keeps pace with the fading gamma ray shell."
+    },
+    {
+      "start": 579.72,
+      "end": 606.01,
+      "text": "By the time the shell is gone, the pulse is powerful enough to do its damage. The potency and range of such an EMP depends on the size of the explosion and altitude. In general, any explosion from orbit will affect a continent-scale region, ultimately limited by the curvature of the Earth. The 400km high Starfish Prime explosion blew out Transformers 1400km away in Hawaii."
+    },
+    {
+      "start": 606.15,
+      "end": 627.45,
+      "text": "It's estimated that a similar thermonuclear explosion above a large populated landmass would cause massive currents in the electrical cables that crisscross the continent, burning out hundreds of the insufficiently protected transformers connecting that network. This would result in blackouts across that continent, and it could take years to repair."
+    },
+    {
+      "start": 627.75,
+      "end": 657.02,
+      "text": "The effect would be similar to us getting a direct hit from a major coronal mass ejection from the sun, a blast from a solar magnetic storm like the one that smacked us back in 1859 before we had an electrical grid to worry about, or that blacked out all of Quebec in 1989. Probably we should put more of the relatively cheap safeguards in place to avoid the multi-trillion dollar cost of repair after an electromagnetic incident, whether natural or otherwise."
+    },
+    {
+      "start": 657.51,
+      "end": 670.81,
+      "text": "So, space nukes can make a mess on the ground. They're also not very good for space. I told you that the starfish prime test wiped out low earth orbit satellites. Let's see exactly how that happened."
+    },
+    {
+      "start": 671.81,
+      "end": 700.76,
+      "text": "The EMP we just talked about is generated by electrons sparring along Earth's magnetic field lines. Those electrons don't go away after generating the pulse. As they get closer to the ground near the poles, the changing angle of the field lines means that the pitch of their loops relative to those field lines change. When the pitch is inverted, the magnetic force on those electrons pushes them in the opposite direction. They're reflected before they reach the ground, and they start travelling back up the field."
+    },
+    {
+      "start": 700.87,
+      "end": 730.59,
+      "text": "This happens again when they reach the opposite end of the field on the opposite hemisphere. In this way, an electron can bounce back and forth until getting absorbed by the atmosphere or being knocked free by a solar photon. But until most of the electrons are so liberated, they remain bound in this band that traces the geomagnetic field. At the same time, east-west smearing of the electrons causes the band to form a toroidal belt around the whole earth – a radiation belt."
+    },
+    {
+      "start": 731.08,
+      "end": 760.83,
+      "text": "Earth has two natural radiation belts, the Van Allent belts, discovered in 1958, only a few years before the starfish prime test. These are also made of charged particles bouncing along our geomagnetic field lines, but here they're mostly high energy electrons and protons from the solar wind, with some cosmic rays for good measure. They extend from around a couple of thousand to sixty thousand kilometres above the Earth, with a gap between them at around two to four Earth radii."
+    },
+    {
+      "start": 761.03,
+      "end": 780.12,
+      "text": "We do not put satellites in the Van Allen belt because those satellites' electronics would degrade pretty quickly. We're lucky that geosynchronous orbits are in the safe zone between these belts. Low Earth orbit satellites are also safe if they stay below the inner belt, below around 2000km."
+    },
+    {
+      "start": 780.26,
+      "end": 800.54,
+      "text": "And these days, that part of space is pretty densely packed with something like 5000 satellites. So you can imagine the problem if a starfish prime-like event happened today. A space nuke can target a very specific, if very large, region on the ground with an EMP."
+    },
+    {
+      "start": 800.65,
+      "end": 813.34,
+      "text": "But it's indiscriminate in its damage to satellites. Low Earth orbit would gain a charged particle density similar to the Van Allen belt, perhaps wiping out a good fraction of satellites there."
+    },
+    {
+      "start": 813.96,
+      "end": 841.75,
+      "text": "Hopefully this is a strong enough deterrent against such an attack by a nation that's also dependent on those satellites, which includes most nations capable of launching such an attack. There are ways to harden satellites against increased charged particle flux of a new starfish prime-like event, but that's expensive. The United States is moving more in the direction of redundancy, having just launched a prototype to test its proliferated warfighter space architecture."
+    },
+    {
+      "start": 841.86,
+      "end": 865.47,
+      "text": "This program aims to blanket low Earth orbit with hundreds of small Starlink-like satellites. The philosophy is that it's harder to wipe out many small cheap satellites, whether with an artificial radiation belt or a targeted EMP, and they're also easier and quicker to replace. The effects of the Starfish Prime test were far more widespread and damaging than anyone expected."
+    },
+    {
+      "start": 865.64,
+      "end": 895.36,
+      "text": "But the silver lining to this mushroom cloud is that the world came together to first ban the most irresponsible nuclear tests and then to commit to the peaceful use of space with the outer space treaty. But good intentions don't last forever. Given the global existential threat of putting nukes in space, we should choose our path carefully. Do we want to move into a new era of militarized space? Or do we reaffirm our commitment to our 60-year-long peaceful…"
+    },
+    {
+      "start": 895.36,
+      "end": 896.89,
+      "text": "Space Time."
+    }
+  ]
+}

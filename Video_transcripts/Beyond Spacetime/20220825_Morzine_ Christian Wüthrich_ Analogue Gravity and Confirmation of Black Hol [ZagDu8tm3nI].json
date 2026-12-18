@@ -1,0 +1,1119 @@
+{
+  "metadata": {
+    "video_id": "ZagDu8tm3nI",
+    "url": "https://www.youtube.com/watch?v=ZagDu8tm3nI",
+    "title": "Morzine: Christian Wüthrich: Analogue Gravity and Confirmation of Black Hole Physics",
+    "channel": "Beyond Spacetime",
+    "channel_id": "UC_VhTJBl6Mpmfjj5q832rjg",
+    "channel_url": "https://www.youtube.com/channel/UC_VhTJBl6Mpmfjj5q832rjg",
+    "duration_seconds": 5639,
+    "upload_date": "20220825",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 80.531,
+  "created_at": "2026-12-15T06:14:03.634640+00:00",
+  "text": "So I hope I'll be able to focus my mind on what I'm supposed to tell you rather than whether the recordings function or any of the other logistics. But my talk is going to be sort of a complement in some sense to what David gave us just before the break. So David was arguing that quantum gravity, at least in some of its versions of the low energy regime, we actually have a reasonably well defined and developed theory which is empirically well supported. I'm gonna not talk about the low energy regime here, but really looking more to attempt to formulate a quantum theory of gravity which is ultraviolet complete, which has maybe some hope of being a fundamental theory. It would certainly be a fundamental theory relative to low energy quantum gravity. to the standard model of particle physics perhaps, to GR and so on and so forth. And as you all know, there is a challenge of getting empirical input for that. We have plenty of theoretical input, plenty of ideas. We can use principles, we can use techniques, we can use approaches to formulating physical theories that we've used successfully elsewhere. But the question, of course, is whether these principles, techniques, theories, etc., etc., will actually continue to give us the correct results in those regimes in which we haven't tested the physics. And that's exactly why, at the end of the day, we will need some form of empirical confirmation. We will want that. So how are we going to get that? So that's the point I've just made. Theories of quantum gravity, not in the general sense that David understood them, but in a more, how should I say, in a more ambitious way of trying to have a UV-complete theory. So that's really hard to have a test, sort of empirical input for any such theory. difficult to come by with an empirical test as it seems as if these theories describe phenomena at the high energy scale far removed from what is accessible, say, by particle accelerators or other ways of testing high energy physics. Now, of course, you know, ostensibly here is supposed to be understood as a qualifier for the following two reasons. Even as theories of high energy physics, they may well have testable low energy signatures. So, for instance, if we have string theory or some other theory of quantum gravity, it may have some consequence. supersymmetric particles or what have you something else that might be testable in a in a regime which is much of lower and lower energy perhaps we'll find signatures of quantum gravity in cosmological data etc etc in a way then more generally you say that so that this is why you say two related points it's that i'm not sure they're really separate points but more generally speaking if theories of quantum gravity are fundamental theories, then they should have some universal scope, or at least more universal scope than the theories which we have so far. And so one would expect that they may show themselves in possibly many ways, given the wide scope of these theories. Okay, now... If you're really interested in, let's say, high energy quantum gravity or not so low energy quantum gravity, then it's very natural and straightforward to look to two places, namely to cosmology and to astrophysics. Cosmology in particular, the very, very early universe, sort of pre-inflationary stage of the universe where it's supposed to be the quantum gravitational regime. and to astrophysics, and in particular to black holes, of course. And so one direction in which physicists look for any guidance in their search for a theory of coronal gravity is black hole physics. I'm going to sort of bracket cosmology maybe as the... The computer doesn't agree with me that I bracket cosmology for today. We'll hear more about cosmology later in the week. I'm going to focus more on astrophysics in the sense of looking at black hole physics. And in fact, maybe black hole physics, it's at least considered as such by many physicists, might be something like the Rosetta Stone. giving us a handle to translate between quantum physics and relativistic physics, where both of these are ineliminably part of what we're trying to find. And so maybe we'll see something in there which allows us to translate back and forth. I'm not sure whether the analogy with the Rosetta Stone is really quite complete, but it's something in this direction. David's going to talk about black hole thermodynamics in the second talk. So I'm not going to give you a lot of details about it, but just very briefly, the assumption here is that the hypothesis, the working hypothesis is that black hole are thermodynamic objects. That is, they have... They have thermodynamic properties, they have temperatures, they have entropies, they radiate through what's become known as Hawking radiation. In particular, here's the way to compute the black hole entropy. It's the entropy which has become known as the Beckenstein-Hawking entropy to calculate the entropy of black holes where A is the area of the horizon and LP the Planck length. So you can see that the entropy grows with the area of the horizon. Hawking in 1975 did a famous and often cited calculation of a quantum field theoretical vacuum state in a thermal state and he found that in the presence of a black hole we have such a state and in fact we find that the radiation which arrives at the infinity, the asymptotic observer, with a temperature which goes with one over the mass of the black hole. That was the famous finding. I'm not going to go into more details. I take this here as a given. In fact, so in short, the Hawking radiation is black body radiation of a black hole at the temperature as seen as infinity inversely proportional to the hole's mass. Okay, that's black hole thermodynamics on one slide, if you permit. Now, The question then for us, physicists say, or philosophers of physics are interested in a full theory of quantum gravity, the question is whether we can use any of this as an empirical ground on which maybe to confirm theories of quantum gravity. And here's a problem with this. Black hole thermodynamics is... a theory, if you want, which is theoretically extremely well motivated. It extends, tested, established physics in a very straightforward, plausible, consistent way. But it's really hard to actually empirically confirm that black holes are thermodynamic objects. It would be nice if we could detect the radiation of a black hole because i put the detector near a black hole and sort of have it registered the radiation and you know look at the spectrum of the radiation maybe even enter and so forth that's not so easy it turns out but maybe we can have a sort of an indirect argument and this is certainly the way it's been presented initially when the theory was formulated The black hole thermodynamics was by Beckenstein, one of its founders, he was giving arguments that were supposed to underwrite this analogy. These arguments drew heavily on information theory and information to be a very understanding of entropy in order to underwrite what you could call the physical salience of the formal analogy between black hole entropy and entropy in well-known thermodynamic regimes. About 20 years ago, I'm just using Sorkin here, Raphael Sorkin, as one example. Pretty much any physicist, I think, could have said that, who works on this, I think. namely that Hawking radiation is the best known piece of evidence for the association between the horizon area with entropy. It's really sort of the central piece in black hole thermodynamics. Without Hawking radiation, it's not clear that black holes should be considered thermodynamic objects. In fact, physicists didn't really take the analogy between the area of the horizon and an entropy in the thermodynamic sense very seriously until it was established that there is radiation. The thinking behind this being, of course, that classically speaking, a black hole is a perfect absorber. You wouldn't expect that there's any radiation coming off of the black hole. So if you think that, then why would you think that the black hole is a thermodynamic object? So there should be some sort of radiation, there should be some way in which a black hole can equilibrate with other thermodynamic objects and so forth. And Hawking radiation... provides that mechanism. So that's why the sense in which it's very central. Alright. Okay, so once Hawking put forth his semi-classical argument that there is such a radiation, then all of a sudden this really becomes a very serious matter and, you know, firmly establishes black hole thermodynamics. So the association stands between the horizon area with entropy and therefore with really black hole thermodynamics stands and falls with Hawking radiation. However, Hawking radiation is a theoretical conjecture. It's made, it's the result or the conclusion of an eminently reasonable plausible calculation you could do but it's not something that's been empirically confirmed empirically directly detected of course if we could do that that would be that would establish it and then there would be no you know grounds even for radical empiricists as it were to doubt the association Now, the problem is Hawking radiation of at least astrophysical-sized black holes is really not detectable in practice against the backdrop of the cosmic microwave radiation. Why not? Well... The temperature of the Hawking radiation you would expect for a black hole of just a solar mass, which is a relatively small black hole by astrophysical standards, would be already just a tiny 10 to the minus 8 Kelvin or something of that order, maybe 10 to the minus 7. And for a supermassive black hole that you would expect... of the kind that you would find in the center of a galaxy, such as Sagittarius A star, for instance, it's more of the order of 10 to the minus 14 Kelvin. So there's really just no hope that we will detect any of that against the fluctuations of the cosmic microwave background. About 40 years ago, Bill Unruh had the wonderful idea of then move to analog systems, to systems which in the relevant sense would be analog to black holes, that is, they're relevantly similar, physically speaking, as black holes, yet they have the huge advantage of being creatable and controllable. in a lab environment, a terrestrial lab. In fact, the physicist Jack Steinhauer about five years ago has claimed to have observed Hawking radiation in analog systems. including, I mean, in his case, it was a Bose-Einstein condensate. As far as I know, that's not being reproduced, but I mean, I leave the details of the exact status, experimental status, to physicists working in analog gravity for that. For today, let's assume that this can be done, has been done or can be done or will soon be done or so, that this is possible to create a Bose-Einstein condensate in your lab or a hydrodynamic system in your lab where you observe analog Hawking radiation. Now the question is, of course, how exactly does this analogy work? Is it really of the kind that we can learn something about black holes? Do we learn something about Sagittarius A star when we perform some experiments on our Bose-Einstein condensate in a lab of the University of Tel Aviv? For that, we need to look a bit more closely at the basic idea here, which is that if two systems are known to be similar in some relevant respects, then we can assume that they're also similar in some unknown respects. The idea is that the modeling is similar in both cases. That's why they're analog systems for the posi-anxial condensate and for the black hole. And therefore, if we see Hawking radiation, In one of them, we would also say that we should expect, rationally now, to see Hawking radiation in the other case. That's the unknown respect, the respect of interest, as it were, to us. So the central question is, can analog models confirm not Hawking radiation in those analog systems, but gravitational or astrophysical Hawking radiation? Can we learn anything about black holes from these analog models? Or more generally, can analog models confirm hypotheses regarding inaccessible target systems? Like, you know, Sagittarius A star is not exactly so easily accessible to, certainly not to, manipulation of the way we use it in normal experimentation. Okay, now, a few years ago, five years ago, three philosophers, Radhin Dadashti, Karim Thibault, and Erik Winsberg, have put forth a thesis that, yes, in those cases, we can, in fact, obtain confirmation for the hypothesis that there exists astrophysical Hawking radiation. So analog experiments, they say, can yield confirmation, they can give us reason to believe in, or sort of expressing it quantitatively, increase our credence in particular hypotheses about the systems they're supposed to represent. In particular, they say analog gravity can confirm gravitational Hawking radiation. The idea is, I don't have a pointer, but I hope it's clear enough. So we have, over there, a target system. That's the system of interest. That's what we would like to know something about. We want to learn something about this. It's the black hole, of course. And then, on the right-hand side, we have the analog system. Some analog gravitational system, which is maybe a Bose-Einstein condensate. Just a little light. It's not very fine. Oh, yeah. Well, the Einstein Compensate or the hydrodynamic system or whatever your anaerobic system is. And now, in both cases, you model the physical situation. You have a theory of the physical situation. So here you have a semi-classical model of the black hole, of its thermodynamic aspects, which describe the black hole, and which, where you would find, theoretically, you should have some radiation. Now, here too, you have, you model that physical system, so you have an analog model. Now there are two conditions you have to sort of check. And this is what underwrites what philosophers of science would call the external validity. That is the validity of applying the results of one system to another system, another kind of system, in some sense, different system. And in order to establish this external validity is the idea you need to check two conditions. The first one is that this is what Dardashti et al. call a syntactic isomorphism. So basically you have to have the same mathematics. You have to have the same model. It doesn't have to be exactly identical model, but it has to be relevantly isomorphic, giving you the same structure. Now that gives you sort of the mathematical, the formal analogy between the two. But, of course, you need a little bit more now. You need some sort of adequacy conditions to be in place in both cases. You need to convince yourself that this is not just a formal analogy, but that these formal representations, the models you have, correctly describe the physics that's going on. If you do that on both sides, you have adequacy conditions on both sides, convincing you that this correctly captures the physics, then you could say you have a physical analogy. And the idea, once you've established this, is now that if you observe Hawking radiation in your analog system, then that would confirm the existence of Hawking radiation in the target system, in the system of interest. That's the general sort of setup. and here's Dardashti et al. They actually give a rather complicated argument which I somewhat simplify here to highlight what I take to be its most salient, most relevant aspects. In particular, they specify that two steps need to be performed in your work in order to establish that analogy. The first one is that for certain purposes and to a certain degree of desired accuracy, the modeling framework MS is adequate for modeling the system S within a certain domain of the conditions DS. So that's not the target system, that's the system, the experimental system. You have to convince yourself of the adequacy there. Now in step two they say basically the same thing for the target system. For certain purposes and to a certain degree of desired accuracy, the modeling framework MT is adequate for modeling system T, the black hole, the target system within a certain domain of conditions DT. Now, if successful, these steps would establish the physical salience of the otherwise merely formal analogy. That's the idea. So they're absolutely, you know, ineliminable steps. Otherwise, we're just doing mathematics. Clearly, we want to do physics. Okay. Now, in step two. Therefore, and that's the relevant part here, the authors are assuming that black holes are accurately or at least sufficiently correctly described or sufficiently accurately described by the modeling framework for which Hawking radiation is derived. That's part of the setup, part of the assumptions that go into the argument. They write the system of type T, in this case the astrophysical black hole, is the astrophysical black hole. The modeling framework MT is a semi-classical model for gravity in which we have a fixed vascular spacetime that features the establishment of an event horizon by a gravitational collapse leading to a black hole and to a quantum scalar field evaluated in the regions of past and future model infinity, which are assumed to be Minkowski. So it's a semi-classical analysis. The domain of conditions, dt, is limited to the times after the collapse phase of the black hole, the details of which are assumed to be irrelevant. The work in dealing with the trans-plankian problem discussed above is sufficient to demonstrate the viability of the modeling framework for some future refinement of ds. You have to convince yourself that the trans-plankian, so-called trans-plankian problem is not a... problem is not going to undermine these adequacy conditions. The problem is all of this is theoretical and there's a sense in which it invites a certain circularity. So you have to assume that the modeling framework you're using to describe the situation in the case of the black hole is correct in order to get to the conclusion that astrophysical black holes emit honking radiation. But of course, that's exactly what we would like to know, in a sense. Whether the modeling that Hawking used is correct, is physically adequate to capture the situation in the black hole. Now, of course, how do you do that? If you would like to know whether that's correctly done, well, again, one way, the normal way in physics would be, well, let's do an experiment. ask the government to fund some research, we do the research, we make an explain, we convince ourselves that yes, this correctly describes the physics. That's obviously not going to be available here, that's the problem, right? Or, alternatively, we could have a fundamental theory of which we convinced ourselves independently and through other means. which then has as an indication that this is, you know, this sort of weighs the correct wave modeling of our code. Specifically, if we had a quantum theory of gravity, ultraviolet, complete, high energy. quantum gravity something like that which we've tested elsewhere which we are convinced otherwise and this theory would imply that black holes have to be to a good approximation or can be to a good approximation described by the way hawking did it then that would be another way, of course, of convincing ourselves that this is right. That we can, without problems, assume that step two is performed. Okay? Now, the lack of A, as I said, was precisely what motivated analog gravity. So what we should go is we should then go for option B. We should find a fundamental theory from which the relevant physics is derived in appropriate approximations. And that's exactly where there is this analogy between the two cases. In the cases of, in the analog cases, depending on exactly what the analog system is, whether it's a Bolsi-Einstein compensator, some hydrodynamical system or some other system, we have a fairly good theoretical understanding of these systems, which has been confirmed independently and by a number of different ways. Ultimately, you know, we'll have to do quantum field theory in the right regime for these sort of systems, but that's an extremely well-established, empirically confirmed theoretical framework, which has been tested independently. So that's no problem to convince ourselves of step one, that is the modeling adequacy on the side of the analog system. And the problem is we don't have that same sort of confidence and empirically justified belief in some fundamental theory that describes black hole and convinces us that the modeling theory there is accurate. So the grasp on black hole physics is not remotely as firm, of course, as it is on that of the analog systems. Okay. That's the problem. But we need to know whether or not black holes fall into, this is another way of saying the same thing, in the same universality class, the class of systems, understood in a very general sense here, in the class of systems which have the relevantly same physical behavior. That's exactly what we would like to know. So together with Karen and with Niels Linnemann, I've published a paper a year ago where we argued that that's exactly the sort of circularity that you have in the case of analog gravity. So by assuming that black holes are accurately described by the modeling framework from which the derivation of Hawkeye radiation is a necessary consequence, Dardashti and co-authors already assume the conclusion they're trying to establish, namely that Hawkeye radiation exists in black holes, more or less. It's in this sense that they're begging the question. We used this term, this English expression of begging the question, and we clearly did not mean to apply it, or to mean, to imply therefore that it's... That it's a fallacy of deductive reasoning, which is sometimes known under that name in logic, like your introduction to logic. You assume P, therefore P. What's fallacious about that? Well, you're begging the question. You assume already what you're deductively getting at. We understand we're not in the realm of deduction here. These are inductive arguments, inductive ways of confirmation that we're concerned with, but it's sort of an inductive analog of that. We're nevertheless presupposing a reasonably high confidence in our modeling, the adequacy of our modeling framework, for confirming, basically, that the black hole is thermodynamic as we believed it to be. Now, of course, an opponent might then argue and say like, well, first of all, Maybe, you know, confirmation was too big a word. You could grant that and say, well, even though maybe it's not confirmation in the way that we would eventually have all our theories confirmed once we, you know, we're really convinced ourselves that these have established true theories. But we're certainly, we're learning something about black holes. Now, I'm not so sure about the learning. I mean, what does it mean we learn something if it's something different from confirmation? Maybe you could say, well, yes, it's not confirmation we add, but it's plausibility we add. We make it plausible that we should expect Hawking radiation in the astrophysical case. But again, I mean, it was already made plausible insofar that the modeling framework Hawking used was plausible that we should expect that. So it's not clear whether we really add something. Okay. Anyway, what we dispute in that paper is that this can really be adding confirmation. Now... Radim, Karim, Erik and Stefan Hartmann, who has joined their team, have tried to make it more precise by what they mean by confirmation in that context. And they said, we mean by confirmation a Bayesian form of confirmation. A Bayesian form of confirmation is a quantitative form of confirmation where you want to show or where you want to define confirmation as something like conditionalized increase of conditionalized credence. So a hypothesis The probability of the credence in the hypothesis is bigger, is larger than, is given that the evidence you now have, the additional support of the empirical data, whatever, is bigger than it was before you had that kind of data. That's empirical confirmation for the Bayesian. And that notice can be very, very weak. Maybe your credence was just increased from 0.0000001 to 0.00002 or something like that. But that would count as confirmation. So in a sense, it's a very weak notion of confirmation. It doesn't take much, right? And you might think, well, that's good because if it's weak confirmation, it would be more plausible that we get some weak form of confirmation like that. And they make their point drawing a Bayesian network. They say, look, the situation should be considered the following kind. We have here the analog system, which is modeled in the way it's modeled. And we have some node here, which is the probability that we observe something, given that, namely Hawking radiation. Here, on the other hand, is the probability of M, namely that the modeling framework used in the target system is there. That's this node, this variable. And the variables M and A are connected by a joint factor of X, which is sort of the idea that somehow both of these systems fall in the same universality class. So M is... Modeling framework is an empirically adequate description of the physics of the target system. A is the same for the analog system. E is the evidence, that's why it's called E, meaning that the radiation in the analog system is observed, and X is something like a universality argument that they have the common same modeling framework. To notice, again, and to point this out, it's really the parent node of M and A here, the X node, which underwrites the universality claim. This has to be there, this connection, for otherwise, in the basal network, you would not get any change of the probabilities over here by adjusting probabilities over there. And they prove a theorem. They prove a theorem that assuming a positive probabilistic dependence of each of the three edges in the network, it's the case that the probability of M given E... is larger than the probability of M. And that's exactly the Bayesian sort of confirmation. Namely, the probability that the modeling framework is correct in the case of the black hole, given that we've observed now Hawking radiation in the analog system is larger than the probability of E. Okay. Now, there are three conditions. This is the assuming part here. expressing the probabilistic dependencies, namely that the probability of m given x is larger than the probability of m given not x, which is equivalent to the probability of x given m being larger than the probability of x. That means that's the form of asserting some sort of positive relevance of the universality argument for the Tartic system. Because value conditional rise here on n. So that's a positive relevance. Okay. Now, obviously the argument with the claim is that this situation correctly captures the situation. They say, look, this is appropriately modest, because we didn't tell you that the links to the X factor, the X node, that the links to M and A are all that strong. Maybe you're really skeptical whether M falls under this universality class X, in which case you can assign a very, very low probability to that link. I mean, on this positive relevance may be very low in that sense. But what you assume is that it's at least possible that there is such a positive relevance. Otherwise, you wouldn't be allowed to draw the link at all. By connecting variables x and them, therefore, you already presuppose in a probabilistic sense what you would like to establish, namely that black holes fall into that universality class. You could say as a defender of this Bayesian confirmation, in this case I'd like, look, all that we need really is just that the probability of them is non-zero. And surely you might have all sorts of doubts about whether the modeling framework in the black hole case is a good modeling framework or not. Maybe we shouldn't really be all that confident. Maybe you're really impressed by the transplanting problem, or maybe you have some other reasons to think that it's probably not going to really work out. But surely there should be some sort of non-zero credence in the proposition that this is correctly described there. And also this... inequality that m given x should be larger than m given not x seems to be reasonable. So you're being very modest. here when you claim that. You don't make any grand claim that this has to be like that or very likely to be the case or so. Not at all. You just accept the possibility which seems to be epistemically eminently reasonable. This is also defended not just by Tardashti et al but also by Grace Field in a forthcoming paper against us. Now, it may seem that this is a weak assumption, but we think it's not quite as innocent as it may appear, actually, because it does imply, via the theorem you can prove, which is proved in the second paper by Dardashti and collaborators, that you could do... a large amount, perhaps, of terrestrial experiments on all sorts of analog systems. You do many, many, many, many, many, many tests of, you know, both the Einstein condensate hydrodynamic systems, Einstein and so forth. You find maybe a whole sort of range of analog systems. You find Hawking radiation in all of them. And all of this, according to that theorem, then should, therefore, increase your credence that black holes do emit honking radiation. Now the point is, you could increase this quite a bit without ever looking at a black hole. You could do just terrestrial experiments. That's the way the mechanics of the Bayesian approach work. But if you're interested in precisely whether black holes are appropriately modeled that way, that is, whether or not there is a connection of positive relevance between X and M, that's exactly what we would like to know. Now, this is an example Niels came up with. I'm sorry this looks very green. In the original, it was just a mild yellow. Think of it that way. So the philosophers among you probably know the debate in the philosophy of mind between dualists and physicalists. You know, people who are functionalists who think that really their, you know, mental states are not sort of a different sort of thing from physical state. They just sort of emerge out of this by maybe perhaps some complicated way. Now, you could say, well, you know, We could now do a similar kind of argument in that case. We could assign to the functionalist or to the monist, the physicalist, some sort of prior probability of 0.75, namely to the claim that any system with a certain functional design, like a human, relevantly like a human brain, will in fact have consciousness, belongs to the universality class of consciousness. having mental states of a certain quality perhaps, something like that. Now, as a dualist, you wouldn't want to say that's 0.75. You'd think that's way exaggerated. But of course, given that this is a Bayesian framework in which we cast the problem, which has been accepted by both, the dualist will have to give some sort of low number to that prior credence of maybe 1%. So the different priors, perfectly natural, and it captures in a way the disagreement between the two. Now, as I said, neither of them is permitted to take either zero or one. That's ruled out in the Bayesian confirmation theory. You're not allowed to give absolute certainty of the truth or the falsity of the statement. Now, you may, so the question is then, whether or not some sort of structure which is sufficiently complex like a human brain will have consciousness, right? And now we're going to be able to increase our credence in that. That, you know, the population of China, I think, is sometimes a complicated system of water pipes and valves or whatever, you know, you can come up with some sort of analog system, something that's relatively like a brain, but it's not a brain, a human brain. You could then increase. your credence in functionalism, say, by observing many, many humans, studying whether they really actually have that kind of brain, and you notice, oh yes, they're conscious, the next one is conscious, this one is conscious, you perform many measurements on these analog systems, the target system being some really different but structurally similar system in which you would like to know whether consciousness exists. Okay, now but of course the dualist wants to complain that no matter how many humans you're observing, or maybe sentient animals or something like that, none of that is going to have any bearing whatsoever on whether, you know, your pipe, water pipe system is going to develop consciousness or not. Because it's just not relevantly analogous, right? So they would want to say that we can never learn anything about the target system from that. In a sense, observing humans does not address the research question, which was about the target system, not about humans. And similarly, you could worry that in the case of black holes, you could investigate as many terrestrial systems as you want. That's just in a way not addressing what we want to know, namely whether black holes, the kind of things which sit in the center of the galaxy, are astrophysical, or sorry, thermodynamic objects. Okay. Okay, good. Now, as philosophy goes, yes. Now we observe thousands of humans in each time probability. So if the research question is that there is a system with a certain functional design, and that's how we're delineating this universality class, and now we have a target system we want to learn about, and then we look at accessible systems that we think also belong to that universality class. Wouldn't human just be... one type of accessible system that belongs in that universality class. So it doesn't matter if you observe thousands of humans, you're just looking at one type of accessible system. And in order to raise your probability, you would have to look at, you know, a sentient animal that would count as a second type of accessible system, or AI that would count as a third type. Good. No, you would do both. you would of course try to do both but in the Bayesian dynamics of confirmation both would actually contribute to increasing the probability even though it's true if you look at just humans of course you know you would you would come to the point where the added value of observing yet another human is going to be very small So in order to then make some significant progress, you would have to start to look at cats or then at bears or whatever, you know, things like this. And that would then give you another boost in the confirmation. But of course, that presupposes, it's kind of given already, you know, that humans are one type of class. Maybe it's not humans. per se, which are one type of system. You could then say like, no, no, no, no, no. You know, so far I've just looked at female humans. Maybe male humans don't have consciousness. Let's do that. And that's the second kind. Oh, that gives us new confidence. Yes, males have consciousness too. And then we can see whether, you know, I don't know. green-eyed people and blue-eyed people and all sorts of eyed people have consciousness and we can we can convince ourselves that all of these different kinds of people have consciousness and we've checked that now we add again confidence So I still don't understand that, because is the parameter by which you're defining the universality class a certain functional design? So then gender, the color of your eyes, wouldn't bear on that parameter? Yes, we would assume that all humans are in that universality class, exactly. Okay, so maybe I can ask you later, but I guess I'm just not understanding why you could... arbitrarily subdivide humans and say that each subclass of humans would give you a boost in raising your credence based on how you parameterize the functional design that your research question is interesting. Because you wanted to say that if you look at different kinds of objects or systems in the universality class that should give you more of a boost in the credence than if you look at just systems of the same kind. What I'm replying is, yes, that may well be so, but it, among other things, will depend on classifying the systems in the universality class into kinds of systems. At the end of the day, this is a lot of what's going on here. What kind of systems fall into the same categories? Are they relevant to the same or not? If you perform the experiment on Bose-Einstein condensates in Jerusalem, is it going to be the same as if you perform the Bose-Einstein condensate experiments in Geneva? And things like that. and you know there's a lot of intuitions which go into classifying these as the same or different and that's a highly non-trivial matter and depending on how you do that it's true that if you move to some different kind of thing you get another boost of confirmation but it's still going to be the case that you get some confirmation from you know testing more systems of that universality class without ever looking at the system of water pipes, whether that's conscious. Okay, I'm kind of running out of time, so let me try to give you a little bit of a sense of the sort of state of art of that debate, because, of course, as philosophy goes, Karim Thibault, in particular, and Pete Evans have not accepted our argument and have argued against it. Here's what they say. They say that one of their core claims is that an experiment of a manipulable and accessible source system, such as the system in your lab, of a certain type can, in some circumstances, be used to make inductive inferences regarding a target system of a different type. Now that, I take it as completely consistent with what we've said, that in some circumstances this is possible. In particular, when we have good reason to believe that the source of target phenomena in questions are universal, it is possible to make inductive inferences from the existence of the phenomena in the source system to the existence of the phenomena in the target system. Such inferences constitute a new form of intertype. So in some sense you presuppose that then there are different types of systems and you make now an inference from one type to another type, that's an intertype uniformity principle that you assume. which play a structurally similar role within inductive inferences, to that played by more standard uniformity principles, say across space, that you have uniformity of spatial distributions, whether you do your experiment in Jerusalem or Geneva, doesn't matter, for instance. You have across time, whether you do it this year or whether you perform the experiment next year, so you have a uniformity principle underwriting that. Intratype, if you use the same type of system, like Gilbose-Einstein condensate, it's going to be this one and that one, but of the same kind, it's going to increase that conformation, etc. So they say, basically, when you do a uniformity inference of intertype to a different type of system, that's nothing systematically new. The relevant question is whether this induction that they call inductive triangulation is problematic in Hume's sense of somehow illicitly assuming a uniformity across space-time, intra-type and inter-type. Whether it's just like Hume's problem of induction, which we have when we try to, when we must presuppose a uniformity across space, across time, for instance, within the same type of systems, whether that also applies when we make an inference to other kinds of systems. Now, I omit some irrelevant detail of their rebuttal, or as I'm tempted to say, attempted rebuttal of our argument. They think that the kind of skepticism we've expressed is of the kind that's unreasonable doubt, like the doubt you could justify by invoking Hume's problem of induction. It's really nothing. other than a form of inductive skepticism that of course in some sense we cannot you know by a philosophical argument once and forever rule out we have to live with that but it's just inductive skepticism of that very uninteresting form that we have here and therefore if we want to do science i mean that we have to put that aside anyway now To look at a little bit more details, the inductions here are two kinds, from accessible systems to inaccessible systems, from a system in your lab to a system at the center of the galaxy. And you have intra-type, from one Bose-Einstein condensate to another Bose-Einstein condensate, say, an inference, to inter-type inference, that is, from a Bose-Einstein condensate to a black hole. Now, they give us a very interesting example of somewhere where we can actually get confirmation on an inaccessible system. It's not the case that just because a system is inaccessible, we cannot possibly get confirmation. Consider the case of stellar nucleosynthesis. The main sequence stars, that's a family of stars of which our sun is one, The theory says that there are two principal reaction transformations from hydrogen into helium, the so-called proton-proton chain and the carbon-nitrogen-oxygen cycle. That's the two ways in which helium is produced in the sun or in sun-type stars. Now both take place deep within the stellar core, not on the surface of the observable surface of photonically, visibly observable part of the Sun, with a relative abundance of these two reactions depending on the size of the star. Both processes are unmanipulable, of course. We cannot manipulate the interior of the sun. Both of them are at least photonically inaccessible. We can't see these into the interior of the sun. I should note, however, as they do as well, that doesn't mean it's completely inaccessible to observation. There is, for instance, a neutrino flux from reactions in the interior of the sun that can be observed on Earth. So in that sense, it's only in one form, empirically inaccessible. Now, as they rightly say, the inference from observed phenomena of stellar surfaces and in interstellar space, you know, the space from between the Sun and Earth, say, as well as from the observed spectra of terrestrial atomic systems, on systems we have access to and directly are manipulable, etc., of atomic systems and nuclear phenomena, The theory of stellar nucleosynthesis is largely confirmed. There's no serious astrophysicist which does not believe that this is basically right. And that strikes me as correct. I wouldn't want to be found disagreeing with that, of course. Now, they say, ha-ha, if you accept that. We got you because this is a well-confirmed theory about an inaccessible system. They think now there is prima facie, only one fundamental difference between the two forms of inference, that is, in the case of stellar nuclear synthesis and astrophysical Hawking irradiation, the two cases of interest here being compared, if one thinks that there is a fundamental difference in kind between intra-type regularity principles and inter-type regularities, it's embodied by universality argument. They find that there's nothing special about the inter-type inductive reasoning that bars somehow their inductive inference of the usual form. And they base this on two observations. First of all, they say a lot of intertype reasoning in science might be interpreted as intertype reasoning in a given context. That's what I referred to earlier. The classification of systems into certain types may be context dependent and may vary in different scientific contexts. But that's not somehow a principal problem for science. So what is intra-type in one case may become inter-type in another sort of, you know, context. And that seems to be problematic. And they give an example where they think this... Moreover, they say there exist examples of scientists using Wilsonian-type universality arguments in physics now to infer, to justify inter-type reasoning. of this form in a range of contents matter context. So they say that there are universality class of different types of systems, and we use a sort of a Wilsonian analysis to argue that nevertheless, what we've learned on one system now apply on another system, or what we observe in one system can be thought to be, okay, I need to finish up. Anyway, the relevant thing is in this, diagram here. So we start from completely harmless accessible intratype inferences which can now be changed to either be inaccessible intratype or accessible intertype inferences. But what is of interest here is that it's a combination of both. The black hole seems to be of a different kind than the Bose-Einstein condensates. and at the same time is an inference to an inaccessible type. Now, they think that combining, concatenating these two forms of inference doesn't add anything new, doesn't add any special problem. So if the horizontal and the vertical directions are okay, it seems to them that the diagonal inference should be okay as well. Now, I think that's just not necessarily right because it's not the case that from one type of inference which is okay and another type of inference you can infer that the combined induction is okay because we're not doing classical logic here. It's induction. So that may not be valid. Okay. Now, to me it seems that it's precisely the combination of simultaneously inferring from a system which is accessible of one kind to a system of another kind that is, moreover, unaccessible, that is problematic in this case. So it's given the inaccessibility of the system, we cannot assume that it's of the relevantly same type that is the same universality cloud. Okay, concluding. Last slide, I promise. Black holes may well be thermodynamic objects. I really hope nobody takes what I've said in the past hour as somehow against that. That's not the point at all. Establishing that they are, however, seems to me far from trivial. And it's an interesting case in which you have theoretical arguments of different kinds which are trying to support that conclusion. They are very suggestive. I don't deny that at all. They're extremely suggestive, very compelling arguments in my view, but they're not conclusive. In an empirical science where ultimately an empirical test is the arbiter of truth, therefore they shouldn't be considered conclusive. And I've argued that trying to say that there is a form of confirmation of support, of increasing our credence that the theory is true, which requires a form of circularity that we cannot address unless we find some other way of accessing black holes. Eventually, nothing can give us further constraints on theorizing of quantum gravity than directly relevant to empirical work, such as the observation of black holes or other astrophysical objects. So let's do astrophysics and quantum gravity phenomenology. That, I think, is a take-home message. Thank you very much. Okay, so questions. Well, I'm afraid I haven't learned everyone's name yet, but yes, yeah, what should... Paul. Paul, yeah, okay, great. So Paul first. Can the other people keep their hands up and I'll... Can I ask people to speak up? I moved the microphone a bit further, but please. Yeah, yeah, yeah. So I was, for example, in physics, because it works very well, like small scales at different times. So what's the analogy exactly between? So analogy between system of different kind of substance? Yeah, so the Newton one is the stars, we look at the stars in the same way. So is that an analogy or that would not be an analogy? So we would think that like maybe sort of a system of terrestrial physics of like if you shoot cannonballs at city walls and stuff like that, whether we use the same laws of Newtonian mechanics as we do when we try to understand solar system physics. Now that's an analogy, that's not a priori obvious that the theory, the way of modeling these very different systems. But it's relatively different from the case here because we can test individually and directly that the theory is a good theory in both cases. So something we do not have access to because the particles are too small for us to observe. If there's empirically inaccessible, yeah, maybe it's going to be a single problem. challenge of, you know, why would you expect that very different kind of system, which is inherently inaccessible to you, going to be governed by the same physics? So we have this type of one to say, oh, those are similar type. So if I look at my stars here, I look at my stars there, I can say that these are similar types. You have also this notion of being able to compare similarities. Right. So is that also an analogy also? So then it becomes the rather substantive question of what underwrites the similarity claim or sameness of substance or something like that, which is again like the universality claim here. Do the solar system and the tiny particle system fall under the same substance class as it were or not? What grounds do you have for assuming that? What kind of confirmation can you get? from observing the solar system and how your elementary particles would be, you would have to be careful in that inference. And it turns out, well, the tiny particles are governed by different frequencies. So you would have made a serious mistake, assuming that. And this was found empirically. Yeah. David has a finger or more, so maybe you just want to. Chris just made that. OK. Good. Then, Catherine, I'll have you next. I was wondering, with this kind of Bayesian confirmation argument, where exactly you would say it goes wrong? So should we, is it just an inappropriate use of Bayesian confirmation? Or would you want to say something about the problem that you shouldn't have given a, it's not appropriate to give a credence in the universality claim? My problem with Bayesian confirmation theory is that it requires you to write down basically the network of the nodes and the connections between them. Bayesians tend to think that this is a completely harmless and sort of assumption-free way of starting because the presuppositions are so mild that any reasonable person should agree to and therefore it's not problematic. And I think that, no, that's not quite right. It is... an assumption, a substantive assumption, when you write down how the network works, that there are connections between these nodes or not. That's a substantive assumption. And which, for instance, would rightly be contested by the dualist, the analogy that I was trying to do with the philosophy of mind. Because the dualist would think like, well, no matter how many terrestrial animals and kinds of animals you test, it does not tell me whether, you know, a Martian with a somewhat, you know, similar brain structure, nervous system or so, would actually prevelope consciousness, perhaps consciousness, or a water pipe system, or any sort of AI, some artificially built robot or something. I guess it's kind of related to Hatton's question. I'll ask who's begging the question against who, but I guess we just answered the question. But then the forward would be, if we give up participation, some theory of confirmation, at least in this context, what sort of motion of confirmation you're going to have in mind otherwise. So let me be clear, I'm not in principle against Bayesian confirmation. Bayesian confirmation theory has its pretty well known weaknesses, limitations and strengths, I think. The point I'm trying to make here is that it's nevertheless the case that, you know, substantive assumptions go into it. Now, I don't think, I mean, I wish I had a confirmation theory available. rush to publication. I don't. And all known approaches to formulating confirmation reviews, unfortunately, we know, suffer from serious problems. So I don't really know how to do that. But it's clear to me that A philosopher of science can even so not give up on confirmation because it seems to be such a central idea in science. And we do want to say these theories are much better confirmed than those other theories, and so forth. We want to have something like confirmation available when we discuss the attitude of scientists to certain scientific theories. That seems to be... absolutely central. And for me, it has to do, and this is maybe an important difference between me and the Dardashti, Thabo, Winsberg and Hartmann group, is that for me confirmation has something to do with the belief that a theory is true, or at least relevantly captures some objectively existing structures of the world somehow gets it right. I want to be a realist, a scientific realist about successful scientific theories. So confirmation has to do something with a theory getting the structure of the world right, at least partially, at least in some approximation, et cetera, et cetera, with all the usual conditionals attached. But that's, for me, the idea. They seem to have a much, milder conception of what confirmation is. For Richard David, who's also connected to them, it's something like the viability of a theory, or something like the tenability of a theory, or some idea like that. But to me, if you're taking scientific realism seriously, I don't really know what that means, to think that a theory is viable. You think it's okay. That justifies asking the government for a lot of money to do research on it, or is it something more? I mean, does it have some practical relevance only? In which case, then I think I disagree. I think in science we want more than that. Or does it have something more? But then it's not clear what it is more, other than somehow something like truth or something similar. Maybe that's just my limitations of the scientific realist. I don't really understand what they're talking about. Yeah, I really, really enjoyed the talk. I was wondering if there might be a disanalogy between the dualist example you gave and this black hole case because it seems to me in the philosophy of mind dualism there isn't the same sort of commitment to law-like structure so a dualist is going to want to say there's this other thing which isn't governed, potentially isn't within our physicalist picture of the world. which has these other properties which might not be down at the system as just a factor of the matter but in the black holes case we're going to want to say this is all physical matter and if I've got an equation which in this instance I've got the same form of equation in the other there's no other stuff going on it's all physical matter and so because I'm just being a physicalist and there are all laws of nature Basically, you don't have the syntactic heteromorphism in the philosophy of mind case, but you do in science. Not Jewish might be science, but in physicalist science. Right. Okay. Good. Now, that's an interesting point. I admit, I haven't thought of it. I sort of tacitly assumed... that there would be laws governing the mental states or something like that as well. And you're right. Maybe that's a mistaken assumption. And if it is, then you're right. There is this analogy between the two cases. So for there to be an interesting analogy to the case at hand, there would have to be something like laws of the mental realm or this other non-physical realm. and the question is whether they're the same lobes at base or not. And to make it analogous to the case of, you know, the black hole case or the condensed matter case, whether ultimately they're described in the same way or not, so part of the same universality class or not, that would be the debate then. So you're right, for there to be an interesting analogy, you would have to make that assumption. It seems to be, to collapse what it is to be a dualist, right? Because if the dualist is open to there being law, law-like structures... in other physical systems, not in the mind. There's certainly not really a dualist about the mind to me, they're a physicalist together. But, okay, maybe we should talk more, but it's not obvious, I mean, not obvious to me that this would be unacceptable to a dualist. I should think more about it. Are those questions follow-ups? Okay. And then I have Emily next on the list over there. Yes, yes. So I want to make that distinction absolutely otherwise it would make sense to have said that. The idea is that plausibility is not like confirmation. what Niels Lindemann in his dissertation has called pursuit worthiness, and others I think have called that as well. So it's sort of something heuristic, not something in the category of truth or thinking whether or not the theory somehow captures the world correctly or not, but more in the context of research heuristics. Do we have... a good motivation, a sufficient justification for continuing research along those lines. And that I think, sure, we do. I don't want to contest. Analog gravity, including as understood as potentially leading to insights about black hole physics, should be pursued. I don't think that we should stop it. What I want to insist though is that this is different from thinking that somehow what we find in the terrestrial lab systems gives us confirmation in the sense of the realist we want, the kind of realist we want, about black hole physics. For that we need to study black holes. That is a thing though, right? Yeah. I don't have a theory of all these different concepts and how they fit together. I do want to make the broad distinction between heuristics and confirmation. And it depends on what you mean by viability. If viability is something of like pursuit worthiness, of heuristic justification to work on a theory or something like that, then sure, that's fine, but that's then in a different category. If viability means something more, that the theory gets somehow the world right, then we're talking about confirmation again. And so I would want to make this basic distinction between these two things. Thank you. B. Yeah, so I wanted to ask about a particular claim you made when you were talking about the Bayesian analysis. The proponent said there's only two assumptions. We need that certain probability is not zero, and that two variables are correlated in a certain way, and we think that's innocent. And then you made an interesting response that if we grant those assumptions, then in principle, if we perform a very, very, very large number of terrestrial experiments, we could become certain. Did I say certain? Yeah, I think you said that. Decisive, yes. It seems to me you could grant that the positive increases, but that there's very fast diminishing returns, and so you go from there. Yeah, yeah, okay, good. Thank you very much. You paid attention. No, I don't want to say certain. anything with your application or anything like that. So you're right. I mean, obviously we shouldn't be thinking of this as sort of asymptotically going to one. That's not necessarily the case at all. As a matter of fact, it's probably, it may be asymptotically going to a lower value. That depends a bit on the specific mechanics in the case at hand and the particular assumptions you, you know, prior assumptions you make. And if you're interested, you should read their paper because they show that actually there are upper limits less than zero in some cases. And so you don't get certainty. I'm sorry that I misspoke. Victoria. I think my question was mainly answered by your question. But I was just wondering, do you think there are any other uses of these animal pictures? Is there a possibility? Is there something else like a shock about understanding or something that goes beyond information? So, I think that analog gravity is a very interesting research field, and we learn a lot about both the Einstein condensates and the hydrodynamics. Absolutely. And I think that has intrinsic value. And to sort of see that there... there are systems with a different sort of material constitution that nevertheless seem to show in some sense the same universal behavior that we wouldn't have found before we thought about the possibility of analog gravity. I think that's a very interesting research finding. And so certainly there's a point in doing all of this. You just have to be careful to think that, oh, yes, now we've convinced ourselves that the Sagittarius A star emits Hawking radiation. Well, after that, I would like to have a look at Sagittarius A star. Or get some other confirmation of fundamental theory of how I should think about this system in the center of our galaxy. How useful do you think these analogue experiments would be? So say you have a fundamental theory that then implies that it is going to be in this universal class. How useful are the analog experiments then if it's all going to come out as consequences of a fundamental theory that's well proved anyway? Is it still useful at that point besides kind of the same kind of niceness we had knowing more about this universal class? Then I think it would be extremely useful. Because in that case, then, we would be justified in thinking that, in fact, we're learning something about black holes now. Because we know that black holes are correctly modeled in the same analogous way, that there is not just a sort of a synthetic solution. syntactic isomorphism, but that in both cases, on the left side as well, we have convinced ourselves that these modeling assumptions are essentially correct, because we now have trust in the fundamental theory, and realistic trust for me. in the fundamental theory describing this and convincing ourselves that in the appropriate regime we get exactly this out, that now we can perform experiments on analog systems and definitely learn everything else for which we have justified reason to believe it is in the same universality class, including black holes. Sister, do you have a opinion on that? Yeah, small question. I'm just wondering, what if we don't find any evidence for Hawking radiation in these analog experiments? Don't we learn anything about black holes in that case? Yeah, that's a very interesting point. Physicists I've talked to, they're willing to accept an asymmetry here, namely that they think that, yeah, we are like you, we're somewhat critical, that we're really learning something about black holes when we do these analog experiments. and find Hawking radiation, that we should really think that this is something we learned about black holes. There are some which are gung-ho, but many are much more careful than what you might get an impression of when you just read the popular science literature on that, or what science journalists say about that. They're much more careful than that. But, nevertheless, many of them would accept that if we... convince ourselves that there's no Hawking radiation in these analog systems. They would immediately think we have a problem with our description of the black holes. There shouldn't be Hawking radiation. And it's a very interesting asymmetry. And I wonder whether this is really justifiable that we have such an asymmetric conception. let me put it that way i'm not sure as far as confirmation is concerned there should be such an asymmetry but as far as plausibility is concerned yes because i think it would be a blow to possibility or you know pursuit worthiness because the heuristic reasons for for pursuing that have sort of now been broken down Well, if you find confirmation, right, then you can still, perhaps you can still question whether the universality, like black holes really belong to the universality class, etc. But if you don't find Hockley radiation, and given the formal similarities between the derivations... Doesn't that already give you some reason to believe that the formalism that Hawking developed just doesn't apply? But that requires an additional assumption again, namely to think that the modeling is correct in some relevant sense in the Black Hole case as well. it may just not be the right sort of modeling. And at least logically speaking, it would be possible that if you were to correctly model the black hole, you would nevertheless still find Hawking radiation. Now I think what's going on is that that's considered somewhat implausible. The reason why we think that black holes might very much be thermodynamic objects is precisely because of that calculation. If that sort of breaks down, if that's shown to be problematic, then we don't have any confidence that they are, even though logically speaking of course they could be. I think that's maybe the right response to this asymmetry, to show why the asymmetry is rational. i think there were a lot of fingers did mine still have a thing but there's i have one sort of two minutes oh your questions are really good okay good good then then we'll let's just finish on some fingers oh no is this a finger on this one yeah i have a question because um you said a lot about this It depends on what the priors are. Well, I mean the priors are not allowed to be one or zero. And they're going to, in general, differ. Some people might think like, well, I still have a very high credence, initial credence, 0.5. Others are going to be more skeptical, more cautious, and the sign will lower. But that's the problem of the priors in Bayesian confirmation theory, which is well known, of course. But what the theorem shows that whatever your initial assignments are, they may both be perfectly rational. in both cases, upon observing the presence or the existence of Hawking radiation in the case of the analog systems, both would have to increase their credence in Hawking radiation in the astrophysical case. So that's the way the mechanism is working. That's what the theorem shows. David W has been waiting the whole time, and so... It's convenient actually, because Cisco asked the form of the question I was going to ask, so my follow-up. Okay. I mean, isn't this asymmetry actually the kind of thing that just the Bayesian machine in me is going to model quite nicely? I mean, let's suppose I'm 80% confident in black hole radiation, but I'm a bit worried about the transatlantic problem. And I'm also 50% confident that black holes are in the same universality class as my prototype psychology is. Okay, so if I do the basic anti-condemn state check and I find no walking radiation or I find transient walking radiation rise out, so now my credence of walking radiation for black holes drops from 80% down to 40%. It's a big hit to my confidence that we don't get it. If I confirm it in the... in the Bose-Einstein case, my credence goes up from 80% to 90%. But it doesn't in any way make me more confident that black holes are in the same universality class as the Bose-Einstein concept. It's just that there was an open possibility that they were in the same universality class, but there wasn't any hawking mediation in that universality class. Actually, I think you're quite right. So the Bayesian conformation theory can certainly model this asymmetry. Even though in their case, the posterior probability for astrophysical Hawking rate is not going to be zero. It's just going to be hugely diminished, presumably more than, you know, from 80 to 40, but not to zero. Yeah, well I was just assuming, I was thinking if I have a prion of 50% that black holes just have nothing to do with boson psychosis. That's the extreme version. In that case, then I can say, well fine, okay, conditional on boson psychosis having nothing to do with black holes. I've got a bunch of other reasons I think for black hole radiation, and those reasons haven't been affected by the analogue result. But I gave a 50% confidence of black holes. were in the same universe at these classes, but it's actually not the same. And conditional on that, there's never ought to be a condition. That's where my aim is. Right. No, I mean, I see that the Bayesian confirmation theory can model, in fact, this asymmetry. I don't see how that would affect the point about drawing out a Bayesian network in the beginning is a substantive assumption. would be affected. You could say that it shows that Bayesian confirmation theory gets the scientific situation right, but I'm not sure it does, even though it can model this asymmetry. Yeah, I mean, we're a quarter of an hour ago, so I think we should probably say thank you.",
+  "segments": [
+    {
+      "start": 12.65,
+      "end": 42.11,
+      "text": "So I hope I'll be able to focus my mind on what I'm supposed to tell you rather than whether the recordings function or any of the other logistics. But my talk is going to be sort of a complement in some sense to what David gave us just before the break. So David was arguing that quantum gravity, at least in some of its versions of the low energy regime, we actually have"
+    },
+    {
+      "start": 42.12,
+      "end": 49.11,
+      "text": "a reasonably well defined and developed theory which is empirically well supported."
+    },
+    {
+      "start": 49.41,
+      "end": 74.59,
+      "text": "I'm gonna not talk about the low energy regime here, but really looking more to attempt to formulate a quantum theory of gravity which is ultraviolet complete, which has maybe some hope of being a fundamental theory. It would certainly be a fundamental theory relative to low energy quantum gravity."
+    },
+    {
+      "start": 74.59,
+      "end": 101.66,
+      "text": "to the standard model of particle physics perhaps, to GR and so on and so forth. And as you all know, there is a challenge of getting empirical input for that. We have plenty of theoretical input, plenty of ideas. We can use principles, we can use techniques, we can use approaches to formulating physical theories that we've used successfully elsewhere."
+    },
+    {
+      "start": 102.37,
+      "end": 126.36,
+      "text": "But the question, of course, is whether these principles, techniques, theories, etc., etc., will actually continue to give us the correct results in those regimes in which we haven't tested the physics. And that's exactly why, at the end of the day, we will need some form of empirical confirmation. We will want that. So how are we going to get that?"
+    },
+    {
+      "start": 127.43,
+      "end": 163.77,
+      "text": "So that's the point I've just made. Theories of quantum gravity, not in the general sense that David understood them, but in a more, how should I say, in a more ambitious way of trying to have a UV-complete theory. So that's really hard to have a test, sort of empirical input for any such theory."
+    },
+    {
+      "start": 164.33,
+      "end": 184.09,
+      "text": "difficult to come by with an empirical test as it seems as if these theories describe phenomena at the high energy scale far removed from what is accessible, say, by particle accelerators or other ways of testing high energy physics."
+    },
+    {
+      "start": 184.71,
+      "end": 208.54,
+      "text": "Now, of course, you know, ostensibly here is supposed to be understood as a qualifier for the following two reasons. Even as theories of high energy physics, they may well have testable low energy signatures. So, for instance, if we have string theory or some other theory of quantum gravity, it may have some consequence."
+    },
+    {
+      "start": 208.54,
+      "end": 235.35,
+      "text": "supersymmetric particles or what have you something else that might be testable in a in a regime which is much of lower and lower energy perhaps we'll find signatures of quantum gravity in cosmological data etc etc in a way then more generally you say that so that this is why you say two related points it's that i'm not sure they're really separate points but more generally speaking"
+    },
+    {
+      "start": 236.65,
+      "end": 260.25,
+      "text": "if theories of quantum gravity are fundamental theories, then they should have some universal scope, or at least more universal scope than the theories which we have so far. And so one would expect that they may show themselves in possibly many ways, given the wide scope of these theories. Okay, now..."
+    },
+    {
+      "start": 260.84,
+      "end": 289.41,
+      "text": "If you're really interested in, let's say, high energy quantum gravity or not so low energy quantum gravity, then it's very natural and straightforward to look to two places, namely to cosmology and to astrophysics. Cosmology in particular, the very, very early universe, sort of pre-inflationary stage of the universe where it's supposed to be the quantum gravitational regime."
+    },
+    {
+      "start": 289.41,
+      "end": 313.72,
+      "text": "and to astrophysics, and in particular to black holes, of course. And so one direction in which physicists look for any guidance in their search for a theory of coronal gravity is black hole physics. I'm going to sort of bracket cosmology maybe as the..."
+    },
+    {
+      "start": 314.98,
+      "end": 338.71,
+      "text": "The computer doesn't agree with me that I bracket cosmology for today. We'll hear more about cosmology later in the week. I'm going to focus more on astrophysics in the sense of looking at black hole physics. And in fact, maybe black hole physics, it's at least considered as such by many physicists, might be something like the Rosetta Stone."
+    },
+    {
+      "start": 338.79,
+      "end": 367.03,
+      "text": "giving us a handle to translate between quantum physics and relativistic physics, where both of these are ineliminably part of what we're trying to find. And so maybe we'll see something in there which allows us to translate back and forth. I'm not sure whether the analogy with the Rosetta Stone is really quite complete, but it's something in this direction."
+    },
+    {
+      "start": 368.26,
+      "end": 392.83,
+      "text": "David's going to talk about black hole thermodynamics in the second talk. So I'm not going to give you a lot of details about it, but just very briefly, the assumption here is that the hypothesis, the working hypothesis is that black hole are thermodynamic objects. That is, they have..."
+    },
+    {
+      "start": 392.97,
+      "end": 403.16,
+      "text": "They have thermodynamic properties, they have temperatures, they have entropies, they radiate through what's become known as Hawking radiation."
+    },
+    {
+      "start": 405.41,
+      "end": 432.89,
+      "text": "In particular, here's the way to compute the black hole entropy. It's the entropy which has become known as the Beckenstein-Hawking entropy to calculate the entropy of black holes where A is the area of the horizon and LP the Planck length. So you can see that the entropy grows with the area of the horizon."
+    },
+    {
+      "start": 434.05,
+      "end": 463.46,
+      "text": "Hawking in 1975 did a famous and often cited calculation of a quantum field theoretical vacuum state in a thermal state and he found that in the presence of a black hole we have such a state and in fact we find that the radiation which arrives at the infinity, the asymptotic observer, with a temperature"
+    },
+    {
+      "start": 463.46,
+      "end": 493.21,
+      "text": "which goes with one over the mass of the black hole. That was the famous finding. I'm not going to go into more details. I take this here as a given. In fact, so in short, the Hawking radiation is black body radiation of a black hole at the temperature as seen as infinity inversely proportional to the hole's mass. Okay, that's black hole thermodynamics on one slide, if you permit. Now,"
+    },
+    {
+      "start": 493.99,
+      "end": 524.12,
+      "text": "The question then for us, physicists say, or philosophers of physics are interested in a full theory of quantum gravity, the question is whether we can use any of this as an empirical ground on which maybe to confirm theories of quantum gravity. And here's a problem with this. Black hole thermodynamics is..."
+    },
+    {
+      "start": 524.2,
+      "end": 558.87,
+      "text": "a theory, if you want, which is theoretically extremely well motivated. It extends, tested, established physics in a very straightforward, plausible, consistent way. But it's really hard to actually empirically confirm that black holes are thermodynamic objects. It would be nice if we could detect"
+    },
+    {
+      "start": 558.95,
+      "end": 590.87,
+      "text": "the radiation of a black hole because i put the detector near a black hole and sort of have it registered the radiation and you know look at the spectrum of the radiation maybe even enter and so forth that's not so easy it turns out but maybe we can have a sort of an indirect argument and this is certainly the way it's been presented initially when the theory was formulated"
+    },
+    {
+      "start": 590.98,
+      "end": 605.4,
+      "text": "The black hole thermodynamics was by Beckenstein, one of its founders, he was giving arguments that were supposed to underwrite this analogy."
+    },
+    {
+      "start": 605.45,
+      "end": 630.78,
+      "text": "These arguments drew heavily on information theory and information to be a very understanding of entropy in order to underwrite what you could call the physical salience of the formal analogy between black hole entropy and entropy in well-known thermodynamic regimes."
+    },
+    {
+      "start": 631.4,
+      "end": 643.42,
+      "text": "About 20 years ago, I'm just using Sorkin here, Raphael Sorkin, as one example. Pretty much any physicist, I think, could have said that, who works on this, I think."
+    },
+    {
+      "start": 643.65,
+      "end": 671.47,
+      "text": "namely that Hawking radiation is the best known piece of evidence for the association between the horizon area with entropy. It's really sort of the central piece in black hole thermodynamics. Without Hawking radiation, it's not clear that black holes should be considered thermodynamic objects. In fact, physicists didn't really take the analogy between"
+    },
+    {
+      "start": 671.47,
+      "end": 680.41,
+      "text": "the area of the horizon and an entropy in the thermodynamic sense very seriously until it was established that there is radiation."
+    },
+    {
+      "start": 681.13,
+      "end": 710.05,
+      "text": "The thinking behind this being, of course, that classically speaking, a black hole is a perfect absorber. You wouldn't expect that there's any radiation coming off of the black hole. So if you think that, then why would you think that the black hole is a thermodynamic object? So there should be some sort of radiation, there should be some way in which a black hole can equilibrate with other thermodynamic objects and so forth. And Hawking radiation..."
+    },
+    {
+      "start": 710.05,
+      "end": 736.6,
+      "text": "provides that mechanism. So that's why the sense in which it's very central. Alright. Okay, so once Hawking put forth his semi-classical argument that there is such a radiation, then all of a sudden this really becomes a very serious matter and, you know, firmly establishes black hole thermodynamics."
+    },
+    {
+      "start": 736.9,
+      "end": 760.73,
+      "text": "So the association stands between the horizon area with entropy and therefore with really black hole thermodynamics stands and falls with Hawking radiation. However, Hawking radiation is a theoretical conjecture. It's made, it's the result or the conclusion of an eminently reasonable plausible"
+    },
+    {
+      "start": 761.03,
+      "end": 783.03,
+      "text": "calculation you could do but it's not something that's been empirically confirmed empirically directly detected of course if we could do that that would be that would establish it and then there would be no you know grounds even for radical empiricists as it were to doubt the association"
+    },
+    {
+      "start": 785.83,
+      "end": 803.51,
+      "text": "Now, the problem is Hawking radiation of at least astrophysical-sized black holes is really not detectable in practice against the backdrop of the cosmic microwave radiation. Why not? Well..."
+    },
+    {
+      "start": 804.23,
+      "end": 825.53,
+      "text": "The temperature of the Hawking radiation you would expect for a black hole of just a solar mass, which is a relatively small black hole by astrophysical standards, would be already just a tiny 10 to the minus 8 Kelvin or something of that order, maybe 10 to the minus 7. And for a supermassive black hole that you would expect..."
+    },
+    {
+      "start": 825.57,
+      "end": 846.62,
+      "text": "of the kind that you would find in the center of a galaxy, such as Sagittarius A star, for instance, it's more of the order of 10 to the minus 14 Kelvin. So there's really just no hope that we will detect any of that against the fluctuations of the cosmic microwave background."
+    },
+    {
+      "start": 849.25,
+      "end": 878.62,
+      "text": "About 40 years ago, Bill Unruh had the wonderful idea of then move to analog systems, to systems which in the relevant sense would be analog to black holes, that is, they're relevantly similar, physically speaking, as black holes, yet they have the huge advantage of being creatable and controllable."
+    },
+    {
+      "start": 878.62,
+      "end": 901.15,
+      "text": "in a lab environment, a terrestrial lab. In fact, the physicist Jack Steinhauer about five years ago has claimed to have observed Hawking radiation in analog systems."
+    },
+    {
+      "start": 901.64,
+      "end": 918.55,
+      "text": "including, I mean, in his case, it was a Bose-Einstein condensate. As far as I know, that's not being reproduced, but I mean, I leave the details of the exact status, experimental status, to physicists working in analog gravity for that."
+    },
+    {
+      "start": 919.05,
+      "end": 939.64,
+      "text": "For today, let's assume that this can be done, has been done or can be done or will soon be done or so, that this is possible to create a Bose-Einstein condensate in your lab or a hydrodynamic system in your lab where you observe analog Hawking radiation."
+    },
+    {
+      "start": 943.72,
+      "end": 969.02,
+      "text": "Now the question is, of course, how exactly does this analogy work? Is it really of the kind that we can learn something about black holes? Do we learn something about Sagittarius A star when we perform some experiments on our Bose-Einstein condensate in a lab of the University of Tel Aviv?"
+    },
+    {
+      "start": 969.41,
+      "end": 1000.67,
+      "text": "For that, we need to look a bit more closely at the basic idea here, which is that if two systems are known to be similar in some relevant respects, then we can assume that they're also similar in some unknown respects. The idea is that the modeling is similar in both cases. That's why they're analog systems for the posi-anxial condensate and for the black hole. And therefore, if we see Hawking radiation,"
+    },
+    {
+      "start": 1001.19,
+      "end": 1028.73,
+      "text": "In one of them, we would also say that we should expect, rationally now, to see Hawking radiation in the other case. That's the unknown respect, the respect of interest, as it were, to us. So the central question is, can analog models confirm not Hawking radiation in those analog systems, but gravitational or astrophysical Hawking radiation?"
+    },
+    {
+      "start": 1028.77,
+      "end": 1052.57,
+      "text": "Can we learn anything about black holes from these analog models? Or more generally, can analog models confirm hypotheses regarding inaccessible target systems? Like, you know, Sagittarius A star is not exactly so easily accessible to, certainly not to, manipulation of the way we use it in normal experimentation."
+    },
+    {
+      "start": 1054.31,
+      "end": 1077.63,
+      "text": "Okay, now, a few years ago, five years ago, three philosophers, Radhin Dadashti, Karim Thibault, and Erik Winsberg, have put forth a thesis that, yes, in those cases, we can, in fact, obtain confirmation for the hypothesis that there exists astrophysical Hawking radiation."
+    },
+    {
+      "start": 1077.7,
+      "end": 1100.35,
+      "text": "So analog experiments, they say, can yield confirmation, they can give us reason to believe in, or sort of expressing it quantitatively, increase our credence in particular hypotheses about the systems they're supposed to represent. In particular, they say analog gravity can confirm gravitational Hawking radiation."
+    },
+    {
+      "start": 1102.28,
+      "end": 1133.21,
+      "text": "The idea is, I don't have a pointer, but I hope it's clear enough. So we have, over there, a target system. That's the system of interest. That's what we would like to know something about. We want to learn something about this. It's the black hole, of course. And then, on the right-hand side, we have the analog system. Some analog gravitational system, which is maybe a Bose-Einstein condensate."
+    },
+    {
+      "start": 1133.32,
+      "end": 1153.85,
+      "text": "Just a little light. It's not very fine. Oh, yeah. Well, the Einstein Compensate or the hydrodynamic system or whatever your anaerobic system is. And now, in both cases, you model the physical situation. You have a theory of the physical situation."
+    },
+    {
+      "start": 1154.12,
+      "end": 1175.61,
+      "text": "So here you have a semi-classical model of the black hole, of its thermodynamic aspects, which describe the black hole, and which, where you would find, theoretically, you should have some radiation. Now, here too, you have, you model that physical system, so you have an analog model."
+    },
+    {
+      "start": 1176.49,
+      "end": 1205.46,
+      "text": "Now there are two conditions you have to sort of check. And this is what underwrites what philosophers of science would call the external validity. That is the validity of applying the results of one system to another system, another kind of system, in some sense, different system. And in order to establish this external validity is the idea you need to check two conditions."
+    },
+    {
+      "start": 1205.46,
+      "end": 1234.78,
+      "text": "The first one is that this is what Dardashti et al. call a syntactic isomorphism. So basically you have to have the same mathematics. You have to have the same model. It doesn't have to be exactly identical model, but it has to be relevantly isomorphic, giving you the same structure. Now that gives you sort of the mathematical, the formal analogy between the two."
+    },
+    {
+      "start": 1235.97,
+      "end": 1265.34,
+      "text": "But, of course, you need a little bit more now. You need some sort of adequacy conditions to be in place in both cases. You need to convince yourself that this is not just a formal analogy, but that these formal representations, the models you have, correctly describe the physics that's going on. If you do that on both sides, you have adequacy conditions on both sides,"
+    },
+    {
+      "start": 1265.45,
+      "end": 1296.06,
+      "text": "convincing you that this correctly captures the physics, then you could say you have a physical analogy. And the idea, once you've established this, is now that if you observe Hawking radiation in your analog system, then that would confirm the existence of Hawking radiation in the target system, in the system of interest. That's the general sort of setup."
+    },
+    {
+      "start": 1297.16,
+      "end": 1311.03,
+      "text": "and here's Dardashti et al. They actually give a rather complicated argument which I somewhat simplify here to highlight what I take to be its most salient, most relevant aspects."
+    },
+    {
+      "start": 1311.3,
+      "end": 1341.02,
+      "text": "In particular, they specify that two steps need to be performed in your work in order to establish that analogy. The first one is that for certain purposes and to a certain degree of desired accuracy, the modeling framework MS is adequate for modeling the system S within a certain domain of the conditions DS. So that's not the target system, that's the system, the experimental system."
+    },
+    {
+      "start": 1341.09,
+      "end": 1361.95,
+      "text": "You have to convince yourself of the adequacy there. Now in step two they say basically the same thing for the target system. For certain purposes and to a certain degree of desired accuracy, the modeling framework MT is adequate for modeling system T, the black hole, the target system within a certain domain of conditions DT."
+    },
+    {
+      "start": 1362.15,
+      "end": 1385.34,
+      "text": "Now, if successful, these steps would establish the physical salience of the otherwise merely formal analogy. That's the idea. So they're absolutely, you know, ineliminable steps. Otherwise, we're just doing mathematics. Clearly, we want to do physics. Okay. Now, in step two."
+    },
+    {
+      "start": 1385.54,
+      "end": 1413.31,
+      "text": "Therefore, and that's the relevant part here, the authors are assuming that black holes are accurately or at least sufficiently correctly described or sufficiently accurately described by the modeling framework for which Hawking radiation is derived. That's part of the setup, part of the assumptions that go into the argument."
+    },
+    {
+      "start": 1414.41,
+      "end": 1441.47,
+      "text": "They write the system of type T, in this case the astrophysical black hole, is the astrophysical black hole. The modeling framework MT is a semi-classical model for gravity in which we have a fixed vascular spacetime that features the establishment of an event horizon by a gravitational collapse leading to a black hole and to a quantum scalar field evaluated in the regions of past and future model infinity, which are assumed to be Minkowski."
+    },
+    {
+      "start": 1442.12,
+      "end": 1467.01,
+      "text": "So it's a semi-classical analysis. The domain of conditions, dt, is limited to the times after the collapse phase of the black hole, the details of which are assumed to be irrelevant. The work in dealing with the trans-plankian problem discussed above is sufficient to demonstrate the viability of the modeling framework for some future refinement of ds. You have to convince yourself that the trans-plankian, so-called trans-plankian problem is not a..."
+    },
+    {
+      "start": 1467.01,
+      "end": 1476.22,
+      "text": "problem is not going to undermine these adequacy conditions."
+    },
+    {
+      "start": 1476.29,
+      "end": 1504.06,
+      "text": "The problem is all of this is theoretical and there's a sense in which it invites a certain circularity. So you have to assume that the modeling framework you're using to describe the situation in the case of the black hole is correct in order to get to the conclusion that astrophysical black holes emit honking radiation."
+    },
+    {
+      "start": 1505.32,
+      "end": 1534.07,
+      "text": "But of course, that's exactly what we would like to know, in a sense. Whether the modeling that Hawking used is correct, is physically adequate to capture the situation in the black hole. Now, of course, how do you do that? If you would like to know whether that's correctly done, well, again, one way, the normal way in physics would be, well, let's do an experiment."
+    },
+    {
+      "start": 1534.12,
+      "end": 1559.87,
+      "text": "ask the government to fund some research, we do the research, we make an explain, we convince ourselves that yes, this correctly describes the physics. That's obviously not going to be available here, that's the problem, right? Or, alternatively, we could have a fundamental theory of which we convinced ourselves independently and through other means."
+    },
+    {
+      "start": 1560.81,
+      "end": 1577.5,
+      "text": "which then has as an indication that this is, you know, this sort of weighs the correct wave modeling of our code. Specifically, if we had a quantum theory of gravity, ultraviolet, complete, high energy."
+    },
+    {
+      "start": 1577.64,
+      "end": 1597.21,
+      "text": "quantum gravity something like that which we've tested elsewhere which we are convinced otherwise and this theory would imply that black holes have to be to a good approximation or can be to a good approximation described by the way hawking did it"
+    },
+    {
+      "start": 1597.83,
+      "end": 1611.64,
+      "text": "then that would be another way, of course, of convincing ourselves that this is right. That we can, without problems, assume that step two is performed. Okay?"
+    },
+    {
+      "start": 1612.49,
+      "end": 1641.44,
+      "text": "Now, the lack of A, as I said, was precisely what motivated analog gravity. So what we should go is we should then go for option B. We should find a fundamental theory from which the relevant physics is derived in appropriate approximations. And that's exactly where there is this analogy between the two cases. In the cases of, in the analog cases, depending on exactly what the analog system is,"
+    },
+    {
+      "start": 1641.44,
+      "end": 1656.99,
+      "text": "whether it's a Bolsi-Einstein compensator, some hydrodynamical system or some other system, we have a fairly good theoretical understanding of these systems, which has been confirmed independently and by a number of different ways."
+    },
+    {
+      "start": 1657.54,
+      "end": 1681.69,
+      "text": "Ultimately, you know, we'll have to do quantum field theory in the right regime for these sort of systems, but that's an extremely well-established, empirically confirmed theoretical framework, which has been tested independently. So that's no problem to convince ourselves of step one, that is the modeling adequacy on the side of the analog system."
+    },
+    {
+      "start": 1682.25,
+      "end": 1713.02,
+      "text": "And the problem is we don't have that same sort of confidence and empirically justified belief in some fundamental theory that describes black hole and convinces us that the modeling theory there is accurate. So the grasp on black hole physics is not remotely as firm, of course, as it is on that of the analog systems. Okay."
+    },
+    {
+      "start": 1715.01,
+      "end": 1736.09,
+      "text": "That's the problem. But we need to know whether or not black holes fall into, this is another way of saying the same thing, in the same universality class, the class of systems, understood in a very general sense here, in the class of systems which have the relevantly same physical behavior. That's exactly what we would like to know."
+    },
+    {
+      "start": 1736.36,
+      "end": 1752.28,
+      "text": "So together with Karen and with Niels Linnemann, I've published a paper a year ago where we argued that that's exactly the sort of circularity that you have in the case of analog gravity."
+    },
+    {
+      "start": 1752.58,
+      "end": 1772.41,
+      "text": "So by assuming that black holes are accurately described by the modeling framework from which the derivation of Hawkeye radiation is a necessary consequence, Dardashti and co-authors already assume the conclusion they're trying to establish, namely that Hawkeye radiation exists in black holes, more or less."
+    },
+    {
+      "start": 1773.29,
+      "end": 1790.11,
+      "text": "It's in this sense that they're begging the question. We used this term, this English expression of begging the question, and we clearly did not mean to apply it, or to mean, to imply therefore that it's..."
+    },
+    {
+      "start": 1790.44,
+      "end": 1815.9,
+      "text": "That it's a fallacy of deductive reasoning, which is sometimes known under that name in logic, like your introduction to logic. You assume P, therefore P. What's fallacious about that? Well, you're begging the question. You assume already what you're deductively getting at. We understand we're not in the realm of deduction here."
+    },
+    {
+      "start": 1816.07,
+      "end": 1845.66,
+      "text": "These are inductive arguments, inductive ways of confirmation that we're concerned with, but it's sort of an inductive analog of that. We're nevertheless presupposing a reasonably high confidence in our modeling, the adequacy of our modeling framework, for confirming, basically, that the black hole is thermodynamic as we believed it to be. Now, of course,"
+    },
+    {
+      "start": 1846.31,
+      "end": 1855.71,
+      "text": "an opponent might then argue and say like, well, first of all,"
+    },
+    {
+      "start": 1855.97,
+      "end": 1881.5,
+      "text": "Maybe, you know, confirmation was too big a word. You could grant that and say, well, even though maybe it's not confirmation in the way that we would eventually have all our theories confirmed once we, you know, we're really convinced ourselves that these have established true theories. But we're certainly, we're learning something about black holes. Now,"
+    },
+    {
+      "start": 1882.44,
+      "end": 1912.19,
+      "text": "I'm not so sure about the learning. I mean, what does it mean we learn something if it's something different from confirmation? Maybe you could say, well, yes, it's not confirmation we add, but it's plausibility we add. We make it plausible that we should expect Hawking radiation in the astrophysical case."
+    },
+    {
+      "start": 1912.49,
+      "end": 1938.84,
+      "text": "But again, I mean, it was already made plausible insofar that the modeling framework Hawking used was plausible that we should expect that. So it's not clear whether we really add something. Okay. Anyway, what we dispute in that paper is that this can really be adding confirmation. Now..."
+    },
+    {
+      "start": 1939.24,
+      "end": 1958.14,
+      "text": "Radim, Karim, Erik and Stefan Hartmann, who has joined their team, have tried to make it more precise by what they mean by confirmation in that context. And they said, we mean by confirmation a Bayesian form of confirmation."
+    },
+    {
+      "start": 1958.34,
+      "end": 1979.64,
+      "text": "A Bayesian form of confirmation is a quantitative form of confirmation where you want to show or where you want to define confirmation as something like conditionalized increase of conditionalized credence. So a hypothesis"
+    },
+    {
+      "start": 1980.1,
+      "end": 2006.3,
+      "text": "The probability of the credence in the hypothesis is bigger, is larger than, is given that the evidence you now have, the additional support of the empirical data, whatever, is bigger than it was before you had that kind of data. That's empirical confirmation for the Bayesian. And that notice can be very, very weak."
+    },
+    {
+      "start": 2006.47,
+      "end": 2036.31,
+      "text": "Maybe your credence was just increased from 0.0000001 to 0.00002 or something like that. But that would count as confirmation. So in a sense, it's a very weak notion of confirmation. It doesn't take much, right? And you might think, well, that's good because if it's weak confirmation, it would be more plausible that we get some weak form of confirmation like that."
+    },
+    {
+      "start": 2037.67,
+      "end": 2063.96,
+      "text": "And they make their point drawing a Bayesian network. They say, look, the situation should be considered the following kind. We have here the analog system, which is modeled in the way it's modeled. And we have some node here, which is the probability that we observe something, given that, namely Hawking radiation."
+    },
+    {
+      "start": 2064.42,
+      "end": 2096.09,
+      "text": "Here, on the other hand, is the probability of M, namely that the modeling framework used in the target system is there. That's this node, this variable. And the variables M and A are connected by a joint factor of X, which is sort of the idea that somehow both of these systems fall in the same universality class. So M is..."
+    },
+    {
+      "start": 2096.13,
+      "end": 2120.67,
+      "text": "Modeling framework is an empirically adequate description of the physics of the target system. A is the same for the analog system. E is the evidence, that's why it's called E, meaning that the radiation in the analog system is observed, and X is something like a universality argument that they have the common same modeling framework."
+    },
+    {
+      "start": 2123.05,
+      "end": 2148.38,
+      "text": "To notice, again, and to point this out, it's really the parent node of M and A here, the X node, which underwrites the universality claim. This has to be there, this connection, for otherwise, in the basal network, you would not get any change of the probabilities over here by adjusting probabilities over there. And they prove a theorem."
+    },
+    {
+      "start": 2148.55,
+      "end": 2163.96,
+      "text": "They prove a theorem that assuming a positive probabilistic dependence of each of the three edges in the network, it's the case that the probability of M given E..."
+    },
+    {
+      "start": 2164.07,
+      "end": 2195.61,
+      "text": "is larger than the probability of M. And that's exactly the Bayesian sort of confirmation. Namely, the probability that the modeling framework is correct in the case of the black hole, given that we've observed now Hawking radiation in the analog system is larger than the probability of E. Okay. Now, there are three conditions. This is the assuming part here."
+    },
+    {
+      "start": 2197.29,
+      "end": 2225.66,
+      "text": "expressing the probabilistic dependencies, namely that the probability of m given x is larger than the probability of m given not x, which is equivalent to the probability of x given m being larger than the probability of x. That means that's the form of asserting some sort of positive relevance of the universality argument for the Tartic system."
+    },
+    {
+      "start": 2227.24,
+      "end": 2247.58,
+      "text": "Because value conditional rise here on n. So that's a positive relevance. Okay. Now, obviously the argument with the claim is that this situation correctly captures the situation."
+    },
+    {
+      "start": 2247.72,
+      "end": 2261.53,
+      "text": "They say, look, this is appropriately modest, because we didn't tell you that the links to the X factor, the X node, that the links to M and A are all that strong."
+    },
+    {
+      "start": 2261.64,
+      "end": 2298.07,
+      "text": "Maybe you're really skeptical whether M falls under this universality class X, in which case you can assign a very, very low probability to that link. I mean, on this positive relevance may be very low in that sense. But what you assume is that it's at least possible that there is such a positive relevance. Otherwise, you wouldn't be allowed to draw the link at all."
+    },
+    {
+      "start": 2298.69,
+      "end": 2325.91,
+      "text": "By connecting variables x and them, therefore, you already presuppose in a probabilistic sense what you would like to establish, namely that black holes fall into that universality class. You could say as a defender of this Bayesian confirmation, in this case I'd like, look, all that we need really is just that the probability of them is non-zero."
+    },
+    {
+      "start": 2326.85,
+      "end": 2339.74,
+      "text": "And surely you might have all sorts of doubts about whether the modeling framework in the black hole case is a good modeling framework or not. Maybe we shouldn't really be all that confident."
+    },
+    {
+      "start": 2339.91,
+      "end": 2363.13,
+      "text": "Maybe you're really impressed by the transplanting problem, or maybe you have some other reasons to think that it's probably not going to really work out. But surely there should be some sort of non-zero credence in the proposition that this is correctly described there. And also this..."
+    },
+    {
+      "start": 2365.09,
+      "end": 2380.73,
+      "text": "inequality that m given x should be larger than m given not x seems to be reasonable. So you're being very modest."
+    },
+    {
+      "start": 2380.93,
+      "end": 2408.99,
+      "text": "here when you claim that. You don't make any grand claim that this has to be like that or very likely to be the case or so. Not at all. You just accept the possibility which seems to be epistemically eminently reasonable. This is also defended not just by Tardashti et al but also by Grace Field in a forthcoming paper against us."
+    },
+    {
+      "start": 2409.29,
+      "end": 2431.19,
+      "text": "Now, it may seem that this is a weak assumption, but we think it's not quite as innocent as it may appear, actually, because it does imply, via the theorem you can prove, which is proved in the second paper by Dardashti and collaborators, that you could do..."
+    },
+    {
+      "start": 2431.37,
+      "end": 2453.59,
+      "text": "a large amount, perhaps, of terrestrial experiments on all sorts of analog systems. You do many, many, many, many, many, many tests of, you know, both the Einstein condensate hydrodynamic systems, Einstein and so forth. You find maybe a whole sort of range of analog systems. You find Hawking radiation in all of them."
+    },
+    {
+      "start": 2453.96,
+      "end": 2484.22,
+      "text": "And all of this, according to that theorem, then should, therefore, increase your credence that black holes do emit honking radiation. Now the point is, you could increase this quite a bit without ever looking at a black hole. You could do just terrestrial experiments. That's the way the mechanics of the Bayesian approach work."
+    },
+    {
+      "start": 2484.74,
+      "end": 2513.34,
+      "text": "But if you're interested in precisely whether black holes are appropriately modeled that way, that is, whether or not there is a connection of positive relevance between X and M, that's exactly what we would like to know. Now, this is an example Niels came up with. I'm sorry this looks very green. In the original, it was just a mild yellow."
+    },
+    {
+      "start": 2513.8,
+      "end": 2543.29,
+      "text": "Think of it that way. So the philosophers among you probably know the debate in the philosophy of mind between dualists and physicalists. You know, people who are functionalists who think that really their, you know, mental states are not sort of a different sort of thing from physical state. They just sort of emerge out of this by maybe perhaps some complicated way. Now, you could say, well, you know,"
+    },
+    {
+      "start": 2543.37,
+      "end": 2573.69,
+      "text": "We could now do a similar kind of argument in that case. We could assign to the functionalist or to the monist, the physicalist, some sort of prior probability of 0.75, namely to the claim that any system with a certain functional design, like a human, relevantly like a human brain, will in fact have consciousness, belongs to the universality class of consciousness."
+    },
+    {
+      "start": 2573.86,
+      "end": 2604.19,
+      "text": "having mental states of a certain quality perhaps, something like that. Now, as a dualist, you wouldn't want to say that's 0.75. You'd think that's way exaggerated. But of course, given that this is a Bayesian framework in which we cast the problem, which has been accepted by both, the dualist will have to give some sort of low number to that prior credence of maybe 1%."
+    },
+    {
+      "start": 2604.77,
+      "end": 2640.12,
+      "text": "So the different priors, perfectly natural, and it captures in a way the disagreement between the two. Now, as I said, neither of them is permitted to take either zero or one. That's ruled out in the Bayesian confirmation theory. You're not allowed to give absolute certainty of the truth or the falsity of the statement. Now, you may, so the question is then,"
+    },
+    {
+      "start": 2642.21,
+      "end": 2657.34,
+      "text": "whether or not some sort of structure which is sufficiently complex like a human brain will have consciousness, right? And now we're going to be able to increase our credence in that."
+    },
+    {
+      "start": 2657.77,
+      "end": 2677.88,
+      "text": "That, you know, the population of China, I think, is sometimes a complicated system of water pipes and valves or whatever, you know, you can come up with some sort of analog system, something that's relatively like a brain, but it's not a brain, a human brain. You could then increase."
+    },
+    {
+      "start": 2677.96,
+      "end": 2706.14,
+      "text": "your credence in functionalism, say, by observing many, many humans, studying whether they really actually have that kind of brain, and you notice, oh yes, they're conscious, the next one is conscious, this one is conscious, you perform many measurements on these analog systems, the target system being some really different but structurally similar system in which you would like to know whether consciousness exists."
+    },
+    {
+      "start": 2706.53,
+      "end": 2731.39,
+      "text": "Okay, now but of course the dualist wants to complain that no matter how many humans you're observing, or maybe sentient animals or something like that, none of that is going to have any bearing whatsoever on whether, you know, your pipe, water pipe system is going to develop consciousness or not. Because it's just not relevantly analogous, right?"
+    },
+    {
+      "start": 2732.39,
+      "end": 2745.75,
+      "text": "So they would want to say that we can never learn anything about the target system from that. In a sense, observing humans does not address the research question, which was about the target system, not about humans."
+    },
+    {
+      "start": 2745.93,
+      "end": 2778.43,
+      "text": "And similarly, you could worry that in the case of black holes, you could investigate as many terrestrial systems as you want. That's just in a way not addressing what we want to know, namely whether black holes, the kind of things which sit in the center of the galaxy, are astrophysical, or sorry, thermodynamic objects. Okay. Okay, good. Now, as philosophy goes, yes."
+    },
+    {
+      "start": 2790.34,
+      "end": 2820.31,
+      "text": "Now we observe thousands of humans in each time probability. So if the research question is that there is a system with a certain functional design, and that's how we're delineating this universality class, and now we have a target system we want to learn about, and then we look at accessible systems that we think also belong to that universality class. Wouldn't human just be..."
+    },
+    {
+      "start": 2820.36,
+      "end": 2845.59,
+      "text": "one type of accessible system that belongs in that universality class. So it doesn't matter if you observe thousands of humans, you're just looking at one type of accessible system. And in order to raise your probability, you would have to look at, you know, a sentient animal that would count as a second type of accessible system, or AI that would count as a third type. Good. No, you would do both."
+    },
+    {
+      "start": 2845.83,
+      "end": 2869.85,
+      "text": "you would of course try to do both but in the Bayesian dynamics of confirmation both would actually contribute to increasing the probability even though it's true if you look at just humans of course you know you would you would come to the point where the added value of observing yet another human is going to be very small"
+    },
+    {
+      "start": 2870.09,
+      "end": 2892.4,
+      "text": "So in order to then make some significant progress, you would have to start to look at cats or then at bears or whatever, you know, things like this. And that would then give you another boost in the confirmation. But of course, that presupposes, it's kind of given already, you know, that humans are one type of class. Maybe it's not humans."
+    },
+    {
+      "start": 2892.4,
+      "end": 2912.03,
+      "text": "per se, which are one type of system. You could then say like, no, no, no, no, no. You know, so far I've just looked at female humans. Maybe male humans don't have consciousness. Let's do that. And that's the second kind. Oh, that gives us new confidence. Yes, males have consciousness too. And then we can see whether, you know, I don't know."
+    },
+    {
+      "start": 2912.17,
+      "end": 2928.63,
+      "text": "green-eyed people and blue-eyed people and all sorts of eyed people have consciousness and we can we can convince ourselves that all of these different kinds of people have consciousness and we've checked that now we add again confidence"
+    },
+    {
+      "start": 2928.81,
+      "end": 2958.14,
+      "text": "So I still don't understand that, because is the parameter by which you're defining the universality class a certain functional design? So then gender, the color of your eyes, wouldn't bear on that parameter? Yes, we would assume that all humans are in that universality class, exactly. Okay, so maybe I can ask you later, but I guess I'm just not understanding why you could..."
+    },
+    {
+      "start": 2958.57,
+      "end": 2988.38,
+      "text": "arbitrarily subdivide humans and say that each subclass of humans would give you a boost in raising your credence based on how you parameterize the functional design that your research question is interesting. Because you wanted to say that if you look at different kinds of objects or systems in the universality class that should give you more of a boost in the credence than if you look at just systems of the same kind."
+    },
+    {
+      "start": 2988.84,
+      "end": 3002.55,
+      "text": "What I'm replying is, yes, that may well be so, but it, among other things, will depend on classifying the systems in the universality class into kinds of systems."
+    },
+    {
+      "start": 3003.27,
+      "end": 3028.48,
+      "text": "At the end of the day, this is a lot of what's going on here. What kind of systems fall into the same categories? Are they relevant to the same or not? If you perform the experiment on Bose-Einstein condensates in Jerusalem, is it going to be the same as if you perform the Bose-Einstein condensate experiments in Geneva? And things like that."
+    },
+    {
+      "start": 3028.48,
+      "end": 3054.86,
+      "text": "and you know there's a lot of intuitions which go into classifying these as the same or different and that's a highly non-trivial matter and depending on how you do that it's true that if you move to some different kind of thing you get another boost of confirmation but it's still going to be the case that you get some confirmation from you know testing more systems of that universality class without ever"
+    },
+    {
+      "start": 3054.86,
+      "end": 3083.77,
+      "text": "looking at the system of water pipes, whether that's conscious. Okay, I'm kind of running out of time, so let me try to give you a little bit of a sense of the sort of state of art of that debate, because, of course, as philosophy goes, Karim Thibault, in particular, and Pete Evans have not accepted our argument and have argued against it. Here's what they say."
+    },
+    {
+      "start": 3084.33,
+      "end": 3113.69,
+      "text": "They say that one of their core claims is that an experiment of a manipulable and accessible source system, such as the system in your lab, of a certain type can, in some circumstances, be used to make inductive inferences regarding a target system of a different type. Now that, I take it as completely consistent with what we've said, that in some circumstances this is possible."
+    },
+    {
+      "start": 3114.34,
+      "end": 3128.73,
+      "text": "In particular, when we have good reason to believe that the source of target phenomena in questions are universal, it is possible to make inductive inferences from the existence of the phenomena in the source system to the existence of the phenomena in the target system."
+    },
+    {
+      "start": 3131.37,
+      "end": 3153.95,
+      "text": "Such inferences constitute a new form of intertype. So in some sense you presuppose that then there are different types of systems and you make now an inference from one type to another type, that's an intertype uniformity principle that you assume."
+    },
+    {
+      "start": 3154.12,
+      "end": 3182.21,
+      "text": "which play a structurally similar role within inductive inferences, to that played by more standard uniformity principles, say across space, that you have uniformity of spatial distributions, whether you do your experiment in Jerusalem or Geneva, doesn't matter, for instance. You have across time, whether you do it this year or whether you perform the experiment next year, so you have a uniformity principle underwriting that."
+    },
+    {
+      "start": 3182.21,
+      "end": 3211.8,
+      "text": "Intratype, if you use the same type of system, like Gilbose-Einstein condensate, it's going to be this one and that one, but of the same kind, it's going to increase that conformation, etc. So they say, basically, when you do a uniformity inference of intertype to a different type of system, that's nothing systematically new."
+    },
+    {
+      "start": 3212.49,
+      "end": 3226.01,
+      "text": "The relevant question is whether this induction that they call inductive triangulation is problematic in Hume's sense of somehow illicitly assuming a uniformity across space-time, intra-type and inter-type."
+    },
+    {
+      "start": 3226.79,
+      "end": 3246.75,
+      "text": "Whether it's just like Hume's problem of induction, which we have when we try to, when we must presuppose a uniformity across space, across time, for instance, within the same type of systems, whether that also applies when we make an inference to other kinds of systems."
+    },
+    {
+      "start": 3249.25,
+      "end": 3277.86,
+      "text": "Now, I omit some irrelevant detail of their rebuttal, or as I'm tempted to say, attempted rebuttal of our argument. They think that the kind of skepticism we've expressed is of the kind that's unreasonable doubt, like the doubt you could justify by invoking Hume's problem of induction. It's really nothing."
+    },
+    {
+      "start": 3277.86,
+      "end": 3304.79,
+      "text": "other than a form of inductive skepticism that of course in some sense we cannot you know by a philosophical argument once and forever rule out we have to live with that but it's just inductive skepticism of that very uninteresting form that we have here and therefore if we want to do science i mean that we have to put that aside anyway now"
+    },
+    {
+      "start": 3304.87,
+      "end": 3334.11,
+      "text": "To look at a little bit more details, the inductions here are two kinds, from accessible systems to inaccessible systems, from a system in your lab to a system at the center of the galaxy. And you have intra-type, from one Bose-Einstein condensate to another Bose-Einstein condensate, say, an inference, to inter-type inference, that is, from a Bose-Einstein condensate to a black hole."
+    },
+    {
+      "start": 3337.38,
+      "end": 3367.8,
+      "text": "Now, they give us a very interesting example of somewhere where we can actually get confirmation on an inaccessible system. It's not the case that just because a system is inaccessible, we cannot possibly get confirmation. Consider the case of stellar nucleosynthesis. The main sequence stars, that's a family of stars of which our sun is one,"
+    },
+    {
+      "start": 3367.94,
+      "end": 3387.83,
+      "text": "The theory says that there are two principal reaction transformations from hydrogen into helium, the so-called proton-proton chain and the carbon-nitrogen-oxygen cycle. That's the two ways in which helium is produced in the sun or in sun-type stars."
+    },
+    {
+      "start": 3388.36,
+      "end": 3406.46,
+      "text": "Now both take place deep within the stellar core, not on the surface of the observable surface of photonically, visibly observable part of the Sun, with a relative abundance of these two reactions depending on the size of the star."
+    },
+    {
+      "start": 3407.11,
+      "end": 3423.58,
+      "text": "Both processes are unmanipulable, of course. We cannot manipulate the interior of the sun. Both of them are at least photonically inaccessible. We can't see these into the interior of the sun."
+    },
+    {
+      "start": 3424.74,
+      "end": 3443.99,
+      "text": "I should note, however, as they do as well, that doesn't mean it's completely inaccessible to observation. There is, for instance, a neutrino flux from reactions in the interior of the sun that can be observed on Earth. So in that sense, it's only in one form, empirically inaccessible."
+    },
+    {
+      "start": 3444.52,
+      "end": 3474.49,
+      "text": "Now, as they rightly say, the inference from observed phenomena of stellar surfaces and in interstellar space, you know, the space from between the Sun and Earth, say, as well as from the observed spectra of terrestrial atomic systems, on systems we have access to and directly are manipulable, etc., of atomic systems and nuclear phenomena,"
+    },
+    {
+      "start": 3474.63,
+      "end": 3505.59,
+      "text": "The theory of stellar nucleosynthesis is largely confirmed. There's no serious astrophysicist which does not believe that this is basically right. And that strikes me as correct. I wouldn't want to be found disagreeing with that, of course. Now, they say, ha-ha, if you accept that. We got you because this is a well-confirmed theory about an inaccessible system."
+    },
+    {
+      "start": 3505.99,
+      "end": 3538.23,
+      "text": "They think now there is prima facie, only one fundamental difference between the two forms of inference, that is, in the case of stellar nuclear synthesis and astrophysical Hawking irradiation, the two cases of interest here being compared, if one thinks that there is a fundamental difference in kind between intra-type regularity principles and inter-type regularities, it's embodied by universality argument. They find that there's nothing special about the inter-type inductive reasoning that bars somehow"
+    },
+    {
+      "start": 3538.28,
+      "end": 3568.47,
+      "text": "their inductive inference of the usual form. And they base this on two observations. First of all, they say a lot of intertype reasoning in science might be interpreted as intertype reasoning in a given context. That's what I referred to earlier. The classification of systems into certain types may be context dependent and may vary in different scientific contexts."
+    },
+    {
+      "start": 3568.9,
+      "end": 3599.96,
+      "text": "But that's not somehow a principal problem for science. So what is intra-type in one case may become inter-type in another sort of, you know, context. And that seems to be problematic. And they give an example where they think this... Moreover, they say there exist examples of scientists using Wilsonian-type universality arguments in physics now to infer, to justify inter-type reasoning."
+    },
+    {
+      "start": 3600.97,
+      "end": 3631.61,
+      "text": "of this form in a range of contents matter context. So they say that there are universality class of different types of systems, and we use a sort of a Wilsonian analysis to argue that nevertheless, what we've learned on one system now apply on another system, or what we observe in one system can be thought to be, okay, I need to finish up. Anyway, the relevant thing is in this,"
+    },
+    {
+      "start": 3631.65,
+      "end": 3660.92,
+      "text": "diagram here. So we start from completely harmless accessible intratype inferences which can now be changed to either be inaccessible intratype or accessible intertype inferences. But what is of interest here is that it's a combination of both. The black hole seems to be of a different kind than the Bose-Einstein condensates."
+    },
+    {
+      "start": 3661.22,
+      "end": 3684.25,
+      "text": "and at the same time is an inference to an inaccessible type. Now, they think that combining, concatenating these two forms of inference doesn't add anything new, doesn't add any special problem."
+    },
+    {
+      "start": 3684.29,
+      "end": 3714.52,
+      "text": "So if the horizontal and the vertical directions are okay, it seems to them that the diagonal inference should be okay as well. Now, I think that's just not necessarily right because it's not the case that from one type of inference which is okay and another type of inference you can infer that the combined induction is okay because we're not doing classical logic here."
+    },
+    {
+      "start": 3714.82,
+      "end": 3740.7,
+      "text": "It's induction. So that may not be valid. Okay. Now, to me it seems that it's precisely the combination of simultaneously inferring from a system which is accessible of one kind to a system of another kind that is, moreover, unaccessible, that is problematic in this case."
+    },
+    {
+      "start": 3740.81,
+      "end": 3772.38,
+      "text": "So it's given the inaccessibility of the system, we cannot assume that it's of the relevantly same type that is the same universality cloud. Okay, concluding. Last slide, I promise. Black holes may well be thermodynamic objects. I really hope nobody takes what I've said in the past hour as somehow against that. That's not the point at all."
+    },
+    {
+      "start": 3772.42,
+      "end": 3790.68,
+      "text": "Establishing that they are, however, seems to me far from trivial. And it's an interesting case in which you have theoretical arguments of different kinds which are trying to support that conclusion."
+    },
+    {
+      "start": 3791.3,
+      "end": 3812.86,
+      "text": "They are very suggestive. I don't deny that at all. They're extremely suggestive, very compelling arguments in my view, but they're not conclusive. In an empirical science where ultimately an empirical test is the arbiter of truth, therefore they shouldn't be considered conclusive."
+    },
+    {
+      "start": 3813.96,
+      "end": 3839.13,
+      "text": "And I've argued that trying to say that there is a form of confirmation of support, of increasing our credence that the theory is true, which requires a form of circularity that we cannot address unless we find some other way of accessing black holes."
+    },
+    {
+      "start": 3839.24,
+      "end": 3876.03,
+      "text": "Eventually, nothing can give us further constraints on theorizing of quantum gravity than directly relevant to empirical work, such as the observation of black holes or other astrophysical objects. So let's do astrophysics and quantum gravity phenomenology. That, I think, is a take-home message. Thank you very much. Okay, so questions. Well, I'm afraid I haven't learned everyone's name yet, but yes, yeah, what should... Paul. Paul, yeah, okay, great. So Paul first. Can the other people keep their hands up and I'll..."
+    },
+    {
+      "start": 3876.36,
+      "end": 3975.99,
+      "text": "Can I ask people to speak up? I moved the microphone a bit further, but please. Yeah, yeah, yeah. So I was, for example, in physics, because it works very well, like small scales at different times. So what's the analogy exactly between? So analogy between system of different kind of substance? Yeah, so the Newton one is the stars, we look at the stars in the same way."
+    },
+    {
+      "start": 3976.23,
+      "end": 4007.23,
+      "text": "So is that an analogy or that would not be an analogy? So we would think that like maybe sort of a system of terrestrial physics of like if you shoot cannonballs at city walls and stuff like that, whether we use the same laws of Newtonian mechanics as we do when we try to understand solar system physics. Now that's an analogy, that's not a priori obvious that the theory, the way of modeling these very different systems."
+    },
+    {
+      "start": 4008.33,
+      "end": 4055.61,
+      "text": "But it's relatively different from the case here because we can test individually and directly that the theory is a good theory in both cases. So something we do not have access to because the particles are too small for us to observe. If there's empirically inaccessible, yeah, maybe it's going to be a single problem."
+    },
+    {
+      "start": 4055.72,
+      "end": 4088.6,
+      "text": "challenge of, you know, why would you expect that very different kind of system, which is inherently inaccessible to you, going to be governed by the same physics? So we have this type of one to say, oh, those are similar type. So if I look at my stars here, I look at my stars there, I can say that these are similar types. You have also this notion of being able to compare similarities. Right. So is that also an analogy also?"
+    },
+    {
+      "start": 4088.84,
+      "end": 4119.99,
+      "text": "So then it becomes the rather substantive question of what underwrites the similarity claim or sameness of substance or something like that, which is again like the universality claim here. Do the solar system and the tiny particle system fall under the same substance class as it were or not? What grounds do you have for assuming that? What kind of confirmation can you get?"
+    },
+    {
+      "start": 4120.04,
+      "end": 4153.88,
+      "text": "from observing the solar system and how your elementary particles would be, you would have to be careful in that inference. And it turns out, well, the tiny particles are governed by different frequencies. So you would have made a serious mistake, assuming that. And this was found empirically. Yeah. David has a finger or more, so maybe you just want to. Chris just made that. OK. Good. Then, Catherine, I'll have you next."
+    },
+    {
+      "start": 4154.02,
+      "end": 4179.51,
+      "text": "I was wondering, with this kind of Bayesian confirmation argument, where exactly you would say it goes wrong? So should we, is it just an inappropriate use of Bayesian confirmation? Or would you want to say something about the problem that you shouldn't have given a, it's not appropriate to give a credence in the universality claim?"
+    },
+    {
+      "start": 4179.75,
+      "end": 4194.2,
+      "text": "My problem with Bayesian confirmation theory is that it requires you to write down basically the network of the nodes and the connections between them."
+    },
+    {
+      "start": 4194.79,
+      "end": 4218.33,
+      "text": "Bayesians tend to think that this is a completely harmless and sort of assumption-free way of starting because the presuppositions are so mild that any reasonable person should agree to and therefore it's not problematic. And I think that, no, that's not quite right. It is..."
+    },
+    {
+      "start": 4218.41,
+      "end": 4245.98,
+      "text": "an assumption, a substantive assumption, when you write down how the network works, that there are connections between these nodes or not. That's a substantive assumption. And which, for instance, would rightly be contested by the dualist, the analogy that I was trying to do with the philosophy of mind."
+    },
+    {
+      "start": 4248.49,
+      "end": 4280.99,
+      "text": "Because the dualist would think like, well, no matter how many terrestrial animals and kinds of animals you test, it does not tell me whether, you know, a Martian with a somewhat, you know, similar brain structure, nervous system or so, would actually prevelope consciousness, perhaps consciousness, or a water pipe system, or any sort of AI, some artificially built robot or something."
+    },
+    {
+      "start": 4283.37,
+      "end": 4306.33,
+      "text": "I guess it's kind of related to Hatton's question. I'll ask who's begging the question against who, but I guess we just answered the question. But then the forward would be, if we give up participation, some theory of confirmation, at least in this context, what sort of motion of confirmation you're going to have in mind otherwise."
+    },
+    {
+      "start": 4307.37,
+      "end": 4338.01,
+      "text": "So let me be clear, I'm not in principle against Bayesian confirmation. Bayesian confirmation theory has its pretty well known weaknesses, limitations and strengths, I think. The point I'm trying to make here is that it's nevertheless the case that, you know, substantive assumptions go into it. Now, I don't think, I mean, I wish I had a confirmation theory available."
+    },
+    {
+      "start": 4338.28,
+      "end": 4360.6,
+      "text": "rush to publication. I don't. And all known approaches to formulating confirmation reviews, unfortunately, we know, suffer from serious problems. So I don't really know how to do that. But it's clear to me that"
+    },
+    {
+      "start": 4362.34,
+      "end": 4390.53,
+      "text": "A philosopher of science can even so not give up on confirmation because it seems to be such a central idea in science. And we do want to say these theories are much better confirmed than those other theories, and so forth. We want to have something like confirmation available when we discuss the attitude of scientists to certain scientific theories. That seems to be..."
+    },
+    {
+      "start": 4390.53,
+      "end": 4419.87,
+      "text": "absolutely central. And for me, it has to do, and this is maybe an important difference between me and the Dardashti, Thabo, Winsberg and Hartmann group, is that for me confirmation has something to do with the belief that a theory is true, or at least relevantly captures some objectively"
+    },
+    {
+      "start": 4420.07,
+      "end": 4449.72,
+      "text": "existing structures of the world somehow gets it right. I want to be a realist, a scientific realist about successful scientific theories. So confirmation has to do something with a theory getting the structure of the world right, at least partially, at least in some approximation, et cetera, et cetera, with all the usual conditionals attached. But that's, for me, the idea. They seem to have a much,"
+    },
+    {
+      "start": 4450.02,
+      "end": 4470.04,
+      "text": "milder conception of what confirmation is. For Richard David, who's also connected to them, it's something like the viability of a theory, or something like the tenability of a theory, or some idea like that."
+    },
+    {
+      "start": 4470.09,
+      "end": 4496.76,
+      "text": "But to me, if you're taking scientific realism seriously, I don't really know what that means, to think that a theory is viable. You think it's okay. That justifies asking the government for a lot of money to do research on it, or is it something more? I mean, does it have some practical relevance only? In which case, then I think I disagree. I think in science we want more than that."
+    },
+    {
+      "start": 4497.22,
+      "end": 4530.07,
+      "text": "Or does it have something more? But then it's not clear what it is more, other than somehow something like truth or something similar. Maybe that's just my limitations of the scientific realist. I don't really understand what they're talking about. Yeah, I really, really enjoyed the talk."
+    },
+    {
+      "start": 4530.07,
+      "end": 4559.45,
+      "text": "I was wondering if there might be a disanalogy between the dualist example you gave and this black hole case because it seems to me in the philosophy of mind dualism there isn't the same sort of commitment to law-like structure so a dualist is going to want to say there's this other thing which isn't governed, potentially isn't within our physicalist picture of the world."
+    },
+    {
+      "start": 4559.75,
+      "end": 4588.15,
+      "text": "which has these other properties which might not be down at the system as just a factor of the matter but in the black holes case we're going to want to say this is all physical matter and if I've got an equation which in this instance I've got the same form of equation in the other there's no other stuff going on it's all physical matter and so because I'm just being a physicalist and there are all laws of nature"
+    },
+    {
+      "start": 4588.58,
+      "end": 4610.23,
+      "text": "Basically, you don't have the syntactic heteromorphism in the philosophy of mind case, but you do in science. Not Jewish might be science, but in physicalist science. Right. Okay. Good. Now, that's an interesting point. I admit, I haven't thought of it. I sort of tacitly assumed..."
+    },
+    {
+      "start": 4610.41,
+      "end": 4640.47,
+      "text": "that there would be laws governing the mental states or something like that as well. And you're right. Maybe that's a mistaken assumption. And if it is, then you're right. There is this analogy between the two cases. So for there to be an interesting analogy to the case at hand, there would have to be something like laws of the mental realm or this other non-physical realm."
+    },
+    {
+      "start": 4640.97,
+      "end": 4646.91,
+      "text": "and the question is whether they're the same lobes at base or not."
+    },
+    {
+      "start": 4646.95,
+      "end": 4674.68,
+      "text": "And to make it analogous to the case of, you know, the black hole case or the condensed matter case, whether ultimately they're described in the same way or not, so part of the same universality class or not, that would be the debate then. So you're right, for there to be an interesting analogy, you would have to make that assumption. It seems to be, to collapse what it is to be a dualist, right? Because if the dualist is open to there being law, law-like structures..."
+    },
+    {
+      "start": 4674.98,
+      "end": 4706.3,
+      "text": "in other physical systems, not in the mind. There's certainly not really a dualist about the mind to me, they're a physicalist together. But, okay, maybe we should talk more, but it's not obvious, I mean, not obvious to me that this would be unacceptable to a dualist. I should think more about it. Are those questions follow-ups? Okay. And then I have Emily next on the list over there."
+    },
+    {
+      "start": 4706.73,
+      "end": 4736.43,
+      "text": "Yes, yes. So I want to make that distinction absolutely otherwise it would make sense to have said that. The idea is that plausibility is not like confirmation."
+    },
+    {
+      "start": 4736.43,
+      "end": 4761.75,
+      "text": "what Niels Lindemann in his dissertation has called pursuit worthiness, and others I think have called that as well. So it's sort of something heuristic, not something in the category of truth or thinking whether or not the theory somehow captures the world correctly or not, but more in the context of research heuristics. Do we have..."
+    },
+    {
+      "start": 4761.8,
+      "end": 4786.68,
+      "text": "a good motivation, a sufficient justification for continuing research along those lines. And that I think, sure, we do. I don't want to contest. Analog gravity, including as understood as potentially leading to insights about black hole physics, should be pursued. I don't think that we should stop it."
+    },
+    {
+      "start": 4787.21,
+      "end": 4809.75,
+      "text": "What I want to insist though is that this is different from thinking that somehow what we find in the terrestrial lab systems gives us confirmation in the sense of the realist we want, the kind of realist we want, about black hole physics. For that we need to study black holes. That is a thing though, right? Yeah."
+    },
+    {
+      "start": 4810.05,
+      "end": 4836.44,
+      "text": "I don't have a theory of all these different concepts and how they fit together. I do want to make the broad distinction between heuristics and confirmation."
+    },
+    {
+      "start": 4836.77,
+      "end": 4863.19,
+      "text": "And it depends on what you mean by viability. If viability is something of like pursuit worthiness, of heuristic justification to work on a theory or something like that, then sure, that's fine, but that's then in a different category. If viability means something more, that the theory gets somehow the world right, then we're talking about confirmation again."
+    },
+    {
+      "start": 4863.24,
+      "end": 4893.11,
+      "text": "And so I would want to make this basic distinction between these two things. Thank you. B. Yeah, so I wanted to ask about a particular claim you made when you were talking about the Bayesian analysis. The proponent said there's only two assumptions. We need that certain probability is not zero, and that two variables are correlated in a certain way, and we think that's innocent. And then you made an interesting response that if we grant those assumptions, then in principle,"
+    },
+    {
+      "start": 4893.16,
+      "end": 4921.02,
+      "text": "if we perform a very, very, very large number of terrestrial experiments, we could become certain. Did I say certain? Yeah, I think you said that. Decisive, yes. It seems to me you could grant that the positive increases, but that there's very fast diminishing returns, and so you go from there. Yeah, yeah, okay, good. Thank you very much. You paid attention. No, I don't want to say certain."
+    },
+    {
+      "start": 4921.02,
+      "end": 4925.79,
+      "text": "anything with your application or anything like that."
+    },
+    {
+      "start": 4926.47,
+      "end": 4953.26,
+      "text": "So you're right. I mean, obviously we shouldn't be thinking of this as sort of asymptotically going to one. That's not necessarily the case at all. As a matter of fact, it's probably, it may be asymptotically going to a lower value. That depends a bit on the specific mechanics in the case at hand and the particular assumptions you, you know, prior assumptions you make."
+    },
+    {
+      "start": 4953.26,
+      "end": 4986.65,
+      "text": "And if you're interested, you should read their paper because they show that actually there are upper limits less than zero in some cases. And so you don't get certainty. I'm sorry that I misspoke. Victoria. I think my question was mainly answered by your question. But I was just wondering, do you think there are any other uses of these animal pictures? Is there a possibility? Is there something else like a shock about understanding or something that goes beyond information?"
+    },
+    {
+      "start": 4987.49,
+      "end": 5005.69,
+      "text": "So, I think that analog gravity is a very interesting research field, and we learn a lot about both the Einstein condensates and the hydrodynamics. Absolutely. And I think that has intrinsic value. And to sort of see that there..."
+    },
+    {
+      "start": 5005.86,
+      "end": 5029.08,
+      "text": "there are systems with a different sort of material constitution that nevertheless seem to show in some sense the same universal behavior that we wouldn't have found before we thought about the possibility of analog gravity. I think that's a very interesting research finding. And so certainly there's a point in doing all of this."
+    },
+    {
+      "start": 5029.16,
+      "end": 5053.18,
+      "text": "You just have to be careful to think that, oh, yes, now we've convinced ourselves that the Sagittarius A star emits Hawking radiation. Well, after that, I would like to have a look at Sagittarius A star. Or get some other confirmation of fundamental theory of how I should think about this system in the center of our galaxy."
+    },
+    {
+      "start": 5057.22,
+      "end": 5063.96,
+      "text": "How useful do you think these analogue experiments would be?"
+    },
+    {
+      "start": 5064.13,
+      "end": 5093.39,
+      "text": "So say you have a fundamental theory that then implies that it is going to be in this universal class. How useful are the analog experiments then if it's all going to come out as consequences of a fundamental theory that's well proved anyway? Is it still useful at that point besides kind of the same kind of niceness we had knowing more about this universal class? Then I think it would be extremely useful."
+    },
+    {
+      "start": 5093.39,
+      "end": 5110.94,
+      "text": "Because in that case, then, we would be justified in thinking that, in fact, we're learning something about black holes now. Because we know that black holes are correctly modeled in the same analogous way, that there is not just a sort of a synthetic solution."
+    },
+    {
+      "start": 5111.27,
+      "end": 5126.97,
+      "text": "syntactic isomorphism, but that in both cases, on the left side as well, we have convinced ourselves that these modeling assumptions are essentially correct, because we now have trust in the fundamental theory, and realistic trust for me."
+    },
+    {
+      "start": 5127.05,
+      "end": 5147.16,
+      "text": "in the fundamental theory describing this and convincing ourselves that in the appropriate regime we get exactly this out, that now we can perform experiments on analog systems and definitely learn everything else for which we have justified reason to believe it is in the same universality class, including black holes."
+    },
+    {
+      "start": 5150.21,
+      "end": 5182.68,
+      "text": "Sister, do you have a opinion on that? Yeah, small question. I'm just wondering, what if we don't find any evidence for Hawking radiation in these analog experiments? Don't we learn anything about black holes in that case? Yeah, that's a very interesting point. Physicists I've talked to, they're willing to accept an asymmetry here, namely that they think that, yeah, we are like you, we're somewhat critical, that we're really learning something about black holes when we do these analog experiments."
+    },
+    {
+      "start": 5183.11,
+      "end": 5209.92,
+      "text": "and find Hawking radiation, that we should really think that this is something we learned about black holes. There are some which are gung-ho, but many are much more careful than what you might get an impression of when you just read the popular science literature on that, or what science journalists say about that. They're much more careful than that. But, nevertheless, many of them would accept that if we..."
+    },
+    {
+      "start": 5209.92,
+      "end": 5239.26,
+      "text": "convince ourselves that there's no Hawking radiation in these analog systems. They would immediately think we have a problem with our description of the black holes. There shouldn't be Hawking radiation. And it's a very interesting asymmetry. And I wonder whether this is really justifiable that we have such an asymmetric conception."
+    },
+    {
+      "start": 5240.81,
+      "end": 5267.32,
+      "text": "let me put it that way i'm not sure as far as confirmation is concerned there should be such an asymmetry but as far as plausibility is concerned yes because i think it would be a blow to possibility or you know pursuit worthiness because the heuristic reasons for for pursuing that have sort of now been broken down"
+    },
+    {
+      "start": 5267.62,
+      "end": 5284.73,
+      "text": "Well, if you find confirmation, right, then you can still, perhaps you can still question whether the universality, like black holes really belong to the universality class, etc. But if you don't find Hockley radiation, and given the formal similarities between the derivations..."
+    },
+    {
+      "start": 5286.37,
+      "end": 5305.95,
+      "text": "Doesn't that already give you some reason to believe that the formalism that Hawking developed just doesn't apply? But that requires an additional assumption again, namely to think that the modeling is correct in some relevant sense in the Black Hole case as well."
+    },
+    {
+      "start": 5306.98,
+      "end": 5326.07,
+      "text": "it may just not be the right sort of modeling. And at least logically speaking, it would be possible that if you were to correctly model the black hole, you would nevertheless still find Hawking radiation. Now I think what's going on is that that's considered somewhat implausible."
+    },
+    {
+      "start": 5326.79,
+      "end": 5355.03,
+      "text": "The reason why we think that black holes might very much be thermodynamic objects is precisely because of that calculation. If that sort of breaks down, if that's shown to be problematic, then we don't have any confidence that they are, even though logically speaking of course they could be. I think that's maybe the right response to this asymmetry, to show why the asymmetry is rational."
+    },
+    {
+      "start": 5357.48,
+      "end": 5381.11,
+      "text": "i think there were a lot of fingers did mine still have a thing but there's i have one sort of two minutes oh your questions are really good okay good good then then we'll let's just finish on some fingers oh no is this a finger on this one yeah i have a question because um you said a lot about this"
+    },
+    {
+      "start": 5381.19,
+      "end": 5396.6,
+      "text": "It depends on what the priors are. Well, I mean the priors are not allowed to be one or zero."
+    },
+    {
+      "start": 5396.84,
+      "end": 5425.15,
+      "text": "And they're going to, in general, differ. Some people might think like, well, I still have a very high credence, initial credence, 0.5. Others are going to be more skeptical, more cautious, and the sign will lower. But that's the problem of the priors in Bayesian confirmation theory, which is well known, of course. But what the theorem shows that whatever your initial assignments are, they may both be perfectly rational."
+    },
+    {
+      "start": 5425.35,
+      "end": 5454.36,
+      "text": "in both cases, upon observing the presence or the existence of Hawking radiation in the case of the analog systems, both would have to increase their credence in Hawking radiation in the astrophysical case. So that's the way the mechanism is working. That's what the theorem shows."
+    },
+    {
+      "start": 5454.53,
+      "end": 5482.51,
+      "text": "David W has been waiting the whole time, and so... It's convenient actually, because Cisco asked the form of the question I was going to ask, so my follow-up. Okay. I mean, isn't this asymmetry actually the kind of thing that just the Bayesian machine in me is going to model quite nicely? I mean, let's suppose I'm 80% confident in black hole radiation, but I'm a bit worried about the transatlantic problem. And I'm also 50% confident that black holes are in the same universality class as my prototype psychology is."
+    },
+    {
+      "start": 5482.51,
+      "end": 5504.83,
+      "text": "Okay, so if I do the basic anti-condemn state check and I find no walking radiation or I find transient walking radiation rise out, so now my credence of walking radiation for black holes drops from 80% down to 40%. It's a big hit to my confidence that we don't get it. If I confirm it in the..."
+    },
+    {
+      "start": 5505.06,
+      "end": 5529.26,
+      "text": "in the Bose-Einstein case, my credence goes up from 80% to 90%. But it doesn't in any way make me more confident that black holes are in the same universality class as the Bose-Einstein concept. It's just that there was an open possibility that they were in the same universality class, but there wasn't any hawking mediation in that universality class."
+    },
+    {
+      "start": 5529.26,
+      "end": 5550.43,
+      "text": "Actually, I think you're quite right. So the Bayesian conformation theory can certainly model this asymmetry. Even though in their case, the posterior probability for astrophysical Hawking rate is not going to be zero. It's just going to be hugely diminished, presumably more than, you know, from 80 to 40, but not to zero."
+    },
+    {
+      "start": 5550.73,
+      "end": 5579.47,
+      "text": "Yeah, well I was just assuming, I was thinking if I have a prion of 50% that black holes just have nothing to do with boson psychosis. That's the extreme version. In that case, then I can say, well fine, okay, conditional on boson psychosis having nothing to do with black holes. I've got a bunch of other reasons I think for black hole radiation, and those reasons haven't been affected by the analogue result. But I gave a 50% confidence of black holes."
+    },
+    {
+      "start": 5579.47,
+      "end": 5611.55,
+      "text": "were in the same universe at these classes, but it's actually not the same. And conditional on that, there's never ought to be a condition. That's where my aim is. Right. No, I mean, I see that the Bayesian confirmation theory can model, in fact, this asymmetry. I don't see how that would affect the point about drawing out a Bayesian network in the beginning is a substantive assumption."
+    },
+    {
+      "start": 5611.88,
+      "end": 5634.14,
+      "text": "would be affected. You could say that it shows that Bayesian confirmation theory gets the scientific situation right, but I'm not sure it does, even though it can model this asymmetry. Yeah, I mean, we're a quarter of an hour ago, so I think we should probably say thank you."
+    }
+  ]
+}

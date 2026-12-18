@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "video_id": "w6229Ivy_Lo",
+    "url": "https://www.youtube.com/watch?v=w6229Ivy_Lo",
+    "title": "Why Does -1/12 Keep Appearing Everywhere In Physics?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 959,
+    "upload_date": "20261008",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 15.343,
+  "created_at": "2026-12-14T19:23:11.398801+00:00",
+  "text": "Thank you to Odoo for supporting PBS. Add up every positive whole number and eventually you get infinity. And yet, if you do some careful mathematical trickery, a very different number appears, minus a 12. Maybe you saw this strange result do the rounds of the internet a few years ago, maybe you also correctly surmise that it's just some mathematical sleight of hand, but maybe you didn't know that exactly this way of extracting finite numbers from infinities is at the heart of some of the most famous results in physics. Some of them are even equal to minus a 12. The mind, once stretched by a new idea, never regains its original dimensions, which means after watching enough spacetime, your brain is apparently ruined forever. So celebrate the good damage with our new spacetime shirt and hoodie, featuring a psychedelic astronaut and one of our favorite descriptions of what learning actually does to you. Links to the merch store in the description. When you add an infinite list of numbers together, sometimes the result settles down to a finite value. For example, a half plus a quarter plus an eighth and so on equals one. As long as we're careful about ensuring convergence, then an infinite sum can equal a finite number. But many infinite series do not converge, their result really is infinity, and it's pretty obvious that the sum of the natural numbers is such a divergent series, 1 plus 2 plus 3 plus etc equals infinity. So why were people going around saying that it equals minus a twelfth? Well, it takes a little bit of mathematical hocus pocus. The OG viral video on this is on Numberphile and their proof to some rather loose arithmetic with a few different infinite series. And by loose I mean not mathematically valid. It's linked below as well as my favorite debunking video. Now to be fair to Numberphile, that video was trying to give an intuitive description of a much more rigorous argument based on The Riemann zeta function. This is the famous function subject of the famous Riemann hypothesis, which has as of this recording not been solved by AI yet. It can be written as the sum over n from 1 to infinity of 1 over n to the power of s, and as long as s is greater than 1, the function converges. In fact, the infinite series itself only defines the zeta function for values of s greater than 1. But a creative mathematician can rewrite the same function in other forms that agree perfectly with that series, wherever it converges. And those new expressions continue smoothly into values of s where the original sum diverges. That process is analytic continuation. At s equals minus 1, this analytically continued zeta function has the value of minus 1 twelfth. Now 3 blue, 1 brown has an amazing video on this stuff, also linked below. None of this means that 1 plus 2 plus 3 etc equals minus a 12, it doesn't. That fraction is the zeta regularized part of a genuinely divergent sum. But this also isn't just a cheap maths trick. This result really does show up in physics, and in physics it's actually been measured with the Casimir effect. So, in 1948 Hendrik Casimir figured out a way to DELETE part of the quantum vacuum. As you may have heard, empty space isn't really empty, quantum field theory describes it as being filled with quantum fields in their vacuum state. Each field supports an enormous number of possible vibrational modes, and even when none of those modes contains a real particle, each still retains an irreducible amount of quantum fluctuation at every allowed wavelength. Okay, now take a pair of conducting plates and put them extremely close together. Those plates exclude a bunch of modes in the quantum electromagnetic field in particular. Only EM waves whose nodes line up with the plates are allowed, and that means those for which an integer number of half wavelengths fit exactly in the gap width. It's just like a guitar string. The sound is the combination of those notes whose half wavelengths fit between the fixed ends of the string. That's a 1D analogy, but even with the Casimir effect, one dimension gives the right idea. We can also think in terms of frequency instead of wavelength. There is a smallest allowed frequency corresponding to the longest wavelength, and then only frequencies that are an integer multiple of this are allowed. But all of such frequencies are allowed. The energy of each of these modes is proportional to its frequency so if you want the total energy of allowed EM modes between Casimir plates you get some base energy times 1 plus 2 plus 3 plus 4 and so on. That sum should now sound very familiar and it sounds like it's predicting that there's infinite energy in the vacuum between our Casimir plates. And that's after excluding certain modes, which means there should be infinity plus energy outside the plates. This prediction of infinite energy in the quantum vacuum is not something we can take literally. To compare the vacuum within the plates to the vacuum outside them, we introduce a cutoff that temporarily stops us from adding arbitrarily high frequency modes. For real metal plates, this even has a physical motivation. At sufficiently high frequencies, the metal stops behaving like a perfect reflector, and so those modes barely notice that the plates are there. But cut off or no, as long as this background energy is the same between one location and another, it feels like there's nothing there. We only detect differences in energy, which is why those excluded modes between the Casimir plates are important. Both the inside and outside of the plates appear to add up to infinite or very large energy, but after regulating them the same way, the vacuum energy within the plates is slightly lower than the reference vacuum outside them. There's a process for comparing infinities to find their finite differences. The trick, as I've hinted, is to separate the varying finite part of the sum from a shared infinite part. That latter part can be expressed as a shared high energy cutoff. This process of introducing a cutoff to deal with divergent terms is one way to do what we call regularization. Zeta regularization, which involves the analytic continuation I mentioned, is another way. So in the Casimir effect we figure out what divergent part is shared by the interior of the plates and the exterior and we subtract that. We end up with a Casimir energy of pi h bar c over d times a half times minus a twelfth. The first factor is the energy scale of the fundamental mode, where d is the distance between the plates, the half comes from the zero point energy of the quantum oscillator, and then there's the minus a twelfth. And yes, it's back. And it's back for the same reason. We plucked a finite part of an infinity. Here the minus sign really matters because it tells us that the energy gets even lower as the plates move closer together. The system therefore lowers its energy with shrinking distance, and that means an attractive force. The resulting force has been successfully measured and the Casimir effect has been verified, and it's exactly what we expect from the weird math. The real three-dimensional electromagnetic calculation is more complicated because the modes can also carry momentum parallel to the plates and because the electromagnetic field has multiple polarizations. But the same basic logic works, though the minus a twelfth is instead plus 1 over 120. But yeah, the infinite sum really does sometimes come out to minus a twelfth or something, but only in the context of regularization and renormalization, which I'll come back to. But first, it's time for some string theory, which may or may not have anything to do with nature, but our minus a twelfth shows up there too, and actually gives us one of string theory's weirdest properties. So, string theory replaces point particles with tiny filaments vibrating across multiple compact dimensions. Just like a Yuta string again, a quantum string can vibrate in different modes, and those modes determine the properties of the emergent particles. In the guitar string and the Casimir, the allowed modes come from the fact that the ends are fixed in place. Quantum strings also have a boundary condition, but in the case of closed strings, which we'll focus on, it's because the strings are loops. Every oscillation has to match up with itself when traced around the loop. But the result is the same. Allowed frequency and energy modes are every integer multiple of the base mode, which means we once again have a divergent sum. In the case of the quantum string, regularization involves introducing a cutoff, However, this cutoff feels less ad hoc than in regular QFT. The thing that we want to calculate based on these stringy oscillations is the overall energy spectrum of the string. What are the possible global oscillations? The shortest wavelength modes may correspond to extreme energies, but at those tiny scales such fluctuations only see an infinitesimal patch of the total string. They don't know about the global periodicity. Those high frequency contributions are both local and constant all around the string, and so don't contribute to the string's energy spectrum we're trying to calculate. We can ignore them in the same way that we can regularize away the high frequency modes between the Casimir plates, when those tiny fluctuations have no idea that the plates are even there. So again, we have a cutoff for our infinite sum that lets us figure out the size of the finite component of the string's vibrations. Now, a couple of things for perfect precision. First, I've been talking about oscillations around a 1D loop, but really we tend to think of a string's loop as sweeping out a 2D surface over time that we call a world sheet. And second, all of this stuff, the string, its world sheet, are embedded within some larger number of spatial dimensions. Could be three like our universe, could be more. We'll say it's D dimensions for now and see what happens. Once we account for the redundancies in how we describe the surface of the world sheet, the genuinely physical vibrations of the string are transverse to the string's direction of motion. That leaves d minus two independent transverse directions in which the string can oscillate. In ordinary four-dimensional spacetime, that would leave two physical transverse directions, but more if d is larger, and every one of those directions has its own infinite tower of vibrational modes. So the total zero-point contribution to the energy is proportional to this. Now use the same regularization trick that we use for the Casimir effect to get rid of the inconsequential high energy modes. In the quantized string, this shows up as a shift in the string's energy spectrum, the so-called normal ordering constant. We again use the Riemann zeta function to replace the infinite sum with minus a twelfth, giving us minus d minus 2 over 24. And this is where the minus a twelfth has some crazy consequences. Now I have to get a bit hand wavy here so please forgive me. If we bring in relativity and force the quantum theory on the world sheet to preserve Lorentz symmetry, d-2 over 24 part has to equal 1. This is the only relationship consistent with our non-negotiable symmetries. But this is only possible if d equals 26. And D is the number of dimensions. So yeah, if you've heard that string theory requires a lot of hidden dimensions, it's because that minus 1 over 12 is forcing string theory's hand. This number is the famous critical dimension of bisonic string theory. Bisonic string theory itself is not a realistic theory of nature. Among other problems, it doesn't naturally have fermions, which are needed for actual matter. Modern string theories do include... Fermionic vibrations on the worldsheet and these partially cancel the bisonic vibrations, reducing the number of dimensions needed. But the basic idea survives. Regulate the infinite quantum fluctuations, keep track of their finite quantum contributions, and demand that the symmetries of the theory remain intact. Now for superstrings, that consistency condition gives 10 spacetime dimensions rather than 26, but the same minus 1 twelfth-ish Regularization is still hiding in that calculation. So this brings us back to the original mathematical trick. In the physics examples, regularization gives us a controlled way to handle an infinite sum, and renormalization tells us which divergent parts are universal or unobservable and can be subtracted away. Zeta regularization is related to this, but instead of introducing a cutoff, it uses analytic continuation to assign a finite value to a divergent series. And, in fact, for the one-dimensional Casimir example and the simplest bisonic string calculation, we can literally use this, the Riemann zeta function, to regularize the same divergent sum. Minus one twelfth is not what you get by adding up all positive integers. It's what can be left after the universal infinity has been stripped away and knowing that lets us tame the Infinite quantum fluctuations of empty space time. Thank you to Odoo for supporting PBS. Odoo was created because running any kind of business like an agency, a distribution company, or even a production studio can be a challenge. And keeping information organized across people, teams and different software can be a big part of that. With Odoo, your business applications are brought together on a single platform. Odoo centralizes company data and operations across applications including CRM, accounting, sales, and inventory. Odoo's applications share data across the platform, which can help reduce common issues like manually entering the same data multiple times, or having different information across teams. You can also add applications over time, so as your company scales Odoo can provide additional functionality. If you're already running a business or looking to start one, you can book a free consultation with an Odoo expert or start a 15-day free trial with no credit card required.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 16.19,
+      "text": "Thank you to Odoo for supporting PBS. Add up every positive whole number and eventually you get infinity. And yet, if you do some careful mathematical trickery, a very different number appears, minus a 12."
+    },
+    {
+      "start": 16.42,
+      "end": 44.03,
+      "text": "Maybe you saw this strange result do the rounds of the internet a few years ago, maybe you also correctly surmise that it's just some mathematical sleight of hand, but maybe you didn't know that exactly this way of extracting finite numbers from infinities is at the heart of some of the most famous results in physics. Some of them are even equal to minus a 12."
+    },
+    {
+      "start": 44.13,
+      "end": 73.11,
+      "text": "The mind, once stretched by a new idea, never regains its original dimensions, which means after watching enough spacetime, your brain is apparently ruined forever. So celebrate the good damage with our new spacetime shirt and hoodie, featuring a psychedelic astronaut and one of our favorite descriptions of what learning actually does to you. Links to the merch store in the description. When you add an infinite list of numbers together, sometimes the result settles down to a finite value. For example, a half plus a quarter plus an eighth and so on equals one."
+    },
+    {
+      "start": 73.16,
+      "end": 100.73,
+      "text": "As long as we're careful about ensuring convergence, then an infinite sum can equal a finite number. But many infinite series do not converge, their result really is infinity, and it's pretty obvious that the sum of the natural numbers is such a divergent series, 1 plus 2 plus 3 plus etc equals infinity. So why were people going around saying that it equals minus a twelfth? Well, it takes a little bit of mathematical hocus pocus."
+    },
+    {
+      "start": 101.22,
+      "end": 123.44,
+      "text": "The OG viral video on this is on Numberphile and their proof to some rather loose arithmetic with a few different infinite series. And by loose I mean not mathematically valid. It's linked below as well as my favorite debunking video. Now to be fair to Numberphile, that video was trying to give an intuitive description of a much more rigorous argument based on"
+    },
+    {
+      "start": 123.44,
+      "end": 152.54,
+      "text": "The Riemann zeta function. This is the famous function subject of the famous Riemann hypothesis, which has as of this recording not been solved by AI yet. It can be written as the sum over n from 1 to infinity of 1 over n to the power of s, and as long as s is greater than 1, the function converges. In fact, the infinite series itself only defines the zeta function for values of s greater than 1."
+    },
+    {
+      "start": 152.58,
+      "end": 179.26,
+      "text": "But a creative mathematician can rewrite the same function in other forms that agree perfectly with that series, wherever it converges. And those new expressions continue smoothly into values of s where the original sum diverges. That process is analytic continuation. At s equals minus 1, this analytically continued zeta function has the value of minus 1 twelfth."
+    },
+    {
+      "start": 179.43,
+      "end": 207.93,
+      "text": "Now 3 blue, 1 brown has an amazing video on this stuff, also linked below. None of this means that 1 plus 2 plus 3 etc equals minus a 12, it doesn't. That fraction is the zeta regularized part of a genuinely divergent sum. But this also isn't just a cheap maths trick. This result really does show up in physics, and in physics it's actually been measured with the Casimir effect."
+    },
+    {
+      "start": 208.55,
+      "end": 237.18,
+      "text": "So, in 1948 Hendrik Casimir figured out a way to DELETE part of the quantum vacuum. As you may have heard, empty space isn't really empty, quantum field theory describes it as being filled with quantum fields in their vacuum state. Each field supports an enormous number of possible vibrational modes, and even when none of those modes contains a real particle, each still retains an irreducible amount of quantum fluctuation at every allowed wavelength."
+    },
+    {
+      "start": 237.18,
+      "end": 259.48,
+      "text": "Okay, now take a pair of conducting plates and put them extremely close together. Those plates exclude a bunch of modes in the quantum electromagnetic field in particular. Only EM waves whose nodes line up with the plates are allowed, and that means those for which an integer number of half wavelengths fit exactly in the gap width."
+    },
+    {
+      "start": 259.62,
+      "end": 286.52,
+      "text": "It's just like a guitar string. The sound is the combination of those notes whose half wavelengths fit between the fixed ends of the string. That's a 1D analogy, but even with the Casimir effect, one dimension gives the right idea. We can also think in terms of frequency instead of wavelength. There is a smallest allowed frequency corresponding to the longest wavelength, and then only frequencies that are an integer multiple of this are allowed."
+    },
+    {
+      "start": 286.95,
+      "end": 314.68,
+      "text": "But all of such frequencies are allowed. The energy of each of these modes is proportional to its frequency so if you want the total energy of allowed EM modes between Casimir plates you get some base energy times 1 plus 2 plus 3 plus 4 and so on. That sum should now sound very familiar and it sounds like it's predicting that there's infinite energy in the vacuum between our Casimir plates."
+    },
+    {
+      "start": 314.69,
+      "end": 343.89,
+      "text": "And that's after excluding certain modes, which means there should be infinity plus energy outside the plates. This prediction of infinite energy in the quantum vacuum is not something we can take literally. To compare the vacuum within the plates to the vacuum outside them, we introduce a cutoff that temporarily stops us from adding arbitrarily high frequency modes. For real metal plates, this even has a physical motivation."
+    },
+    {
+      "start": 343.89,
+      "end": 365.91,
+      "text": "At sufficiently high frequencies, the metal stops behaving like a perfect reflector, and so those modes barely notice that the plates are there. But cut off or no, as long as this background energy is the same between one location and another, it feels like there's nothing there. We only detect differences in energy, which is why those excluded modes between the Casimir plates are important."
+    },
+    {
+      "start": 366.31,
+      "end": 393.95,
+      "text": "Both the inside and outside of the plates appear to add up to infinite or very large energy, but after regulating them the same way, the vacuum energy within the plates is slightly lower than the reference vacuum outside them. There's a process for comparing infinities to find their finite differences. The trick, as I've hinted, is to separate the varying finite part of the sum from a shared infinite part."
+    },
+    {
+      "start": 393.95,
+      "end": 404.86,
+      "text": "That latter part can be expressed as a shared high energy cutoff. This process of introducing a cutoff to deal with divergent terms is one way to do what we call regularization."
+    },
+    {
+      "start": 405.03,
+      "end": 428.7,
+      "text": "Zeta regularization, which involves the analytic continuation I mentioned, is another way. So in the Casimir effect we figure out what divergent part is shared by the interior of the plates and the exterior and we subtract that. We end up with a Casimir energy of pi h bar c over d times a half times minus a twelfth."
+    },
+    {
+      "start": 428.81,
+      "end": 446.07,
+      "text": "The first factor is the energy scale of the fundamental mode, where d is the distance between the plates, the half comes from the zero point energy of the quantum oscillator, and then there's the minus a twelfth. And yes, it's back. And it's back for the same reason. We plucked a finite part of an infinity."
+    },
+    {
+      "start": 446.18,
+      "end": 469.05,
+      "text": "Here the minus sign really matters because it tells us that the energy gets even lower as the plates move closer together. The system therefore lowers its energy with shrinking distance, and that means an attractive force. The resulting force has been successfully measured and the Casimir effect has been verified, and it's exactly what we expect from the weird math."
+    },
+    {
+      "start": 469.7,
+      "end": 487.58,
+      "text": "The real three-dimensional electromagnetic calculation is more complicated because the modes can also carry momentum parallel to the plates and because the electromagnetic field has multiple polarizations. But the same basic logic works, though the minus a twelfth is instead plus 1 over 120."
+    },
+    {
+      "start": 487.78,
+      "end": 512.22,
+      "text": "But yeah, the infinite sum really does sometimes come out to minus a twelfth or something, but only in the context of regularization and renormalization, which I'll come back to. But first, it's time for some string theory, which may or may not have anything to do with nature, but our minus a twelfth shows up there too, and actually gives us one of string theory's weirdest properties."
+    },
+    {
+      "start": 512.33,
+      "end": 527.74,
+      "text": "So, string theory replaces point particles with tiny filaments vibrating across multiple compact dimensions. Just like a Yuta string again, a quantum string can vibrate in different modes, and those modes determine the properties of the emergent particles."
+    },
+    {
+      "start": 528.13,
+      "end": 557.18,
+      "text": "In the guitar string and the Casimir, the allowed modes come from the fact that the ends are fixed in place. Quantum strings also have a boundary condition, but in the case of closed strings, which we'll focus on, it's because the strings are loops. Every oscillation has to match up with itself when traced around the loop. But the result is the same. Allowed frequency and energy modes are every integer multiple of the base mode, which means we once again have a divergent sum."
+    },
+    {
+      "start": 557.73,
+      "end": 563.35,
+      "text": "In the case of the quantum string, regularization involves introducing a cutoff,"
+    },
+    {
+      "start": 563.59,
+      "end": 592.67,
+      "text": "However, this cutoff feels less ad hoc than in regular QFT. The thing that we want to calculate based on these stringy oscillations is the overall energy spectrum of the string. What are the possible global oscillations? The shortest wavelength modes may correspond to extreme energies, but at those tiny scales such fluctuations only see an infinitesimal patch of the total string. They don't know about the global periodicity."
+    },
+    {
+      "start": 592.67,
+      "end": 614.07,
+      "text": "Those high frequency contributions are both local and constant all around the string, and so don't contribute to the string's energy spectrum we're trying to calculate. We can ignore them in the same way that we can regularize away the high frequency modes between the Casimir plates, when those tiny fluctuations have no idea that the plates are even there."
+    },
+    {
+      "start": 614.15,
+      "end": 636.12,
+      "text": "So again, we have a cutoff for our infinite sum that lets us figure out the size of the finite component of the string's vibrations. Now, a couple of things for perfect precision. First, I've been talking about oscillations around a 1D loop, but really we tend to think of a string's loop as sweeping out a 2D surface over time that we call a world sheet."
+    },
+    {
+      "start": 636.2,
+      "end": 662.52,
+      "text": "And second, all of this stuff, the string, its world sheet, are embedded within some larger number of spatial dimensions. Could be three like our universe, could be more. We'll say it's D dimensions for now and see what happens. Once we account for the redundancies in how we describe the surface of the world sheet, the genuinely physical vibrations of the string are transverse to the string's direction of motion."
+    },
+    {
+      "start": 662.73,
+      "end": 689.11,
+      "text": "That leaves d minus two independent transverse directions in which the string can oscillate. In ordinary four-dimensional spacetime, that would leave two physical transverse directions, but more if d is larger, and every one of those directions has its own infinite tower of vibrational modes. So the total zero-point contribution to the energy is proportional to this."
+    },
+    {
+      "start": 689.16,
+      "end": 718.1,
+      "text": "Now use the same regularization trick that we use for the Casimir effect to get rid of the inconsequential high energy modes. In the quantized string, this shows up as a shift in the string's energy spectrum, the so-called normal ordering constant. We again use the Riemann zeta function to replace the infinite sum with minus a twelfth, giving us minus d minus 2 over 24. And this is where the minus a twelfth has some crazy consequences."
+    },
+    {
+      "start": 718.1,
+      "end": 739.42,
+      "text": "Now I have to get a bit hand wavy here so please forgive me. If we bring in relativity and force the quantum theory on the world sheet to preserve Lorentz symmetry, d-2 over 24 part has to equal 1. This is the only relationship consistent with our non-negotiable symmetries. But this is only possible if d equals"
+    },
+    {
+      "start": 739.65,
+      "end": 766.72,
+      "text": "26. And D is the number of dimensions. So yeah, if you've heard that string theory requires a lot of hidden dimensions, it's because that minus 1 over 12 is forcing string theory's hand. This number is the famous critical dimension of bisonic string theory. Bisonic string theory itself is not a realistic theory of nature. Among other problems, it doesn't naturally have fermions, which are needed for actual matter. Modern string theories do include..."
+    },
+    {
+      "start": 766.72,
+      "end": 794.77,
+      "text": "Fermionic vibrations on the worldsheet and these partially cancel the bisonic vibrations, reducing the number of dimensions needed. But the basic idea survives. Regulate the infinite quantum fluctuations, keep track of their finite quantum contributions, and demand that the symmetries of the theory remain intact. Now for superstrings, that consistency condition gives 10 spacetime dimensions rather than 26, but the same minus 1 twelfth-ish"
+    },
+    {
+      "start": 794.77,
+      "end": 813.63,
+      "text": "Regularization is still hiding in that calculation. So this brings us back to the original mathematical trick. In the physics examples, regularization gives us a controlled way to handle an infinite sum, and renormalization tells us which divergent parts are universal or unobservable and can be subtracted away."
+    },
+    {
+      "start": 814.05,
+      "end": 830.11,
+      "text": "Zeta regularization is related to this, but instead of introducing a cutoff, it uses analytic continuation to assign a finite value to a divergent series."
+    },
+    {
+      "start": 830.41,
+      "end": 858.34,
+      "text": "And, in fact, for the one-dimensional Casimir example and the simplest bisonic string calculation, we can literally use this, the Riemann zeta function, to regularize the same divergent sum. Minus one twelfth is not what you get by adding up all positive integers. It's what can be left after the universal infinity has been stripped away and knowing that lets us tame the"
+    },
+    {
+      "start": 858.34,
+      "end": 879.1,
+      "text": "Infinite quantum fluctuations of empty space time. Thank you to Odoo for supporting PBS. Odoo was created because running any kind of business like an agency, a distribution company, or even a production studio can be a challenge. And keeping information organized across people, teams and different software can be a big part of that."
+    },
+    {
+      "start": 879.24,
+      "end": 900.86,
+      "text": "With Odoo, your business applications are brought together on a single platform. Odoo centralizes company data and operations across applications including CRM, accounting, sales, and inventory. Odoo's applications share data across the platform, which can help reduce common issues like manually entering the same data multiple times,"
+    },
+    {
+      "start": 900.86,
+      "end": 921.72,
+      "text": "or having different information across teams. You can also add applications over time, so as your company scales Odoo can provide additional functionality. If you're already running a business or looking to start one, you can book a free consultation with an Odoo expert or start a 15-day free trial with no credit card required."
+    }
+  ]
+}

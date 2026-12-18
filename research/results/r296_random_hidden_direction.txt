@@ -1,0 +1,75 @@
+
+==============================================================================
+A. Chain model against the real Dirac operator on a random wall profile (6 walls, tanh walls of width 1/M0)
+==============================================================================
+  spacings [5.99 5.49 4.83 4.41 5.27]: Dirac ln lam = [-5.91 -4.63 -3.48], chain ln lam = [-5.91 -4.63 -3.48]
+  spacings [5.13 6.31 5.83 4.8  5.47]: Dirac ln lam = [-6.01 -4.4  -3.95], chain ln lam = [-6.01 -4.39 -3.95]
+  spacings [4.43 5.55 6.12 4.38 5.63]: Dirac ln lam = [-6.78 -3.7  -3.63], chain ln lam = [-6.78 -3.69 -3.62]
+  The chain reproduces the Dirac exponents to 0.01 e-fold (the neglected next-neighbour overlaps are O(e^-2 g)), far below the exponent
+  spread (5 to 50 e-folds) used below.
+
+==============================================================================
+B. Scaling of the lightest mass with the number of walls N: ln(1/E_min) ~ sqrt(N) at balance, ~ N when one sign dominates
+==============================================================================
+  balanced, spacing sd 1    : mean ln(1/E_min) at N = 8, 16, 32, 64, 128, 256, 512, 1024, 2048:
+         4.4,    6.0,    7.8,   11.0,   14.7,   21.2,   28.5,   39.1,   63.6   (sd  1.6,  2.2,  2.7,  4.1,  5.1,  7.3, 11.3, 16.0, 25.3)
+      fit a sqrt(N)+b: a = 1.38, residual 1.99;   fit a N+b: a = 0.025, residual 2.09
+  balanced, spacing sd 2    : mean ln(1/E_min) at N = 8, 16, 32, 64, 128, 256, 512, 1024, 2048:
+         6.8,   10.1,   14.2,   20.8,   27.6,   39.7,   54.4,   79.2,  123.6   (sd  3.2,  4.4,  6.2,  9.0, 10.5, 18.6, 21.4, 31.7, 55.1)
+      fit a sqrt(N)+b: a = 2.73, residual 3.02;   fit a N+b: a = 0.050, residual 4.15
+  balanced, spacing sd 4    : mean ln(1/E_min) at N = 8, 16, 32, 64, 128, 256, 512, 1024, 2048:
+        11.8,   18.1,   26.0,   38.8,   54.8,   79.4,  115.6,  152.1,  231.0   (sd  6.3,  9.9, 12.6, 17.7, 25.5, 38.7, 47.1, 86.7, 98.3)
+      fit a sqrt(N)+b: a = 5.07, residual 3.82;   fit a N+b: a = 0.092, residual 11.78
+  imbalance delta = 0.5     : mean ln(1/E_min) at N = 8, 16, 32, 64, 128, 256, 512, 1024, 2048:
+         7.6,   12.3,   18.1,   27.3,   47.6,   79.8,  142.5,  277.1,  522.2   (sd  3.0,  5.1,  7.5, 10.6, 17.8, 25.7, 36.4, 53.0, 87.1)
+      fit a sqrt(N)+b: a = 13.24, residual 31.60;   fit a N+b: a = 0.249, residual 3.46
+  Balanced media follow sqrt(N) (Fisher's infinite-randomness scaling); a net imbalance of the condensate (delta) switches to linear in N.
+
+==============================================================================
+C. How many walls does the electron need?  (balanced medium, spacing sd 2/M0, 5th-95th percentile over many media)
+==============================================================================
+  N =    16 walls: P(lightest mode lighter than the electron at M0 = 1 TeV) = P(ln(1/E) >= 14.5) = 0.18   (median 8.9, 5-95 %: 4.5 .. 19.3)
+  N =    64 walls: P(lightest mode lighter than the electron at M0 = 1 TeV) = P(ln(1/E) >= 14.5) = 0.71   (median 18.1, 5-95 %: 9.2 .. 40.0)
+  N =   256 walls: P(lightest mode lighter than the electron at M0 = 1 TeV) = P(ln(1/E) >= 14.5) = 1.00   (median 36.3, 5-95 %: 19.8 .. 72.1)
+  N =  1024 walls: P(lightest mode lighter than the electron at M0 = 1 TeV) = P(ln(1/E) >= 14.5) = 1.00   (median 80.9, 5-95 %: 33.9 .. 134.2)
+  N =    16 walls: P(lightest mode lighter than the electron at the Planck mass) = P(ln(1/E) >= 51.5) = 0.00   (median 8.5, 5-95 %: 4.8 .. 17.2)
+  N =    64 walls: P(lightest mode lighter than the electron at the Planck mass) = P(ln(1/E) >= 51.5) = 0.00   (median 17.4, 5-95 %: 9.4 .. 32.9)
+  N =   256 walls: P(lightest mode lighter than the electron at the Planck mass) = P(ln(1/E) >= 51.5) = 0.20   (median 37.9, 5-95 %: 19.6 .. 74.7)
+  N =  1024 walls: P(lightest mode lighter than the electron at the Planck mass) = P(ln(1/E) >= 51.5) = 0.85   (median 76.2, 5-95 %: 40.5 .. 123.8)
+  from the sqrt(N) fit: median lightest mode reaches ln(1/E) = 14.5 at N ~ 46 walls, i.e. a hidden length of about 183/M0 for mean spacing 4/M0
+  from the sqrt(N) fit: median lightest mode reaches ln(1/E) = 51.5 at N ~ 413 walls, i.e. a hidden length of about 1650/M0 for mean spacing 4/M0
+  Compare a regular pair at fixed separation: one wall pair at M0 d = 14.5 (or 51.5); the random medium needs more walls but no tuned separation.
+
+==============================================================================
+D. How many light fermions does a random hidden direction produce?  (balanced, spacing sd 2/M0)
+==============================================================================
+  fraction of the N modes with ln(1/E) >   1.0 (m < M0 e^-1): 0.9895  ->    989.5 modes per 1000 walls
+  fraction of the N modes with ln(1/E) >   3.0 (m < M0 e^-3): 0.3044  ->    304.4 modes per 1000 walls
+  fraction of the N modes with ln(1/E) >   6.3 (m < M0 e^-6.3): 0.0875  ->     87.5 modes per 1000 walls
+  fraction of the N modes with ln(1/E) >   9.0 (m < M0 e^-9): 0.0459  ->     45.9 modes per 1000 walls
+  fraction of the N modes with ln(1/E) >  14.5 (m < M0 e^-14.5): 0.0189  ->     18.9 modes per 1000 walls
+  fraction of the N modes with ln(1/E) >  20.0 (m < M0 e^-20): 0.0096  ->      9.6 modes per 1000 walls
+  Fisher: the density of modes with ln(1/E) > x falls like 1/x^2.  A medium of N walls has many fermions lighter than the tau (x > 6.3 at M0 = 1 TeV);
+  seeing just three (plus neutrinos) means N is small or the count is an input (E267: three = an integer, ~3.5 bits).
+
+==============================================================================
+E. Census: neighbouring light modes whose exponent spacing matches the leptons (x_e - x_mu = 5.332, x_mu - x_tau = 2.822)
+==============================================================================
+  tolerance 5 % on both spacings: 0.15 % of random media (8..32 wall pairs, spacing sd 2) contain three neighbouring modes with that pattern
+  tolerance 2 % on both spacings: 0.03 % of random media (8..32 wall pairs, spacing sd 2) contain three neighbouring modes with that pattern
+  So a 5 % lepton pattern turns up in about 1 medium in 700.  The measured precision is 6e-9 (mu/e spacing) and 2e-5 (tau/mu spacing), so
+  hitting the real values needs two continuous wall parameters tuned to those levels: about 1e-13 of media.  The medium gives a hierarchy, not these numbers.
+
+==============================================================================
+F. Control: the same chiral structure in three visible dimensions (random hopping, bipartite cubic lattice, periodic)
+==============================================================================
+  log-normal hopping sd 0.5: ln(1/E_min) at L = 6, 8, 10, 12, 16:   4.7,   5.5,   5.6,   6.6,   8.0
+  log-normal hopping sd 1.0: ln(1/E_min) at L = 6, 8, 10, 12, 16:   4.6,   5.6,   5.7,   6.4,   7.7
+  log-normal hopping sd 2.0: ln(1/E_min) at L = 6, 8, 10, 12, 16:   6.0,   6.4,   7.9,   8.3,  10.3
+  log-normal hopping sd 3.0: ln(1/E_min) at L = 6, 8, 10, 12, 16:   6.9,   8.8,  10.1,  11.3,  11.6
+    sd 0.5: ln(1/E_min) = 1.10 ln V + -1.45  (slope 1 = level spacing 1/V; a bit more from rare weak bonds, still only logarithmic in V)
+    sd 1.0: ln(1/E_min) = 0.99 ln V + -0.77  (slope 1 = level spacing 1/V; a bit more from rare weak bonds, still only logarithmic in V)
+    sd 2.0: ln(1/E_min) = 1.47 ln V + -2.29  (slope 1 = level spacing 1/V; a bit more from rare weak bonds, still only logarithmic in V)
+    sd 3.0: ln(1/E_min) = 1.66 ln V + -1.63  (slope 1 = level spacing 1/V; a bit more from rare weak bonds, still only logarithmic in V)
+  In 3 visible dimensions the lightest chiral mode shrinks only as a power of the volume (E_min ~ V^-1 to V^-1.7), with no exponential in length:
+  to reach e^-51 the medium would need e^30 to e^51 grains.  Exponential smallness needs a LAYERED (1-D) structure of alternating chirality: a hidden direction.

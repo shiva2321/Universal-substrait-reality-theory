@@ -1,0 +1,7 @@
+r311  E305b  foliation count with zero-mean noise, high statistics around the best coupling
+    late test grid a = 0.01 to 1 (498 points), reference LCDM (SN + BAO shape): Omega_m = 0.307, chi2 = 711.2
+late grid a = 0.01 to 1, reference LCDM chi2 = 711.2 (Omega_m 0.307)
+  beta   histories   P(today)  +steady 30%      +z<50  P(dchi2<4)  hits  P(dchi2<9)  min dchi2  sigma_CMB  P(CMB tight)~
+  0.30    30000000   1.23e-03     1.24e-05   5.73e-06    1.33e-07     4    5.33e-07        2.8   2.18e-03          0.901   (155 s)
+  0.40    30000000   1.10e-02     4.07e-05   1.37e-05    1.33e-07     4    3.33e-07       -1.4   2.91e-03          0.784   (168 s)
+P(CMB tight)~ = P(|Omega| < 0.0036) for a Gaussian of the profile sigma at a = 9.1e-4 (approximate: the sound-horizon-weighted average of an OU process is smaller than its value at one epoch, so this is a lower bound).

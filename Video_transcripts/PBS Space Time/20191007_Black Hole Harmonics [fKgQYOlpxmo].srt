@@ -1,0 +1,151 @@
+1
+00:00:00,170 --> 00:00:29,920
+Thank you to Brilliant.org for supporting PBS Digital Studios. Black holes are crazy enough on their own, but crash two together and you end up with this roiling blob of inescapable space that vibrates like a beaten drum. And the rich harmonics of those vibrations seen through gravitational waves could hold the secrets to the fabric of spacetime itself. Today on Spacetime Journal Club we'll explore two papers that claim to have detected black hole harmonics.
+
+2
+00:00:29,920 --> 00:00:36,540
+We'll also give you the latest updates on the most recent and in some cases quite bizarre LIGO detections.
+
+3
+00:00:41,450 --> 00:01:07,710
+When physicists talk about black holes they're usually referring to highly theoretical objects. Static, unchanging black holes viewed from infinitely far away. This makes everything clean and simple enough to attempt the already notoriously complex calculations of black hole physics. But real black holes are created in the violent deaths of massive stars, and there's nothing clean about that.
+
+4
+00:01:08,010 --> 00:01:21,850
+We now know that black holes also merge and in the process produce gravitational radiation that we've only just managed to detect with the miraculous work of the LIGO and Virgo gravitational wave observatories.
+
+5
+00:01:21,960 --> 00:01:47,480
+In the instant after its merger, the new joined black hole looks nothing like the idealized theoretical black hole. Imagine it. Two event horizons. Two roughly spherical black surfaces that are literal boundaries to our universe. They spiral together and touch, instantly becoming a single surface. Technically, in that instant we go from two black holes to one.
+
+6
+00:01:47,750 --> 00:02:03,000
+But in the beginning this new black hole looks nothing like its progenitors. It's not even close to spherical. It's dumbbell shaped. And then it's an elongated blob. And then it's an oscillating spheroid. Like a ball of water wriggling in space.
+
+7
+00:02:03,240 --> 00:02:32,800
+But what exactly is oscillating here? The event horizon seems to define the surface of the black hole, but it's really the fabric of spacetime itself that's vibrating. The two in-spiraling black holes make powerful spacetime ripples, gravitational waves, which intensify as the black holes approach merger, only becoming observable in the last fraction of a second. And then the merged black hole continues to radiate these spacetime ripples as it oscillates.
+
+8
+00:02:32,800 --> 00:03:01,810
+But these quickly die away as the black hole settles into its final static form. This final phase is called the ring down, an expression that comes from the analogy with a bell. When struck a bell vibrates with many different frequencies, many overlapping harmonics. As those vibrations give up their energy, in this case to sound waves, the vibrations fade and the bell rings down. A struck black hole also vibrates with many different harmonic frequencies.
+
+9
+00:03:01,810 --> 00:03:25,600
+The harmonics of a vibrating sphere, be it a blob of water in zero-g or a black hole, are analogous to the harmonics of a vibrating guitar string or piano wire. In the latter cases we can describe a vibrating string as a series of standing sine waves of different frequencies, all happening at the same time. The lowest frequency the string can support is called
+
+10
+00:03:25,600 --> 00:03:40,540
+The fundamental mode. It's usually the strongest or the loudest and defines the note, middle C, F sharp, whatever played by that string. Higher frequency modes are called overtones. They provide richness and texture to the sound.
+
+11
+00:03:40,680 --> 00:04:05,520
+The full set of possible frequencies a string can support are called its harmonics. The harmonic oscillations of 2D surfaces like drum skins, bells, or the event horizons of black holes are a good bit more complex than in 1D. In the case of the event horizon or any spherical-ish surface, we break down the oscillations not into sine waves but into spherical harmonics.
+
+12
+00:04:05,520 --> 00:04:11,290
+These are a set of functions pretty analogous to a 2D sine wave on the surface of a sphere.
+
+13
+00:04:11,490 --> 00:04:39,970
+And each spherical harmonic can represent a single pure oscillation on that spherical surface with a set frequency. A harmonic oscillation that decays over time is called a quasi-normal mode. For a black hole, another way to think about its quasi-normal modes is as a set of gravitational waves trapped in orbit around the black hole. They leak away over time, but while present they warp the shape of the event horizon.
+
+14
+00:04:39,970 --> 00:04:57,470
+A black hole can ring like a bell when struck. In that case a black hole merger must be the biggest hammer strike of all. But what does the ring down of a black hole really look like? Well we can answer that by asking what harmonics are present in that oscillation, and how quickly do each of those harmonics fade away?
+
+15
+00:04:57,800 --> 00:05:27,070
+Many scientists had assumed that in order to see the overtones you'd need to look at the tail end of the ringdown when the black hole was approaching a more spherical shape. They thought that right after the merger the black hole would be too chaotic. The oscillations would be non-linear, or in other words, not well represented by adding together a simple set of spherical harmonics. The problem is, at the tail end of the ringdown the LIGO signals are probably too weak to detect the overtones.
+
+16
+00:05:27,070 --> 00:05:48,830
+Matthew Geisler, Max Issey, Mark Scheel, and Saul Tucholsky of Caltech and MIT went against this prior assumption in their recent paper. They looked for overtones in the ring down from right at the point of black hole merger. Now, this wasn't a real black hole merger that they looked at. We'll get back to that shortly.
+
+17
+00:05:48,970 --> 00:06:09,880
+Geisler and team first found the harmonics in a fake black hole merger. Specifically, a simulated merger by the SXS Simulating Extreme Space Times project. Basically the result of teaching a supercomputer general relativity and, among other things, telling it to collide thousands of black holes.
+
+18
+00:06:10,150 --> 00:06:25,630
+The advantage of first trying this with a simulation is one you don't have to use a signal degraded by a billion years of travel, and two you know exactly what parameters went into the signal, in particular black hole mass and spin.
+
+19
+00:06:25,700 --> 00:06:55,710
+So you know if you got the right answer when you try to predict these values. The researchers found a few very surprising things. First, the waveform was nicely simulated by spherical harmonic oscillations right from the point of merger, so it was not the chaotic mess previously assumed. Second, when the ringdown begins some of the overtones are actually stronger than the fundamental mode, even though they do tend to die out more quickly.
+
+20
+00:06:55,750 --> 00:07:22,650
+This means that these overtones are potentially detectable in the real merger signals from LIGO and VIRGO, and that has some very exciting implications. The rich structure of overtones in a musical instrument can tell you what instrument you're listening to. Similarly, the overtones structure of a black hole ringdown can identify the fundamental properties of that black hole, namely its mass and its spin.
+
+21
+00:07:22,890 --> 00:07:48,510
+The researchers found that they could pinpoint the mass and spin of simulated black holes with much greater precision than if they just used the gravitational wave signal from the lead up to the merger. In astronomy, the analysis of different frequencies of light is called spectroscopy. So this sort of frequency analysis of gravitational waves is now being called gravitational wave spectroscopy.
+
+22
+00:07:48,510 --> 00:08:14,880
+Now, for gravitational wave spectroscopy to be actually useful, probably we'd want to look at some real black hole mergers. And yes, the team totally did this, and reported the results in a follow-up paper, adding Will Farr to the team for this one. Issi et al. looked at the merger and ring down signal from the largest black hole merger we've seen, which in fact was also the first one LIGO reported. GW150914
+
+23
+00:08:14,880 --> 00:08:43,390
+A pair of black holes each 30 or so times the mass of the sun spiraling into each other from one and a half billion light years away. The team analyzed the harmonics in the gravitational wave ring down from this event and claim a likely detection of at least one overtone, detected with a confidence of 3.6 sigma. That means it seems very likely that they really did detect the overtone, but to effectively eliminate doubt we'd want more observations.
+
+24
+00:08:43,390 --> 00:09:04,950
+By analyzing the harmonics, the team calculates the mass of the final black hole as 68.5 solar masses. They also get a spin for the final black hole, a so-called dimensionless spin magnitude of 0.69, where the spin magnitude can vary between 0, not spinning at all, or 1, spinning as fast as possible.
+
+25
+00:09:05,250 --> 00:09:28,560
+0.69 means this is a rapidly rotating black hole, which is unsurprising seeing as it just absorbed the orbital angular momentum of two black holes. Both the mass and the spin derived from the ring down are consistent with the estimate that was previously obtained by analyzing the entire waveform but ignoring the overtones. This is important because the overtone analysis
+
+26
+00:09:28,560 --> 00:09:44,410
+Only looked at the ring down. So this tells us that all of the information on the nature of the final black hole properties is embedded in those final oscillations. And that brings us to the last, perhaps coolest, application of this technique. Testing Einstein.
+
+27
+00:09:44,550 --> 00:10:07,180
+General relativity predicts that black holes should be completely defined by three properties – their mass, their spin, and their electric charge. It doesn't matter what fell in to make the black hole – atoms, photons, dark matter, monkeys – all of that information should be lost, leaving only three properties. And this is the so-called no-hair theorem. Black holes have no hair.
+
+28
+00:10:07,180 --> 00:10:31,280
+Well, at most three hairs. And the astrophysical black holes are also expected to have no electric charge, so mass and spin should define everything, including the nature of the oscillations during ringdown. The researchers test the no-hair theorem by checking whether the frequency of oscillations and the time for the decay of those oscillations agrees perfectly with Einstein's predictions. And they do.
+
+29
+00:10:31,280 --> 00:10:43,610
+At least within the uncertainties of the experiment. The oscillations are consistent with a black hole purely defined by its mass and spin. The authors claim this as tentative support for the Nohair theorem.
+
+30
+00:10:43,810 --> 00:11:04,160
+It's a long way from a confirmation of the theorem, but with the analysis of more black hole mergers, any deviations from the pure general relativity hairless black hole will either become apparent or become less and less likely to exist. But for now, Einstein reigns supreme. And what about…
+
+31
+00:11:04,160 --> 00:11:20,950
+All those new mergers. It's been a while since we saw a big press release from LIGO. The last was the incredible binary neutron star merger that was also detected across the electromagnetic spectrum as a giant explosion. Well, rest assured that detections have continued.
+
+32
+00:11:21,030 --> 00:11:50,530
+LIGO and Virgo have been in their third observing run since April 1st, after massive upgrades to sensitivity. And this run will last for one year. The LIGO team typically waits until the run is complete to announce findings because it takes a while to fully confirm each signal. But the team isn't nearly as secretive as they once were. LIGO has a publicly available alert system so that astronomers can follow up gravitational wave detections with other telescopes.
+
+33
+00:11:50,530 --> 00:12:19,780
+LIGO's gravitational wave candidate event database reveals many many candidate detections, many of which will prove to be real. So far the list of high confidence events includes around 20 new black hole-black hole mergers, a few black hole-neutron star and neutron star-neutron star mergers. The observatories are seeing a new event roughly every five days on average, but sometimes on multiple days in a row.
+
+34
+00:12:19,780 --> 00:12:28,790
+On August 28th, two black hole mergers were seen separated by only 20 minutes, and potentially in the same part of the sky.
+
+35
+00:12:29,060 --> 00:12:52,880
+This is currently looking like just a coincidence, but if not it'll be hard to come up with a plausible explanation for why two pairs of binary black holes should merge near each other at the same time. So long story short, the initial promise of LIGO and the first detection of gravitational waves really seems to be panning out. Gravitational wave astronomy is now really a thing.
+
+36
+00:12:52,880 --> 00:13:12,540
+We're seeing many, many merges of black holes and neutron stars. We're learning an awful lot about these objects. And with the new subfield of gravitational wave spectroscopy we can now listen to the harmonics of ringing black holes and through them better understand the fundamental nature of extreme spacetime.
+
+37
+00:13:12,650 --> 00:13:35,160
+Whether you want to know the number of possible multiverses or the likelihood of aliens, to challenge yourself in the advanced levels of science you're going to need to have a solid understanding of probability. Brilliant.org has a new course on probability fundamentals that includes interactive challenges and problems to solve. Honestly, that's the only way to get math. To do it.
+
+38
+00:13:35,430 --> 00:13:50,200
+You can learn probability basics such as fairness, expected value, and symmetry in their course Probability Fundamentals. Effective learning is about problem solving. To learn more about Brilliant go to brilliant.org slash spacetime.

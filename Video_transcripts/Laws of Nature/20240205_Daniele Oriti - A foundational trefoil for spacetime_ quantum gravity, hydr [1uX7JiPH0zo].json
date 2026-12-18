@@ -1,0 +1,1059 @@
+{
+  "metadata": {
+    "video_id": "1uX7JiPH0zo",
+    "url": "https://www.youtube.com/watch?v=1uX7JiPH0zo",
+    "title": "Daniele Oriti  - A foundational trefoil for spacetime: quantum gravity, hydrodynamics and cosmology",
+    "channel": "Laws of Nature",
+    "channel_id": "UCmUBEQDTUFadtafxjhHRH-w",
+    "channel_url": "https://www.youtube.com/channel/UCmUBEQDTUFadtafxjhHRH-w",
+    "duration_seconds": 5497,
+    "upload_date": "20240205",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 74.741,
+  "created_at": "2026-12-15T06:12:29.181196+00:00",
+  "text": "Okay, welcome everybody to today's Talk in the Laws of Nature series. I'm happy that so many of you came today. I'm going to announce our speaker, Daniele Oriti. He's here from, he's now currently working at the Physics Institute of the LMU Munich. He has a Heisenberg grant, so his own working group there. He's also attached to the Munich Center for Mathematical Philosophy. as an associate member and he's researching on quantum gravity and foundations of physics in general. Starting from next April I think he's going to move and have a full professorship in Madrid in Spain. I'm happy that you come to our series and talk here and you will talk about quantum gravity, hydrodynamics and cosmology. So please go ahead. thank you so thanks for being here thanks for the invitation i could have chosen two topics mainly for this seminar another possibility not the one i'm going to focus on would have been to focus instead on the idea of emergent space-time in quantum gravity But I can promise that you will see some of that here as well as part of a broader story. So let me go and you always start with some motivation. So let me tell you what is my motivation for trying to connect quantum gravity, cosmology and hydrodynamics. Although I work on quantum gravity, I pretend to be a physicist. And so I start with some physical motivation coming from cosmology. And the main point is that despite the amazing picture and, sorry, detailed picture that, yes, despite the amazingly detailed picture that theoretical cosmology and observational cosmology give us about the universe, There are a number of outstanding challenges and with different degree of, how to say, of arguments. Most of these outstanding challenges call for a quantum gravity completion of the history of the universe and of theoretical cosmology. Or to put it differently, they call for an embedding of cosmological models within a more fundamental quantum gravity formalism. This type of embedding is called for at two levels. In early cosmology, all the existing cosmological scenarios, starting from the most successful scientifically and sociologically, which is inflation, but even more clearly in other... cosmological scenarios like bouncing cosmology or emergent universe they all call for new physics in the very early universe either directly replacing the big bang or at least clarifying what is going on at the very origin, so to set up appropriate initial conditions and make sure that new effects are coming from around the Big Bang physics don't spoil the later setup, for example, of inflationary models. In alternative scenarios like bouncing cosmology, where the Big Bang is replaced by a bounce, or emerging universe where the Big Bang is actually replaced by a phase transition from a static universe to an expanding one, clearly new physics is needed because none of these scenarios can be realized fully within effective field theory, standard quantum field theory on curved spacetimes. But this is just one set of arguments. Then other outstanding challenge in cosmology is concerned the late universe evolution, dark energy, so the observed accelerated expansion of the universe, which is less directly obviously linked to quantum gravity. But the fact that it's less obvious to call for quantum gravity in explaining dark energy has to do with the assumption that the effective field theory framework is valid at a more fundamental level with its separation of scales. So if that is true, then we tend to say, well, quantum gravity is small distance scales, large energy scales. Dark energy is the other side of the story, is very large distance. It would not be quantum gravity, but that's an assumption. In a number of quantum gravity approaches, the old cosmological evolution, the old notion of space-time and geometry, is in fact an effective collective notion from quantum gravity degrees of freedom. And so even late-time acceleration could be a direct product of that. We will see an example later. when i will try to keep my promise to say something about the all-emergent space-time ideas in this context okay set of motivation cosmology needs quantum gravity or let me add probably needs quantum gravity When you look at quantum gravity, we find, in a sense, a complementary challenge. There are a number of quantum gravity approaches. Again, there are more successful, more widespread approaches, more niche-like directions. But there is definitely a diversified landscape. with many results, many conceptual insights, some rigorous mathematical formulas being developed. But if I had to indicate one outstanding challenge in basically all of them, is exactly to connect to effective field theory, to standard physics, and in particular to cosmology. The challenge is partially... met in some approaches but is always still outstanding in all of them the details of the challenge and the detail of the proposed solutions will then vary from one approach to the other but broadly speaking the challenge is out there for all of them How is the challenge met? Well, of course, from some quantum gravity approaches, there are attempts to derive within the main formulas, within the fundamental framework, effective cosmological dynamics. But otherwise, people work with toy models directly tailored to cosmology and only importing ideas from the fundamental formalism, or similarly with phenomenological models, again, constructed to deal with cosmology. but inspired or incorporating ideas from fundamental quantum gravity formalism. But there is a gap still between such toy or phenomenological models and fundamental quantum gravity formalism, and bridging the gap is needed to really constrain the fundamental theories, make them testable, and I don't want to say falsifiable, that's too much, but really, no, corroborated to different degrees by observations. how to connect the two well before i show you how to find a link let me try to give an idea of the magnitude of the challenge from a quantum gravity point of view so this is just one example in a number of formalisms loop quantum gravity spin forms group field theory lattice gravity What is suggested to replace the smooth manifold of field theory, the very notion of fields as fundamental entities, including the geometry, including the metric field, is purely combinatorial algebraic structures. For example, spin networks are suggested in some formalism, in fact in all of this, in one way or the other, to be the quantum states of geometry of space-time at the fundamental level. What is important here is not to understand the detail, but just to understand that the statement is forget about the manifold fields and all that smooth structure, classical or quantum. The fundamental stuff, mathematical at least, is some network-like excitation, purely combinatorial, decorated with algebraic data. Then, depending on the model, depending on the formula, the details will change. But that's the main message. So now you should be able to see the gap. From that type of structures, you have to reconstruct smooth fields, leaving on a smooth manifold with all the usual classical and quantum mechanical description. And I want to emphasize, again, to make you appreciate the difficulty of what are the conceptual issues there, even before I try to convey some of the mathematical details, that the problem of extracting an effective continuum picture is conceptually and technically different from the problem of extracting a classical approximation from the fundamental theory. Think of a quantum many-body system. There are two things you can do starting from the many-body Schrodinger dynamics. One is to take a classical limit. Then what you're going to get is a classical theory of many bouncing particles. With different data, okay, if they have spin, if they rotate, the Hamiltonian could be different, but that's what you're going to get. Then you can take a continuum limit, which basically means studying the coarse-grained macroscopic collective dynamics. And in some cases, it's going to give you hydrodynamics, classical hydrodynamics. From many classical particles, swerving together, you get some fluid, classical fluid. Go back to the same initial point. You can take instead first the continuum limit. Again, study coarse-grain behavior, collective behavior, and so on. You may end up with a quantum fluid, a Bose-Einstein condensate, a superfluid, superconductivity, all of that, and a number of topological phases, purely quantum. depending on the system at which point you can take a classical limit if you want and a lot of effects will become negligible in that limit and maybe you get you commute and you go back to a classical fluid but in general the two limits not only are different technically and conceptually but they not commute they don't commute and if you mistake this the two limits the two approximations to be the same you miss a lot of physics In quantum gravity, it's the same. Many formalisms propose some new type of quantum degree of freedom from which you have to extract from collective behavior, continuum limits, the usual field theoretic story, still quantum. The two limits may not commute and they may not have to go together. Is this point clear conceptually? Because it's important for what follows. Okay. cosmology, quantum gravity. Well, how to connect the two? I'm going to suggest and give some arguments why that at least convinced me that a way of connecting the two is through techniques and ideas from hydrodynamics. And this is three, take them as three directions, three areas of research that one can try to connect. The three petals of a trefoil. I would also argue, and again I will tell you why I am convinced, that we can be lucky that there could actually be a caterpillar waiting to be picked, in which a fourth leaf is given by analog gravity. So that, in other words, I will argue a little bit better later. that connecting the tree in the way I will suggest also indicates a possible new directions for analog gravity simulations in condensed matter. Okay, a trifoil can be a cutter foil if you're lucky. So more precisely, there are four statements I want to convince you of, or at least propose and show that they are not unreasonable, to be more modest, in the following. And the four... statements are the following. First point, hydrodynamics, standard hydrodynamics, or if you want to be a little bit fancier, you go to the hydrodynamics of quantum fluids, which is not that different, can be mapped to relativistic cosmology, including the symmetries of the two systems. This is just a statement. The convincing part will come afterwards. The second statement is that Cosmological dynamics, in fact, can be seen to emerge from quantum gravity dynamics, at least in some formalisms, as is hydrodynamic sector. And the whole theory, the whole formalism, and hydrodynamics in particular, will be defined on what is called superspace, which has nothing to do with supersymmetry, historically. Superspace is the space of fields, including the metric field. Check Wikipedia. If the referee of my paper is among you, you can check on Wikipedia when the term superspace was introduced. And that's the way superspace, as the space of field configurations, including the metric, is used in the quantum gravity, quantum cosmology community by everybody who doesn't immediately think about supersymmetry. And you can think about supersymmetry. That's fine. It's compatible. But then you have to be careful with the terminology. The third point is that through this connection, through these two facts, cosmological frameworks can be embedded in fundamental quantum gravity, and hydrodynamics provides the tool to do that, so to increase the predictive power and a testing ground, giving a testing ground to quantum gravity. The fourth statement that I hope I will attain towards the end is that analog gravity simulations, if all of that is true, Analog gravity simulations do not need to be confined to the kinematical aspects of generativity. As I will emphasize, at the moment, analog gravity simulations have to do with reproducing a given geometry and the dynamics of perturbations around it. From the point of view of generativity, that's just the kinematics. They reproduce a given solution, but not the dynamics that provides that solution. And I will suggest that maybe that's not a structural limitation. We can do better. We can actually try to reproduce dynamics. Okay, I'll take the three challenges one after the other. So first, standard hydrodynamics can be mapped to relativistic cosmology, symmetries included. I will keep flashing the same statement so at least the statement is clear. Then the arguments, well, you can check the slides afterwards. Okay. Forget about quantum gravity, forget about cosmology for a while. Take standard non-linear Schrodinger equation, or in other words, non-relativistic hydrodynamics. This is the Gross-Pieteschi equation for a weakly interacting Bose condensate. There is a condensate wave function. This is complex scalar field. There is a Schrodinger-like operator with some external potential, which is the trapping potential for your condensate. But it's hydrodynamics, and the system is interacting in general, and this is one choice of interaction. This type of equation is very difficult to solve. You simplify, go to a two-dimensional cylindrically symmetric condensate with a parabolic trapping potential. So the wave function, the condensate wave function, that is the fluid density, the velocity, and so on, only depend on two directions, radial and temporal. It's a fact that you can encode fully these dynamics in equations for some hydrodynamic averages, which are the integral moments. One is the energy. There is a missing term here. Trust me that there is the remaining part of the formula, and the radial momentum, the particle number, and so on. There are a number of integral quantities you can compute from the condensate wave function, and you can show that they satisfy a set of coupled equations. And you can also show, first of all, that the set of equations is equivalent to a so-called Hermakov-Pinney equation. Okay, this is just mathematical physics cosmetics. Solving these equations is equivalent to solving the original nonlinear Schrodinger. Again, nothing to do with gravity, with cosmology, with quantum gravity, just mathematical physics, physicists enjoying themselves. Play with the equations, find symmetries, moments, equivalent ways of rewriting them, and proceed. Okay, consider now cosmology. The Friedman equations for the scale factor of the universe are related to the volume of the universe, depending on time, on some coordinate time, in this particular case is cosmic time, and having as a matter content some scalar field interacting with some potential, self-interacting. It's a very simple model of the universe, but it's pretty effective in describing a lot of phenomena. Everything is homogeneous and isotropic, so there is only the dependence on the time variable. Of course, this time variable is pure gauge. We have reparameterization invariants. You can change from cosmic time to what you can call, for reasons that would be obvious, laboratory time. Nothing changes, but this means that you can rephrase these equations into the same Herma-Copini equation that I mentioned earlier. Again, pure cosmetics, not changing the physics. There's no other statement. You can just massage the equations, put one into the other, change variables, and so on. But you can take this a little bit more seriously, even if it were just for fun. And you can say, well, but if they satisfy the same equation... I can try to justify or keep going with this correspondence, and I can put in correspondence cosmological quantities, the square of the scale factor, the Hubble variable, with some particular functions of the integral moments, so that it's clear that they are going to satisfy the same equation. So there was a certain dynamic satisfied by the integral moments of an hydrodynamic system, the same equation for the cosmological variables. And this can be seen to be also the result, if you want, of another mathematical formal correspondence, which is the set of correspondences between cosmological variables and integral moments of the hydrodynamic system. There's no claim here because the two systems are entirely different, but it happens many times in mathematics and mathematical physics that you end up with the same equation describing very different systems. Okay, so it's a fact. It's just a mathematical coincidence, possibly, but it's a fact. Well, it's a bit more than that because, in fact, you can show that also the symmetries of the two systems are the same, and that is more surprising if you come from general relativity. First of all, Look again at the nonlinear Schrodinger dynamics. Now I can write the action for the same dynamics I gave earlier. And you can show that there are a set of transformations. This is a standard system, a fluid living on a spacetime manifold with two directions, time and space. radial direction and time. There are some symmetries. And the symmetries are the non-relativistic ones you would expect. Translation, Galilean boost, rotations. But then the system is also conformally invariant. It has dilatation symmetry and some conformal symmetry. And you can write down the generators and use them to solve the dynamics of the tier. or to fully encode it in terms of transformation generated by such quantities. Okay, then you go back and say, okay, but the same dynamics with these symmetries was in cosmology. Then that's probably where the analogy breaks, because in cosmology, we have homogeneity and isotropies that basically kill most of diffeomorphic symmetry. symmetry on the change of coordinates or re-parameterization. I'm left just with the time re-parameterization, which is none of this here. There's no such re-parameterization here. And what else? I mean, in the Friedman case, nothing else. I would not pose things in this way if there was not something else, right? So there is something else. In space-time... systems. There are of course the space-time symmetries which are all subgroups of diffeomorphism having to do with changing coordinates and transforming things on the manifold. But in fact there are also symmetries that have to do with transformations acting directly on the space of fields. For any given point on the manifold, you look at the space of field configurations at that point, and you can check if there are transformations of the values of the fields, coordinated, that leave the system invariant. In fact, these are the symmetries we care about here, and there is a general mathematical procedure that is very nice, is the geometrization of mechanics to find those symmetries. And the general idea is the following. You take a generic mechanical system. This is classical mechanics. You have some dynamical variables. There is only a temporal coordinate, and there is a finite number of variables, chi. You can rephrase the system as the motion of a point particle on super space, the space of configurations of the dynamical variables, the space of chis, possible values for the variables chi. Chi 1, Chi 2, depending on how many you have. That space has a metric. That metric is the super metric because it's the metric on super space. So you can show that the dynamics governed by this action can be seen as the dynamics of this action that is the dynamics of a point particle on the space of configurations. Okay, with this. Again, this is just mathematical rewriting of things. But it's useful because you can also show that when you look at time-independent transformations, symmetries, of this mechanical system, the solutions correspond to geodesics of the conformal supermetric. So you just look at the conformal killing vectors of the supermetric in this rewriting, and they correspond to transformations of the variables of your mechanical system. So symmetries of your mechanical system. So they are conformal isometries of the supermetric. You can further extend the same description to include, to account also for time-dependent symmetries. And this is the so-called generalization of superspace to give the so-called Eisner-Duval lift. It's basically you take superspace, that was this part, and you extend it by two directions. But again, the story is the same. You have a point particle moving on this extended metric manifold. And the classical solutions in the original system correspond to null geodesics of this extended space. And the symmetries of the original mechanical system correspond to conformal isometries of the extended supermetric. So, mathematical fact, but you can apply to Friedman. And to make a longer story short, because I have to. You can find that, in fact, apart from time re-parameterization that you can always gauge-fix, they're just part of diffeomorphism, they're not really physical, they're just gauge, you can find that there are field transformations that still remain as symmetries of that dynamics. And it turns out, if you do the analysis, that these symmetries are exactly the two-dimensional, centrally extended Schrodinger algebra of the hydrodynamic system I started from. So there is a match in dynamics, the equations. There is a match in the underlying symmetries of the system. And in fact, you can proceed the other round. You can start from the cosmological model. You analyze the symmetries. You find the symmetries. And then you look and you reconstruct what would be the hydrodynamic system with the same generators. Of course, in the hydrodynamic case, the generator will be some average, some hydrodynamic average. But you can reconstruct what should be the hydrodynamic action and equation with the same symmetry so that it is in correspondence with your cosmological model. Could be mathematical coincidence, but well, then there are many coincidences because you can do it for a number of other models, both at the level of dynamics and of symmetries. So maybe there is something more to it. You can still believe it is a mathematical coincidence, but you can also be optimistic and you're optimistic and you call it a research program. You can even get money for it. Not much. They're more lucrative jobs, but, well, still. But then, if you want to take it seriously, there are two main questions that you can ask, or a referee will be kind enough to ask. The first one is, what could possibly be the connection between the two? Okay, I understand the mathematical connection is deeper than I initially thought, but still, what could be the physical connection? And the second question, can this link be explained, supported, or derived from a more fundamental theory? Now, the first hint of what could be a physical connection is, again, at the level of cosmetics, if you want. Take the original hydrodynamic system and just call the radial direction A, like the scale factor. and your temporal direction phi as a scalar field that you can use as a clock in quantum cosmology or in deparameterized Friedman cosmology at the classical level. Well, then the map that we had before, not only about symmetries, but also the one between cosmological quantities and moments, is pretty natural. In fact, you are computing averages of cosmological quantities as you would do in quantum cosmology. or in some statistical approach to cosmology. What were hydrodynamic averages would look like really taking expectation values of operators in some wave function to which you can give a statistical interpretation but again formally is what you would do also in a quantum cosmology setting. This, again, doesn't prove anything, but it suggests that this correspondence between hydrodynamics and cosmology can at least become more plausible formally, so in the details, if you reinterpret the same hydrodynamics as being defined not on a manifold, on a space-time manifold, but on super space, the space of fields. If you have hydrodynamics on super space, then what you basically have is a nonlinear extension of quantum cosmology, and this statement will be only clear to people of you who know about quantum cosmology. The others can safely ignore the statement for a while. Okay, what about the second question? Can the same correspondence be motivated or explained or derived from some quantum gravity formulas? Yes, the second part of the talk is about this. There are quantum gravity formulas whose hydrodynamic approximation, whose coarse-grained effective continuum description, takes in fact the form of hydrodynamics on superspace, or a nonlinear extension of quantum cosmology. Now, the statement was careful enough that I can say it's a fact, because I can give you which formalism and in which approximation gives you hydrodynamics on super space as a result. in an hydrodynamic approximation. How general that is, the fact that it's somehow significant beyond the specific cases that have been explored or beyond the specific formalism in which it has been realized, that remains to be seen. And I'm not making claims about that. I can make the claims, but I don't have the full story to support. Okay, now I'm going to show you this part, how you extract cosmology. from quantum gravity models in one particular framework using the hydrodynamic approximation. Okay, so let me show you that. First of all, heuristically, I want to introduce the formalism before I give you more details. The basic ideas of the tensorial group field theory formalism is that you have a field theory, but it's not a field theory for particles or fields on a given spacetime manifold. is a field theory whose quanta, whose fundamental excitations around the fog empty vacuum, are sort of discrete building blocks of space. And you can see the following way. You can take a smooth manifold, chop it, and replace it by a lattice, a triangulation, formed by tetrahydra or force synthesis, depending on the dimension. okay this is something that is pretty standard i'm in a quantum gravity context which is not standard but the idea of discretizing your space-time manifold and every dynamical field living on it is standard this is lattice gauge theory is well it's field theory in a particular way of formulating it okay so but take this triangulation, this lattice, and look at the individual constituents, take them seriously and now write down a field theory that has n-body state corresponding to such building blocks and all possible n-body states corresponding to arbitrary numbers of such building blocks. So this replaces the particles or the quanta of ordinary fields on a given manifold. And this is true at the dynamical level as well. Normally you have a field on a manifold whose quanta are particles on a manifold. You expand perturbatively and the elementary processes are Feynman diagrams embedded in a manifold. that describe elementary processes, right? Two particles with their position or momentum scattering, bouncing off each other, or creating and annihilating new particles. If you do the same for this type of field theories, the Feynman diagrams are in one-to-one correspondence with lattices, spacetime lattices, as you would use in lattice gauge theory. But these are the diagrams, the elementary discrete processes of interaction. And the Feynman amplitudes, the elementary amplitudes associated to such elementary interaction processes in these theories, take the form of lattice gravity path integrals. What you would write down on a given lattice as the discrete counterpart of a continuum path integral for the Einstein-Lilbert action, you write it in discrete on a given lattice, and it appears as the Feynman amplitude. for the diagram dual to that lattice in this field theory okay these are the basic ideas now the next step again at this conceptual level at this general level is to ask okay but if these are the elementary building blocks and the elementary interaction processes where from comes space-time continuum and gravity and GR and so on? Well, the idea is that you have to look at a cold-grained description of these elementary structures and at the collective quantum dynamics. So you're literally, you're taking seriously this idea of space-time as a sort of a quantum many-body system. You have a microscopic atomic description. including the elementary scattering processes, and you look for an effective continuum cost-grain description. Now, I don't give details, but they are here. You can ask. You can take an elementary building block, being a tetrahedron in Euclidean geometry, you write down the phase space, all the geometry of the system, the phase space, and you quantize it. So you obtain a Hilbert space of all the possible states of a single tetrahedron. All possible areas of the triangles, all possible lengths of the edges, all possible volumes of the tetrahedron, and so on. All possible states at the quantum level of a single tetrahedron, including superpositions. It's a Hilbert space, okay? Then you use this Hilbert space. You can write it in different representations. That is more technical. You can use it to construct a FOX space of tetrahydra or quantum tetrahydra. You have a single body Hilbert space. You take tensor products for n tetrahydra. And then you can superpose. You can consider all possible particle numbers as a FOX space. And you can move around states in the FOX space by field operators. You have a second quantized language for dealing with that, just like any standard quantum many-body system. And you can have also operators. For example, you can consider from the classical description the volume operator for a tetrahedron at the quantum level. There was a classical expression for the geometry of a tetrahedron giving the volume. There is a corresponding operator acting on a single-body Hilbert space. And then you can second quantize, and you can have an operator given by the convolutional with field operators, which gives you the total volume you can attribute to a generic ensemble of n tetrahedra by summing the contribution from each of them. It's no wonder that it is an additive extensive quantity. It's a bit like the total momentum of an n-body system. There is a momentum contribution from each atom. each particle, and then there is a second quantized formula for the total momentum of the state in the analogy. Okay, so you have a second quantized language for states made out of several tetrahedra. There is a corresponding dynamical story. You can write down an action that governs the dynamics of many tetrahedra that scatter together, and it's going to be some complex scalar field with some kinetic... and some interaction term. Now, this is the formalist that I'm describing, not specific models. Are you still with me, with the general ideas? It's not that you have to believe me, but you'll see what is the points that I'm making? Okay, I hope so, but feel free to ask if the answer to my question was no. Okay, and then, as I said, for models in which you have the nice discrete geometry in place, all the right data, and you encode how you geometrically glue tetrahydra together, matching the areas, matching the edge lengths, and so on in the action, the result is what I anticipated, that the Feynman diagrams look like four-dimensional lattices, while your building blocks were these three-dimensional simplices. the tetrahedra, and the Feynman amplitudes can be written, if you choose the variables appropriately, as lattice gravity path integral. So you have a partition function, a Feynman expansion in diagrams, gamma, and the amplitude looks like the gravitational path integral discretized on the lattice dual to the diagram. Where from cosmology? Well, you could argue that not only you have to look for some coarse-grained description, some collective description of these quantum degrees of freedom, but cosmology should correspond to the most coarse-grained description, the one in which you basically only deal with global observables. You lose track of the local structure. It's really large-scale physics, right? So it's the total volume of the universe, the total curvature, the average curvature over all of space, I mean the global stuff. And basically that corresponds to an hydrodynamic approximation the moment you take the perspective of a quantum many-body system. You look at the most coarse-grain description and that's basically hydrodynamics. Some global quantities still dynamical, you're not in thermodynamics where you know you just have structural relations, but there is still dynamics. The simplest approximation to the hydrodynamics you can take if you start from a full quantum field theory is mean field. So you have a full quantum effective action that will correspond to the full theory rewritten in terms of an effective action for a mean field from the expectation value of your field operator. Computing that amounts to computing the full partition function, so solving the theory and being able to compute any observable exactly. The simplest approximation to this, which is also the most used, because you are a poor man, is mean field, in which we neglect a lot of quantum corrections. And it basically corresponds to the classical action. Now, here, before I say, I do have five more minutes. Yeah, okay. I will need 10, but I will first use five on this quantum gravity story, and then I will use another five for the last part of the analog gravity suggestions. I just want to make one point clear. In the following, when I connect to cosmology, I will stay at this mean field level, which by construction means neglecting all the one loop, two loop, three loop corrections present in the quantum effective action that you would derive from the full field theory. Now, the classical action is classical with respect to field operators, but it's highly quantum corresponding to the atoms or the particles. If this sounds crazy, think of classic electromagnetism. A classical electric field, or the gauge potential, is the collective wave function for a coherent state of photons, which is an infinite superposition of photons. So obviously it is a classical quantity from the point of view of fields, but it's a highly quantum coherent state with respect to the quanta, the photons. And this is a general point, of course, that what you mean by classical limit or classical approximation depends on the observables. For something that is classical for some observable, it's going to be highly quantum from the point of view of other observables or other states. Anyway, so let me skip this in case I will tell you more. But now we take the following. We take this... models in this tensorial group, il teori, formalism, restricting attention to those models which encode correctly the discrete geometry of the structures, the tetrahydra, the force implices, the diagrams, lattice gravity, path integrals, and so on. And then two general facts follow. The first one is that you look at this condensate wave function, the mean field. And it's a complex function on a domain which you can show is isomorphic, in fact diffeomorphic, to the space of homogeneous spatial geometries, also known as mini-superspace in quantum cosmology. So the dynamical variable in this mean field approximation is going to be a function, complex function, on mini-superspace. And this follows from the fact that mathematically, the space of geometries of a tetrahedron is isomorphic to the space of matrix at the point, which is the same as the space of special matrix being homogeneous. So the domain is the same as in quantum cosmology. However, other general fact, you're going to get mean field dynamics given by some equation, and the equation is going to be nonlinear because it's hydrodynamics. including some self-interaction of the mean field. So it's going to be exactly a nonlinear extension of quantum cosmology because it's a nonlinear self-interacting equation for a function on mini-superspace. So those of you who know about quantum cosmology will say, well, quantum cosmology, we know that you have a wave function on mini superspace resulting from quantizing the homogeneous sector of general relativity, and there is a differential operator acting on it linearly, and that is the Willard-DeVitt operator. Then you can change variables, you can do all sorts of fancy things, but that's basically the structure. Here you get a similar type of picture, but first of all, it is nonlinear, so there is a nonlinear extension. And it's not the result of quantizing generativity. It's the result of coarse-graining quantum discrete building blocks and their dynamics, treated as a quantum many-body system. This is totally general. So if you want to write things in the language that I used earlier, you're going to get an equation like this. A function, depending on the scale factor and some scalar field, if you have added those degrees of freedom, satisfying some nonlinear equation. And you can write down operators and ask what is the equation of motion satisfied, for example, by the expectation value of the volume operator or the scale factor in the condensate state. You had operators for the quantum tetrahedra, all sorts of geometric, discrete geometric quantities. You can ask about expectation values in such a collective state. just like you try to extract equations for the total momentum of your fluid from the hydrodynamic equations. So let me skip the details. Let me just give you... You can do this for a number of observables and with all sorts of details. And what seems rather general... for a number of models at least it has been realized is that you have an expanding dynamics for the volume resulting from this coarse graining and directly from the fundamental dynamics of the theory in which the big bang is replaced by a bounce. Then the universe keeps expanding, and you get the nice Friedman-like dynamics. This is the Friedman equation written with respect to a clock, a physical clock, rather than a time coordinate. And then the universe keeps expanding, and with less degree of generality, you need some additional assumption. You can also get an accelerated expansion at late times, which is intriguing, but I don't have big claims to make here. Okay, let's skip here. So we learn that an effective space-time geometric cosmological dynamics can be extracted from the fundamental quantum gravity formalism in the hydrodynamic approximation. And it takes, indeed, the form of a nonlinear extension of quantum cosmology or hydrodynamics on super space. There are, of course, many, many things that are left to do from a quantum gravity point of view and also from the cosmology point of view. At least I made my point that a connection that was purely at the level of mathematical physics, but was suggesting that a useful formalism for studying cosmology could be hydrodynamics on super space, is in fact realized from at least one. candidate quantum gravity formalism, and is realized exactly, with all sorts of approximation, but exactly in this language. Now I conclude with the last five minutes. Good. Why this may have to do with the analog gravity simulations in condensed matter. Forget about quantum gravity. Don't totally forget about cosmology, at least as a motivation, but the formalism you can partially forget. A general result, which is sort of the origin of all the field of analog gravity in condensed matter, is the following, that you can take a fluid, classical or quantum doesn't really matter for this general point, and you study fluctuations, perturbations of the fluid, waves, or quasi-particles, or phonons. Now, the dynamics of the fluid affects... obviously, I would say, the dynamics of the perturbations. If your fluid is flowing very fast or is very dense and all of that changes the way waves propagate. That's a trivial fact. What is non-trivial is that the dynamics of the perturbations, rather generically, I mean, I listed the assumptions there, but rather genetically, it takes the form of the dynamics of a complex scalar field on an effective curved geometry to which the perturbations couple. So the perturbations see an effective curved geometry, not the laboratory flat Minkowski metric in which you define your fluid system and your hydrodynamics. Again, this is a fact that you get this type of field theory on curved geometry, with the curved geometry being some function of the fluid density, the fluid velocity, but in a rather general form. You can simulate black holes, you can simulate cosmological phenomena at the level of quantum fields on a curved geometry. You reproduce the geometry by engineering your fluid. to have the right density the right velocity and so on so the the right effective metric is produced then perturbations will couple to that and you have a quantum field on a curved geometry And people, there's a lot of theoretical developments simulating black holes in the lab or in realistic fluids, simulating cosmological expansion and fields on an expanding universe, particle production in a cosmological setting. And there are even experiments claiming that, I think convincingly, that they actually reproduced and detected the... sonic analog of Hawking radiation and exotic semi-classical phenomena. However, the big open issue is that the gravitational dynamics of the type of generativity is not reproduced. So you can reproduce the geometry and the dynamics of fluctuations on top of the geometry, fine. But the consensus is you cannot reproduce the gravitational dynamics. Why? Because there are structural limitations in the setup that I just described. The effective metric is, in fact, just a rewriting, a convenient rewriting, of the fluid density and the fluid velocity. And they are governed by the hydrodynamic equations, the Bernoulli equation and Navier-Stokes and all of that. And those equations are background dependent. There is the metric of the lab on which the fluid is defined. They have preferred frames, and they have some special global symmetry, the Schrodinger symmetry that I mentioned earlier, for example, or just Galilean symmetry for your non-relativistic classical fluid. And this is at odds entirely opposite to general relativity at the structural level, where you don't have preferred frames, you're background independent, you don't have special symmetries. But I've just shown you in the earlier part that in fact that is not the case, that you can take hydrodynamics and it has the same symmetries, the same dynamics of GR in the cosmological sector. Where is the... How is the contradiction resolved? The point is that you shouldn't think of the hydrodynamic, according to what I said, you shouldn't think of the fluid or the hydrodynamic equation in the system being defined on a space-time manifold, because the manifold itself has no physical meaning because of diffeomorphic invariance. In general activity, the manifold is just a convenient, redundant structure. You have to think of the same hydrodynamic equation defined on the space of fields, then compute appropriate relational observables, deparameterized observables. Those are the ones that will have to satisfy, if it done things correctly, a gravitational dynamics and be matched with GR or some sector of GR if you are in specific settings. If that is true, then the task to proceed around the limitations, the structural limitations of analog gravity simulations, is to change perspective. Don't try to reproduce a metric on a spacetime manifold and its dynamics, but try to reproduce the super space. metric and all the right properties and the hydrodynamic equation on the super space that are needed to match cosmological dynamics like I did in the first slides. If that is true, then in principle, you can try then to look at realistic fluids which have that hydrodynamic that you devised in such a way. And see if they are realistic, if you can reproduce them in the lab, if you can do experiments, and which observable in the lab will correspond in this reinterpretation to some interesting cosmological quantity. So this is just to state again the four main points that I wanted to put forward in this talk. And this is to remember that we can be lucky. But even just the trifoil, which is pretty common, is pretty cool. And then it's to thank you. Thank you very much for this very interesting talk. So let's open it up for questions now. Do you take the questions from Zoom? I can take the questions from Zoom. thanks for the talk uh so i just want to make sure that i got the idea so you have a super space and then you have a fluid on top of the super space and this fluid is some kind of coarse-grained effect of something uh some quanta of the super space and uh what is the physical meaning of that quanta of super space what is the ontology here Okay. I'm trying to translate your question in the usual quantum many-body physics setting. How would you answer that? I mean, I give you a fluid, I don't know, I swim in a lake, and then you come to me and say, look, this is the cold-grain description of some atoms in some quantum many-body system. You even give me the quantum many-body physics textbook. And then you take it, you look at it, you say, okay, yes, I see how you can reproduce the behavior of the fluid. And I'm swimming in and I'm observing and I have experience of, but what is the ontology of your atoms? Now, how do you, as a physicist, how do you answer that? As a physicist, you try to derive properties that either already detectable at the fluid level. So in our analogy, in our case, it would be modifications of the GR dynamics or some aspects of the GR dynamics that you can directly trace back to the presence of these atoms. And you will say, well, their ontology is manifested in these observable effects. Or you could, so this is what I think a physicist would first do. Then you can try to see if changing properties of those atoms will change radically these effects. That means that you constrain the ontology of the atoms to be of a certain type. You have to have some properties, otherwise the theory would be wrong. Your model is the wrong model of the world. At this point, the physics normally stops. And then you can keep asking, okay, but what is the ontology of those atoms? But then it's not a physics question. Then what I can answer is, well, in any, then it's a very general question about models of quantum gravity or quantum gravity frameworks in which space-time, fields, and that are not fundamental. There is something else. And then I will say that you have to redefine or extend a number of notions in ontology even leaving aside the physics because they are not applicable anymore if you define distinguishability as related to localization in space or the fact that you know you can separate in space things or the space-time influence to one another. Well, that is not available. If you define existence as persistence in time of certain properties of certain systems, that is not available. Then you understand why if I try to answer your question at the purely philosophical level, I have a tough job because I don't have the categories of ontology to answer the question. they have to be redefined first and then i can apply them to the new suggested structures normally i stay at the physics level but since you ask hi daniele thanks for the talk uh yeah i have a it's also a conceptual question i'm not sure it makes sense you don't hear me very well yes is this better yeah better you hear me yes yes okay perfect yeah it's a conceptual question as well so um not sure it makes sense even but like um i have some familiarity like with uh mini super space uh quantum cosmology and then you have to think about the wave function really as like describing a single universe okay So you really get into this problem of, if I do statistics with a single wave function, what is it telling me about our universe? That's contrary to ordinary tabletop quantum experiments, where you have many systems, you have an ensemble of systems, and then you do experiments, and you can look at statistics and all that. So here, if you say that your hydrodynamic approximation gives you something like... the cross-Piterewski equivalent of mini-superspace quantum cosmology do you somehow have the same worry or in the sense of how should I interpret my wave function now it satisfies some cross-Piterewski like equation and you'd also know like cross-Piterewski itself it's why it applies really to a collection of systems right a collection of bosons in your comments so so the word in short is like if you take statistical if you take averages and all that are you sure this is telling something about our universe or not or okay um so let me rephrase the question for whoever didn't hear first and then just to make sure that i understood the question so um the question was Well, first premise in ordinary quantum cosmology, the interpretation of what you're dealing with is a bit ambiguous or puzzling or some people are not convinced because you're adopting a statistical interpretation in terms of probabilities and so on for your quantum system, which is supposedly describing the whole universe. So it's unclear. Well, you mentioned just the statistical aspect. You don't have an ensemble, but there is also another. aspect that is specific to quantum mechanics having to do with the quantum collapse and what does it mean to have a wave function and a born rule for the whole universe and the probabilistic distribution of outcomes of experiments given that nobody does experiments on the whole universe and the wave function probably doesn't collapse. Okay, that's one part of the story and the question was what changes in this nonlinear extension of quantum cosmology or in this Gross-Pitaesky hydrodynamic reinterpretation? Okay. The answer is, okay, as in many other cases, the basic answer is I don't know, but the next to leading answer is that, well, some problems are probably of the same type because you try to take literally what is going on here and you have some state for the universe. for literally here is a particular state for the whole constituents of the universe this discrete building blocks coherently superposed Collectively, they are described as this hydrodynamic equation, but you have one universe with one ensemble of building blocks, and you have a coarse-grained description of their dynamics and their physical properties. So just like you have a single Bose-Einstein condensate in your lab, in your bucket of liquid helium. Now, I've never been to a condensed matter lab, but I imagine them to have a bucket of... liquid helium on the desk that they look at and that's the experiment. I suspect this is simplified, but anyway, they have a single system there that is, in fact, is composed by some super large number of atoms, but they are collectively described in a very simple manner by this Gross-Petersky equation. So I would take a very similar perspective here. You have your universe made out of many constituents and some... microscopic level of description, but collectively is described as such a condensate wave function, which is a fluid density and a fluid velocity on super space and some dynamical equation. So from this point of view, you could say it's S. tricky as in quantum mechanics because you would be led to adopt a statistical interpretation like you do for fluid dynamics. There are microscopic constituents, but you have some average statistical description. But you cannot really have an ensemble of such systems. You can just have an ensemble of guesses about what the system is at the microscopic level and go with that. So in this aspect, in this respect, it's very similar to quantum cosmology. This aspect, I would say, is equally puzzling or irrequire some work conceptually. On the other hand... I stress again, at this level, you don't have superposition. You don't have a Hilbert space. Your wave function is just a coarse-grained description satisfying a nonlinear equation. So there's no Hilbert space of solutions. There's no bone rule. There's no linear superposition principle for configurations of the universe in this sense. So some problematic aspects of quantum mechanics applied to the whole universe at once, like in quantum cosmology, are absent here. Quantum mechanics here is applied with quantum fluctuations, entanglement, Heisenberg principle, all of that to the constituents, to the microscopic discrete building blocks. And there it remains problematic, maybe as you know from the foundations of quantum mechanics, but at that level, at this cosmological level of approximation, you have really like a coarse-grained fluid nonlinear description. So it's different. Does it help, Ward? Yeah, surely, surely. Otherwise I can keep going for another 10 minutes. I would have thought by taking these expectation values and all that, you're kind of assuming some kind of form or not. Otherwise, what's the meaning of these expectation values? But these are hydrodynamic densities, right? So if you assume that you can have an ensemble of this type of system, not necessarily because you physically prepare an ensemble, but because you're dealing with a coarse-grained description of microscopic degrees of freedom that you don't touch directly, then you adopt a similar conceptual scheme. I'm not saying it's not problematic, but it's a different type of problem than in quantum mechanics. And some specific aspects of the quantum mechanical challenges, like linear superposition and interference, are just absent here. Because I thought you were taking the averages also by integrating over the scale factor. Yes, but the averages are computed at the hydrodynamic level. Okay, okay, okay, okay. It's really just, you know, average quantities is computed with your fluid density as you would do in a hydrodynamic. So it's more of a statistical type of interpretation, but not because there's no quantum mechanics at the fundamental level, but exactly because quantum mechanics applies to the fundamental degrees of freedom, but not at this directly at this coarse-grained level. Okay, thanks. So that's another question. today i really have to tell you before you leave you have to come to shelley it's not in my group but there are i guess five or six experiments with you have a bucket i can finally see the bucket okay i suspected also that part and anyway uh what i was wondering i mean you say the non-linearity which is i guess essentially all hydrodynamics it comes from course training to me something like an approximation it's it's more mathematically step or whatever so it doesn't have to do anything with interactions now what is typically for hyperdynamics well just that due to some approximation a similarity in the equation yes well yes and no i mean in the in the gross pitaesky non-linear term is directly what corresponds to the scattering term for the atoms of the system. So it has to do with the classical result at the coarse-grained level of the fact that they interact... Well, what I'm saying is that the effective description... Yeah, so my statement is just like the Gross-Pitaesky hydrodynamic equation as a nonlinear term, which is the counterpart of the fact that the atoms are self-interacting, in fact. In this case, there is a nonlinear term in the effective hydrodynamics on mini-superspace coming from the interactions of the tetrahedra, of the quantum building blocks. In this sense, it's an exact correspondence. So this nonlinear equation becomes then an equation for observables like the scale factor and so on. This equation, depending on the approximation, may have different type of interactions. But in general, you expect this type of self-interactions to give nonlinear terms also in the equation for observables. It doesn't necessarily mean that localized systems at large scale in the universe have an interaction. in space-time that that may not be the case i'm just talking about these global quantities like the scale factor the average richie curvature i mean this type of cosmological observables satisfying general non-linear equations and coupled that's the statement thank you very much for the nice thought um i have a similar question i mean i have two questions but one is more stupid than the other so i try to ask the less stupid one no no start with the clever clever one okay let's see how much so i hope that's a stupid one in the same direction um is somehow a certain limit Weakly interacting. There are a number of assumptions. You have to be small densities, weak interactions, and I don't remember what else. It stands out just being the simplest one. Well, if you just look directly at the atoms, but the most coarse grain level, the first thing you would get is the simplest state is a coherent state for the atoms, and that will give you the Gross-Pitaesky. The moment you start introducing correlations between the atoms, so they're not just superposition of product states, then you have a correction to the Gross-Pitaesky dynamics, and that is more complicated. So in this sense, it stands out because the simplest thing you can write down, starting from the definition of the model for the atomic degrees of freedom, the simplest hydrodynamics you will write down is Gross-Pitaeski. In this sense, it stands out. And it's very nice to you. But it's clearly not realistic. I don't believe that any, again, I have several condensed matter physicist friends, but we tend to talk about other stuff. I would imagine that nobody really believes that the atoms in a Bose condensate are actually all there with the same wave function without actual further correlations between them and modifying the product structure or the wave function for given end. Exactly. So the only statement here is that, you know, a decent approximation, if God allows, of the actual ground state of the system is given by this Gross-Pitaesky dynamics. And then you start improving. Ah, let's... No, there are people who have studied also fermionic statistics, but... First of all, stuff becomes more complicated for a number of reasons. Nobody has really tried to extract the corresponding cosmology from these fermionic models. I don't know how much changes of the dynamics I discussed at the cosmological level. That I don't know. And the Bosoni statistics is an assumption here. It's not really right because at the level in which we don't have the preferred space-time metric and directions and so on, we don't have the spin statistics theorem. So we don't even know whether we should use Bosoni statistics given a certain symmetry. That tool is not available. So it's purely an assumption. It's just the simplest statistics you can consider here. and is compatible with all we know from the point of view of lattice gravity, the various motivations for these models. This was the clever or the stupid question? who took the Dendrolin-Grich-Bruppin theory as a fundamental theory. The hydrodynamic equation we get is the Gross-Pitayevsky, assuming that you can neglect one loop, two loop, three loop corrections to the hydrodynamics. and so that you are weakly interacting a small density and so on exactly the simplest if you make this approximation that you know loop effects can be neglected then you get the gross pitaesky yes then you get the gross pitaesky hydrodynamics otherwise you would have to correct it with additional terms now that's the same no it's the same i mean this is you can take a spin for model write it as a group field theory and proceed of string theory No, no, of course, of course. It's just that the language is very different, so I wouldn't know exactly how to apply the same scheme. I mean, loop quantum gravity spin forms, I can phrase them in the same formalism, in the same language, so I know what differences I have to focus on, what I should adjust. But string theory is a very different language, so I wouldn't know exactly how to translate. I have nothing against it, just that I wouldn't know how to compare. So let's have those two advance. okay thanks for your talk so i want to explore the analogy a bit more with the you know psi a phi and the gross peter's equation so so what i so i was a bit confused when you were applying to ward that you don't have bond rules so my understanding was even the gross peter's equation has the bond rule yeah but bond rule would mean that You are in a certain condensate state, say, Psi A5. Measure your system, you get A with a certain probability, you get A prime with a different probability, and so on. This is not how you do hydrodynamics. In hydrodynamics, it's not what the wave function means. I mean, the wave function is just the distribution that allows you to compute hydrodynamic averages, and that's what you measure. You go to a fluid, you check the average momentum, and that's the result of integrating over all possible values of the momentum for the particles with the distribution given by the condensate wave function. In that sense, it doesn't have a probabilistic interpretation for individual measurements. My real question is, so you have... What was that? That was just a clarification. Just to warm me up. Okay. So my question is now... There was a tricky... There was a trap. I first relax, and then, ah, question. So now you have this... So you said like this I1, I2 to I. So you have four of them, and the cross that I... I somehow took the message to be... So you have now the nonlinear equations for the arrays, and then the original nonlinear PD for the sine. Mm-hmm. is when you're suggesting that getting all the i's is equivalent to getting the side the original side yes so this i didn't get because you're i thought you lose something about side when you integrate over r so how do you reconstruct the side from the i's um so first of all is the psi plus a number of conservation laws so it's a number because the equation stands yeah some of them follow yes the so definitely it's clear that if you if you have a solution of gross p task you can get a solution for the for you can get all the eyes now you're asking the inverse problem yes so so it's not necessarily it's not that you necessarily reconstruct the psi but you reconstruct the the dynamics of observable properties of the probability distribution for observable properties and that's that but i did it's not that they checked the papers on this aspect there i trusted what i read in the papers that would make the life much easier you just solve for four functions of time couple non-linear equations and you get yeah but i'm not sure how easy that is but yes hi again yeah um this is a question about like the motivation or the embedding as you say it's like uh within quantum gravity uh models so suppose i start from with all degrees the degrees of freedom could you like motivate maybe heuristically that that you would get to this hydrodynamic picture or not or So the motivation for looking for some microstructure that is not given by the metric field? Well, let me rephrase it. Like, it's a question how to get like mini super space from full . Your work, would that be a kind of... root to that like of course this you get this gross beta right so um could you like say ah i start from full wheel of weight i do some approximations mean field layer approximations and then i can motivate ending up with okay so if i take so i take just the perspective from within quantum gravity why all this from the point of view of quantum gravity regardless of hydrodynamics and so on well i think one specific here now just for definiteness like we did a bit but it could also be wow i don't know if that exists but like full loop quantum gravity like meaning super space we know that this is an ad hoc assumption right so we know there have to be corrections to that and is there a certain recipe you can follow using mean field techniques of ordinary quantum field theory that would justify your hydrodynamic hydrodynamical modification of mini super space starting from the full real history yes the okay So if you take the perspective that quantum gravity is the result of quantizing general relativity, then your fundamental theory is going to be indeed the full Willard-DeWitt, as you call it. So you have a linear operator equation with some Hilbert Spesos solutions. And as states of the universe, your fundamental degrees of freedom are the quantum geometries, the quantum metric field up to Diffios. And you may ask, okay, but if I want to go to a reduced, symmetry reduced cosmological sector, which will correspond to mini-superspace and usual quantum cosmology, how do I do that? And that is interesting mathematically, but it also required if you would like to trust the predictions of quantum cosmology, because in order to do that, you need to embed it in a more fundamental theory and see how observations will constrain the fundamental theory in this approximation. This is not the perspective I take and not the perspective I believe in. The work that I discussed is motivated by the idea that the fundamental theory is not obtained by quantizing general relativity, with the same degrees of freedom turned quantum. In that context, you would have indeed the problem of a classical limit, but you would have no problem of collective dynamics or coarse graining and so on. You have, in case, the inverse problem of symmetry reducing the theory to special sectors. This is the problem you are referring to. I don't know why I'm indicating the screen given that I didn't turn on the camera. But the perspective I'm adopting is the one that I tried to introduce earlier, which is you have some other degrees of freedom, which are not the metric, classical or quantum. They may be quantum themselves, but you need some coarse graining, some averaging, some collective effect to produce a classical or quantum metric with or without any symmetry reduction. So I take this perspective seriously. I work in a given formula where the perspective is realized. I ask what is the simplest coarse graining I can think of and what is the simplest coarse grained dynamics. I obtain this nonlinear extension of quantum cosmologies, hydrodynamics and superspace, without taking classical limits, just taking this mean field coarse graining approximation. And then it turns out that at this fully coarse grained level, it is just the variables of quantum cosmology. but with nonlinear dynamics. And then I can ask how I reduced to standard quantum cosmology. When is it that the nonlinearities are relevant, when instead I can just think of a linear equation on the wave function. But it's a different type of procedure and perspective than the one that I would try to apply after quantization of general relativity. Does that help? Yeah, great. Thanks. Excellent. as we are already far over a third year. So thank you all for coming. Thank you again. Thanks to the speaker. So I wish you a good Christmas holidays for those of you who I don't see again. And let's meet again in January. So the next talk is Dastamil. Okay, and then afterwards we have Daniel Sudasti.",
+  "segments": [
+    {
+      "start": 0.42,
+      "end": 32.25,
+      "text": "Okay, welcome everybody to today's Talk in the Laws of Nature series. I'm happy that so many of you came today. I'm going to announce our speaker, Daniele Oriti. He's here from, he's now currently working at the Physics Institute of the LMU Munich. He has a Heisenberg grant, so his own working group there. He's also attached to the Munich Center for Mathematical Philosophy."
+    },
+    {
+      "start": 32.33,
+      "end": 60.51,
+      "text": "as an associate member and he's researching on quantum gravity and foundations of physics in general. Starting from next April I think he's going to move and have a full professorship in Madrid in Spain. I'm happy that you come to our series and talk here and you will talk about quantum gravity, hydrodynamics and cosmology. So please go ahead."
+    },
+    {
+      "start": 60.61,
+      "end": 85.18,
+      "text": "thank you so thanks for being here thanks for the invitation i could have chosen two topics mainly for this seminar another possibility not the one i'm going to focus on would have been to focus instead on the idea of emergent space-time in quantum gravity"
+    },
+    {
+      "start": 85.67,
+      "end": 109.11,
+      "text": "But I can promise that you will see some of that here as well as part of a broader story. So let me go and you always start with some motivation. So let me tell you what is my motivation for trying to connect quantum gravity, cosmology and hydrodynamics."
+    },
+    {
+      "start": 109.25,
+      "end": 152.25,
+      "text": "Although I work on quantum gravity, I pretend to be a physicist. And so I start with some physical motivation coming from cosmology. And the main point is that despite the amazing picture and, sorry, detailed picture that, yes, despite the amazingly detailed picture that theoretical cosmology and observational cosmology give us about the universe,"
+    },
+    {
+      "start": 153.35,
+      "end": 166.52,
+      "text": "There are a number of outstanding challenges and with different degree of, how to say, of arguments."
+    },
+    {
+      "start": 167.08,
+      "end": 189.98,
+      "text": "Most of these outstanding challenges call for a quantum gravity completion of the history of the universe and of theoretical cosmology. Or to put it differently, they call for an embedding of cosmological models within a more fundamental quantum gravity formalism."
+    },
+    {
+      "start": 192.61,
+      "end": 211.64,
+      "text": "This type of embedding is called for at two levels. In early cosmology, all the existing cosmological scenarios, starting from the most successful scientifically and sociologically, which is inflation, but even more clearly in other..."
+    },
+    {
+      "start": 211.75,
+      "end": 227.16,
+      "text": "cosmological scenarios like bouncing cosmology or emergent universe they all call for new physics in the very early universe either directly replacing the big bang or at least clarifying what is going on"
+    },
+    {
+      "start": 227.4,
+      "end": 243.35,
+      "text": "at the very origin, so to set up appropriate initial conditions and make sure that new effects are coming from around the Big Bang physics don't spoil the later setup, for example, of inflationary models."
+    },
+    {
+      "start": 243.78,
+      "end": 271.1,
+      "text": "In alternative scenarios like bouncing cosmology, where the Big Bang is replaced by a bounce, or emerging universe where the Big Bang is actually replaced by a phase transition from a static universe to an expanding one, clearly new physics is needed because none of these scenarios can be realized fully within effective field theory, standard quantum field theory on curved spacetimes."
+    },
+    {
+      "start": 272.04,
+      "end": 291.03,
+      "text": "But this is just one set of arguments. Then other outstanding challenge in cosmology is concerned the late universe evolution, dark energy, so the observed accelerated expansion of the universe, which is less directly obviously linked to quantum gravity."
+    },
+    {
+      "start": 291.27,
+      "end": 319.93,
+      "text": "But the fact that it's less obvious to call for quantum gravity in explaining dark energy has to do with the assumption that the effective field theory framework is valid at a more fundamental level with its separation of scales. So if that is true, then we tend to say, well, quantum gravity is small distance scales, large energy scales. Dark energy is the other side of the story, is very large distance."
+    },
+    {
+      "start": 320.01,
+      "end": 342.97,
+      "text": "It would not be quantum gravity, but that's an assumption. In a number of quantum gravity approaches, the old cosmological evolution, the old notion of space-time and geometry, is in fact an effective collective notion from quantum gravity degrees of freedom. And so even late-time acceleration could be a direct product of that. We will see an example later."
+    },
+    {
+      "start": 343.3,
+      "end": 359.77,
+      "text": "when i will try to keep my promise to say something about the all-emergent space-time ideas in this context okay set of motivation cosmology needs quantum gravity or let me add probably needs quantum gravity"
+    },
+    {
+      "start": 361.67,
+      "end": 383.8,
+      "text": "When you look at quantum gravity, we find, in a sense, a complementary challenge. There are a number of quantum gravity approaches. Again, there are more successful, more widespread approaches, more niche-like directions. But there is definitely a diversified landscape."
+    },
+    {
+      "start": 384.01,
+      "end": 408.54,
+      "text": "with many results, many conceptual insights, some rigorous mathematical formulas being developed. But if I had to indicate one outstanding challenge in basically all of them, is exactly to connect to effective field theory, to standard physics, and in particular to cosmology. The challenge is partially..."
+    },
+    {
+      "start": 408.61,
+      "end": 424.76,
+      "text": "met in some approaches but is always still outstanding in all of them the details of the challenge and the detail of the proposed solutions will then vary from one approach to the other but broadly speaking the challenge is out there for all of them"
+    },
+    {
+      "start": 427.78,
+      "end": 455.78,
+      "text": "How is the challenge met? Well, of course, from some quantum gravity approaches, there are attempts to derive within the main formulas, within the fundamental framework, effective cosmological dynamics. But otherwise, people work with toy models directly tailored to cosmology and only importing ideas from the fundamental formalism, or similarly with phenomenological models, again, constructed to deal with cosmology."
+    },
+    {
+      "start": 455.78,
+      "end": 484.92,
+      "text": "but inspired or incorporating ideas from fundamental quantum gravity formalism. But there is a gap still between such toy or phenomenological models and fundamental quantum gravity formalism, and bridging the gap is needed to really constrain the fundamental theories, make them testable, and I don't want to say falsifiable, that's too much, but really, no, corroborated to different degrees by observations."
+    },
+    {
+      "start": 488.33,
+      "end": 510.11,
+      "text": "how to connect the two well before i show you how to find a link let me try to give an idea of the magnitude of the challenge from a quantum gravity point of view so this is just one example in a number of formalisms loop quantum gravity spin forms group field theory lattice gravity"
+    },
+    {
+      "start": 510.92,
+      "end": 540.76,
+      "text": "What is suggested to replace the smooth manifold of field theory, the very notion of fields as fundamental entities, including the geometry, including the metric field, is purely combinatorial algebraic structures. For example, spin networks are suggested in some formalism, in fact in all of this, in one way or the other, to be the quantum states of geometry of space-time at the fundamental level."
+    },
+    {
+      "start": 541.06,
+      "end": 564.92,
+      "text": "What is important here is not to understand the detail, but just to understand that the statement is forget about the manifold fields and all that smooth structure, classical or quantum. The fundamental stuff, mathematical at least, is some network-like excitation, purely combinatorial, decorated with algebraic data."
+    },
+    {
+      "start": 565.89,
+      "end": 586.65,
+      "text": "Then, depending on the model, depending on the formula, the details will change. But that's the main message. So now you should be able to see the gap. From that type of structures, you have to reconstruct smooth fields, leaving on a smooth manifold with all the usual classical and quantum mechanical description."
+    },
+    {
+      "start": 591.49,
+      "end": 624.76,
+      "text": "And I want to emphasize, again, to make you appreciate the difficulty of what are the conceptual issues there, even before I try to convey some of the mathematical details, that the problem of extracting an effective continuum picture is conceptually and technically different from the problem of extracting a classical approximation from the fundamental theory. Think of a quantum many-body system."
+    },
+    {
+      "start": 624.97,
+      "end": 640.41,
+      "text": "There are two things you can do starting from the many-body Schrodinger dynamics. One is to take a classical limit. Then what you're going to get is a classical theory of many bouncing particles."
+    },
+    {
+      "start": 641.16,
+      "end": 668.15,
+      "text": "With different data, okay, if they have spin, if they rotate, the Hamiltonian could be different, but that's what you're going to get. Then you can take a continuum limit, which basically means studying the coarse-grained macroscopic collective dynamics. And in some cases, it's going to give you hydrodynamics, classical hydrodynamics. From many classical particles, swerving together, you get some fluid, classical fluid."
+    },
+    {
+      "start": 668.26,
+      "end": 691.99,
+      "text": "Go back to the same initial point. You can take instead first the continuum limit. Again, study coarse-grain behavior, collective behavior, and so on. You may end up with a quantum fluid, a Bose-Einstein condensate, a superfluid, superconductivity, all of that, and a number of topological phases, purely quantum."
+    },
+    {
+      "start": 692.13,
+      "end": 721.59,
+      "text": "depending on the system at which point you can take a classical limit if you want and a lot of effects will become negligible in that limit and maybe you get you commute and you go back to a classical fluid but in general the two limits not only are different technically and conceptually but they not commute they don't commute and if you mistake this the two limits the two approximations to be the same you miss a lot of physics"
+    },
+    {
+      "start": 722.89,
+      "end": 754.39,
+      "text": "In quantum gravity, it's the same. Many formalisms propose some new type of quantum degree of freedom from which you have to extract from collective behavior, continuum limits, the usual field theoretic story, still quantum. The two limits may not commute and they may not have to go together. Is this point clear conceptually? Because it's important for what follows. Okay."
+    },
+    {
+      "start": 755.53,
+      "end": 785.43,
+      "text": "cosmology, quantum gravity. Well, how to connect the two? I'm going to suggest and give some arguments why that at least convinced me that a way of connecting the two is through techniques and ideas from hydrodynamics. And this is three, take them as three directions, three areas of research that one can try to connect. The three petals of a trefoil."
+    },
+    {
+      "start": 785.61,
+      "end": 807.45,
+      "text": "I would also argue, and again I will tell you why I am convinced, that we can be lucky that there could actually be a caterpillar waiting to be picked, in which a fourth leaf is given by analog gravity. So that, in other words, I will argue a little bit better later."
+    },
+    {
+      "start": 807.75,
+      "end": 843.9,
+      "text": "that connecting the tree in the way I will suggest also indicates a possible new directions for analog gravity simulations in condensed matter. Okay, a trifoil can be a cutter foil if you're lucky. So more precisely, there are four statements I want to convince you of, or at least propose and show that they are not unreasonable, to be more modest, in the following. And the four..."
+    },
+    {
+      "start": 844.01,
+      "end": 876.67,
+      "text": "statements are the following. First point, hydrodynamics, standard hydrodynamics, or if you want to be a little bit fancier, you go to the hydrodynamics of quantum fluids, which is not that different, can be mapped to relativistic cosmology, including the symmetries of the two systems. This is just a statement. The convincing part will come afterwards. The second statement is that"
+    },
+    {
+      "start": 876.87,
+      "end": 906.81,
+      "text": "Cosmological dynamics, in fact, can be seen to emerge from quantum gravity dynamics, at least in some formalisms, as is hydrodynamic sector. And the whole theory, the whole formalism, and hydrodynamics in particular, will be defined on what is called superspace, which has nothing to do with supersymmetry, historically. Superspace is the space of fields, including the metric field."
+    },
+    {
+      "start": 906.85,
+      "end": 939.1,
+      "text": "Check Wikipedia. If the referee of my paper is among you, you can check on Wikipedia when the term superspace was introduced. And that's the way superspace, as the space of field configurations, including the metric, is used in the quantum gravity, quantum cosmology community by everybody who doesn't immediately think about supersymmetry. And you can think about supersymmetry. That's fine. It's compatible. But then you have to be careful with the terminology."
+    },
+    {
+      "start": 940.36,
+      "end": 970.62,
+      "text": "The third point is that through this connection, through these two facts, cosmological frameworks can be embedded in fundamental quantum gravity, and hydrodynamics provides the tool to do that, so to increase the predictive power and a testing ground, giving a testing ground to quantum gravity. The fourth statement that I hope I will attain towards the end is that analog gravity simulations, if all of that is true,"
+    },
+    {
+      "start": 971.53,
+      "end": 998.68,
+      "text": "Analog gravity simulations do not need to be confined to the kinematical aspects of generativity. As I will emphasize, at the moment, analog gravity simulations have to do with reproducing a given geometry and the dynamics of perturbations around it. From the point of view of generativity, that's just the kinematics. They reproduce a given solution, but not the dynamics that provides that solution."
+    },
+    {
+      "start": 998.82,
+      "end": 1029.85,
+      "text": "And I will suggest that maybe that's not a structural limitation. We can do better. We can actually try to reproduce dynamics. Okay, I'll take the three challenges one after the other. So first, standard hydrodynamics can be mapped to relativistic cosmology, symmetries included. I will keep flashing the same statement so at least the statement is clear. Then the arguments, well, you can check the slides afterwards. Okay."
+    },
+    {
+      "start": 1030.69,
+      "end": 1054.55,
+      "text": "Forget about quantum gravity, forget about cosmology for a while. Take standard non-linear Schrodinger equation, or in other words, non-relativistic hydrodynamics. This is the Gross-Pieteschi equation for a weakly interacting Bose condensate. There is a condensate wave function. This is complex scalar field."
+    },
+    {
+      "start": 1055.21,
+      "end": 1081.66,
+      "text": "There is a Schrodinger-like operator with some external potential, which is the trapping potential for your condensate. But it's hydrodynamics, and the system is interacting in general, and this is one choice of interaction. This type of equation is very difficult to solve. You simplify, go to a two-dimensional cylindrically symmetric condensate with a parabolic trapping potential."
+    },
+    {
+      "start": 1083.4,
+      "end": 1109.85,
+      "text": "So the wave function, the condensate wave function, that is the fluid density, the velocity, and so on, only depend on two directions, radial and temporal. It's a fact that you can encode fully these dynamics in equations for some hydrodynamic averages, which are the integral moments. One is the energy. There is a missing term here."
+    },
+    {
+      "start": 1110.21,
+      "end": 1141.47,
+      "text": "Trust me that there is the remaining part of the formula, and the radial momentum, the particle number, and so on. There are a number of integral quantities you can compute from the condensate wave function, and you can show that they satisfy a set of coupled equations. And you can also show, first of all, that the set of equations is equivalent to a so-called Hermakov-Pinney equation. Okay, this is just mathematical physics cosmetics."
+    },
+    {
+      "start": 1141.47,
+      "end": 1168.38,
+      "text": "Solving these equations is equivalent to solving the original nonlinear Schrodinger. Again, nothing to do with gravity, with cosmology, with quantum gravity, just mathematical physics, physicists enjoying themselves. Play with the equations, find symmetries, moments, equivalent ways of rewriting them, and proceed. Okay, consider now cosmology."
+    },
+    {
+      "start": 1169.13,
+      "end": 1201.53,
+      "text": "The Friedman equations for the scale factor of the universe are related to the volume of the universe, depending on time, on some coordinate time, in this particular case is cosmic time, and having as a matter content some scalar field interacting with some potential, self-interacting. It's a very simple model of the universe, but it's pretty effective in describing a lot of phenomena."
+    },
+    {
+      "start": 1203.17,
+      "end": 1230.62,
+      "text": "Everything is homogeneous and isotropic, so there is only the dependence on the time variable. Of course, this time variable is pure gauge. We have reparameterization invariants. You can change from cosmic time to what you can call, for reasons that would be obvious, laboratory time. Nothing changes, but this means that you can rephrase these equations into the same Herma-Copini equation that I mentioned earlier."
+    },
+    {
+      "start": 1231.46,
+      "end": 1255.23,
+      "text": "Again, pure cosmetics, not changing the physics. There's no other statement. You can just massage the equations, put one into the other, change variables, and so on. But you can take this a little bit more seriously, even if it were just for fun. And you can say, well, but if they satisfy the same equation..."
+    },
+    {
+      "start": 1255.37,
+      "end": 1276.57,
+      "text": "I can try to justify or keep going with this correspondence, and I can put in correspondence cosmological quantities, the square of the scale factor, the Hubble variable, with some particular functions of the integral moments, so that it's clear that they are going to satisfy the same equation."
+    },
+    {
+      "start": 1277.16,
+      "end": 1299.96,
+      "text": "So there was a certain dynamic satisfied by the integral moments of an hydrodynamic system, the same equation for the cosmological variables. And this can be seen to be also the result, if you want, of another mathematical formal correspondence, which is the set of correspondences between cosmological variables and integral moments of the hydrodynamic system."
+    },
+    {
+      "start": 1300.33,
+      "end": 1333.82,
+      "text": "There's no claim here because the two systems are entirely different, but it happens many times in mathematics and mathematical physics that you end up with the same equation describing very different systems. Okay, so it's a fact. It's just a mathematical coincidence, possibly, but it's a fact. Well, it's a bit more than that because, in fact, you can show that also the symmetries of the two systems are the same, and that is more surprising if you come from general relativity. First of all,"
+    },
+    {
+      "start": 1334.18,
+      "end": 1350.91,
+      "text": "Look again at the nonlinear Schrodinger dynamics. Now I can write the action for the same dynamics I gave earlier. And you can show that there are a set of transformations. This is a standard system, a fluid living on a spacetime manifold with two directions, time and space."
+    },
+    {
+      "start": 1351.24,
+      "end": 1375.39,
+      "text": "radial direction and time. There are some symmetries. And the symmetries are the non-relativistic ones you would expect. Translation, Galilean boost, rotations. But then the system is also conformally invariant. It has dilatation symmetry and some conformal symmetry. And you can write down the generators and use them to solve the dynamics of the tier."
+    },
+    {
+      "start": 1375.85,
+      "end": 1402.65,
+      "text": "or to fully encode it in terms of transformation generated by such quantities. Okay, then you go back and say, okay, but the same dynamics with these symmetries was in cosmology. Then that's probably where the analogy breaks, because in cosmology, we have homogeneity and isotropies that basically kill most of diffeomorphic symmetry."
+    },
+    {
+      "start": 1403.17,
+      "end": 1429.79,
+      "text": "symmetry on the change of coordinates or re-parameterization. I'm left just with the time re-parameterization, which is none of this here. There's no such re-parameterization here. And what else? I mean, in the Friedman case, nothing else. I would not pose things in this way if there was not something else, right? So there is something else. In space-time..."
+    },
+    {
+      "start": 1429.93,
+      "end": 1449.34,
+      "text": "systems. There are of course the space-time symmetries which are all subgroups of diffeomorphism having to do with changing coordinates and transforming things on the manifold. But in fact there are also symmetries that have to do with transformations acting directly on the space of fields."
+    },
+    {
+      "start": 1449.61,
+      "end": 1479.07,
+      "text": "For any given point on the manifold, you look at the space of field configurations at that point, and you can check if there are transformations of the values of the fields, coordinated, that leave the system invariant. In fact, these are the symmetries we care about here, and there is a general mathematical procedure that is very nice, is the geometrization of mechanics to find those symmetries. And the general idea is the following."
+    },
+    {
+      "start": 1480.39,
+      "end": 1514.78,
+      "text": "You take a generic mechanical system. This is classical mechanics. You have some dynamical variables. There is only a temporal coordinate, and there is a finite number of variables, chi. You can rephrase the system as the motion of a point particle on super space, the space of configurations of the dynamical variables, the space of chis, possible values for the variables chi."
+    },
+    {
+      "start": 1515.11,
+      "end": 1547.45,
+      "text": "Chi 1, Chi 2, depending on how many you have. That space has a metric. That metric is the super metric because it's the metric on super space. So you can show that the dynamics governed by this action can be seen as the dynamics of this action that is the dynamics of a point particle on the space of configurations. Okay, with this. Again, this is just mathematical rewriting of things."
+    },
+    {
+      "start": 1548.07,
+      "end": 1564.22,
+      "text": "But it's useful because you can also show that when you look at time-independent transformations, symmetries, of this mechanical system, the solutions correspond to geodesics of the conformal supermetric."
+    },
+    {
+      "start": 1565.19,
+      "end": 1596.47,
+      "text": "So you just look at the conformal killing vectors of the supermetric in this rewriting, and they correspond to transformations of the variables of your mechanical system. So symmetries of your mechanical system. So they are conformal isometries of the supermetric. You can further extend the same description to include, to account also for time-dependent symmetries."
+    },
+    {
+      "start": 1597.38,
+      "end": 1627.42,
+      "text": "And this is the so-called generalization of superspace to give the so-called Eisner-Duval lift. It's basically you take superspace, that was this part, and you extend it by two directions. But again, the story is the same. You have a point particle moving on this extended metric manifold. And the classical solutions in the original system correspond to null geodesics of this extended space."
+    },
+    {
+      "start": 1628.23,
+      "end": 1651.39,
+      "text": "And the symmetries of the original mechanical system correspond to conformal isometries of the extended supermetric. So, mathematical fact, but you can apply to Friedman. And to make a longer story short, because I have to."
+    },
+    {
+      "start": 1651.49,
+      "end": 1681.5,
+      "text": "You can find that, in fact, apart from time re-parameterization that you can always gauge-fix, they're just part of diffeomorphism, they're not really physical, they're just gauge, you can find that there are field transformations that still remain as symmetries of that dynamics. And it turns out, if you do the analysis, that these symmetries are exactly the two-dimensional, centrally extended Schrodinger algebra of the hydrodynamic system I started from."
+    },
+    {
+      "start": 1682.09,
+      "end": 1715.51,
+      "text": "So there is a match in dynamics, the equations. There is a match in the underlying symmetries of the system. And in fact, you can proceed the other round. You can start from the cosmological model. You analyze the symmetries. You find the symmetries. And then you look and you reconstruct what would be the hydrodynamic system with the same generators. Of course, in the hydrodynamic case, the generator will be some average, some hydrodynamic average."
+    },
+    {
+      "start": 1716.87,
+      "end": 1751.13,
+      "text": "But you can reconstruct what should be the hydrodynamic action and equation with the same symmetry so that it is in correspondence with your cosmological model. Could be mathematical coincidence, but well, then there are many coincidences because you can do it for a number of other models, both at the level of dynamics and of symmetries. So maybe there is something more to it. You can still believe it is a mathematical coincidence, but you can also be optimistic and you're optimistic and you call it a research program. You can even get money for it."
+    },
+    {
+      "start": 1751.78,
+      "end": 1780.83,
+      "text": "Not much. They're more lucrative jobs, but, well, still. But then, if you want to take it seriously, there are two main questions that you can ask, or a referee will be kind enough to ask. The first one is, what could possibly be the connection between the two? Okay, I understand the mathematical connection is deeper than I initially thought, but still, what could be the physical connection?"
+    },
+    {
+      "start": 1781.48,
+      "end": 1809.98,
+      "text": "And the second question, can this link be explained, supported, or derived from a more fundamental theory? Now, the first hint of what could be a physical connection is, again, at the level of cosmetics, if you want. Take the original hydrodynamic system and just call the radial direction A, like the scale factor."
+    },
+    {
+      "start": 1810.6,
+      "end": 1840.89,
+      "text": "and your temporal direction phi as a scalar field that you can use as a clock in quantum cosmology or in deparameterized Friedman cosmology at the classical level. Well, then the map that we had before, not only about symmetries, but also the one between cosmological quantities and moments, is pretty natural. In fact, you are computing averages of cosmological quantities as you would do in quantum cosmology."
+    },
+    {
+      "start": 1841.09,
+      "end": 1863.39,
+      "text": "or in some statistical approach to cosmology. What were hydrodynamic averages would look like really taking expectation values of operators in some wave function to which you can give a statistical interpretation but again formally is what you would do also in a quantum cosmology setting."
+    },
+    {
+      "start": 1864.17,
+      "end": 1888.51,
+      "text": "This, again, doesn't prove anything, but it suggests that this correspondence between hydrodynamics and cosmology can at least become more plausible formally, so in the details, if you reinterpret the same hydrodynamics as being defined not on a manifold, on a space-time manifold, but on super space, the space of fields."
+    },
+    {
+      "start": 1892.61,
+      "end": 1913.95,
+      "text": "If you have hydrodynamics on super space, then what you basically have is a nonlinear extension of quantum cosmology, and this statement will be only clear to people of you who know about quantum cosmology. The others can safely ignore the statement for a while. Okay, what about the second question?"
+    },
+    {
+      "start": 1915.17,
+      "end": 1943.32,
+      "text": "Can the same correspondence be motivated or explained or derived from some quantum gravity formulas? Yes, the second part of the talk is about this. There are quantum gravity formulas whose hydrodynamic approximation, whose coarse-grained effective continuum description, takes in fact the form of hydrodynamics on superspace, or a nonlinear extension of quantum cosmology."
+    },
+    {
+      "start": 1943.65,
+      "end": 1959.16,
+      "text": "Now, the statement was careful enough that I can say it's a fact, because I can give you which formalism and in which approximation gives you hydrodynamics on super space as a result."
+    },
+    {
+      "start": 1959.33,
+      "end": 1987.55,
+      "text": "in an hydrodynamic approximation. How general that is, the fact that it's somehow significant beyond the specific cases that have been explored or beyond the specific formalism in which it has been realized, that remains to be seen. And I'm not making claims about that. I can make the claims, but I don't have the full story to support. Okay, now I'm going to show you this part, how you extract cosmology."
+    },
+    {
+      "start": 1987.78,
+      "end": 2020.51,
+      "text": "from quantum gravity models in one particular framework using the hydrodynamic approximation. Okay, so let me show you that. First of all, heuristically, I want to introduce the formalism before I give you more details. The basic ideas of the tensorial group field theory formalism is that you have a field theory, but it's not a field theory for particles or fields on a given spacetime manifold."
+    },
+    {
+      "start": 2021.16,
+      "end": 2049.21,
+      "text": "is a field theory whose quanta, whose fundamental excitations around the fog empty vacuum, are sort of discrete building blocks of space. And you can see the following way. You can take a smooth manifold, chop it, and replace it by a lattice, a triangulation, formed by tetrahydra or force synthesis, depending on the dimension."
+    },
+    {
+      "start": 2050.57,
+      "end": 2075.23,
+      "text": "okay this is something that is pretty standard i'm in a quantum gravity context which is not standard but the idea of discretizing your space-time manifold and every dynamical field living on it is standard this is lattice gauge theory is well it's field theory in a particular way of formulating it okay so but take this"
+    },
+    {
+      "start": 2075.37,
+      "end": 2103.51,
+      "text": "triangulation, this lattice, and look at the individual constituents, take them seriously and now write down a field theory that has n-body state corresponding to such building blocks and all possible n-body states corresponding to arbitrary numbers of such building blocks. So this replaces the particles or the quanta of ordinary fields on a given manifold."
+    },
+    {
+      "start": 2106.95,
+      "end": 2123.03,
+      "text": "And this is true at the dynamical level as well. Normally you have a field on a manifold whose quanta are particles on a manifold. You expand perturbatively and the elementary processes are Feynman diagrams embedded in a manifold."
+    },
+    {
+      "start": 2123.14,
+      "end": 2152.19,
+      "text": "that describe elementary processes, right? Two particles with their position or momentum scattering, bouncing off each other, or creating and annihilating new particles. If you do the same for this type of field theories, the Feynman diagrams are in one-to-one correspondence with lattices, spacetime lattices, as you would use in lattice gauge theory. But these are the diagrams, the elementary discrete processes of interaction."
+    },
+    {
+      "start": 2154.69,
+      "end": 2184.31,
+      "text": "And the Feynman amplitudes, the elementary amplitudes associated to such elementary interaction processes in these theories, take the form of lattice gravity path integrals. What you would write down on a given lattice as the discrete counterpart of a continuum path integral for the Einstein-Lilbert action, you write it in discrete on a given lattice, and it appears as the Feynman amplitude."
+    },
+    {
+      "start": 2184.97,
+      "end": 2205.79,
+      "text": "for the diagram dual to that lattice in this field theory okay these are the basic ideas now the next step again at this conceptual level at this general level is to ask okay but if these are the elementary building blocks and the elementary interaction processes"
+    },
+    {
+      "start": 2205.99,
+      "end": 2236.63,
+      "text": "where from comes space-time continuum and gravity and GR and so on? Well, the idea is that you have to look at a cold-grained description of these elementary structures and at the collective quantum dynamics. So you're literally, you're taking seriously this idea of space-time as a sort of a quantum many-body system. You have a microscopic atomic description."
+    },
+    {
+      "start": 2236.71,
+      "end": 2265.91,
+      "text": "including the elementary scattering processes, and you look for an effective continuum cost-grain description. Now, I don't give details, but they are here. You can ask. You can take an elementary building block, being a tetrahedron in Euclidean geometry, you write down the phase space, all the geometry of the system, the phase space, and you quantize it."
+    },
+    {
+      "start": 2266.28,
+      "end": 2293.4,
+      "text": "So you obtain a Hilbert space of all the possible states of a single tetrahedron. All possible areas of the triangles, all possible lengths of the edges, all possible volumes of the tetrahedron, and so on. All possible states at the quantum level of a single tetrahedron, including superpositions. It's a Hilbert space, okay? Then you use this Hilbert space."
+    },
+    {
+      "start": 2294.44,
+      "end": 2323.1,
+      "text": "You can write it in different representations. That is more technical. You can use it to construct a FOX space of tetrahydra or quantum tetrahydra. You have a single body Hilbert space. You take tensor products for n tetrahydra. And then you can superpose. You can consider all possible particle numbers as a FOX space. And you can move around states in the FOX space by field operators."
+    },
+    {
+      "start": 2323.59,
+      "end": 2350.68,
+      "text": "You have a second quantized language for dealing with that, just like any standard quantum many-body system. And you can have also operators. For example, you can consider from the classical description the volume operator for a tetrahedron at the quantum level. There was a classical expression for the geometry of a tetrahedron giving the volume. There is a corresponding operator acting on a single-body Hilbert space."
+    },
+    {
+      "start": 2350.92,
+      "end": 2381.53,
+      "text": "And then you can second quantize, and you can have an operator given by the convolutional with field operators, which gives you the total volume you can attribute to a generic ensemble of n tetrahedra by summing the contribution from each of them. It's no wonder that it is an additive extensive quantity. It's a bit like the total momentum of an n-body system. There is a momentum contribution from each atom."
+    },
+    {
+      "start": 2382.09,
+      "end": 2415.9,
+      "text": "each particle, and then there is a second quantized formula for the total momentum of the state in the analogy. Okay, so you have a second quantized language for states made out of several tetrahedra. There is a corresponding dynamical story. You can write down an action that governs the dynamics of many tetrahedra that scatter together, and it's going to be some complex scalar field with some kinetic..."
+    },
+    {
+      "start": 2416.01,
+      "end": 2439.61,
+      "text": "and some interaction term. Now, this is the formalist that I'm describing, not specific models. Are you still with me, with the general ideas? It's not that you have to believe me, but you'll see what is the points that I'm making? Okay, I hope so, but feel free to ask if the answer to my question was no."
+    },
+    {
+      "start": 2441.83,
+      "end": 2471.74,
+      "text": "Okay, and then, as I said, for models in which you have the nice discrete geometry in place, all the right data, and you encode how you geometrically glue tetrahydra together, matching the areas, matching the edge lengths, and so on in the action, the result is what I anticipated, that the Feynman diagrams look like four-dimensional lattices, while your building blocks were these three-dimensional simplices."
+    },
+    {
+      "start": 2472.07,
+      "end": 2506.62,
+      "text": "the tetrahedra, and the Feynman amplitudes can be written, if you choose the variables appropriately, as lattice gravity path integral. So you have a partition function, a Feynman expansion in diagrams, gamma, and the amplitude looks like the gravitational path integral discretized on the lattice dual to the diagram. Where from cosmology? Well, you could argue"
+    },
+    {
+      "start": 2508.07,
+      "end": 2533.02,
+      "text": "that not only you have to look for some coarse-grained description, some collective description of these quantum degrees of freedom, but cosmology should correspond to the most coarse-grained description, the one in which you basically only deal with global observables. You lose track of the local structure. It's really large-scale physics, right?"
+    },
+    {
+      "start": 2533.16,
+      "end": 2562.55,
+      "text": "So it's the total volume of the universe, the total curvature, the average curvature over all of space, I mean the global stuff. And basically that corresponds to an hydrodynamic approximation the moment you take the perspective of a quantum many-body system. You look at the most coarse-grain description and that's basically hydrodynamics. Some global quantities still dynamical, you're not in thermodynamics where you know you just have structural relations, but there is still dynamics."
+    },
+    {
+      "start": 2565.29,
+      "end": 2589.66,
+      "text": "The simplest approximation to the hydrodynamics you can take if you start from a full quantum field theory is mean field. So you have a full quantum effective action that will correspond to the full theory rewritten in terms of an effective action for a mean field from the expectation value of your field operator."
+    },
+    {
+      "start": 2591.08,
+      "end": 2625.34,
+      "text": "Computing that amounts to computing the full partition function, so solving the theory and being able to compute any observable exactly. The simplest approximation to this, which is also the most used, because you are a poor man, is mean field, in which we neglect a lot of quantum corrections. And it basically corresponds to the classical action. Now, here, before I say, I do have five more minutes."
+    },
+    {
+      "start": 2625.48,
+      "end": 2642.87,
+      "text": "Yeah, okay. I will need 10, but I will first use five on this quantum gravity story, and then I will use another five for the last part of the analog gravity suggestions. I just want to make one point clear."
+    },
+    {
+      "start": 2644.23,
+      "end": 2674.68,
+      "text": "In the following, when I connect to cosmology, I will stay at this mean field level, which by construction means neglecting all the one loop, two loop, three loop corrections present in the quantum effective action that you would derive from the full field theory. Now, the classical action is classical with respect to field operators, but it's highly quantum corresponding to the atoms or the particles. If this sounds crazy, think of classic electromagnetism."
+    },
+    {
+      "start": 2675.56,
+      "end": 2700.54,
+      "text": "A classical electric field, or the gauge potential, is the collective wave function for a coherent state of photons, which is an infinite superposition of photons. So obviously it is a classical quantity from the point of view of fields, but it's a highly quantum coherent state with respect to the quanta, the photons."
+    },
+    {
+      "start": 2701.38,
+      "end": 2728.25,
+      "text": "And this is a general point, of course, that what you mean by classical limit or classical approximation depends on the observables. For something that is classical for some observable, it's going to be highly quantum from the point of view of other observables or other states. Anyway, so let me skip this in case I will tell you more. But now we take the following. We take this..."
+    },
+    {
+      "start": 2728.39,
+      "end": 2758.78,
+      "text": "models in this tensorial group, il teori, formalism, restricting attention to those models which encode correctly the discrete geometry of the structures, the tetrahydra, the force implices, the diagrams, lattice gravity, path integrals, and so on. And then two general facts follow. The first one is that you look at this condensate wave function, the mean field."
+    },
+    {
+      "start": 2758.98,
+      "end": 2786.81,
+      "text": "And it's a complex function on a domain which you can show is isomorphic, in fact diffeomorphic, to the space of homogeneous spatial geometries, also known as mini-superspace in quantum cosmology. So the dynamical variable in this mean field approximation is going to be a function, complex function, on mini-superspace."
+    },
+    {
+      "start": 2788.74,
+      "end": 2818.68,
+      "text": "And this follows from the fact that mathematically, the space of geometries of a tetrahedron is isomorphic to the space of matrix at the point, which is the same as the space of special matrix being homogeneous. So the domain is the same as in quantum cosmology. However, other general fact, you're going to get mean field dynamics given by some equation, and the equation is going to be nonlinear because it's hydrodynamics."
+    },
+    {
+      "start": 2818.85,
+      "end": 2834.62,
+      "text": "including some self-interaction of the mean field. So it's going to be exactly a nonlinear extension of quantum cosmology because it's a nonlinear self-interacting equation for a function on mini-superspace."
+    },
+    {
+      "start": 2837.41,
+      "end": 2868.19,
+      "text": "So those of you who know about quantum cosmology will say, well, quantum cosmology, we know that you have a wave function on mini superspace resulting from quantizing the homogeneous sector of general relativity, and there is a differential operator acting on it linearly, and that is the Willard-DeVitt operator. Then you can change variables, you can do all sorts of fancy things, but that's basically the structure. Here you get a similar type of picture, but first of all, it is nonlinear, so there is a nonlinear extension."
+    },
+    {
+      "start": 2868.23,
+      "end": 2898.91,
+      "text": "And it's not the result of quantizing generativity. It's the result of coarse-graining quantum discrete building blocks and their dynamics, treated as a quantum many-body system. This is totally general. So if you want to write things in the language that I used earlier, you're going to get an equation like this. A function, depending on the scale factor and some scalar field, if you have added those degrees of freedom, satisfying some nonlinear equation."
+    },
+    {
+      "start": 2904.93,
+      "end": 2929.47,
+      "text": "And you can write down operators and ask what is the equation of motion satisfied, for example, by the expectation value of the volume operator or the scale factor in the condensate state. You had operators for the quantum tetrahedra, all sorts of geometric, discrete geometric quantities. You can ask about expectation values in such a collective state."
+    },
+    {
+      "start": 2929.77,
+      "end": 2951.9,
+      "text": "just like you try to extract equations for the total momentum of your fluid from the hydrodynamic equations. So let me skip the details. Let me just give you... You can do this for a number of observables and with all sorts of details. And what seems rather general..."
+    },
+    {
+      "start": 2952.36,
+      "end": 2969.24,
+      "text": "for a number of models at least it has been realized is that you have an expanding dynamics for the volume resulting from this coarse graining and directly from the fundamental dynamics of the theory in which the big bang is replaced by a bounce."
+    },
+    {
+      "start": 2969.41,
+      "end": 3002.49,
+      "text": "Then the universe keeps expanding, and you get the nice Friedman-like dynamics. This is the Friedman equation written with respect to a clock, a physical clock, rather than a time coordinate. And then the universe keeps expanding, and with less degree of generality, you need some additional assumption. You can also get an accelerated expansion at late times, which is intriguing, but I don't have big claims to make here. Okay, let's skip here."
+    },
+    {
+      "start": 3002.63,
+      "end": 3035.87,
+      "text": "So we learn that an effective space-time geometric cosmological dynamics can be extracted from the fundamental quantum gravity formalism in the hydrodynamic approximation. And it takes, indeed, the form of a nonlinear extension of quantum cosmology or hydrodynamics on super space. There are, of course, many, many things that are left to do from a quantum gravity point of view and also from the cosmology point of view."
+    },
+    {
+      "start": 3036.1,
+      "end": 3062.23,
+      "text": "At least I made my point that a connection that was purely at the level of mathematical physics, but was suggesting that a useful formalism for studying cosmology could be hydrodynamics on super space, is in fact realized from at least one."
+    },
+    {
+      "start": 3062.44,
+      "end": 3096.31,
+      "text": "candidate quantum gravity formalism, and is realized exactly, with all sorts of approximation, but exactly in this language. Now I conclude with the last five minutes. Good. Why this may have to do with the analog gravity simulations in condensed matter. Forget about quantum gravity. Don't totally forget about cosmology, at least as a motivation, but the formalism you can partially forget."
+    },
+    {
+      "start": 3097.7,
+      "end": 3129.34,
+      "text": "A general result, which is sort of the origin of all the field of analog gravity in condensed matter, is the following, that you can take a fluid, classical or quantum doesn't really matter for this general point, and you study fluctuations, perturbations of the fluid, waves, or quasi-particles, or phonons. Now, the dynamics of the fluid affects..."
+    },
+    {
+      "start": 3129.41,
+      "end": 3148.57,
+      "text": "obviously, I would say, the dynamics of the perturbations. If your fluid is flowing very fast or is very dense and all of that changes the way waves propagate. That's a trivial fact. What is non-trivial is that the dynamics of the perturbations, rather generically,"
+    },
+    {
+      "start": 3149.0,
+      "end": 3175.07,
+      "text": "I mean, I listed the assumptions there, but rather genetically, it takes the form of the dynamics of a complex scalar field on an effective curved geometry to which the perturbations couple. So the perturbations see an effective curved geometry, not the laboratory flat Minkowski metric in which you define your fluid system and your hydrodynamics."
+    },
+    {
+      "start": 3177.45,
+      "end": 3203.19,
+      "text": "Again, this is a fact that you get this type of field theory on curved geometry, with the curved geometry being some function of the fluid density, the fluid velocity, but in a rather general form. You can simulate black holes, you can simulate cosmological phenomena at the level of quantum fields on a curved geometry. You reproduce the geometry by engineering your fluid."
+    },
+    {
+      "start": 3203.65,
+      "end": 3215.13,
+      "text": "to have the right density the right velocity and so on so the the right effective metric is produced then perturbations will couple to that and you have a quantum field on a curved geometry"
+    },
+    {
+      "start": 3216.71,
+      "end": 3240.28,
+      "text": "And people, there's a lot of theoretical developments simulating black holes in the lab or in realistic fluids, simulating cosmological expansion and fields on an expanding universe, particle production in a cosmological setting. And there are even experiments claiming that, I think convincingly, that they actually reproduced and detected the..."
+    },
+    {
+      "start": 3240.42,
+      "end": 3272.67,
+      "text": "sonic analog of Hawking radiation and exotic semi-classical phenomena. However, the big open issue is that the gravitational dynamics of the type of generativity is not reproduced. So you can reproduce the geometry and the dynamics of fluctuations on top of the geometry, fine. But the consensus is you cannot reproduce the gravitational dynamics."
+    },
+    {
+      "start": 3273.93,
+      "end": 3298.01,
+      "text": "Why? Because there are structural limitations in the setup that I just described. The effective metric is, in fact, just a rewriting, a convenient rewriting, of the fluid density and the fluid velocity. And they are governed by the hydrodynamic equations, the Bernoulli equation and Navier-Stokes and all of that."
+    },
+    {
+      "start": 3298.05,
+      "end": 3322.11,
+      "text": "And those equations are background dependent. There is the metric of the lab on which the fluid is defined. They have preferred frames, and they have some special global symmetry, the Schrodinger symmetry that I mentioned earlier, for example, or just Galilean symmetry for your non-relativistic classical fluid."
+    },
+    {
+      "start": 3322.18,
+      "end": 3356.22,
+      "text": "And this is at odds entirely opposite to general relativity at the structural level, where you don't have preferred frames, you're background independent, you don't have special symmetries. But I've just shown you in the earlier part that in fact that is not the case, that you can take hydrodynamics and it has the same symmetries, the same dynamics of GR in the cosmological sector. Where is the..."
+    },
+    {
+      "start": 3356.42,
+      "end": 3381.34,
+      "text": "How is the contradiction resolved? The point is that you shouldn't think of the hydrodynamic, according to what I said, you shouldn't think of the fluid or the hydrodynamic equation in the system being defined on a space-time manifold, because the manifold itself has no physical meaning because of diffeomorphic invariance. In general activity, the manifold is just a convenient, redundant structure."
+    },
+    {
+      "start": 3384.33,
+      "end": 3409.53,
+      "text": "You have to think of the same hydrodynamic equation defined on the space of fields, then compute appropriate relational observables, deparameterized observables. Those are the ones that will have to satisfy, if it done things correctly, a gravitational dynamics and be matched with GR or some sector of GR if you are in specific settings."
+    },
+    {
+      "start": 3411.21,
+      "end": 3432.06,
+      "text": "If that is true, then the task to proceed around the limitations, the structural limitations of analog gravity simulations, is to change perspective. Don't try to reproduce a metric on a spacetime manifold and its dynamics, but try to reproduce the super space."
+    },
+    {
+      "start": 3432.17,
+      "end": 3447.26,
+      "text": "metric and all the right properties and the hydrodynamic equation on the super space that are needed to match cosmological dynamics like I did in the first slides."
+    },
+    {
+      "start": 3448.84,
+      "end": 3472.12,
+      "text": "If that is true, then in principle, you can try then to look at realistic fluids which have that hydrodynamic that you devised in such a way. And see if they are realistic, if you can reproduce them in the lab, if you can do experiments, and which observable in the lab will correspond in this reinterpretation to some interesting cosmological quantity."
+    },
+    {
+      "start": 3474.34,
+      "end": 3519.1,
+      "text": "So this is just to state again the four main points that I wanted to put forward in this talk. And this is to remember that we can be lucky. But even just the trifoil, which is pretty common, is pretty cool. And then it's to thank you. Thank you very much for this very interesting talk. So let's open it up for questions now."
+    },
+    {
+      "start": 3519.85,
+      "end": 3528.38,
+      "text": "Do you take the questions from Zoom? I can take the questions from Zoom."
+    },
+    {
+      "start": 3529.13,
+      "end": 3558.68,
+      "text": "thanks for the talk uh so i just want to make sure that i got the idea so you have a super space and then you have a fluid on top of the super space and this fluid is some kind of coarse-grained effect of something uh some quanta of the super space and uh what is the physical meaning of that quanta of super space what is the ontology here"
+    },
+    {
+      "start": 3561.48,
+      "end": 3597.5,
+      "text": "Okay. I'm trying to translate your question in the usual quantum many-body physics setting. How would you answer that? I mean, I give you a fluid, I don't know, I swim in a lake, and then you come to me and say, look, this is the cold-grain description of some atoms in some quantum many-body system. You even give me the quantum many-body physics textbook."
+    },
+    {
+      "start": 3598.02,
+      "end": 3628.41,
+      "text": "And then you take it, you look at it, you say, okay, yes, I see how you can reproduce the behavior of the fluid. And I'm swimming in and I'm observing and I have experience of, but what is the ontology of your atoms? Now, how do you, as a physicist, how do you answer that? As a physicist, you try to derive properties that either already detectable at the fluid level."
+    },
+    {
+      "start": 3628.58,
+      "end": 3652.35,
+      "text": "So in our analogy, in our case, it would be modifications of the GR dynamics or some aspects of the GR dynamics that you can directly trace back to the presence of these atoms. And you will say, well, their ontology is manifested in these observable effects. Or you could, so this is what I think a physicist would first do."
+    },
+    {
+      "start": 3653.25,
+      "end": 3677.66,
+      "text": "Then you can try to see if changing properties of those atoms will change radically these effects. That means that you constrain the ontology of the atoms to be of a certain type. You have to have some properties, otherwise the theory would be wrong. Your model is the wrong model of the world. At this point, the physics normally stops."
+    },
+    {
+      "start": 3679.3,
+      "end": 3708.27,
+      "text": "And then you can keep asking, okay, but what is the ontology of those atoms? But then it's not a physics question. Then what I can answer is, well, in any, then it's a very general question about models of quantum gravity or quantum gravity frameworks in which space-time, fields, and that are not fundamental. There is something else. And then I will say that you have to redefine"
+    },
+    {
+      "start": 3708.27,
+      "end": 3727.1,
+      "text": "or extend a number of notions in ontology even leaving aside the physics because they are not applicable anymore if you define distinguishability as related to localization in space or the fact that you know you can separate in space things"
+    },
+    {
+      "start": 3727.21,
+      "end": 3757.05,
+      "text": "or the space-time influence to one another. Well, that is not available. If you define existence as persistence in time of certain properties of certain systems, that is not available. Then you understand why if I try to answer your question at the purely philosophical level, I have a tough job because I don't have the categories of ontology to answer the question."
+    },
+    {
+      "start": 3757.09,
+      "end": 3794.36,
+      "text": "they have to be redefined first and then i can apply them to the new suggested structures normally i stay at the physics level but since you ask hi daniele thanks for the talk uh yeah i have a it's also a conceptual question i'm not sure it makes sense"
+    },
+    {
+      "start": 3794.73,
+      "end": 3827.67,
+      "text": "you don't hear me very well yes is this better yeah better you hear me yes yes okay perfect yeah it's a conceptual question as well so um not sure it makes sense even but like um i have some familiarity like with uh mini super space uh quantum cosmology and then you have to think about the wave function really as like describing a single universe okay"
+    },
+    {
+      "start": 3828.04,
+      "end": 3859.16,
+      "text": "So you really get into this problem of, if I do statistics with a single wave function, what is it telling me about our universe? That's contrary to ordinary tabletop quantum experiments, where you have many systems, you have an ensemble of systems, and then you do experiments, and you can look at statistics and all that. So here, if you say that your hydrodynamic approximation gives you something like..."
+    },
+    {
+      "start": 3859.85,
+      "end": 3889.82,
+      "text": "the cross-Piterewski equivalent of mini-superspace quantum cosmology do you somehow have the same worry or in the sense of how should I interpret my wave function now it satisfies some cross-Piterewski like equation and you'd also know like cross-Piterewski itself it's why it applies really to a collection of systems right a collection of bosons in your comments"
+    },
+    {
+      "start": 3889.93,
+      "end": 3916.19,
+      "text": "so so the word in short is like if you take statistical if you take averages and all that are you sure this is telling something about our universe or not or okay um so let me rephrase the question for whoever didn't hear first and then just to make sure that i understood the question so um the question was"
+    },
+    {
+      "start": 3916.97,
+      "end": 3946.11,
+      "text": "Well, first premise in ordinary quantum cosmology, the interpretation of what you're dealing with is a bit ambiguous or puzzling or some people are not convinced because you're adopting a statistical interpretation in terms of probabilities and so on for your quantum system, which is supposedly describing the whole universe. So it's unclear. Well, you mentioned just the statistical aspect. You don't have an ensemble, but there is also another."
+    },
+    {
+      "start": 3946.82,
+      "end": 3976.41,
+      "text": "aspect that is specific to quantum mechanics having to do with the quantum collapse and what does it mean to have a wave function and a born rule for the whole universe and the probabilistic distribution of outcomes of experiments given that nobody does experiments on the whole universe and the wave function probably doesn't collapse. Okay, that's one part of the story and the question was"
+    },
+    {
+      "start": 3976.49,
+      "end": 3990.07,
+      "text": "what changes in this nonlinear extension of quantum cosmology or in this Gross-Pitaesky hydrodynamic reinterpretation? Okay."
+    },
+    {
+      "start": 3990.44,
+      "end": 4011.26,
+      "text": "The answer is, okay, as in many other cases, the basic answer is I don't know, but the next to leading answer is that, well, some problems are probably of the same type because you try to take literally what is going on here and you have some state for the universe."
+    },
+    {
+      "start": 4011.3,
+      "end": 4021.85,
+      "text": "for literally here is a particular state for the whole constituents of the universe this discrete building blocks coherently superposed"
+    },
+    {
+      "start": 4021.89,
+      "end": 4047.38,
+      "text": "Collectively, they are described as this hydrodynamic equation, but you have one universe with one ensemble of building blocks, and you have a coarse-grained description of their dynamics and their physical properties. So just like you have a single Bose-Einstein condensate in your lab, in your bucket of liquid helium. Now, I've never been to a condensed matter lab, but I imagine them to have a bucket of..."
+    },
+    {
+      "start": 4047.38,
+      "end": 4052.15,
+      "text": "liquid helium on the desk that they look at and that's the experiment."
+    },
+    {
+      "start": 4052.61,
+      "end": 4078.16,
+      "text": "I suspect this is simplified, but anyway, they have a single system there that is, in fact, is composed by some super large number of atoms, but they are collectively described in a very simple manner by this Gross-Petersky equation. So I would take a very similar perspective here. You have your universe made out of many constituents and some..."
+    },
+    {
+      "start": 4078.16,
+      "end": 4094.46,
+      "text": "microscopic level of description, but collectively is described as such a condensate wave function, which is a fluid density and a fluid velocity on super space and some dynamical equation. So from this point of view, you could say it's S."
+    },
+    {
+      "start": 4094.82,
+      "end": 4111.35,
+      "text": "tricky as in quantum mechanics because you would be led to adopt a statistical interpretation like you do for fluid dynamics. There are microscopic constituents, but you have some average statistical description."
+    },
+    {
+      "start": 4112.07,
+      "end": 4135.1,
+      "text": "But you cannot really have an ensemble of such systems. You can just have an ensemble of guesses about what the system is at the microscopic level and go with that. So in this aspect, in this respect, it's very similar to quantum cosmology. This aspect, I would say, is equally puzzling or irrequire some work conceptually. On the other hand..."
+    },
+    {
+      "start": 4135.53,
+      "end": 4159.77,
+      "text": "I stress again, at this level, you don't have superposition. You don't have a Hilbert space. Your wave function is just a coarse-grained description satisfying a nonlinear equation. So there's no Hilbert space of solutions. There's no bone rule. There's no linear superposition principle for configurations of the universe in this sense."
+    },
+    {
+      "start": 4160.65,
+      "end": 4182.94,
+      "text": "So some problematic aspects of quantum mechanics applied to the whole universe at once, like in quantum cosmology, are absent here. Quantum mechanics here is applied with quantum fluctuations, entanglement, Heisenberg principle, all of that to the constituents, to the microscopic discrete building blocks."
+    },
+    {
+      "start": 4183.33,
+      "end": 4201.18,
+      "text": "And there it remains problematic, maybe as you know from the foundations of quantum mechanics, but at that level, at this cosmological level of approximation, you have really like a coarse-grained fluid nonlinear description. So it's different. Does it help, Ward?"
+    },
+    {
+      "start": 4201.54,
+      "end": 4220.89,
+      "text": "Yeah, surely, surely. Otherwise I can keep going for another 10 minutes. I would have thought by taking these expectation values and all that, you're kind of assuming some kind of form or not. Otherwise, what's the meaning of these expectation values?"
+    },
+    {
+      "start": 4221.38,
+      "end": 4251.07,
+      "text": "But these are hydrodynamic densities, right? So if you assume that you can have an ensemble of this type of system, not necessarily because you physically prepare an ensemble, but because you're dealing with a coarse-grained description of microscopic degrees of freedom that you don't touch directly, then you adopt a similar conceptual scheme. I'm not saying it's not problematic, but it's a different type of problem than in quantum mechanics."
+    },
+    {
+      "start": 4251.43,
+      "end": 4271.83,
+      "text": "And some specific aspects of the quantum mechanical challenges, like linear superposition and interference, are just absent here. Because I thought you were taking the averages also by integrating over the scale factor. Yes, but the averages are computed at the hydrodynamic level."
+    },
+    {
+      "start": 4272.71,
+      "end": 4309.59,
+      "text": "Okay, okay, okay, okay. It's really just, you know, average quantities is computed with your fluid density as you would do in a hydrodynamic. So it's more of a statistical type of interpretation, but not because there's no quantum mechanics at the fundamental level, but exactly because quantum mechanics applies to the fundamental degrees of freedom, but not at this directly at this coarse-grained level. Okay, thanks. So that's another question."
+    },
+    {
+      "start": 4311.56,
+      "end": 4336.83,
+      "text": "today i really have to tell you before you leave you have to come to shelley it's not in my group but there are i guess five or six experiments with you have a bucket i can finally see the bucket okay i suspected also that part"
+    },
+    {
+      "start": 4336.93,
+      "end": 4348.89,
+      "text": "and anyway uh what i was wondering i mean you say the non-linearity which is i guess essentially all hydrodynamics it comes from course training to me something like"
+    },
+    {
+      "start": 4349.8,
+      "end": 4376.73,
+      "text": "an approximation it's it's more mathematically step or whatever so it doesn't have to do anything with interactions now what is typically for hyperdynamics well just that due to some approximation a similarity in the equation yes well yes and no i mean in the in the gross pitaesky non-linear term"
+    },
+    {
+      "start": 4377.19,
+      "end": 4404.35,
+      "text": "is directly what corresponds to the scattering term for the atoms of the system. So it has to do with the classical result at the coarse-grained level of the fact that they interact... Well, what I'm saying is that the effective description..."
+    },
+    {
+      "start": 4405.32,
+      "end": 4420.7,
+      "text": "Yeah, so my statement is just like the Gross-Pitaesky hydrodynamic equation as a nonlinear term, which is the counterpart of the fact that the atoms are self-interacting, in fact."
+    },
+    {
+      "start": 4420.9,
+      "end": 4444.83,
+      "text": "In this case, there is a nonlinear term in the effective hydrodynamics on mini-superspace coming from the interactions of the tetrahedra, of the quantum building blocks. In this sense, it's an exact correspondence. So this nonlinear equation becomes then an equation for observables like the scale factor and so on. This equation, depending on the approximation, may have different type of interactions."
+    },
+    {
+      "start": 4446.57,
+      "end": 4464.58,
+      "text": "But in general, you expect this type of self-interactions to give nonlinear terms also in the equation for observables. It doesn't necessarily mean that localized systems at large scale in the universe have an interaction."
+    },
+    {
+      "start": 4464.58,
+      "end": 4486.11,
+      "text": "in space-time that that may not be the case i'm just talking about these global quantities like the scale factor the average richie curvature i mean this type of cosmological observables satisfying general non-linear equations and coupled that's the statement"
+    },
+    {
+      "start": 4495.14,
+      "end": 4522.06,
+      "text": "thank you very much for the nice thought um i have a similar question i mean i have two questions but one is more stupid than the other so i try to ask the less stupid one no no start with the clever clever one okay let's see how much so i hope that's a stupid one in the same direction um is somehow a certain limit"
+    },
+    {
+      "start": 4522.06,
+      "end": 4543.71,
+      "text": "Weakly interacting. There are a number of assumptions. You have to be small densities, weak interactions, and I don't remember what else."
+    },
+    {
+      "start": 4544.39,
+      "end": 4560.43,
+      "text": "It stands out just being the simplest one."
+    },
+    {
+      "start": 4560.43,
+      "end": 4585.6,
+      "text": "Well, if you just look directly at the atoms, but the most coarse grain level, the first thing you would get is the simplest state is a coherent state for the atoms, and that will give you the Gross-Pitaesky. The moment you start introducing correlations between the atoms, so they're not just superposition of product states, then you have a correction to the Gross-Pitaesky dynamics, and that is more complicated."
+    },
+    {
+      "start": 4585.6,
+      "end": 4608.4,
+      "text": "So in this sense, it stands out because the simplest thing you can write down, starting from the definition of the model for the atomic degrees of freedom, the simplest hydrodynamics you will write down is Gross-Pitaeski. In this sense, it stands out. And it's very nice to you. But it's clearly not realistic. I don't believe that any, again, I have several condensed matter physicist friends, but we tend to talk about other stuff."
+    },
+    {
+      "start": 4608.4,
+      "end": 4628.67,
+      "text": "I would imagine that nobody really believes that the atoms in a Bose condensate are actually all there with the same wave function without actual further correlations between them and modifying the product structure or the wave function for given end."
+    },
+    {
+      "start": 4628.67,
+      "end": 4662.52,
+      "text": "Exactly. So the only statement here is that, you know, a decent approximation, if God allows, of the actual ground state of the system is given by this Gross-Pitaesky dynamics. And then you start improving. Ah, let's... No, there are people who have studied also fermionic statistics, but..."
+    },
+    {
+      "start": 4662.98,
+      "end": 4685.85,
+      "text": "First of all, stuff becomes more complicated for a number of reasons. Nobody has really tried to extract the corresponding cosmology from these fermionic models. I don't know how much changes of the dynamics I discussed at the cosmological level. That I don't know."
+    },
+    {
+      "start": 4686.41,
+      "end": 4714.43,
+      "text": "And the Bosoni statistics is an assumption here. It's not really right because at the level in which we don't have the preferred space-time metric and directions and so on, we don't have the spin statistics theorem. So we don't even know whether we should use Bosoni statistics given a certain symmetry. That tool is not available. So it's purely an assumption. It's just the simplest statistics you can consider here."
+    },
+    {
+      "start": 4714.43,
+      "end": 4757.21,
+      "text": "and is compatible with all we know from the point of view of lattice gravity, the various motivations for these models. This was the clever or the stupid question?"
+    },
+    {
+      "start": 4759.3,
+      "end": 4764.35,
+      "text": "who took the Dendrolin-Grich-Bruppin theory as a fundamental theory."
+    },
+    {
+      "start": 4764.61,
+      "end": 4793.75,
+      "text": "The hydrodynamic equation we get is the Gross-Pitayevsky, assuming that you can neglect one loop, two loop, three loop corrections to the hydrodynamics."
+    },
+    {
+      "start": 4794.47,
+      "end": 4829.43,
+      "text": "and so that you are weakly interacting a small density and so on exactly the simplest if you make this approximation that you know loop effects can be neglected then you get the gross pitaesky yes then you get the gross pitaesky hydrodynamics otherwise you would have to correct it with additional terms now that's the same"
+    },
+    {
+      "start": 4830.21,
+      "end": 4843.96,
+      "text": "no it's the same i mean this is you can take a spin for model write it as a group field theory and proceed of string theory"
+    },
+    {
+      "start": 4844.13,
+      "end": 4882.36,
+      "text": "No, no, of course, of course. It's just that the language is very different, so I wouldn't know exactly how to apply the same scheme. I mean, loop quantum gravity spin forms, I can phrase them in the same formalism, in the same language, so I know what differences I have to focus on, what I should adjust. But string theory is a very different language, so I wouldn't know exactly how to translate. I have nothing against it, just that I wouldn't know how to compare. So let's have those two advance."
+    },
+    {
+      "start": 4882.6,
+      "end": 4910.71,
+      "text": "okay thanks for your talk so i want to explore the analogy a bit more with the you know psi a phi and the gross peter's equation so so what i so i was a bit confused when you were applying to ward that you don't have bond rules so my understanding was even the gross peter's equation has the bond rule yeah but bond rule would mean that"
+    },
+    {
+      "start": 4911.43,
+      "end": 4937.91,
+      "text": "You are in a certain condensate state, say, Psi A5. Measure your system, you get A with a certain probability, you get A prime with a different probability, and so on. This is not how you do hydrodynamics. In hydrodynamics, it's not what the wave function means. I mean, the wave function is just the distribution that allows you to compute hydrodynamic averages, and that's what you measure."
+    },
+    {
+      "start": 4938.89,
+      "end": 4956.38,
+      "text": "You go to a fluid, you check the average momentum, and that's the result of integrating over all possible values of the momentum for the particles with the distribution given by the condensate wave function. In that sense, it doesn't have a probabilistic interpretation for individual measurements."
+    },
+    {
+      "start": 4958.15,
+      "end": 4989.08,
+      "text": "My real question is, so you have... What was that? That was just a clarification. Just to warm me up. Okay. So my question is now... There was a tricky... There was a trap. I first relax, and then, ah, question. So now you have this... So you said like this I1, I2 to I. So you have four of them, and the cross that I... I somehow took the message to be... So you have now the nonlinear equations for the arrays, and then the original nonlinear PD for the sine. Mm-hmm."
+    },
+    {
+      "start": 4989.8,
+      "end": 5015.48,
+      "text": "is when you're suggesting that getting all the i's is equivalent to getting the side the original side yes so this i didn't get because you're i thought you lose something about side when you integrate over r so how do you reconstruct the side from the i's um so first of all is the psi plus a number of conservation laws so it's a number"
+    },
+    {
+      "start": 5015.56,
+      "end": 5032.73,
+      "text": "because the equation stands yeah some of them follow yes the so definitely it's clear that if you if you have a solution of gross p task you can get a solution for the for you can get all the eyes now you're asking the inverse problem"
+    },
+    {
+      "start": 5032.84,
+      "end": 5054.43,
+      "text": "yes so so it's not necessarily it's not that you necessarily reconstruct the psi but you reconstruct the the dynamics of observable properties of the probability distribution for observable properties"
+    },
+    {
+      "start": 5054.44,
+      "end": 5086.01,
+      "text": "and that's that but i did it's not that they checked the papers on this aspect there i trusted what i read in the papers that would make the life much easier you just solve for four functions of time couple non-linear equations and you get yeah but i'm not sure how easy that is but yes"
+    },
+    {
+      "start": 5088.74,
+      "end": 5113.75,
+      "text": "hi again yeah um this is a question about like the motivation or the embedding as you say it's like uh within quantum gravity uh models so suppose i start from with all degrees the degrees of freedom could you like motivate maybe heuristically that that you would get to this hydrodynamic picture or not or"
+    },
+    {
+      "start": 5115.69,
+      "end": 5138.2,
+      "text": "So the motivation for looking for some microstructure that is not given by the metric field? Well, let me rephrase it. Like, it's a question how to get like mini super space from full . Your work, would that be a kind of..."
+    },
+    {
+      "start": 5138.73,
+      "end": 5164.51,
+      "text": "root to that like of course this you get this gross beta right so um could you like say ah i start from full wheel of weight i do some approximations mean field layer approximations and then i can motivate ending up with okay so if i take so i take just the perspective from within quantum gravity why all this from the point of view of quantum gravity regardless of hydrodynamics and so on"
+    },
+    {
+      "start": 5165.54,
+      "end": 5198.04,
+      "text": "well i think one specific here now just for definiteness like we did a bit but it could also be wow i don't know if that exists but like full loop quantum gravity like meaning super space we know that this is an ad hoc assumption right so we know there have to be corrections to that and is there a certain recipe you can follow using mean field techniques of ordinary quantum field theory that would justify your hydrodynamic hydrodynamical modification of"
+    },
+    {
+      "start": 5198.31,
+      "end": 5207.58,
+      "text": "mini super space starting from the full real history yes the okay"
+    },
+    {
+      "start": 5208.39,
+      "end": 5236.51,
+      "text": "So if you take the perspective that quantum gravity is the result of quantizing general relativity, then your fundamental theory is going to be indeed the full Willard-DeWitt, as you call it. So you have a linear operator equation with some Hilbert Spesos solutions. And as states of the universe, your fundamental degrees of freedom are the quantum geometries, the quantum metric field up to Diffios."
+    },
+    {
+      "start": 5237.51,
+      "end": 5249.47,
+      "text": "And you may ask, okay, but if I want to go to a reduced, symmetry reduced cosmological sector, which will correspond to mini-superspace and usual quantum cosmology, how do I do that?"
+    },
+    {
+      "start": 5250.73,
+      "end": 5280.38,
+      "text": "And that is interesting mathematically, but it also required if you would like to trust the predictions of quantum cosmology, because in order to do that, you need to embed it in a more fundamental theory and see how observations will constrain the fundamental theory in this approximation. This is not the perspective I take and not the perspective I believe in."
+    },
+    {
+      "start": 5280.58,
+      "end": 5307.45,
+      "text": "The work that I discussed is motivated by the idea that the fundamental theory is not obtained by quantizing general relativity, with the same degrees of freedom turned quantum. In that context, you would have indeed the problem of a classical limit, but you would have no problem of collective dynamics or coarse graining and so on."
+    },
+    {
+      "start": 5307.53,
+      "end": 5340.19,
+      "text": "You have, in case, the inverse problem of symmetry reducing the theory to special sectors. This is the problem you are referring to. I don't know why I'm indicating the screen given that I didn't turn on the camera. But the perspective I'm adopting is the one that I tried to introduce earlier, which is you have some other degrees of freedom, which are not the metric, classical or quantum."
+    },
+    {
+      "start": 5340.42,
+      "end": 5366.39,
+      "text": "They may be quantum themselves, but you need some coarse graining, some averaging, some collective effect to produce a classical or quantum metric with or without any symmetry reduction. So I take this perspective seriously. I work in a given formula where the perspective is realized."
+    },
+    {
+      "start": 5367.11,
+      "end": 5398.68,
+      "text": "I ask what is the simplest coarse graining I can think of and what is the simplest coarse grained dynamics. I obtain this nonlinear extension of quantum cosmologies, hydrodynamics and superspace, without taking classical limits, just taking this mean field coarse graining approximation. And then it turns out that at this fully coarse grained level, it is just the variables of quantum cosmology."
+    },
+    {
+      "start": 5398.92,
+      "end": 5432.92,
+      "text": "but with nonlinear dynamics. And then I can ask how I reduced to standard quantum cosmology. When is it that the nonlinearities are relevant, when instead I can just think of a linear equation on the wave function. But it's a different type of procedure and perspective than the one that I would try to apply after quantization of general relativity. Does that help? Yeah, great. Thanks. Excellent."
+    },
+    {
+      "start": 5433.41,
+      "end": 5467.83,
+      "text": "as we are already far over a third year. So thank you all for coming. Thank you again. Thanks to the speaker. So I wish you a good Christmas holidays for those of you who I don't see again. And let's meet again in January. So the next talk is Dastamil."
+    },
+    {
+      "start": 5468.13,
+      "end": 5471.51,
+      "text": "Okay, and then afterwards we have Daniel Sudasti."
+    }
+  ]
+}

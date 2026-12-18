@@ -1,0 +1,151 @@
+1
+00:00:00,010 --> 00:00:23,420
+Let's say I roll a pair of dice and you get to bet on what number comes up. What do you choose? Well, the smart choice is seven because there are more ways for two dice to come up seven than any other number. Well, it turns out that you can apply the same logic to predicting the behavior of the universe. So, let's see how some of our most powerful tools in physics are really a game of cosmic craps.
+
+2
+00:00:28,930 --> 00:00:44,440
+Back in the 1800s, scientists were busily figuring out a series of laws to relate the crude observable properties of matter to each other. By relating things like temperature, pressure and volume in fluids, we discovered the laws of thermodynamics.
+
+3
+00:00:44,520 --> 00:01:14,270
+But the origin of these laws eluded those scientists. Things started to make a lot more sense when we realized that matter is made up of atoms and molecules, and that thermodynamic properties and laws result from the motion of those particles and their interactions with each other. Now, we can't just calculate the behavior of, say, a room full of air by applying the laws of motion to every air molecule. There are just too many of them. But fortunately, we don't need to.
+
+4
+00:01:14,470 --> 00:01:37,180
+Simply by understanding the particles motion on a statistical level lets us predict their behavior, and that's exactly what the field of statistical mechanics does. It tells us exactly why the laws of thermodynamics do what they do, but StatMech also makes some incredible predictions beyond what any 19th century physicist could have imagined.
+
+5
+00:01:37,540 --> 00:02:05,210
+It has predicted the existence of highly exotic states of matter like superfluids and superconductors, and even allowed us to know whether a star will collapse into a black hole when it dies. To get started, let's try an experiment. We have a vacuum-filled room with no gravity, and into it we blast 100 rubber balls. Each ball is small, perfectly bouncy, and is shot in at some random angle and speed.
+
+6
+00:02:05,510 --> 00:02:30,650
+The balls are small enough that they never actually hit each other, but bounce off the walls without losing any energy. They're also moving fast enough that they quickly fill the room with a bouncy death storm. Let's focus on just one of them. If we can measure the starting speed and direction, we can determine its location after a few bounces. But if we don't know these things, then that location will seem completely random.
+
+7
+00:02:31,490 --> 00:02:58,680
+In fact, if we allow enough bounces, every possible location for that ball has effectively equal likelihood. It could be anywhere in the room. But that also means that each configuration of locations for all 100 balls is equally likely. They could, by chance, all hit you in the head at the same time. Or maybe they line up in a perfect lattice. Or they could be haphazardly scattered through the room with no obvious pattern.
+
+8
+00:02:59,110 --> 00:03:22,070
+That last one seems more natural, but actually, any specific arrangement of balls is equally likely. The reason we're more likely to see a random-looking configuration is just that there are so many more room-filling random-looking configurations than there are highly patterned ones. To make this easier to see, let's divide the room into 10 boxes.
+
+9
+00:03:22,210 --> 00:03:52,950
+Spraying balls into the room is equivalent to randomly dropping them into those boxes. With 100 balls, we're much more likely to get a relatively smooth spread across the boxes versus them all landing in, say, the same box. But what if we label each ball and specify that each ball belongs to a specific box? Now the chance of every single ball randomly falling into its pre-allocated box is just as small as all the balls falling into the same box.
+
+10
+00:03:53,290 --> 00:04:17,310
+Both have a probability of 1 over the number of boxes to the power of the number of balls, 1 over 10 to the power of 100, which is a probability so small that if you randomize the balls once every second, the Milky Way supermassive black hole will have evaporated before you get the balls in their right boxes. We can use this same idea to think about the state of molecules of air in the room.
+
+11
+00:04:17,450 --> 00:04:43,960
+But now we have 10 to the power of 27 particles instead of 100, so the chance of getting any one specific configuration is staggeringly unlikely. There are also vastly more configurations in which the air molecules are roughly evenly spread through the room than there are more ordered configurations. In statistical mechanics, we call each specific configuration of balls or air molecules a microstate.
+
+12
+00:04:44,100 --> 00:05:09,180
+While the general shape of the distribution, say smoothly spread or bunched up, is a macrostate. A macrostate represents the observable properties, typically the thermodynamic properties like temperature, pressure and volume. Microstates represent hidden properties like the position of each particle, and each macrostate will correspond to many potential microstates.
+
+13
+00:05:09,700 --> 00:05:32,310
+We almost always observe the world in the macrostate that has close to the maximum possible number of microstates. We talked about this when we discussed entropy a while back. Entropy is a measure of how close your macrostate is to having maximum microstates, which corresponds to having the least amount of order.
+
+14
+00:05:32,680 --> 00:05:56,540
+Systems always tend towards high entropy. But we can use these ideas about counting states to go a lot further than entropy in the laws of thermodynamics. To realize the full power of STATMEC, we need to stop thinking about particle positions and instead think about energy, back to our bouncy balls. Let's imagine that they could also bounce off each other.
+
+15
+00:05:56,650 --> 00:06:22,520
+As they move around the room, they change position and they also change velocity as they collide, and so exchange energy with each other. We can think about their energy distribution in the same way that we thought about the distribution of positions. Divide all possible energies the balls can have into a series of energy bins. The energy distribution of the balls is just the number of balls per energy bin.
+
+16
+00:06:22,600 --> 00:06:43,510
+Just as with the positions, balls will move between energy bins as they interact. And just as with position space, over time the system will explore all possible configurations of this energy space. Each specific distribution of energies is again a microstate, while the macrostate is a particular shape of the overall energy distribution.
+
+17
+00:06:44,040 --> 00:07:11,160
+For example, these are different macrostates. And again, we're overwhelmingly likely to observe a macrostate and energy distribution that results from the largest number of microstates. The positions of the balls tended to become evenly distributed within the bounds of the walls of the room. The energies of the balls are also constrained, but in a different way. And so the distribution of energies is not flat across all possible energies.
+
+18
+00:07:11,530 --> 00:07:27,130
+The constraint is that energy is conserved. If one ball loses energy, another gains it, and the total energy of all balls always adds up to the same. There are various ways you can arrange out particles in their energy bins to get the same total energy.
+
+19
+00:07:27,170 --> 00:07:50,330
+For example, splitting them between a high and a low energy bin, or piling them all in the bin corresponding to the average energy. Each of these distributions can be built with multiple different microstates, just by swapping balls around within that basic spread. But there's a particular energy distribution that allows the most swap-in, has the most microstates.
+
+20
+00:07:50,440 --> 00:08:01,270
+It's something like this. This is the energy distribution resulting from Maxwell Boltzmann statistics, named for Ludwig Boltzmann and for James Clark Maxwell.
+
+21
+00:08:01,380 --> 00:08:31,580
+Mathematically, it looks like this. It tells the number of particles in each energy bin, and it depends on the temperature of the material. From this, we also get a distribution in particle velocities, which is called the Maxwell-Boltzmann distribution. And all of this really just comes from counting the number of ways we can randomly put balls into different energy bins. The Maxwell-Boltzmann distribution represents maximum disorder, or the highest entropy distribution of energies.
+
+22
+00:08:31,650 --> 00:08:59,230
+Just as high entropy is represented by particles filling the room in a random looking way. To give you some intuition about why it looks like this wonky bell curve rather than a flat spread, consider rolling our pair of dice. The most common number to roll is seven, and that's just because you can roll it in the most ways. Six ways, in fact. One is six, two and five, three and four, four and three, five and two, six and one.
+
+23
+00:08:59,560 --> 00:09:29,270
+Each of these number combinations is a microstate all corresponding to the same macrostate of having rolled a 7. The next most common macrostates are 6 and 8, with 5 ways to roll each, and the least common are 2 and 12 because there's only a single microstate rolling two 1s or two 6s respectively. I did gloss over something pretty important in all of this. When I was counting energy states, I acted like it really matters which order you put the balls into their energy bins.
+
+24
+00:09:29,510 --> 00:09:54,750
+That's fine if the balls represent meaningfully distinct objects, but if the particles in question are truly indistinguishable from each other, then simply swapping two particles with each other shouldn't count as two different microstates. Changing the detailed spatial configuration counts, but not just mixing around the particle labels. So that means we have overcounted the states.
+
+25
+00:09:55,240 --> 00:10:11,480
+When we count states correctly, this is the equation we get for the energy distribution. It was discovered by Satyendra Nath Bose, working with Albert Einstein in 1925, and so we call this statistical behaviour Bose-Einstein statistics.
+
+26
+00:10:11,750 --> 00:10:37,310
+Any type of particle that behaves this way is called a boson, and all bosons are a indistinguishable from each other and b able to pile up in unlimited numbers into any given energy bin. And we'll come back to that last bit. The minus one makes hardly any difference for most circumstances, so we often just use the Maxwell-Bosman formula. But when that minus one matters, it really matters.
+
+27
+00:10:37,610 --> 00:11:07,190
+For systems with extremely low energies, it leads to a huge difference in the number of particles per energy bin, making it possible to cram way more particles in the lowest energy states. This results in an entirely new state of matter, the Bose-Einstein condensate, which manifests as superconductivity, superfluidity and various other weird behaviours depending on the material. We're going to come back to Bose-Einstein condensates in more detail another time.
+
+28
+00:11:07,490 --> 00:11:30,710
+For now, we're going to wrap up with one last way of counting states that leads to wildly different behaviour. For Bose-Einstein and Maxwell Boltzmann's statistics, there's no limit to the number of particles per energy bin. But that's not true of all particle types. Some particles refuse to share their energy bin so that each energy state can only be occupied by a single particle.
+
+29
+00:11:31,330 --> 00:11:59,440
+It would be as though rolling a one on one die meant that the other die could not also roll a one. You need to count the possible states of such particles very differently, and the result is Fermi-Dirac statistics, named for Enrico Fermi and Paul Dirac, two of the founders of quantum theory. Particles obeying these statistics are called fermions. Fermions are indistinguishable, and they are restricted to one per energy bin.
+
+30
+00:11:59,440 --> 00:12:23,480
+We talked about why exactly some particles should suffer this restriction in our episode on spin statistics, but in short, particles with a quantum spin value that's half integer are forbidden from overlapping because quantum mechanics. These are fermions and include the particles that make up most of matter, electrons, protons and neutrons.
+
+31
+00:12:23,590 --> 00:12:46,650
+Particles with integer spin are bosons and include the force-carrying particles like photons. They can also make bosons out of combinations of spin-half fermions, for example, the helium-4 atom. Fermi Dirac statistics look similar to our other statistics types, but now the minus 1 from Bose-Einstein becomes a plus 1.
+
+32
+00:12:46,690 --> 00:13:02,110
+Again, this makes little difference for high temperatures, but at low temperatures things get weird. Because fermions can't all fall into the single lowest energy state, they instead fill up all of the available low energy states with one particle per state.
+
+33
+00:13:02,180 --> 00:13:28,250
+This leads to nice things like the fact that electrons in atoms can have only one electron per energy shell. Well, actually two electrons per shell because electron spin allows up to two electrons to be distinguishable from each other with opposite pointing spins. But the result is that atoms are much larger than they would be if electrons were bosons. And it's why we have chemistry and structure in this universe at all.
+
+34
+00:13:28,420 --> 00:13:49,150
+The strange behaviour of Fermi Dirac statistics also leads to some of the weirdest objects in the universe, white dwarfs and neutron stars, where all of the lower energy states are filled, resulting in what we call degenerate matter. These things are only supported from gravitational collapse by the fact that their fermions can't get any closer together.
+
+35
+00:13:49,450 --> 00:14:17,310
+And it was by using Fermi-Dirac statistics that we figured out how massive a star needed to be in order to collapse through the white dwarf phase and through the neutron star phase into a black hole. Of course, we've also talked about that previously. Okay, so that's all I have to say for now about statistical mechanics. It's all about counting. We perceive the crude properties of the universe and its details are hidden from our view.
+
+36
+00:14:17,450 --> 00:14:40,220
+But simply by counting the different hidden ways by which those crude observable properties may have come about, we gain great power in predicting how these observables will behave. By mastering the game of cosmic craps, we come to a new understanding of the origin of the physical laws as the rolling of dice hidden beneath the surface layer.
+
+37
+00:14:40,420 --> 00:15:07,480
+Before we go, I want to thank everyone who supports us on Patreon and to let you know that I did a livestream comment response for the last six episodes, including last week's. If you missed it, there's a link in the description. I also wanted to let you know about Changing Planet, a new show from PBS that explores how six of Earth's most vulnerable ecosystems, from Africa to Asia to the Arctic, are confronting climate change.
+
+38
+00:15:07,590 --> 00:15:23,030
+The first episode spotlights Australia and reveals how indigenous knowledge and the latest science combine to create innovative climate solutions. There's a link in the description and if you head over, let them know politely that Space Time sent you.

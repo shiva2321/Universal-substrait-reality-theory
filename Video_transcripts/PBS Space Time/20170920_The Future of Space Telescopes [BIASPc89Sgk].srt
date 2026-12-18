@@ -1,0 +1,139 @@
+1
+00:00:02,950 --> 00:00:22,200
+The mysteries of the universe seem limitless. However, to unlock them, we're going to need some incredible technologies to peer deeper and more sharply than is currently possible. Fortunately, the imagination and ingenuity of telescope engineers also seems to be without limit.
+
+2
+00:00:27,330 --> 00:00:55,670
+We recently talked about some of the most exciting new observatories currently being built. One of those, the James Webb Space Telescope, will succeed the Hubble Space Telescope with more than a factor of five increase in collecting area. Getting such a large telescope into space is a major challenge. And in fact, it may be difficult to go much larger using traditional mirrors. Those things are really hard to get into space in one piece.
+
+3
+00:00:55,780 --> 00:01:13,910
+Fortunately, NASA isn't constrained by traditional methods. The NASA Innovative Advanced Concepts program has some ingenious ideas for overcoming this limitation. The first big idea may revolutionize our study of terrestrial exoplanets.
+
+4
+00:01:13,990 --> 00:01:40,920
+The Kepler mission has determined that terrestrial planets, that is, rocky planets like our Earth, are extremely common and may orbit most stars in the Milky Way. But these planets are extremely difficult to directly image because they're dense and small. And in addition, because rock solidifies at a much higher temperature than volatiles like ammonia and water, terrestrial planets tend to form close to their parent star. This brings a special challenge, glare.
+
+5
+00:01:41,130 --> 00:02:08,470
+Our sun is about 10 billion times brighter than Earth. Train a distant telescope on us, and it would be overwhelmed by the sun's rays. So how can we find a terrestrial planet around a star light years away? Maybe it's simple. Blot out the star. We've done this for decades with the coronagraph, a disk inside a telescope that occults a star, blocking its light so that any planets can be seen more clearly.
+
+6
+00:02:08,810 --> 00:02:36,480
+However, there's no such thing as a perfect shadow. The wave nature of light causes it to bend or diffract around the edges of a coronagraph back towards the central optical axis. This means it's never possible to completely block the star's light. Good coronagraphs can allow detection of objects from 100,000 to a million times fainter than the central star, but nowhere near the factor of 10 billion difference between the Earth and the sun.
+
+7
+00:02:36,480 --> 00:02:41,880
+In 2005, Dr. Webster Cash proposed a successor to the coronagraph.
+
+8
+00:02:42,020 --> 00:03:09,630
+The starshade. It's actually a spacecraft outfitted with thrusters to align itself between a space telescope and a star. A starshade will be up to 50 meters in diameter and hover 80,000 kilometers in front of the telescope, assuming a 4-meter diameter telescope mirror. At that distance, the starshade acts like an artificial eclipse. The effect of diffraction would be easier to isolate than for a typical internal coronagraph.
+
+9
+00:03:09,630 --> 00:03:37,600
+But the starshade goes much further. It will not be a simple opaque disk like a standard chronograph. Instead, it'll have a flower-like shape whose cleverly calculated petal geometry is designed to diffract light away from the central axis, not towards it. The number and length of petals optimizes each starshade for a particular wavelength of light. Each of those petals is articulated to fold into a very compact
+
+10
+00:03:37,600 --> 00:03:54,070
+Bud for launch and then open up like an actual flower once in space, a bit like the James Webb Space Telescope. The main motivation for building star shades is to suppress the glare of stars enough to see the planets that orbit them.
+
+11
+00:03:54,280 --> 00:04:07,930
+Configured right, glare is suppressed by a factor of 10 billion at 50 milli arcseconds from the star. So one of these things would allow us to see Earth in orbit around the sun from 60 light years away.
+
+12
+00:04:08,260 --> 00:04:35,260
+There are a couple of thousand stars within that range and hundreds of sun-like stars, many of which certainly have Earth-like planets. With the starshade, we may soon directly observe terrestrial exoplanets with cameras and spectrographs. We'll be able to detect continents, oceans, ice caps, and cloud banks of faraway worlds. Besides Earth-like exoplanets, the starshade would also be an enormous help in studying.
+
+13
+00:04:35,260 --> 00:04:38,810
+Quasars and other high contrast phenomena.
+
+14
+00:04:38,950 --> 00:05:05,470
+The first starshade may launch with NASA's WFIRST mission in the 2020s for a budget of around $750 million and a runtime of five years. It's pricey but may ultimately save money as its beneficiary telescope will require no coronagraphs or wavefront correctors or other high-contrast compensators. Oh, and one starshade could theoretically serve multiple telescopes.
+
+15
+00:05:05,570 --> 00:05:34,100
+Diffraction is a challenge for coronagraphs. But the phenomenon is a challenge for any telescope. The edges of a telescope's primary mirror or lens also cause diffraction. This introduces an unavoidable blur. The diffraction limit defines the best possible resolution of a telescope, and it gets smaller or sharper proportional to the size of your telescope's aperture. But that's a tough trade-off. To improve resolution by a factor of two, you need to
+
+16
+00:05:34,100 --> 00:05:56,910
+Double the diameter of the scope, which means the volume and mass, roughly speaking, increase by a factor of eight. And that's a problem when you're trying to launch your telescope into space. Diffraction is expensive to deal with. But what if we could use the phenomenon to our advantage? Enter the Auragascope, another one of Webster Cash's Strokes of Genius.
+
+17
+00:05:56,910 --> 00:06:08,090
+It's a revolutionary idea to use diffraction optics to focus light instead of what we call geometric optics, so reflection or refraction like in traditional telescopes.
+
+18
+00:06:08,330 --> 00:06:37,410
+Imagine an opaque disk of 100 meters to a kilometer in diameter suspended in front of a satellite detector. Light diffracts around the disk, coming to a focus on the optical axis, where the light's wave fronts line up in constructive interference. Place some minimal traditional optics and a camera at that focus, and you have an image of the distant source that's 100 or 1,000 times better in resolution than the Hubble Space Telescope.
+
+19
+00:06:37,410 --> 00:07:05,380
+The resolution of the iragoscope is still proportional to its size, but because we're talking about a foldable plastic disk rather than a chunky solid mirror, it's possible to scale up the iragoscope in size much more easily than a regular scope. Now, there is a big downside to the iragoscope. It's also a giant coronagraph, blocking most of the light from the object of interest. All you get is the thin ring of light diffracted around the edge.
+
+20
+00:07:05,380 --> 00:07:35,260
+Although that light comes to an incredible focus, the actual amount of light you get is the same as if you didn't have a telescope at all. Ways around this are to add a large-ish lens or mirror to the satellite, but that adds a lot of mass. It's also possible to break the disk into a set of concentric rings so that you get many diffraction edges. There are challenges to bringing the light from each ring to the same focus, but fortunately humans are pretty smart, and there are ways to do this.
+
+21
+00:07:35,370 --> 00:07:55,580
+An aeragoscope in geosynchronous orbit could resolve a hamster on the surface of the Earth. Pointed outwards, it could spot a terrestrial planet at tens of light-years distance and even map the cloud structure of a gas giant, especially if you add a starshade to the aeragoscope. Because why not?
+
+22
+00:07:56,170 --> 00:08:20,260
+One of the most powerful uses of the iragoscope is in X-ray astronomy. X-rays have such short wavelength that telescope mirrors have to be astoundingly smooth to reflect them cleanly. A mirrorless iragoscope avoids this problem. In this case, the disk would have to sit thousands of kilometers in front of the detector. So it would be an independent spacecraft, just like the starshade. However,
+
+23
+00:08:20,260 --> 00:08:32,790
+You'll be able to see x-rays right down to the event horizons of supermassive black holes in distant galaxies. And now for something completely different. This one from Dr. Marco Quadrelli at JPL.
+
+24
+00:08:33,000 --> 00:09:01,780
+We've just seen ways to forgo heavy glass mirrors and lenses, but what if we could ditch the giant disks and support structures too? The future could lie in orbiting rainbows, an idea as creative as it sounds. Inspired by how water droplets focus light into colorful arcs across the sky, scientists have proposed we use photon pressure to suspend a cloud of tiny reflective particles in Earth's orbit, a laser-confined glitter cloud, if you will.
+
+25
+00:09:01,780 --> 00:09:26,710
+The particles would be fractions of a millimeter in size, small enough that commercial lasers could corral and shape the particles into an effective mirror or lens. Scientists could expand the aperture to tens of meter in diameter. But on launch, it fits into a small box. And there's literally nothing to break during that launch. The pile of shiny grit is already as broken as it can get.
+
+26
+00:09:26,730 --> 00:09:48,570
+The immediate question is how can such a disordered granular material create a clear image? Tests of glitter-coated lenses show they're inherently noisy. But scientists can counter this by taking multiple exposures of the same target and then use advanced algorithms to combine the images and remove speckle.
+
+27
+00:09:49,060 --> 00:10:17,790
+Results probably won't top those of the magnificent star shade and aragoscope, but the orbiting rainbow is cheap. It may be possible to launch multiple such telescopes that have several times the light-collecting power of the Hubble Space Telescope. NASA has some brilliant plans to overcome the limitations of traditional space-based telescopes. What once seemed like fundamental limits to our ability to observe the universe
+
+28
+00:10:17,790 --> 00:10:42,040
+And now being overcome by some incredible human ingenuity. As we launch our new observatories, our vision will become keener, allowing us to peer more sharply and to ever greater depths into space time. I want to take this opportunity to thank all of our Patreon supporters. Your contributions, no matter how small, really help keep the show running.
+
+29
+00:10:42,180 --> 00:11:11,260
+And a very special thanks to Dean Fuqua for supporting us at the quasar level. Dean, when the first orbiting rainbow is launched and that sparkling glitter cloud is thrown into the universe, we will consider it to be a celebration of your great generosity. Huzzah, Dean. Last week, we talked about the tantalizing rumor that the LIGO observatory had detected gravitational waves from the merger of a pair of neutron stars. Let's see what you guys had to say.
+
+30
+00:11:11,530 --> 00:11:32,630
+Kai Widman would like to know what would happen if a black hole merges with a neutron star. Well, the black hole would win, for one thing. The neutron star would be tidally disrupted when it got very close to the black hole, producing a blast of observable radiation. After that, everything that wasn't ejected in the blast would be eaten by the black hole.
+
+31
+00:11:32,810 --> 00:12:00,150
+Nicholas Martino asks whether gravitational waves are redshifted by the expansion of the universe. Yeah, they sure are. They have to travel along the same spacetime fabric as light waves, after all. I mean, they're waves in that fabric. So stretch out the fabric, and you stretch out its waves. Feinstein 100 asks whether a black hole forming in the death of a massive star first goes through a neutron star-like phase.
+
+32
+00:12:00,290 --> 00:12:26,490
+Well, in a way, yes, but it's never actually a neutron star. The final phase of the core of such a star is a giant ball of nickel and iron, held up briefly by electron degeneracy pressure. Basically, the electrons are crammed as close together as quantum mechanics allows. That support gives way when pressure rams electrons into protons in the nuclei to turn them into neutrons.
+
+33
+00:12:26,570 --> 00:12:42,300
+As this happens, the stellar core succumbs to the gravitational crush and collapses incredibly quickly. During that collapse, the core looks more and more like a neutron star, basically a giant ball of neutrons with the density of an atomic nucleus.
+
+34
+00:12:42,660 --> 00:13:09,070
+While neutron stars halt this collapse when they hit neutron degeneracy pressure, the most massive stars don't manage to stop before the core is smaller than its own event horizon, forming a black hole. So it's reasonable to imagine that neutron star-like conditions exist extremely briefly before the event horizon forms. But after that, the neutrons themselves will disintegrate into quarks.
+
+35
+00:13:09,070 --> 00:13:36,830
+And then who knows what as the core continues to collapse towards the singularity. Galicki-Bahn wants to confirm that the gold in their ring may have been created in the collision of two neutron stars. Well, we can't say for certain yet, but it is looking very possible. And if not merging neutron stars, then it was likely a supernova explosion. So yeah, your ring was forged in the death of a star or the birth of a black hole. Who needs Mount Doom?

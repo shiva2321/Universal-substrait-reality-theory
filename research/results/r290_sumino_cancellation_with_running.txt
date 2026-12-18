@@ -1,0 +1,71 @@
+
+==============================================================================
+A. alpha(mu) between m_e and m_tau and the three targets 4 alpha(m_i)
+==============================================================================
+  mu (MeV)     alpha^-1 (leptons + BP hadronic)    alpha^-1 (r266: leptons + constituent quarks)
+      0.511          137.0360                          137.0360
+      5.000          136.7288                          136.5520
+    105.658          136.0676                          135.9046
+    500.000          135.3795                          135.0979
+   1776.930          134.2458                          133.9266
+  alpha(m_tau)/alpha(m_e) - 1: BP +0.0208   r266 +0.0232
+  targets 4 alpha(m_i) for i = e, mu, tau (BP): [0.029189 0.029397 0.029796];  ratios to tau: [0.97964 0.98661 1.     ]
+  so alpha_F^(ii)(M_ii) must be 1.34 % lower at M_22 and 2.04 % lower at M_11 than at M_33.
+
+==============================================================================
+B. The family coupling between M_11 and M_33, and the b_lo it would need
+==============================================================================
+  M_ii (TeV) = [  3.392  48.769 200.   ]   ln(M_33/M_ii) = [4.077 1.411 0.   ]
+  required running slope: for alpha_F^(ii)(M_ii) = 4 alpha(m_i) the effective b between consecutive scales is
+    between e and mu: b_req = 0.57   (QED beta coefficient there b_Q ~ 1.14, half of it needed because M ~ sqrt(m))
+    between mu and tau: b_req = 2.03   (QED beta coefficient there b_Q ~ 4.06, half of it needed because M ~ sqrt(m))
+  natural b_lo from the family-charged fermions of lepton i: A_ii couples to (nu_L, e_L) and e_R of flavour i with charge g_F/sqrt2:
+      b = (2/3) sum_Weyl q^2 = (2/3)(1/2)(2 + 1) = 1.00   (plus scalars: small and unknown)
+
+==============================================================================
+C. Delta Q = Q(pole) - Q(bare) over (eta, b_lo)
+==============================================================================
+  measured Q = 0.6666645 +- 5.1e-06; if the bare masses satisfy Koide exactly, Q(pole) = 2/3 + Delta Q must equal the measured Q: pull = (2/3 + dQ - Q_obs)/sigma
+  pull for alpha_F(M_33) = 4 alpha(m_tau) (1 + eta):
+      b_lo \ eta   -0.020   -0.010   -0.005   -0.002   +0.000   +0.002   +0.005   +0.010   +0.020
+       -7.00         +5.8     +8.3     +9.6    +10.3    +10.8    +11.3    +12.0    +13.3    +15.8
+       -3.00         +1.3     +3.7     +4.9     +5.6     +6.0     +6.5     +7.2     +8.4    +10.8
+        0.00         -1.9     +0.4     +1.5     +2.2     +2.7     +3.2     +3.8     +5.0     +7.3
+        0.67         -2.6     -0.3     +0.8     +1.5     +2.0     +2.4     +3.1     +4.3     +6.6
+        1.00         -3.0     -0.7     +0.5     +1.2     +1.6     +2.1     +2.8     +3.9     +6.2
+        1.50         -3.5     -1.2     -0.1     +0.6     +1.1     +1.5     +2.2     +3.4     +5.6
+        2.20         -4.2     -1.9     -0.8     -0.1     +0.3     +0.8     +1.5     +2.6     +4.9
+        3.00         -5.0     -2.7     -1.6     -1.0     -0.5     -0.1     +0.6     +1.7     +4.0
+  (pull in units of the measurement precision; |pull| < 1 passes, < 3 is tolerable)
+  best eta and 1-sigma / 3-sigma window width in eta for each b_lo:
+      b_lo = -7.00: best eta = -0.0437,  |pull|<1 for eta within +-0.40 %
+      b_lo = -3.00: best eta = -0.0254,  |pull|<1 for eta within +-0.42 %
+      b_lo =  0.00: best eta = -0.0116,  |pull|<1 for eta within +-0.43 %
+      b_lo =  0.67: best eta = -0.0086,  |pull|<1 for eta within +-0.44 %
+      b_lo =  1.00: best eta = -0.0070,  |pull|<1 for eta within +-0.44 %
+      b_lo =  1.50: best eta = -0.0047,  |pull|<1 for eta within +-0.44 %
+      b_lo =  2.20: best eta = -0.0015,  |pull|<1 for eta within +-0.44 %
+      b_lo =  3.00: best eta = +0.0022,  |pull|<1 for eta within +-0.45 %
+  residual flavour spread of F_i (e, mu, tau) at the eta that zeroes the e-tau difference, for each b_lo (window: ~1.3e-4):
+      b_lo = -7.00: eta* = -0.0773; F_mu - mean(F_e, F_tau) = +4.85e-04;  pull of that configuration = -8.3
+      b_lo = -3.00: eta* = -0.0421; F_mu - mean(F_e, F_tau) = +2.43e-04;  pull of that configuration = -4.0
+      b_lo =  0.00: eta* = -0.0144; F_mu - mean(F_e, F_tau) = +5.96e-05;  pull of that configuration = -0.6
+      b_lo =  0.67: eta* = -0.0081; F_mu - mean(F_e, F_tau) = +1.83e-05;  pull of that configuration = +0.1
+      b_lo =  1.00: eta* = -0.0050; F_mu - mean(F_e, F_tau) = -2.13e-06;  pull of that configuration = +0.5
+      b_lo =  1.50: eta* = -0.0002; F_mu - mean(F_e, F_tau) = -3.31e-05;  pull of that configuration = +1.0
+      b_lo =  2.20: eta* = +0.0065; F_mu - mean(F_e, F_tau) = -7.65e-05;  pull of that configuration = +1.8
+      b_lo =  3.00: eta* = +0.0143; F_mu - mean(F_e, F_tau) = -1.26e-04;  pull of that configuration = +2.7
+
+==============================================================================
+D. What it costs, and side checks
+==============================================================================
+  after tuning eta to match e and tau, the mu lepton still sets a window in b_lo:  |pull| < 1 for b_lo in [-0.30, 1.40], |pull| < 3 for [-1.00, 3.20]
+  the natural fermion-only value b_lo = 1.0 gives pull +0.5 at its best eta; b_lo = 0: -0.6; b_lo = -7 (non-abelian-like): -8.3
+  Cost in bits: eta must sit in a window of +-0.44 % ('1.3 in scale', E273) AND the family running below M_33 must follow the QED vacuum
+  polarisation profile (b_req ~ 0.7 for e-mu, ~2 for mu-tau) within the width above.  If the second condition is met only by luck it adds
+  -log2(window / plausible range of b_lo ~ 10) bits:
+      window 4.20 out of ~10 -> 1.3 bits (3-sigma) on top of E273's 2 to 6 bits
+  two-loop QED mass anomalous dimension: ~ (alpha/4pi)^2 x (3 - 20 n_f/3 ...) per e-fold = 2.4e-06 x 8.15 e-folds = 1.9e-05 in F spread (window 1.3e-4): negligible (dQ ~ 7.8e-07).
+  lightest family boson A_11: M_11 = 3.39 TeV, couples to e with g_F/sqrt2 = 0.433 (L +, R -): effective contact scale
+      Lambda_eff = M_11 sqrt(4 pi)/(g_F/sqrt2) = 28 TeV, against LEP-2 e+e- contact limits of order 10-25 TeV (typed from memory, crude):
+      passes narrowly; M_33 below about 180 TeV would be in tension.  (E273 only bounded the off-diagonal bosons from mu -> 3e.)

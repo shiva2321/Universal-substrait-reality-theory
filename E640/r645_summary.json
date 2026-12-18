@@ -1,0 +1,102 @@
+{
+  "lattice_1d1d": {
+    "ok": true,
+    "cross_comm": 0.0,
+    "norm_A": 0.9999999999999991,
+    "norm_B": 1.0000000000000007,
+    "ts_foliation_err": 0.0,
+    "S_vac_sgn": 0.057791865394196784,
+    "S_bell_2p": 2.8284271247461903,
+    "log_neg_vac": 0.0
+  },
+  "res_1d": {
+    "1+1D Bare m=0": {
+      "max_sp": 0.0,
+      "ccr_err": 5.171772498727766e-15,
+      "cross_comm_mean": 0.0,
+      "cross_comm_max": 0.0,
+      "S_bell_mean": 2.8284271247461907,
+      "S_bell_sd": 4.440892098500626e-16,
+      "E_N_mean": 0.0,
+      "SSEE_raw": 15.065391732825683,
+      "SSEE_trunc": 5.338501591645669
+    },
+    "1+1D Massive m=2.0": {
+      "max_sp": 0.0,
+      "ccr_err": 2.0834359422486174e-15,
+      "cross_comm_mean": 0.0,
+      "cross_comm_max": 0.0,
+      "S_bell_mean": 2.8284271247461907,
+      "S_bell_sd": 4.440892098500626e-16,
+      "E_N_mean": 0.0,
+      "SSEE_raw": 15.061496590710709,
+      "SSEE_trunc": 5.333947759221635
+    },
+    "1+1D Smeared N_s=10 (causal)": {
+      "max_sp": 0.0,
+      "ccr_err": 2.1488764070331748e-15,
+      "cross_comm_mean": 0.0,
+      "cross_comm_max": 0.0,
+      "S_bell_mean": 2.8284271247461907,
+      "S_bell_sd": 4.440892098500626e-16,
+      "E_N_mean": 0.0,
+      "SSEE_raw": 17.833250318300465,
+      "SSEE_trunc": 6.7639277673103635
+    },
+    "1+1D Acausal Gaussian (CONTROL)": {
+      "max_sp": 0.04999412199399268,
+      "ccr_err": 5.404100561236725e-15,
+      "cross_comm_mean": 1.0796703988606076e-05,
+      "cross_comm_max": 2.6167985369284908e-05,
+      "S_bell_mean": 2.8284271245321744,
+      "S_bell_sd": 2.2416091074920075e-10,
+      "E_N_mean": 0.0,
+      "SSEE_raw": 20.605955686079167,
+      "SSEE_trunc": 5.355730848681059
+    }
+  },
+  "res_3d": {
+    "3+1D Scalar Bare m=0": {
+      "max_sp": 0.0,
+      "ccr_err": 3.136235105327851e-15,
+      "cross_comm_mean": 0.0,
+      "S_bell_mean": 2.8284271247461907,
+      "E_N_mean": 0.0,
+      "SSEE_raw": 9.692479688197352,
+      "SSEE_trunc": 9.259336348104195,
+      "n_valid": 20
+    },
+    "3+1D Scalar Massive m=2.0": {
+      "max_sp": 0.0,
+      "ccr_err": 3.1251382511663605e-15,
+      "cross_comm_mean": 0.0,
+      "S_bell_mean": 2.8284271247461907,
+      "E_N_mean": 0.0,
+      "SSEE_raw": 9.692496517045644,
+      "SSEE_trunc": 9.259411946730712,
+      "n_valid": 20
+    },
+    "3+1D Scalar Smeared N_s=10": {
+      "max_sp": 0.0,
+      "ccr_err": 2.905474155987198e-15,
+      "cross_comm_mean": 0.0,
+      "S_bell_mean": 2.8284271247461907,
+      "E_N_mean": 0.0,
+      "SSEE_raw": 9.348260805335318,
+      "SSEE_trunc": 8.934717299510856,
+      "n_valid": 20
+    },
+    "3+1D 2nd-Order Dirac K_N": {
+      "max_sp": 0.0,
+      "ccr_err": 3.166070383740577e-15,
+      "cross_comm_mean": 0.0,
+      "S_bell_mean": 2.8284271247461907,
+      "E_N_mean": 0.0,
+      "SSEE_raw": 9.692615550478106,
+      "SSEE_trunc": 9.259503001386854,
+      "n_valid": 20
+    }
+  },
+  "ssee_slope_raw": 1.2773006695913596,
+  "ssee_slope_trunc": 1.021074608144078
+}

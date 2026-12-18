@@ -1,0 +1,123 @@
+Title: Maxime Jacquet (Université Paris Sorbonne) – Polariton hydrodynamics for analogue gravity
+Channel: New Horizons in Analogue Gravity
+URL: https://www.youtube.com/watch?v=ReLV9RKwP3o
+Video ID: ReLV9RKwP3o
+Duration: 29:20
+Language: en (transcribe) | Model: large-v3-turbo
+========================================================================
+
+Okay, I think that's time to start the last session of this workshop. And the first speaker is Maxime Jacquet. Yes, so please. Hi, everyone. So I will be telling you about polarity and hydrodynamics for analog gravity. And today, really, I am only the voice of a larger group. And so I'm working for Alberto Hamot, Quentin Glorieux, and Elisabeth Jacobino in Paris. And the work that I'm going to present is done in close collaboration with Jacopo Carusotto.
+
+And really all of the simulations and so on that I'm going to show today have been done by Yuhao Liu, who is doing his master's project with us. Okay, so polaritons, I think, is one of the systems which we haven't heard of during this meeting so far, but Jeff has mentioned them yesterday. And the reasons why we are interested in doing analog gravity with polaritons is that simply we know how to observe quantum effects very well in these systems. And also by changing the cavity sometimes or also...
+
+by changing the beam with which we pump the cavity, we can go from one dimensional to two dimensional systems in spatial dimensions. And that's very interesting to us because we can therefore use this platform with very little efforts and go from different... physical settings. Also, I would like to highlight this experiment that was done in 2015 in the group of Alberto Amo and Jacqueline Bloch and it was led by Nguyen. In that experiment, they demonstrated how to make a horizon.
+
+But then this experiment wasn't followed up by any sort of scattering observation. And I think that throughout this talk, it will become clear why that is. And also one running theme of this presentation is that polaritons can, or the polariton system can sort of very easily be compared with the Bose-Einstein condensates, the atomic Bose-Einstein condensates.
+
+And this comparison, of course, has its limits, hence the red question mark. And this will be something which I come back to during the presentation. All right. So today, I want to first tell you about polaritans in micro-cavities. So I think polaritans are not very famous in narrow gravity, so I will take some time to tell you what's actually going on in these systems. So what we have is...
+
+is a semiconductor. It's a quantum well made of helium-ganium arsenide, for example, in our setups. What we do is that we pump this semiconductor, these quantum wells, with a laser beam, a coherent laser beam. That can be continuous wave excitation or it can also be pulsed. Today, I will talk only about continuous wave excitation. When the semiconductor is pumped by the laser beam,
+
+The light couples with a particle or a quasiparticle that's already living in the quantum waves, that is holes, electron pair holes. Via this coupling, we create what are called polaritons. In that sense, polaritons are really mixed exciton-photon states.
+
+So they inherit some properties from both of their parent particles. So for example, from photons, they can be confined inside the cavity. So we put this semiconductor layer, these quantum waves in between two distributed rag mirrors, which confine the photons inside the cavity. And when the photon exceeds the cavity, we can observe it very easily in real as well as in reciprocal space, which allows us to...
+
+where you make all sorts of measurements, including phase by interferometry. And what's nice is that these photons, as they interact with the excitons and from the polaritons, really they give rise to a very strong nonlinear refractive index. So there is some K3 care K3 nonlinearity inside the cavity in the semiconductor. And therefore polaritons are Bosons that interact with one another. So when we pump the cavity with a certain with a certain photon take away as a sort of effective mass and as it interacts with
+
+with the exciton in the strong coupling regime, polariton branches will form. And as a function of the frequency, so how far detuned we were initially, we will get more or less photonic or excitonic content in our polaritons. And in the experiments that I'm going to talk about today, and the simulations I'm going to talk about today, we are mostly working with the lower polariton branch.
+
+Alright, so this is this branch here. That's the result of light and matter interactions and What's very interesting about polaritons is that if you write out their wave function you find out that it looks a bit like a Gross-Pitaevsky equation that we know from the Bose-Einstein condensate. So here is one first contact point. It has these two additional terms here, which represents the fact that really this system is driven dissipative. As I said, we have light that enters the cavity and that then exceeds the cavity. So the system is not...
+
+contained its driven dissipative system. One very interesting thing that we can do is that we can make those polaritons behave like fluids. We can study the hydrodynamics of polaritons inside the cavity. The way we do this is usually by studying the Gros-Pitevsky equation in a linearized way. As we have seen earlier today in David's talk and also yesterday, for example, in Ted's talk.
+
+we basically study small excitations which we call Bogolibov excitations on top of the polariton fluid and what we find when we do this linearizing game is that Bogolibov excitations follow a wave equation with a certain dispersion and that's the dispersion I plot here as a function of the flow speed of the polaritons inside the cavity.
+
+If the polar items go slower than the speed of sound in the cavity, then this is what the dispersion relation looks like with positive frequency branches and negative frequency branches. If now the polar item flow is made to go at supersonic speeds, there will be a Doppler effect whereby some branches change shape and in particular, this red branch here is pulled up to positive frequencies.
+
+This is all very, very well explained in Jacopo's review of modern physics and I really encourage you to have a look at it. One thing that happens with the polaritons when they are going subsonically is that we can make them behave like superfluids. In fact, the polariton density, which is proportional to the square of the wave function, has a bi-stable relation to the intensity with which we pump the cavity.
+
+If we work in this regime here of the bay stability at the upper left, we can get superfluidity. This is what is shown in these diagrams here. If we look on the left-hand side, what we see is really an image of the cavity. We simply collect the light that's coming out of the cavity. We pump the cavity with a Gaussian beam, hence the general shape here. This beam has an incoming angle.
+
+whereby the flow of polaritons has a preferred direction from the right to the left. It impinges on a small defect here at the center of the image. When the power is low, so when we are at the bottom of this curve here, we see that there are some undulations that form before the defects because of reflections on the defect. But then if we increase the power and come to this point here in the
+
+in the bistalidity curve, what we see is that the fringes, really the undulations, disappear. So, there is no more undulation, no more partial reflection at the defect, which means that we have obtained superfluidity. This is when the flow speed is subsonic. These experiments here, they are taken from PhDs from the group in 2012, but there is also some interesting explanation of this in a recent review that people in the group have written. If we have polaritons that behave as a superfluid, we can really think of them as fluid of light and this can be useful for analog gravity.
+
+I don't want to bore you out with the maths that have been shown to us already many times during the meeting, but I want to point out, to highlight a paper here which was written by the group in Clermont-Ferrand, by Solnitschkoff and Malpresch. In 2011, what they realized is that these polar atoms, they naturally exhibit an event horizon for the sound waves. Here...
+
+This is very well explained. We have the density of polaritons that decreases as we go away from the center of the pump. We pump with a Gaussian beam, for example, and as we go away from the center of the pump, the polariton density decreases. The speed of sound is proportional to the polariton density, so it decreases with the polariton density.
+
+On the other hand, the flow velocity of the polar atoms, which is shown in red dashed here, is proportional to the phase of the polar atoms. Roughly speaking, it increases when the polar atom density decreases. Naturally, as we go away from the center of the pump, there will come a point at which the flow velocity of the polar atoms equals the speed of sound in the medium.
+
+After that, the flow velocity of the polaritons will be supersonic. Naturally, we have horizons that arise in polariton systems. This is a very useful tool that we can use to try and observe effects like that. Of course, the metric that I write here can be generalized to higher dimensions. For example, we could obtain the vortex flow like Silke's experiments.
+
+Okay, but what I want to talk about today is really one-dimensional flows. So, again, we have our sample with the quantum waves here shown in yellow in the middle, and I pumped the sample with a Gaussian pump, with a Gaussian beam. This beam has a small angle, a small k, whereby the flow of the polaritons is in this preferred direction along increasing y.
+
+Here again, I plot the flow velocity of the polar item in blue and the speed of sound in orange. On the right-hand side, I zoom simply around the horizon, around this crossing point. We see that this crossing point is not very sharp. Really, the flow velocity of the polar items, it doesn't increase very, very fast at this horizon. There is this idea that
+
+the sort of the rate of change of the flow velocity at the horizon gives you the temperature of the harking emission or in other words the intensity of the signal. So what this tells us is that if we naturally let the polaritan density decrease and we see the related increase in the flow velocity from sub to supersonic we will not get a very high harking temperature. And this is basically what the group of Jacopo-Carrou-Soto calculated in 2012.
+
+in a paper, I think most of the work was done by Dario Gerace at the time. And so what they suggest is to use this polarite and wire, but to etch a small defect in the wire, on perpendicular to the wire, which will very... sharply modulate the density of polaritons. So here, I plot the density of polaritons. And what do we see? We have a Gaussian pump that's centered at a certain position. And a bit away from the center of the pump, we have a defect. And as we see,
+
+the defect really strikingly modifies the shape of the polar atom density. This is very well reflected in the velocities. Again, we have the flow velocity of the polar atom in blue and the velocity of sound in orange. What we see is that at the point where the defect is situated, there is a sharp, very sharp increase in the flow velocity of the polar atoms. I zoom in.
+
+on the right-hand side and we see that we have a much better gradient now than we had before. So, this idea by Jacopo and Dario to etch a defect here seems to be working very well. This is the experiment that was run in the group of Jacqueline Bloch and Alberto Amo and at the time they measured really a subsonic and a supersonic flow here and they could prove that they had a horizon. So why did they not observe?
+
+really the scattering of waves then at this horizon. And that's a question that I really don't have a real answer to, but I think I have a hint. And so I'm going to show you some simulations of the spontaneous emission at this horizon. So this simulation is run. So this is a numerical simulation. It's a truncated linear approximation. The code was written by someone in Jacopo's group.
+
+and it's run here for us by Yuha Wu. And again, we use this idea from Jacopo and collaborators to measure the density correlations across the horizon. So what does that mean? Well, as we've heard many times today, we have this dispersion relation on the left-hand side of the horizon here. On the left-hand side of the horizon, we have a subsonic flow. On the right-hand side, we have a supersonic flow. And so...
+
+we will have scattering of incoming waves into outgoing waves. And this was very well explained by Mathieu. So I'm just going to jump to the conclusions. What we are interested in is this channel from U out to D to out. U out is the positive norm mode that propagates in...
+
+in the upstream region against the flow whereas D2 out is a negative norm mode which propagates in the downstream channel together with the flow. So both of them propagate away from the horizon in their respective region. And they have a given group velocity and they will carry some energy and this is this energy that we see the correlations of here. So of course they are phonons and what we see here are density fluctuations. That's how we can understand phonons in a sense.
+
+And we see a small trace here, this blue trace, which seems to correspond to this U out D2 out channel. And you also see some dashed straight lines. And these dashed straight lines are the sort of predictions that you could make for the various features of emission from the horizon if you did not take dispersion into account.
+
+And if you do that, you realize that really a dispersion-less model doesn't really tell you much about the experiment that you're trying to run. So what you have to do is really to take dispersion into account and then you get a much better agreement between your theory curve and the numerical simulations that you obtain. Now, like Mathieu did and also like Jeff did in his experiment, we would like to know what really is the signal that we are going to see.
+
+What we do is that we run along the feature that's of interest and we look at the averaged correlations that we get. This is the shape we get. Again, it resembles very much what Mathieu calculated for the Bose-Einstein condensates in atoms. The interesting features here are the fact that this is relatively wide. In fact, it's wider than if there were no dispersion. Also, there is some asymmetry. This asymmetry can be understood.
+
+first from the dispersion and also from those undulations that we see here. Looking at Mathieu's plot, we see that there are some undulations in the figure, in the traces of correlations. We see the same undulations here. I don't really understand them very well, but if you ask Nikola Pavlov what he thinks about them, he will tell you that they look like airy figures. I'm not sure they really have to do with dispersion per se.
+
+But he would say that they have to do with areas. Two important points here. The first thing is that we have a driven dissipative system. And Renault, among the many things that he showed together with collaborators always, was that in a driven dissipative system, there will always be an incoherent bath of finance in the input state, which means that These incoherent phonons will scatter at the horizon and they will create some noise into my signal. This is not taken into account in the simulations.
+
+Also, in Matthieu's and Nicolas' recent paper, they show that from such a plot, we cannot really infer that there is spontaneous emission. Indeed, if we increase a tiny bit the temperature of the atomic Bose-Einstein condensate, we get a curve which is difficult to tell whether the points match more the yellow curve or the red curve, the red curve being for zero temperature or the yellow curve for higher temperature. It's difficult to tell from such curves that we really have spontaneous emission.
+
+both because of the temperature problem and also because of this bath which is not taken into account. So the proposal that we have is to really use a measure of entanglement to tell what's the entanglement in the system. Okay, thank you very much.
+
+Here, I'm switching to a slightly different system because that's what I studied before, but this measure of entanglement that I'm going to talk about today, which is the logarithmic negativity, could be used to assess the entanglement content of the correlations. This is really what I want to tell you about. Again, I have a system in which I have some amount of dispersion. There are various modes that can
+
+that can oscillate on either side of the step in the refractive index here. What I try to see is the amount of correlations that I get as a function of the frequency here, when I go upwards in this diagram, and the amount of correlations in between those various modes. In fact, there are more modes in the system, but the main modes are shown here.
+
+They are the main players always. What we see is that as a function of frequency, we have various correlation figures. When we have a horizon, for example, here, we have a very strong correlation between the mode that's propagating away from the horizon and the mode that's propagating inside the horizon. That's quite good. What's the entanglement content? We calculate that by the logarithmic negativity.
+
+and we find a pretty good relationship between the entanglement content and the correlation coefficient. However, if we plot this relationship between the entanglement content and the correlation coefficient, we find that we don't really have a strictly speaking linear relationship. In fact, if we now plot exactly the same value on the log-log scale, we see that for low correlation coefficients,
+
+the entanglement content can be pretty much anything from varying over two orders of magnitude or something like that so measuring correlations don't really tell you about entanglement that's a very important message to take home and so we will need to do both when we want to when we want to run such an experiment we will need to measure the correlations and we will need to measure the entanglement as well one doesn't give the other very linearly for any dispersive system
+
+And this is one of the messages that I want you to take home today. So what I wanted to tell you is that really we can set up horizons in polar atoms in micro cavities and that these horizons, they will emit by the Hawking effect and they will emit in pairs. And these pairs, they are correlated and perhaps even entangled. However, there is still a lot of work to be done before we can run such an experiment. The main reason is this number that's hidden here.
+
+which is 10 to the minus five. That's the intensity of the correlations that we could see, the amplitude of the correlations. That's very low. Jeff will be able to tell us better, but I think that in his experiments, so we are sort of two orders of magnitude worse off with our polaritons. However,
+
+what we could do is that we could measure them in k-space as was done for example I mean as was proposed in one of Nicolas papers we could measure those spontaneous emission in k-space and we could also stimulate the emission this was studied by the experiment where we use this setup and instead of letting the vacuum scatter on the horizon we also send a probe which with a certain amount of energy
+
+Then we could observe the correlations as was done for example in German's group in 2016. Another thing that's very interesting and that was shown by Elizabeth when she gave the first talk on polar items in a long time is that we can also go from one-dimensional geometries to two-dimensional geometries.
+
+By going back to a sort of rectangular cavity and giving some orbital angular momentum to our pump, we can create a vortex flow. And this would allow us to study in a polaritan system effects such as those that have been seen in Silke's group. We had a very, very nice talk earlier, and this has been one of the main inspirations for the group here, which we will be into.
+
+and now I will simply conclude by telling you that last year we had this meeting at the Royal Society and following on this meeting there will be some there will be a theme issue on analog gravity that will be published by Philosophical Transactions of the Royal Society A that's going to be published later this month or next month and so look out for this I think there is a nice collection of paper in there and they really are worth reading
+
+thank you very much thank you very much so we may have time maybe for one question so yes please hi sorry i'm using the headphones now um so uh first was a very nice talk it sounds like a really exciting system Sorry, my daughter is next to me. So I have a question. Could you explain to me the one thing which is not so clear to me? How do you know how quantum your system is? Like, you know, in a BSE or a fluid, it sort of can estimate how big the thermal fluctuations are. And then I can see, well, how much is the thermal fluctuations are suppressed compared to the quantum noise in the system.
+
+so where are you in this experiment so where do you think you will be compared for example to bsc experiments um okay yeah so i don't know really for sure uh the first thing is that for sure the spontaneous emission is going to be much weaker uh because here basically this is i mean you how he run here on a lot of simulations and really this is the best uh the best that we can get this 10 to the minus 5.
+
+So how do we know that we have those quantum fluctuations and not thermal fluctuations at the input? Well, really I think we cannot really know and this is precisely because of what was shown in this paper by Jacopo and collaborators. I think there will always be some incoherent quasi-thermal baths of phonons and these are not really of quantum fluctuation origins, so to say. So there will always be some background noise.
+
+And I'm sure Jacopo would have a much better answer to give to this, but this is basically what I can tell you now. Can I ask one more question? Is it okay to ask one more question? So I think if you, in principle also, right, if you have waves in the system, they also carry a mass flux. Do you think you could perhaps, and somehow they would accumulate, could you also see back reaction effects if they would occur in your system?
+
+In the one-dimensional case, I don't really know. In the two-dimensional case, that's really one of the questions which we are trying to look into at the moment. So I don't have a definite answer to give you, but I would think so. The thing is that for us, if we look at this plot here that I'm highlighting with my mouse, hovering above with my mouse, what we have is a beam with a certain amount of angular momentum that's seen by all the phase jumps in this figure. The polar items, they exist only, I mean, they are subsonic and we have superfluidity only in the region inside that beam.
+
+So we will always be under the sort of the pumping mechanism. And I don't really know how that ties in with what you do in your experiments. But basically we will be constantly seeding the process with new polar items. And we also don't have this drain at the center. Not really. Polar items escape the cavity at all points.
+
+and so we don't really have a drain in the center so I don't really know exactly how the two systems compare yet but that's certainly something which we which we need to look into and I think we we need to have very very young conversations with you to learn more about this sounds like a really interesting exciting system so I'm very happy to discuss
+
+So please, if you can share your screen, yes. Did I share my screen already? Not yet. I clicked. Sorry. I shared my screen. It's not showing up? No, it worked. No, it's not there yet. Yes, now it happened. Now go please full screen. Yeah, it works. It works now? Yes, please. Okay, great. First of all, I would like to thank

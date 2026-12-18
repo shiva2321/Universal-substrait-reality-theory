@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "video_id": "esayi49OAk4",
+    "url": "https://www.youtube.com/watch?v=esayi49OAk4",
+    "title": "What If Charge is NOT Fundamental?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 943,
+    "upload_date": "20220316",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 15.162,
+  "created_at": "2026-12-14T20:22:14.430809+00:00",
+  "text": "If you've studied any physics, you know that like charges repel and opposite charges attract. But why? It's as though this thing, electric charge, is as fundamental a property of an object as its mass. It just sort of exists. Well, it turns out that if you dig deep enough, the fundamentalness of charge unravels. And many things, including mass itself, unravel with it. Although many mysteries remain in physics, at least our understanding of electricity and magnetism seem pretty complete. The math that describes it, Maxwell's equations or quantum electrodynamics seem to wrap it up nicely. Except that all of electromagnetism is powered by a single property, electric charge, and neither Maxwell's equations nor QED say a thing about what electric charge really is. It seems to be just a property that particles can have or not have as fundamental as mass. Like we've got to the exasperated end of a child's train of, but why, but why, where the only answer is, just because. The idea of fundamental feels like the physics version of just because. But actually, in the case of electric charge, we have at least one or two more but whys with which we can annoy the universe. And today we're going to ask them, and the answers will take us through the birth of particle physics and in fact through the birth of the universe itself. As with much of modern physics, this story begins with Werner Heisenberg, whose epiphanies birthed quantum mechanics. At some point, Heisenberg turned his remarkable intellect to the newly discovered neutron. He was suspicious of its similarity to the proton. They're practically twins in the atomic nucleus, occurring with similar numbers and almost the same mass, with the only major difference being our mysterious friend, Electric Charge. The neutron seemed like a chargeless or neutral proton, hence the name. Heisenberg wondered if the two particles were in fact just different states of a single particle, which he called the nucleon. At this point we already knew of particles that had internal states. For example, electrons have this thing called spin, a quantum analogy to angular momentum. Spin can take on discrete values. In the electron it can be plus or minus a half, loosely corresponding to the spin axis being aligned or anti-aligned with your measurement device, which we'll call up and down states. And spin is conserved. Flip an electron's spin and the difference has to be transferred by a photon. So if the protons and neutrons are just two states of the same particle, Heisenberg reasoned that they may be differentiated by a property analogous to spin, governed by analogous mathematics. Thus in 1932, Heisenberg proposed a new fundamental property of matter, isospin, a contraction of isotopic or isobaric spin, depending on who you ask. In this theory, the proton would be in the up state with isospin half, and the neutron would be in the down state with isospin minus a half. By introducing this new conserved quantity, Heisenberg started to make sense of the relationship between protons and neutrons. For example, with this choice of their relative isospins it made sense why nuclei preferred to have roughly equal numbers of protons and neutrons, and at the same time allowed precise predictions of the outcome of collisions between these particles. But for isospin to really do its job, it needed to explain the most obvious difference between protons and neutrons, which is to say electric charge. Charge would have to depend on isospin, which could mean that charge is not a fundamental property after all. Fast forward a few decades, our particle colliders advanced, leading to the discovery of weird new particles. So many of them, in fact, that physicists struggled to make sense of this so-called particle zoo. But there were some clues. For example, some of these particles had very similar masses, but very different electric charges, which I hope reminds you of the proton and the neutron. So maybe each of these groups were really a single particle in different states, with different isospins. The case for isospin was solidifying. But what exactly was the connection between isospin and electric charge? Well that mystery was solved independently by Kazuhiko Nishijima and Murray Gelman. Peering into the depths of the particle zoo, these scientists noticed another pattern. There seemed to be a family of particles that were created Only in pairs, similar to how the electron and positron are only created in pairs in order to conserve electric charge. But these new particles weren't doing this to conserve charge, nor isospin, nor any other known property. This suggested a brand new conserved quantity, which was altogether strange. In the same way that isospin followed the same mathematics as regular quantum spin, this new property seemed to obey the math of our old friend electric charge. They called it hypercharge. Nishijima and Gelman then discovered an even deeper pattern. Electric charge, isospin, and hypercharge were intimately connected across all particles. In fact, it seemed that electric charge was just isospin plus half of hypercharge. To be pedantic, that's the Z component of isospin, but we'll put that complication aside for now. The conservation of fundamental properties defines which interactions are possible and which are impossible. Charge alone couldn't explain the patterns of interactions and particle types observed in the particle zoo. However, hypercharge and isospin seemed to do a much better job, suggesting that these may in fact be more fundamental than charge. But there remained a mystery. Not every combination of isospin and hypercharge were possible. It was Murray Gell-Mann who first noticed this. Plotting particles according to their isospin and hypercharge Revealed peculiar geometric patterns. For example, some groups of 8 particles formed hexagons, and one group of 10 particles formed a triangle. Except that the triangle was missing the bottom corner. No big deal, Gilman just hypothesized an undiscovered particle, the omega baryon, with the right isospin and hypercharge to fill that hole. Sort of like how Mendeleev had used holes in the periodic table to predict the existence of unknown elements. And when the Omega was discovered by experimentalists, Gelman got his Nobel Prize. Isospin and hypercharge seemed to be deeper than electric charge. But the geometric relationship between these two new properties hinted that there may exist even deeper physics yet, even more fundamental rules which explained why they should be constrained in these ways. Again it was Gelman who figured this out. He recognized that these patterns were actually representations of a mathematical symmetry known as SU3. Unfortunately we can't get into the gory details of symmetry groups in this episode. But in short, Gelman realized that he could make sense of the geometric symmetry if nucleons themselves were not elementary particles, but rather made up of smaller components, which he dubbed quarks. He showed that isospin and hypercharge were just emergent properties that reflected the different types of quarks that make up one of these particles. Starting with experiments at the Stanford linear accelerator in 1968, the reality of quarks quickly became conclusive. So after all this hard thinking it turns out that isospin and hypercharge were as much mathematical abstractions as was electric charge. There must be something deeper, something that lives in the hearts of these quarks and other elementary particles that governs these differences between particle groups, and that also governs electric charge. The quark model for nucleons led to a description of the strong nuclear force via this SU-3 stuff to give us quantum chromodynamics, but that's a story for another time. It may seem like the strong force led us astray, but actually it points to the answer. For one thing, the early approaches of Heisenberg and Gelman and others are exactly what we need. It's just that they were applied to the wrong force of nature. And it's by unraveling one of the forces of nature that we can explain electric charge. But it's not the strong force, it's not even electromagnetism. The secrets of electric charge are actually hiding in the last, most obscure of the quantum forces, the weak force. It's also the weirdest force of all, and we need to consider two of its weirdest properties. First, the weak force can transform particles into other particles, something neither force can do. Second, it only works on left-handed particles. That second one really does sound weird, and it is, but it's the thing that's going to connect all of this back to quantum spin, which is sort of where we started. One consequence of quantum spin is this thing called chirality. Which is sort of the projection of spin in the direction that a particle is moving. It's more complicated, obviously, but that'll do for now. Particles can have right-handed chirality if their spin is clockwise relative to their momentum vector, and left-handed chirality if it's counterclockwise. Only particles with left-handed chirality feel the weak force. For example, the electron has both a right- and left-handed component. Only the left-handed component can emit one of the weak force carrier particles, the W boson, and in doing so transform into a neutrino. Remember that Heisenberg imagined that the proton and neutron were differentiated by this new conserved quantity isospin. We can play the same trick with the electron and the neutrino. So it turns out that the new conserved quantity behaves eerily similar to isospin. We're going to call it weak isospin. Only left-handed particles have it, and so it has an intimate connection with quantum spin. Weak isospin is effectively the charge of the weak force carried by the W bosons. To fully explain weak interactions we need a second charge, this one carried by the Z boson. It acts more like electric charge, and so we'll be imaginative and call it weak hypercharge. And here's the weird thing. Weak isospin and weak hypercharge are mixed in exactly the same way as Gelman's versions of these quantities, which is to say electric charge equals weak isospin plus half weak hypercharge. And we know that these weak versions of isospin and hypercharge must be fundamental because they are properties of elementary particles that can't be broken into smaller pieces. Particles like the electron, the neutrino, And even the quark. That's right, quarks feel the weak force and obey the same rule for their electric charge. It turns out that our old strong force versions of isospin and hypercharge in the composite particles of the particle zoo emerge from the different quark content, but are ultimately driven by these more real weak force quantities. Let me summarize where we've got to. The charge that drives electromagnetism is governed by the charges that drive the weak force. So does that mean that electric charge is not really fundamental? Well, actually we need to question what fundamental really means. What we've learned is that electromagnetism and the weak force are deeply connected. Or should I say, were connected. These two forces were once united in what we call the electroweak force, whose charges were the same weak isospin and hypercharge that we just discovered. Something happened to the electroweak force in the very early universe so that these charges could only take on specific combinations of values, the combination that we now observe as electric charge. That event, the breaking of electroweak symmetry, created the weak and electromagnetic forces as we know them today. So we now know that electric charge is a sort of shadow of the ancient fields from the birth of the universe. Very soon we'll follow this thread deeper to fully understand why these fields separated and how in the process the Higgs field was also created. Which, by the way, grants mass to elementary particles yet another supposedly fundamental property. But is it any more fundamental than the dubiously fundamental electric charge? And if mass isn't fundamental, then what is? We'll find out soon as we continue to unravel the tangled symmetries of spacetime. Just a couple of things before we go. First, we'd like to tell you about Subcultured, a brand new documentary series from PBS that explores the lesser known communities and folk that have had a major impact on the mainstream, and answers questions like, what can somebody who is completely blind teach you about video games? How did anime become a $25 billion industry? And why are these guys putting underwear on goats? You can check it out over at PBS Voices, link in the description, and let them know politely that Space Time sent you. And the second thing is just our thanks. Thanks for watching. Clicking that link when you get the notification really helps the show grow. As does subscribing, just tap that little red button that you see down there. Easy peasy. Of course, if you're feeling extra, extra supportive you could always join us on Patreon. We have a really great community, so come hang out with us on the Discord and on our monthly Zoom chat. And if you're already a Patreon supporter, well, thank you, we are hypercharged to have you with us. But today I want to give an extra special thank you to David Taiklet, who's supporting us at the Big Bang level. David, the Swiss are famous for their chocolatiers and for their giant particle colliders. Well, we arranged a collaboration and have put together a nice box of assorted exotic hadron-flavored candy as a token of our gratitude. My favorites are the fudge-filled hexaquarks, which are really one of the most delicious candidates for dark matter. And the Roe-mise-en-truffles, but eat them fast because they decay in 10 to the minus 24 seconds. But maybe just skip the chocolate-dipped kaons, they taste a little strange. Thank you David. As you can tell, you are supporting some very important work.",
+  "segments": [
+    {
+      "start": 0.26,
+      "end": 25.59,
+      "text": "If you've studied any physics, you know that like charges repel and opposite charges attract. But why? It's as though this thing, electric charge, is as fundamental a property of an object as its mass. It just sort of exists. Well, it turns out that if you dig deep enough, the fundamentalness of charge unravels. And many things, including mass itself, unravel with it."
+    },
+    {
+      "start": 30.82,
+      "end": 57.05,
+      "text": "Although many mysteries remain in physics, at least our understanding of electricity and magnetism seem pretty complete. The math that describes it, Maxwell's equations or quantum electrodynamics seem to wrap it up nicely. Except that all of electromagnetism is powered by a single property, electric charge, and neither Maxwell's equations nor QED say a thing about what electric charge really is."
+    },
+    {
+      "start": 57.19,
+      "end": 80.54,
+      "text": "It seems to be just a property that particles can have or not have as fundamental as mass. Like we've got to the exasperated end of a child's train of, but why, but why, where the only answer is, just because. The idea of fundamental feels like the physics version of just because."
+    },
+    {
+      "start": 80.68,
+      "end": 107.03,
+      "text": "But actually, in the case of electric charge, we have at least one or two more but whys with which we can annoy the universe. And today we're going to ask them, and the answers will take us through the birth of particle physics and in fact through the birth of the universe itself. As with much of modern physics, this story begins with Werner Heisenberg, whose epiphanies birthed quantum mechanics."
+    },
+    {
+      "start": 107.33,
+      "end": 126.17,
+      "text": "At some point, Heisenberg turned his remarkable intellect to the newly discovered neutron. He was suspicious of its similarity to the proton. They're practically twins in the atomic nucleus, occurring with similar numbers and almost the same mass, with the only major difference being our mysterious friend, Electric Charge."
+    },
+    {
+      "start": 126.34,
+      "end": 150.23,
+      "text": "The neutron seemed like a chargeless or neutral proton, hence the name. Heisenberg wondered if the two particles were in fact just different states of a single particle, which he called the nucleon. At this point we already knew of particles that had internal states. For example, electrons have this thing called spin, a quantum analogy to angular momentum."
+    },
+    {
+      "start": 150.31,
+      "end": 163.45,
+      "text": "Spin can take on discrete values. In the electron it can be plus or minus a half, loosely corresponding to the spin axis being aligned or anti-aligned with your measurement device, which we'll call up and down states."
+    },
+    {
+      "start": 163.65,
+      "end": 182.71,
+      "text": "And spin is conserved. Flip an electron's spin and the difference has to be transferred by a photon. So if the protons and neutrons are just two states of the same particle, Heisenberg reasoned that they may be differentiated by a property analogous to spin, governed by analogous mathematics."
+    },
+    {
+      "start": 182.92,
+      "end": 203.19,
+      "text": "Thus in 1932, Heisenberg proposed a new fundamental property of matter, isospin, a contraction of isotopic or isobaric spin, depending on who you ask. In this theory, the proton would be in the up state with isospin half, and the neutron would be in the down state with isospin minus a half."
+    },
+    {
+      "start": 203.4,
+      "end": 233.21,
+      "text": "By introducing this new conserved quantity, Heisenberg started to make sense of the relationship between protons and neutrons. For example, with this choice of their relative isospins it made sense why nuclei preferred to have roughly equal numbers of protons and neutrons, and at the same time allowed precise predictions of the outcome of collisions between these particles. But for isospin to really do its job, it needed to explain the most obvious difference between protons and neutrons, which is to say electric charge."
+    },
+    {
+      "start": 233.48,
+      "end": 253.34,
+      "text": "Charge would have to depend on isospin, which could mean that charge is not a fundamental property after all. Fast forward a few decades, our particle colliders advanced, leading to the discovery of weird new particles. So many of them, in fact, that physicists struggled to make sense of this so-called particle zoo."
+    },
+    {
+      "start": 253.54,
+      "end": 263.74,
+      "text": "But there were some clues. For example, some of these particles had very similar masses, but very different electric charges, which I hope reminds you of the proton and the neutron."
+    },
+    {
+      "start": 264.01,
+      "end": 292.99,
+      "text": "So maybe each of these groups were really a single particle in different states, with different isospins. The case for isospin was solidifying. But what exactly was the connection between isospin and electric charge? Well that mystery was solved independently by Kazuhiko Nishijima and Murray Gelman. Peering into the depths of the particle zoo, these scientists noticed another pattern. There seemed to be a family of particles that were created"
+    },
+    {
+      "start": 292.99,
+      "end": 300.57,
+      "text": "Only in pairs, similar to how the electron and positron are only created in pairs in order to conserve electric charge."
+    },
+    {
+      "start": 300.77,
+      "end": 330.71,
+      "text": "But these new particles weren't doing this to conserve charge, nor isospin, nor any other known property. This suggested a brand new conserved quantity, which was altogether strange. In the same way that isospin followed the same mathematics as regular quantum spin, this new property seemed to obey the math of our old friend electric charge. They called it hypercharge. Nishijima and Gelman then discovered an even deeper pattern."
+    },
+    {
+      "start": 330.92,
+      "end": 357.47,
+      "text": "Electric charge, isospin, and hypercharge were intimately connected across all particles. In fact, it seemed that electric charge was just isospin plus half of hypercharge. To be pedantic, that's the Z component of isospin, but we'll put that complication aside for now. The conservation of fundamental properties defines which interactions are possible and which are impossible."
+    },
+    {
+      "start": 357.67,
+      "end": 386.36,
+      "text": "Charge alone couldn't explain the patterns of interactions and particle types observed in the particle zoo. However, hypercharge and isospin seemed to do a much better job, suggesting that these may in fact be more fundamental than charge. But there remained a mystery. Not every combination of isospin and hypercharge were possible. It was Murray Gell-Mann who first noticed this. Plotting particles according to their isospin and hypercharge"
+    },
+    {
+      "start": 386.41,
+      "end": 411.55,
+      "text": "Revealed peculiar geometric patterns. For example, some groups of 8 particles formed hexagons, and one group of 10 particles formed a triangle. Except that the triangle was missing the bottom corner. No big deal, Gilman just hypothesized an undiscovered particle, the omega baryon, with the right isospin and hypercharge to fill that hole."
+    },
+    {
+      "start": 411.72,
+      "end": 430.55,
+      "text": "Sort of like how Mendeleev had used holes in the periodic table to predict the existence of unknown elements. And when the Omega was discovered by experimentalists, Gelman got his Nobel Prize. Isospin and hypercharge seemed to be deeper than electric charge."
+    },
+    {
+      "start": 430.89,
+      "end": 459.83,
+      "text": "But the geometric relationship between these two new properties hinted that there may exist even deeper physics yet, even more fundamental rules which explained why they should be constrained in these ways. Again it was Gelman who figured this out. He recognized that these patterns were actually representations of a mathematical symmetry known as SU3. Unfortunately we can't get into the gory details of symmetry groups in this episode."
+    },
+    {
+      "start": 460.04,
+      "end": 473.43,
+      "text": "But in short, Gelman realized that he could make sense of the geometric symmetry if nucleons themselves were not elementary particles, but rather made up of smaller components, which he dubbed quarks."
+    },
+    {
+      "start": 473.8,
+      "end": 497.11,
+      "text": "He showed that isospin and hypercharge were just emergent properties that reflected the different types of quarks that make up one of these particles. Starting with experiments at the Stanford linear accelerator in 1968, the reality of quarks quickly became conclusive. So after all this hard thinking it turns out that isospin and hypercharge"
+    },
+    {
+      "start": 497.16,
+      "end": 522.55,
+      "text": "were as much mathematical abstractions as was electric charge. There must be something deeper, something that lives in the hearts of these quarks and other elementary particles that governs these differences between particle groups, and that also governs electric charge. The quark model for nucleons led to a description of the strong nuclear force via this SU-3 stuff to give us quantum chromodynamics, but that's a story for another time."
+    },
+    {
+      "start": 522.79,
+      "end": 539.07,
+      "text": "It may seem like the strong force led us astray, but actually it points to the answer. For one thing, the early approaches of Heisenberg and Gelman and others are exactly what we need. It's just that they were applied to the wrong force of nature."
+    },
+    {
+      "start": 539.33,
+      "end": 567.87,
+      "text": "And it's by unraveling one of the forces of nature that we can explain electric charge. But it's not the strong force, it's not even electromagnetism. The secrets of electric charge are actually hiding in the last, most obscure of the quantum forces, the weak force. It's also the weirdest force of all, and we need to consider two of its weirdest properties. First, the weak force can transform particles into other particles, something neither force can do."
+    },
+    {
+      "start": 568.07,
+      "end": 585.37,
+      "text": "Second, it only works on left-handed particles. That second one really does sound weird, and it is, but it's the thing that's going to connect all of this back to quantum spin, which is sort of where we started. One consequence of quantum spin is this thing called chirality."
+    },
+    {
+      "start": 585.57,
+      "end": 602.04,
+      "text": "Which is sort of the projection of spin in the direction that a particle is moving. It's more complicated, obviously, but that'll do for now. Particles can have right-handed chirality if their spin is clockwise relative to their momentum vector, and left-handed chirality if it's counterclockwise."
+    },
+    {
+      "start": 602.09,
+      "end": 627.26,
+      "text": "Only particles with left-handed chirality feel the weak force. For example, the electron has both a right- and left-handed component. Only the left-handed component can emit one of the weak force carrier particles, the W boson, and in doing so transform into a neutrino. Remember that Heisenberg imagined that the proton and neutron were differentiated by this new conserved quantity isospin."
+    },
+    {
+      "start": 627.4,
+      "end": 651.67,
+      "text": "We can play the same trick with the electron and the neutrino. So it turns out that the new conserved quantity behaves eerily similar to isospin. We're going to call it weak isospin. Only left-handed particles have it, and so it has an intimate connection with quantum spin. Weak isospin is effectively the charge of the weak force carried by the W bosons."
+    },
+    {
+      "start": 651.94,
+      "end": 665.11,
+      "text": "To fully explain weak interactions we need a second charge, this one carried by the Z boson. It acts more like electric charge, and so we'll be imaginative and call it weak hypercharge."
+    },
+    {
+      "start": 665.35,
+      "end": 693.47,
+      "text": "And here's the weird thing. Weak isospin and weak hypercharge are mixed in exactly the same way as Gelman's versions of these quantities, which is to say electric charge equals weak isospin plus half weak hypercharge. And we know that these weak versions of isospin and hypercharge must be fundamental because they are properties of elementary particles that can't be broken into smaller pieces. Particles like the electron, the neutrino,"
+    },
+    {
+      "start": 693.47,
+      "end": 717.69,
+      "text": "And even the quark. That's right, quarks feel the weak force and obey the same rule for their electric charge. It turns out that our old strong force versions of isospin and hypercharge in the composite particles of the particle zoo emerge from the different quark content, but are ultimately driven by these more real weak force quantities. Let me summarize where we've got to."
+    },
+    {
+      "start": 717.83,
+      "end": 740.47,
+      "text": "The charge that drives electromagnetism is governed by the charges that drive the weak force. So does that mean that electric charge is not really fundamental? Well, actually we need to question what fundamental really means. What we've learned is that electromagnetism and the weak force are deeply connected. Or should I say, were connected."
+    },
+    {
+      "start": 740.71,
+      "end": 770.55,
+      "text": "These two forces were once united in what we call the electroweak force, whose charges were the same weak isospin and hypercharge that we just discovered. Something happened to the electroweak force in the very early universe so that these charges could only take on specific combinations of values, the combination that we now observe as electric charge. That event, the breaking of electroweak symmetry, created the weak and electromagnetic forces as we know them today."
+    },
+    {
+      "start": 770.85,
+      "end": 800.73,
+      "text": "So we now know that electric charge is a sort of shadow of the ancient fields from the birth of the universe. Very soon we'll follow this thread deeper to fully understand why these fields separated and how in the process the Higgs field was also created. Which, by the way, grants mass to elementary particles yet another supposedly fundamental property. But is it any more fundamental than the dubiously fundamental electric charge?"
+    },
+    {
+      "start": 800.87,
+      "end": 830.23,
+      "text": "And if mass isn't fundamental, then what is? We'll find out soon as we continue to unravel the tangled symmetries of spacetime. Just a couple of things before we go. First, we'd like to tell you about Subcultured, a brand new documentary series from PBS that explores the lesser known communities and folk that have had a major impact on the mainstream, and answers questions like, what can somebody who is completely blind teach you about video games?"
+    },
+    {
+      "start": 830.31,
+      "end": 856.57,
+      "text": "How did anime become a $25 billion industry? And why are these guys putting underwear on goats? You can check it out over at PBS Voices, link in the description, and let them know politely that Space Time sent you. And the second thing is just our thanks. Thanks for watching. Clicking that link when you get the notification really helps the show grow. As does subscribing, just tap that little red button that you see down there. Easy peasy."
+    },
+    {
+      "start": 856.68,
+      "end": 879.29,
+      "text": "Of course, if you're feeling extra, extra supportive you could always join us on Patreon. We have a really great community, so come hang out with us on the Discord and on our monthly Zoom chat. And if you're already a Patreon supporter, well, thank you, we are hypercharged to have you with us. But today I want to give an extra special thank you to David Taiklet, who's supporting us at the Big Bang level."
+    },
+    {
+      "start": 879.33,
+      "end": 909.24,
+      "text": "David, the Swiss are famous for their chocolatiers and for their giant particle colliders. Well, we arranged a collaboration and have put together a nice box of assorted exotic hadron-flavored candy as a token of our gratitude. My favorites are the fudge-filled hexaquarks, which are really one of the most delicious candidates for dark matter. And the Roe-mise-en-truffles, but eat them fast because they decay in 10 to the minus 24 seconds. But maybe just skip the chocolate-dipped kaons, they taste a little strange."
+    },
+    {
+      "start": 909.41,
+      "end": 914.07,
+      "text": "Thank you David. As you can tell, you are supporting some very important work."
+    }
+  ]
+}

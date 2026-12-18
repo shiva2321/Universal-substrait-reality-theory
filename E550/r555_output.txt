@@ -1,0 +1,12 @@
+ladder
+  ln(L_Hubble/l_P)                  140.294
+  ln(M_Pl/m_e)                       51.528
+  ln(M_Pl/m_p)                       44.012
+  1/alpha_grain needed (E450)        53.020
+  ln(M_Pl/m_mu)=46.196 ln(M_Pl/m_tau)=43.374  (gaps 5.3316, 2.8224)
+  Lambda size 1/N^2 = 1.39e-122 (obs ~2.8e-122)
+observed simple-ratio hits (p,q<=4, 3%): 0
+near-equal pairs (4%): [('ln(M_Pl/m_e)', '1/alpha_grain needed (E450)', 0.9718567715265957)]
+P(null has >= 0 simple-ratio hits) = 1.000  -> -0.00 bits
+P(null has a near-equal pair within 4%) = 0.323 -> 1.63 bits
+verdict: the 51.4 vs 53.0 'match' is a ~32%-likely accident among 4 logs; not a clue.

@@ -1,0 +1,118 @@
+
+==============================================================================
+P1  Kerr as a whirlpool: the river of space falling into a spinning hole
+==============================================================================
+Radial potential R(r) for E=1, L=0:  R - (r^2+a^2)*2Mr = 0
+Ingoing-Kerr twist  dphi~/dr = 2Mar / [s (2Mr + s)],  s = sqrt(2Mr(r^2+a^2));  sympy residual: 0
+  -> finite at the horizon (Delta = 0): the river crosses the horizon smoothly while swirling.
+
+Total twist of the river from infinity down to the outer horizon r+ (radians, and turns):
+  a/M = 0.000:  r+ = 2.0000 M,  twist to r+ = 0.0000 rad = 0.0000 turns
+  a/M = 0.300:  r+ = 1.9539 M,  twist to r+ = 0.0933 rad = 0.0149 turns
+  a/M = 0.600:  r+ = 1.8000 M,  twist to r+ = 0.1958 rad = 0.0312 turns
+  a/M = 0.900:  r+ = 1.4359 M,  twist to r+ = 0.3345 rad = 0.0532 turns
+  a/M = 0.998:  r+ = 1.0632 M,  twist to r+ = 0.4391 rad = 0.0699 turns
+  The whirlpool is gentle: even a near-maximal hole twists the river by well under one turn outside its horizon.
+
+Spin rate of the horizon itself, Omega_H = a / (r+^2 + a^2)  (c^3/GM units -> SI):
+  10 Msun, a=0.7: one turn of the horizon every 0.00152 s = 1.75e-08 days
+  Sgr A* 4.30e6 Msun, a=0.9 (illustrative): one turn of the horizon every 424 s = 0.00491 days
+  M87* 6.5e9 Msun, a=0.9 (illustrative): one turn of the horizon every 6.42e+05 s = 7.43 days
+
+==============================================================================
+P2  A water whirlpool: the draining-bathtub acoustic black hole (Visser 1998)
+==============================================================================
+Flow v = (-A/r) r^ + (B/r) phi^, sound speed c_s.  Sonic horizon r_h = A/c_s; ergoregion edge r_e = sqrt(A^2+B^2)/c_s.
+Streamlines: dphi/dr = -B/(A r) -> phi = -(B/A) ln r (log spiral).  Same outer anatomy as Kerr: horizon + ergoregion,
+superradiance measured in water (Torres et al., Nature Phys. 13, 833 (2017)).  Different inside: the water leaves through
+a drain pipe; nothing in the acoustic metric reaches r = 0.  The 'other end' of a real whirlpool is a pipe in a 3D
+embedding, not a point in the same sheet.
+  Example A=1, B=2, c_s=1: r_h = 1.000, r_e = 2.236
+Hydrodynamic WHITE hole: the circular hydraulic jump in a kitchen sink (Jannes et al., PRE 83, 056312 (2011)); a
+white-hole flow in a flume shows stimulated Hawking-like mode conversion (Weinfurtner et al., PRL 106, 021302 (2011);
+Euve et al., PRL 117, 121301 (2016)).  In fluids a white hole is stable because the medium has dispersion and friction
+and is fed by a pump: the energy has to be supplied from outside.
+
+==============================================================================
+P3  'Things behind it can be seen': light bending, capture, and the shadow
+==============================================================================
+Schwarzschild null orbit: u'' + u = 3 M u^2 (u = 1/r).  Rays from a source far behind the hole.
+Critical impact parameter b_c = 3 sqrt(3) M = 5.1962 M (photon sphere r = 3M).
+  b =   5.1910 M: captured
+  b =   5.2013 M: escapes, deflection = 6.5106 rad (weak-field 4M/b = 0.7690)
+  b =   6.0000 M: escapes, deflection = 1.7194 rad (weak-field 4M/b = 0.6667)
+  b =  10.0000 M: escapes, deflection = 0.5904 rad (weak-field 4M/b = 0.4000)
+  b =  50.0000 M: escapes, deflection = 0.0851 rad (weak-field 4M/b = 0.0800)
+  Rays with b slightly above b_c wrap around the hole: light from BEHIND reaches us (Einstein ring, photon ring).
+
+Shadow vs the Event Horizon Telescope.  Compare EHT's angular gravitational radius theta_g = GM/(c^2 D) with an
+independent mass-to-distance ratio (stellar orbits / stellar dynamics):
+  M87*: stellar dynamics theta_g = 3.64 +- 0.22 uas; EHT 3.8 +- 0.4 uas -> +0.35 sigma
+  Sgr A*: GRAVITY theta_g = 5.124 uas; Schwarzschild shadow diameter 2*sqrt(27)*theta_g = 53.3 uas;
+          EHT shadow 48.7 +- 7.0 uas -> -0.65 sigma (Kerr spin changes the diameter by < 4%)
+  The dark disc is the size the horizon+photon-sphere predicts.  A hole that were merely a hidden fountain of
+  outgoing energy at the same place would fill the shadow with light; it is dark.
+
+==============================================================================
+P4  The white hole of the eternal solution, and why a real collapse removes it
+==============================================================================
+Kruskal coordinates (T, X): region I = our outside (X>|T|), II = black hole (T>|X|), III = second outside (X<-|T|),
+IV = WHITE HOLE (T<-|X|).  Singularities at T^2 - X^2 = 1.
+  The white hole IV lies in the PAST of region I, not at the far end of the black hole II.  Every future-directed
+  causal curve from II ends at II's singularity (T > |X| is preserved by |dX| <= dT).
+Einstein-Rosen throat on the slice T = const (radius at X = 0):
+  T = 0.00: throat r = 2.0000 M
+  T = 0.25: throat r = 1.9529 M
+  T = 0.50: throat r = 1.7963 M
+  T = 0.75: throat r = 1.4571 M
+  T = 0.90: throat r = 1.0340 M
+  T = 0.99: throat r = 0.3747 M
+  The throat pinches to r = 0 at T = 1.  A light ray leaving the throat at T = 0 moves on X = T (the horizon) and
+  never reaches X > |T|: the bridge closes before anything crosses (Fuller & Wheeler 1962).
+Collapsing dust star (Oppenheimer-Snyder) from rest at R0 = 2.2 M: its surface reaches the singularity at
+  (X, T) = (0.848, 1.311); everything left of the surface is star, so regions III and IV (white hole,
+  second universe) are not part of a black hole formed by collapse.  [established: Oppenheimer & Snyder 1939]
+
+==============================================================================
+P5  White holes are unstable (Eardley 1974): how long could one last?
+==============================================================================
+A white hole of surface gravity kappa = c^3/(4GM) that has existed for a time t blueshifts anything falling onto its
+horizon by ~ e^{kappa t}.  Estimate the time for one CMB photon (E ~ 2.7 k_B * 2.725 K) to carry energy ~ Mc^2,
+at which point the material piles up and the white hole turns into a black hole.  [order-of-magnitude estimate]
+  1 Msun              : ~ 0.00314 s  (8.73e-07 h)
+  10 Msun             : ~ 0.0319 s  (8.85e-06 h)
+  Sgr A* 4.3e6 Msun   : ~ 1.48e+04 s  (4.11 h)
+  M87* 6.5e9 Msun     : ~ 2.33e+07 s  (6.48e+03 h)
+  A stellar white hole would last milliseconds, the largest known ones under a year, against the CMB alone;
+  a long-lived 'fountain' is not stable
+  in classical GR.  [established: Eardley 1974; Barrabes, Brady & Poisson 1993]
+
+==============================================================================
+P6  The Kerr tunnel: inner horizon and mass inflation
+==============================================================================
+In the eternal Kerr solution one can pass the inner horizon r- and leave through a WHITE HOLE into another universe
+(the infinite tower shown in the Veritasium video).  But the inner horizon is a Cauchy horizon: radiation falling in
+forever piles up there, blueshifted as e^{kappa_- v} (Penrose 1968; Poisson & Israel 1990; Ori 1991):
+  kappa_- = (r+ - r-) / (2 (r-^2 + a^2))  [c^3/GM].
+  10 Msun, a=0.7                    : r- = 0.286 M, e-fold time 1/kappa_- = 3.94e-05 s; after one hour of infall: e^9.13e+07
+  GW250114 remnant ~63 Msun, a=0.68 : r- = 0.267 M, e-fold time 1/kappa_- = 0.000226 s; after one hour of infall: e^1.59e+07
+  Sgr A*, a=0.9                     : r- = 0.564 M, e-fold time 1/kappa_- = 54.8 s; after one hour of infall: e^65.7
+  Price tails fall only as a power of time (v^-p), so the exponential wins: the 'mass function' at r- diverges.
+  The smooth tunnel to a white hole is replaced by a singular layer.  Whether anything gets through (weak, Ori-type
+  singularity) is open; recent work also finds the outgoing shock moves inward (Marolf & Ori 2012).  [established/open]
+
+==============================================================================
+P7  Timescales: Hawking evaporation vs a black-to-white bounce
+==============================================================================
+Hawking (photons only): t_ev = 5120 pi G^2 M^3 / (hbar c^4);  T_H = hbar c^3 / (8 pi G M k_B).
+Black-to-white bounce (Haggard & Rovelli 2015; Barrau, Rovelli & Vidotto 2014): tau = 4 k M^2 (Planck units), k ~ 0.05.
+  Mass evaporating now (photons only): 1.73e+11 kg  (more species -> ~5e11 kg)
+  Mass bouncing now (k = 0.05): 1.38e+23 kg; its size 2GM/c^2 = 0.0205 cm
+  1 Msun : T_H = 6.17e-08 K, evaporation 2.1e+67 yr, bounce 2.85e+24 yr (universe: 1.38e+10 yr)
+  Sgr A* : T_H = 1.44e-14 K, evaporation 1.66e+87 yr, bounce 5.27e+37 yr (universe: 1.38e+10 yr)
+  Stellar and galactic holes are far too young to have bounced on either clock.  A bounce visible today needs
+  primordial holes of ~1e23 kg; proposed signals (fast radio bursts, TeV gamma bursts) are unconfirmed.
+  The 'raw energy coming out' that IS predicted is Hawking radiation: outward, from the horizon, at 6e-8 K for a solar
+  mass -- colder than the CMB, so today every astrophysical hole absorbs more than it emits.
+
+[runtime] 1.6 s

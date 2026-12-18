@@ -1,0 +1,57 @@
+
+==============================================================================
+r210 / E204  Gravitational-wave memory as a test of the medium picture
+==============================================================================
+A. step response with a restoring term mu: exact retarded Green function vs approximations
+   units: c = 1, r in light-time. Check: R(tau) exact vs J0(mu sqrt(2 r tau)), and R(inf) vs exp(-mu r).
+     mu*r      mu*tau        R exact     J0(mu sqrt(2 r tau))   difference
+      20.0      0.05      +0.55918       +0.55913             +4.6e-05
+      20.0      0.20      -0.19458       -0.19655             +2.0e-03
+      20.0      0.50      -0.31506       -0.32688             +1.2e-02
+      20.0      1.00      +0.22958       +0.22884             +7.4e-04
+     200.0      0.05      -0.32676       -0.32688             +1.2e-04
+     200.0      0.20      -0.07692       -0.07649             -4.3e-04
+     200.0      0.50      +0.14887       +0.15056             -1.7e-03
+     200.0      1.00      +0.16452       +0.16702             -2.5e-03
+   late-time check, mu r = 3: R(t -> 4000/mu) = +0.0498  (oscillating tail around Yukawa exp(-mu r) = 0.0498)
+   => the memory step does not disappear at the front: it decays over tau_c = 1/(2 r mu^2) and then rings down
+      towards the Yukawa value exp(-mu r) ~ 0 for mu r >> 1. (Prior art: arXiv:1805.02240, 'Graviton mass and memory',
+      finds the Yukawa factor and a finite shift of the tensor structure for Fierz-Pauli; this is the time profile.)
+
+B. friction vs a restoring force (radial step response at r0 = 100, c = 1; h in units of the massless step value)
+   equation u_tt + Gamma u_t + mu^2 u = u_rr, u = r h, source u(0,t) = 1; box 2500 wide, run to t = 1700 (no boundary echo yet)
+     case                    h at t-r0=20   +100     +300     +1500    expected late value
+     massless                    1.029      1.008     1.003     1.000    1  (static 1/r)
+     friction Gamma = 0.02       0.411      0.502     0.626     0.804    1, reached only as erfc(r0/2 sqrt(t/Gamma^-1)): slow
+     mass mu = 0.02              0.669     -0.013     0.198     0.143    exp(-mu r0) = 0.14 (Yukawa), rings around it
+   check: friction run vs diffusion law erfc(r0 / 2 sqrt(t/Gamma)):  t=400: 0.617   t=1600: 0.803  (numbers above: 0.626, 0.804)
+   => friction does not remove the final displacement, but it dims the sharp step by exp(-Gamma r / 2c) and the displacement then
+      arrives only as a slow diffusive tail (time ~ Gamma r^2 / c^2), so over a real observation window a strong friction looks like
+      'no memory'. A restoring (mass-like) term removes it for good (Yukawa). Friction large enough to matter would also dim the
+      waves themselves by exp(-Gamma r / 2c); standard-siren distances (GW170817) agree with the light distance to tens of percent,
+      so Gamma r / 2c <~ 0.2 for sources at 40-400 Mpc [rough, from my reading of the siren result, not recomputed here].
+      'A substrate that forgets' therefore needs a graviton mass / shear stiffness; E150 bounds it (shear modulus < 1e10 Pa).
+
+C. reach: largest mass for which a memory step survives a time 1/omega at the source distance, mu_max = sqrt(omega/(2 r))
+   (criterion tau_c = 1/(2 r mu^2) >= 1/omega; scalar toy, c = 1, cosmological redshift ignored: order of magnitude)
+   band / source                     omega (1/s)   r (light-s)     m_g reach (eV)   reach / LVK bound   shear modulus < (Pa)
+   LIGO 10 Hz, GW150914-like 410 Mpc   6.28e+01    4.22e+16      1.80e-23         1.41e+00           2.00e+10
+   Einstein Telescope 3 Hz, 1 Gpc      1.88e+01    1.03e+17      6.30e-24         4.96e-01           2.46e+09
+   DECIGO 0.1 Hz, supernova 10 kpc     6.28e-01    1.03e+12      3.64e-22         2.86e+01           8.20e+12
+   LISA 1 mHz, SMBH merger 3 Gpc       6.28e-03    3.09e+17      6.64e-26         5.23e-03           2.73e+05
+   pulsar timing 1/(10 yr), 100 Mpc    1.99e-08    1.03e+16      6.47e-28         5.10e-05           2.60e+01
+   (shear modulus scales as m_g^2, anchored at E150's 1.0e10 Pa for 1.27e-23 eV: a rescaling, not a new derivation.)
+   => a memory step seen in the LIGO band or from a supernova at 10 kpc would only say m_g < ~2e-23 or 4e-22 eV: no better than the
+      wave-dispersion bound already in hand. Einstein Telescope would improve it by ~2, LISA by ~200, pulsar timing by ~2e4 (to
+      m_g ~ 6e-28 eV, texture shear stiffness ~ 30 Pa) -- but only if a memory step is actually detected there. Far-infrared rigidity test.
+   Status of memory searches (from the literature as fetched on 2026-12-14): NANOGrav 15 yr (arXiv:2502.18599): no
+   detection, max Bayes factor 3.1, limits not below h ~ 1e-14 in the best sky regions. LVK stacking (arXiv:2607.04909,
+   GWTC-4.0, 84 BBH): log10 B = 1.38 +- 0.79 for the (2,0) mode, memory-only SNR 0.9 (1.4 with six GWTC-5.0 events);
+   ~166 (+82/-55) events needed for decisive evidence. So memory is not yet measured (E120's ~45-event estimate was optimistic).
+
+D. can memory separate candidate A (rest frame) from candidate B (random in spacetime)?
+   A: grain a = 3.15 lP (Jacobson spacing)      (k a)^2 at 10 Hz = 1.1e-82
+   B: nonlocality length 4e-15 m (E82 toy)      (k a)^2 at 10 Hz = 7.0e-43
+   Both are below 1e-42 at memory frequencies. Memory probes wavelengths of 10^4-10^26 m; the A/B
+   differences live at the Planck/collider scale. => memory CANNOT distinguish A from B; it tests whether the long-wavelength
+   texture is exactly GR (no restoring term), and it adds nothing to the UHE-photon and dark-energy tests.

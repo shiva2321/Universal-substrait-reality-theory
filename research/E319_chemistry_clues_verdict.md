@@ -1,0 +1,30 @@
+<a id="e319"></a>
+## E319 — Verdict: what chemistry and atomic data tell us about the electron and the medium (2026-12-14)
+
+*Standalone entry; block E310–E319 / r315–r324. Thread "Mine chemistry for clues about electrons". Summarises E310–E318; script r324 is bookkeeping with a numerical consistency check.*
+
+**Question.** Shivam's idea: chemistry's laws, constants, behaviours and known inconsistencies may carry clues about the electron and fundamental particles. After nine computations, what is the honest result?
+
+**Method (r324).** Recomputed eight headline numbers from simple formulas and checked each against the saved result files (all agree; the periodic-table cliffs in the measurements and in my code are identical). Built a ledger of every constraint with the candidate it hits and whether the project already had it, counted version A's tuning bill before and after, and ranked follow-ups.
+
+**Results.**
+- **Chemistry is QED plus Schrödinger, and that is why it is a consistency check, not a source.** Nothing computed here contradicts the medium picture, and nothing supports one candidate over the other. No earlier verdict is reversed. Of 12 ledger lines, 6 carry a constraint or framing the project did not have; the rest repeat known walls.
+- **Three usable gains.**
+  1. **The electron's mass cannot follow a dynamical dark energy, and E70/E71's hidden loop must be stabilised to ~10⁻⁹ (E314).** For m_e ∝ ρ_Λ^p with the bag's p = 1/4, |1+w| < 8.5×10⁻⁷; B's Λ-ripple allows only p < 6.4×10⁻⁵ (natural 1/4 excluded by 4×10³). The exponent x = 51 amplifies any drift of the loop, so |Δ ln l| < 4.5×10⁻⁹ over 7.5 Gyr. A constant Λ-like term may set a mass; a dynamical one may not.
+  2. **A third rest-frame coupling for A (E316).** The electron's spin may feel A's preferred frame with ε < 2.4×10⁻²⁵ (O(1) factors untracked). Natural size α/(6π) puts this 21 orders above the bound (25 if natural is 1), next to the existing 16 (electron vs light, cosmic rays) and 20 (proton vs light) orders. It is the same family (a rest frame leaking into the electron sector), so a symmetry killing one may kill all. B has no frame and pays nothing.
+  3. **The electron's degrees of freedom are fixed (E315, E316).** Exactly two degenerate internal states and an algebraic exclusion rule (counterfactual g = 1, 3, 4 and bosons all break the table; a bag-sized overlap exclusion would show in copper at 9×10⁻³ vs the measured 4×10⁻²⁹); 3D 1/r; and an axis-carrying defect must have its charge exactly on the axis (within 4.1×10⁻³² m, 1.5×10⁻¹³ of the 2.8×10⁻¹⁹ m size limit). Kramers/time-reversal protection is what makes g = 2 exact.
+- **Confirmed the old walls without moving them.** Electron size from atoms <1.6×10⁻¹⁶ m (H), 10⁻¹⁵ m (U⁹¹⁺), 1000× weaker than LEP, bag and string loop excluded again (E311); electron speed limit equals light's to 3% (chemistry), 10⁻⁴ (U⁹¹⁺), 1.2×10⁻⁷ (Si¹³⁺) (E312); atomic clocks 3.7×10⁻¹⁴, 6×10⁵ times weaker than cosmic rays (E313); extra forces at nm scale <10⁻¹⁰ of EM (E316); chemistry window for m_e is a factor 44, x to ±4%, so E71 needs no tuning but x ≈ 51 is not explained, and the lightest charged lepton must be below 1.3 MeV, so chemistry says nothing about three generations (E317).
+- **Nothing found for the open atomic discrepancies.** Cs vs Rb α (5.5σ) and a_e with Cs α (3.9σ) need a species-dependent recoil effect of 6×10⁻¹⁰ that no medium predicts (E310). The Yb King plot (4.3σ) is allowed but not required.
+- **Analogies mostly fail.** Of nine chemistry mappings: one constraint (Kramers), two structural matches (Born–Oppenheimer ↔ post-Newtonian, bag), four fail a number (dispersion, ligand field, superexchange for non-locality, polaron for leptons), two irrelevant (E318).
+- **What chemistry does not explain:** why x ≈ 51, why 1 : 207 : 3477, why three colours, Λ.
+
+**Ranked next steps.** (1) Pin down the spin-frame bound with the proper SME mapping and estimate the loop-level b_μ a rest frame must leak (cheap, closes the O(1) caveat); (2) 3+1 D massive/interacting propagator test of B; (3) UHE photon/proton fraction at 10¹⁹·⁵–10²⁰ eV (external; the one test in reach that can decide, and it can only kill A, cf. E340); (4) E71 stabilising modulus and its fifth-force/chameleon limits, only if E70/E71 is kept; (5) wait for a third recoil α.
+
+**Plain English.**
+- Chemistry is a very strict test of the electron but it did not give us a mechanism. It tells us the electron is a perfect, point-like, perfectly round, two-state particle with an exact exclusion rule, and that its mass cannot be tied to anything that changes with cosmic time.
+- It adds one more price to version A (the electron's spin must almost ignore the preferred frame) and none to version B. That is a small tilt, not a decision: the ultra-high-energy photon test is still the one that can decide (and it can only kill A).
+- It does not explain why the electron is so light. The electron mass sits in a window about 44 times wide, which is not razor-thin, and that is all chemistry can say.
+
+**Status:** ledger and consistency check **computed here**; each underlying number carries the status given in E310–E318 (many bounds **[checked]** against papers; several inputs **[typed]**: H fine structure, the proton-radius spread, LEP size, C₆ values, DESI w₀ range).
+
+**Files:** [`r324_chemistry_clues_verdict_and_ledger.py`](r324_chemistry_clues_verdict_and_ledger.py) (instant), results [r324](results/r324_chemistry_clues_verdict_and_ledger.txt), figure ![E319](figures/r324_chemistry_clues_verdict_and_ledger_overview.png). Entries: [E310](E310_atomic_precision_dossier_and_alpha_triangle.md), [E311](E311_electron_size_from_atomic_spectra.md), [E312](E312_relativistic_chemistry_and_the_electron_speed_limit.md), [E313](E313_atomic_clocks_and_a_rest_frame.md), [E314](E314_drifting_constants_and_mass_from_the_medium.md), [E315](E315_periodic_table_as_an_experiment_on_the_electron.md), [E316](E316_electron_roundness_spin_frame_and_short_range_forces.md), [E317](E317_chemistry_window_for_the_electron_mass.md), [E318](E318_audit_of_the_chemistry_analogies.md).

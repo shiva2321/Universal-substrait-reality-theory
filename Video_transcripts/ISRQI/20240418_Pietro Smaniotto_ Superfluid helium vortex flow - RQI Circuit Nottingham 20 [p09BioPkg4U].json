@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "video_id": "p09BioPkg4U",
+    "url": "https://www.youtube.com/watch?v=p09BioPkg4U",
+    "title": "Pietro Smaniotto: Superfluid helium vortex flow - RQI Circuit Nottingham 2023",
+    "channel": "ISRQI",
+    "channel_id": "UC1N5EWEbF4Jqa4i3U8Yspyw",
+    "channel_url": "https://www.youtube.com/channel/UC1N5EWEbF4Jqa4i3U8Yspyw",
+    "duration_seconds": 1077,
+    "upload_date": "20240418",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 15.529,
+  "created_at": "2026-12-15T06:24:43.884945+00:00",
+  "text": "okay hi everyone thank you for having me today i will talk about the main results of a paper that together with patrick leonardo james from the University of Nottingham and Silke, and also Sam and Ruth from the King's College in London, and Carlo from the University of Newcastle. We put together a paper about the results of our experimental setup in superfluid helium. So this is how the setup looks like. You have already seen it from previous presentations. What I want to add is some technical details. So we have two sets of fully transparent glass dewers, concentric. The outer one contains liquid nitrogen that is here to do some pre-cooling and to shield the inner vessel that is filled with helium. from radiation and other sources of heating. So we cool down, we fill the inner dewar, the inner cryostat with the liquid helium, and then we cool it down to the superfluid transition. So our temperatures will be between 1.6 to 2 Kelvin. And what we do, as Leonardo said, we are going to reconstruct the surface waves with this checkerboard that we use as a method to reconstruct the height field. And then we do spectroscopy. So we look for what kind of frequencies we have. So we have a 2 plus 1 system. We look for the surface. We have time, angle, and radius. So we look at the frequencies in these directions. Before going through the actual data analysis and results, I just want to give some technical details about the design, because it's not trivial to set up a vortex flow in a sealed cryostat at this low temperature. So what we have is an external motor at ambient temperature, which is equipped with magnets that are coupled to the magnets in the disc in number one. in this plot. When the motor spins, the coupling is also making the internal disk spinning, which is spinning the propeller and is creating this vortex that is flowing down the hole and is going back up from going through a flow conditioner, which is this black cylindrical piece of plastic that really looks as simple. but is a bespoke 3D printed device that we, through a lot of iterations of the same experiment, designed to decouple the solid body rotation that comes from the propeller. We want to decouple the solid body rotation to the rotation that we want to give to the fluid at the surface. Because as Silke and also Leonardo said before, we want... We want a certain velocity profile on the surface. We want a potential velocity profile. I will go back to this later. And also we have the pattern that we need for the checkable demodulation. And the experimental zone will be the surface. OK, so this is a scheme on how we set up this flow. The propeller is spinning, is creating a cavity below the hole. Below the hole, which is below the flow conditioner, which is this gray L-shaped thing in this scheme. And a cavity means that you also have flow from above. And you have recirculation because it's a shield system. And recirculation through these small holes that we design in the flow conditioner. With this system, we figured out that we can actually reproduce two regimes of a vortex. The first one, we call it solid core. If you look carefully, it's just a dimple on the surface. It doesn't go all the way down the hole. How do we explain this? that below this dimple we have a cluster of singly quantized vortices that are creating this dimple. While if we speed up the propeller, at some point you create a full cavity, a hollow core that goes all the way down the hole. And in this case you don't have a cluster of singly quantized vortices. You have a single, multiply quantized vortex, which is... This is the kind of quantum to classical transition Silke was talking about previously. Well, let's have a look at a video of the flow again, because you don't see this very often. Just to give you some idea of the shape and how big this vortex is. It's actually the biggest vortex. with the biggest circulation ever measured. It's very remarkable. Now, let's jump to the data analysis. As Leonardo said, we are reconstructing the surface. When you reconstruct the surface, you get a signal like this, which is not... which is very confusing. So what you do usually is just look at the modes that are populating your surface. So what you do is you pick a radius, so a fixed radius, whatever you want, and you look at the Fourier spectrum in the time and angle direction. So you look at azimutal number versus frequency. And you notice that there are some frequencies that are populated, some frequencies are not populated. In particular, you have these low M modes that are populating every frequency. These are actually the cause of the weird colors in the previous animation I showed you. So if you filter these modes and you... reproduce the animation, then you can see the interesting part. So we figured out in this way that all this vertical line is just mechanical noise due to the shaking of the propeller or the pumps that are also shaking the system, the nitrogen which is boiling, so bubbles can hit the inner cryostat and shake it. But it's easily understandable and it's a problem that is quite easy to solve. Another feature that is going to be the most important feature of the system is that, as you can see, there are some frequencies that are for a certain azimutal number. You have populated frequency above a certain number, but no frequencies below. And this is actually very important, and I will show you why. I just told you that I'm fixing the radius, and I'm showing a spectrum. But if you change the radius, the spectrum is also changing, because we also have this dependence in our data set, which is radius, time, and angle. So it's interesting, because if you go to low radii, the minimum frequency below which nothing there is no mold population is higher for small radii and is lower for big radii. So why? We need a theory for that. We need to find a model and try to see if you can figure out what is going on. There is a theory that was developed by Sam and Patrick and Silke in 2020. I don't want to spend a lot of time on this because I want to jump to the results. But I just want to say that we have these two parameters, vr and vθ, which are the two velocities of our surface flow. We have a field equation for our system. We have a dispersion relation which is modified by the velocity flow. and we want to figure out what is the minimum frequency that can propagate at a fixed radius at a fixed M mode. You find it looking at turning points and looking at the minimum frequency of all the turning points you have. We have a lot of free parameters and some other like surface tension, density and height that are determined by experiment. But we have a lot of free parameters. But what we want to do is we want to see what's the velocity profile of our system. Because in the end, we want to do analog gravity. So we want to see if it's a potential flow. So we want to see the radial behavior of the velocity of both velocities, angular and radial. So for every radius, for every M-mode, we can calculate the minimum frequency for a different... velocity values and find the best match with the experiment. And doing this gives you a very nice prediction of the minimum propagating frequency. And moreover, we also get the velocity profile because we can do it for different radii. And for every radius you get a vθ and vr. And if you plot it as function of the radius... you find out that the radial velocity is practically zero. And Silke mentioned before that there is this Ekman OK. I only have three minutes. Five? Better. Radial velocity is practically zero, so we just focus on the... angular velocity and its potential velocity. And moreover, having the potential velocity, you can calculate the number of quanta in your system to have this potential velocity. And it scales with the propeller speed linearly. And we also have a big number of quanta of circulation, so big that it's almost a classical vortex flow. So yeah, this is the main part of my talk. And this minimum frequency acts as an effective potential in our system, which means why don't we have frequencies below this minimum frequency? Because if you have a mode with a frequency which is smaller of the minimum frequency, the mode is evanescent. So it's not a propagating mode. And you can see it if you plot... frequency against radius you can see we have bound states. Bound states are these stripes that live between the outer edge of our system, which is just the glass, and the velocity potential, after which the mode becomes evanescent. And if you zoom in and take a slice of some frequency, you can see the absolute value, and you can see that this looks really like a bound state. Not only this, you can do it for all of them, and you can plot them here and match them with the theory. The theory... I'm not going into the detail, but basically you just take the potential flow... the potential barrier, you take the outer edge and you fit the bounce that can fit in this region. And if you do it for different frequencies, you find the perfect match with the theory. And this is for co-rotating modes for a specific M-mode. Also, another thing, for example, if you zoom in here and you look at this mode, you can literally see where the bounce state is hitting the potential barrier and is becoming exponentially decaying because it's not... a propagating mode anymore after this red point in the radial direction. And so it's decaying. This is why below the minimum frequency you don't have any population, while above you do. So bound state for co-rotating modes. And these two plots... refer to solid core and hollow core. In the core rotating there is not much difference. But if you go to counter-rotating modes, so modes that are rotating in the opposite direction with respect to the flow, you see that solid core and hollow core have have drastically different features. In the solid core you still have a big potential barrier, but it has a peak now. The peak is very high and it's outside the field of view that we can probe. You still have bound states, while in the hollow core we can see the peak in a region where we still have a high resolution. And what you notice is that you don't have bounce states anymore above this potential, as expected. And you have a big signal, which is zoomed in in panel C, which is right on top of our experimental potential. And this is a signature of what we call ring-down modes, which are the first aim of the project. And so, yeah, of course this is only a signature. We don't have... anything more than this, but it's already remarkable. Outlook, and then I finish. So what can we do to improve our experiment? Now that we have a working experiment, what can we do more than what we already did? Of course, getting rid of the mechanical noise will be nice. It's always nice to get rid of noise. Of course, someone will say... Why do you have zero drain? It would be nice to have a non-zero velocity field in the radial direction, because this is connected to black hole horizon and Hawking radiation, which is also a very interesting effect. Detection of light ring modes. Of course we have a signature of the ring down modes, but we need more than this to be sure that we are detecting them. Understanding the source of the bound states. So you have bound states. What is creating these bound states? Is it the shaking of the cryostat or something else? Also, non-linear theory for the amplitude and growth and decay. You can measure the onset of these modes and the decay of these modes. For example, start the propeller and start recording before starting the propeller, so you see the growth of the modes, or switch off the propeller and look how they decay. The last thing is, of course, push it to the quantum regime, where... you go down from big values of circulation to small values of circulation. So you can actually see the quantization effect, which we don't see right now. Detect individual quantized vortices, which is below our resolution right now. But Vitor will talk about a new detection scheme that we want to apply to be 100, 1000 times more precise, hopefully. Noise-free environment is the dream. Ultra precise surface reconstruction. Vitru will talk about it. Thank you very much.",
+  "segments": [
+    {
+      "start": 10.28,
+      "end": 24.09,
+      "text": "okay hi everyone thank you for having me today i will talk about the main results of a paper that together with patrick leonardo james"
+    },
+    {
+      "start": 24.13,
+      "end": 42.46,
+      "text": "from the University of Nottingham and Silke, and also Sam and Ruth from the King's College in London, and Carlo from the University of Newcastle. We put together a paper about the results of our experimental setup in superfluid helium."
+    },
+    {
+      "start": 43.85,
+      "end": 71.31,
+      "text": "So this is how the setup looks like. You have already seen it from previous presentations. What I want to add is some technical details. So we have two sets of fully transparent glass dewers, concentric. The outer one contains liquid nitrogen that is here to do some pre-cooling and to shield the inner vessel that is filled with helium."
+    },
+    {
+      "start": 71.31,
+      "end": 94.36,
+      "text": "from radiation and other sources of heating. So we cool down, we fill the inner dewar, the inner cryostat with the liquid helium, and then we cool it down to the superfluid transition. So our temperatures will be between 1.6 to 2 Kelvin."
+    },
+    {
+      "start": 94.5,
+      "end": 123.07,
+      "text": "And what we do, as Leonardo said, we are going to reconstruct the surface waves with this checkerboard that we use as a method to reconstruct the height field. And then we do spectroscopy. So we look for what kind of frequencies we have. So we have a 2 plus 1 system. We look for the surface. We have time, angle, and radius. So we look at the frequencies in these directions."
+    },
+    {
+      "start": 125.99,
+      "end": 153.79,
+      "text": "Before going through the actual data analysis and results, I just want to give some technical details about the design, because it's not trivial to set up a vortex flow in a sealed cryostat at this low temperature. So what we have is an external motor at ambient temperature, which is equipped with magnets that are coupled to the magnets in the disc in number one."
+    },
+    {
+      "start": 153.79,
+      "end": 180.41,
+      "text": "in this plot. When the motor spins, the coupling is also making the internal disk spinning, which is spinning the propeller and is creating this vortex that is flowing down the hole and is going back up from going through a flow conditioner, which is this black cylindrical piece of plastic that really looks as simple."
+    },
+    {
+      "start": 180.58,
+      "end": 206.75,
+      "text": "but is a bespoke 3D printed device that we, through a lot of iterations of the same experiment, designed to decouple the solid body rotation that comes from the propeller. We want to decouple the solid body rotation to the rotation that we want to give to the fluid at the surface. Because as Silke and also Leonardo said before, we want..."
+    },
+    {
+      "start": 206.95,
+      "end": 235.29,
+      "text": "We want a certain velocity profile on the surface. We want a potential velocity profile. I will go back to this later. And also we have the pattern that we need for the checkable demodulation. And the experimental zone will be the surface. OK, so this is a scheme on how we set up this flow. The propeller is spinning, is creating a cavity below the hole."
+    },
+    {
+      "start": 235.72,
+      "end": 264.89,
+      "text": "Below the hole, which is below the flow conditioner, which is this gray L-shaped thing in this scheme. And a cavity means that you also have flow from above. And you have recirculation because it's a shield system. And recirculation through these small holes that we design in the flow conditioner."
+    },
+    {
+      "start": 265.29,
+      "end": 293.91,
+      "text": "With this system, we figured out that we can actually reproduce two regimes of a vortex. The first one, we call it solid core. If you look carefully, it's just a dimple on the surface. It doesn't go all the way down the hole. How do we explain this?"
+    },
+    {
+      "start": 293.96,
+      "end": 321.53,
+      "text": "that below this dimple we have a cluster of singly quantized vortices that are creating this dimple. While if we speed up the propeller, at some point you create a full cavity, a hollow core that goes all the way down the hole. And in this case you don't have a cluster of singly quantized vortices. You have a single, multiply quantized vortex, which is..."
+    },
+    {
+      "start": 321.64,
+      "end": 351.74,
+      "text": "This is the kind of quantum to classical transition Silke was talking about previously. Well, let's have a look at a video of the flow again, because you don't see this very often. Just to give you some idea of the shape and how big this vortex is. It's actually the biggest vortex."
+    },
+    {
+      "start": 351.78,
+      "end": 378.68,
+      "text": "with the biggest circulation ever measured. It's very remarkable. Now, let's jump to the data analysis. As Leonardo said, we are reconstructing the surface. When you reconstruct the surface, you get a signal like this, which is not..."
+    },
+    {
+      "start": 379.24,
+      "end": 405.79,
+      "text": "which is very confusing. So what you do usually is just look at the modes that are populating your surface. So what you do is you pick a radius, so a fixed radius, whatever you want, and you look at the Fourier spectrum in the time and angle direction. So you look at azimutal number versus frequency."
+    },
+    {
+      "start": 406.21,
+      "end": 432.6,
+      "text": "And you notice that there are some frequencies that are populated, some frequencies are not populated. In particular, you have these low M modes that are populating every frequency. These are actually the cause of the weird colors in the previous animation I showed you. So if you filter these modes and you..."
+    },
+    {
+      "start": 433.64,
+      "end": 463.39,
+      "text": "reproduce the animation, then you can see the interesting part. So we figured out in this way that all this vertical line is just mechanical noise due to the shaking of the propeller or the pumps that are also shaking the system, the nitrogen which is boiling, so bubbles can hit the inner cryostat and shake it. But it's easily understandable and it's a problem that is quite easy to solve."
+    },
+    {
+      "start": 463.43,
+      "end": 497.75,
+      "text": "Another feature that is going to be the most important feature of the system is that, as you can see, there are some frequencies that are for a certain azimutal number. You have populated frequency above a certain number, but no frequencies below. And this is actually very important, and I will show you why."
+    },
+    {
+      "start": 498.63,
+      "end": 526.75,
+      "text": "I just told you that I'm fixing the radius, and I'm showing a spectrum. But if you change the radius, the spectrum is also changing, because we also have this dependence in our data set, which is radius, time, and angle. So it's interesting, because if you go to low radii, the minimum frequency below which nothing"
+    },
+    {
+      "start": 526.82,
+      "end": 544.51,
+      "text": "there is no mold population is higher for small radii and is lower for big radii. So why? We need a theory for that. We need to find a model and try to see if you can figure out what is going on."
+    },
+    {
+      "start": 545.93,
+      "end": 574.01,
+      "text": "There is a theory that was developed by Sam and Patrick and Silke in 2020. I don't want to spend a lot of time on this because I want to jump to the results. But I just want to say that we have these two parameters, vr and vθ, which are the two velocities of our surface flow."
+    },
+    {
+      "start": 574.15,
+      "end": 587.29,
+      "text": "We have a field equation for our system. We have a dispersion relation which is modified by the velocity flow."
+    },
+    {
+      "start": 587.33,
+      "end": 606.52,
+      "text": "and we want to figure out what is the minimum frequency that can propagate at a fixed radius at a fixed M mode. You find it looking at turning points and looking at the minimum frequency of all the turning points you have."
+    },
+    {
+      "start": 607.05,
+      "end": 618.01,
+      "text": "We have a lot of free parameters and some other like surface tension, density and height that are determined by experiment. But we have a lot of free parameters."
+    },
+    {
+      "start": 618.21,
+      "end": 646.37,
+      "text": "But what we want to do is we want to see what's the velocity profile of our system. Because in the end, we want to do analog gravity. So we want to see if it's a potential flow. So we want to see the radial behavior of the velocity of both velocities, angular and radial. So for every radius, for every M-mode, we can calculate the minimum frequency for a different..."
+    },
+    {
+      "start": 646.37,
+      "end": 677.88,
+      "text": "velocity values and find the best match with the experiment. And doing this gives you a very nice prediction of the minimum propagating frequency. And moreover, we also get the velocity profile because we can do it for different radii. And for every radius you get a vθ and vr. And if you plot it as function of the radius..."
+    },
+    {
+      "start": 678.02,
+      "end": 699.87,
+      "text": "you find out that the radial velocity is practically zero. And Silke mentioned before that there is this Ekman OK. I only have three minutes. Five? Better. Radial velocity is practically zero, so we just focus on the..."
+    },
+    {
+      "start": 700.13,
+      "end": 729.02,
+      "text": "angular velocity and its potential velocity. And moreover, having the potential velocity, you can calculate the number of quanta in your system to have this potential velocity. And it scales with the propeller speed linearly. And we also have a big number of quanta of circulation, so big that it's almost a classical vortex flow. So yeah, this is the main part of my talk."
+    },
+    {
+      "start": 729.06,
+      "end": 750.36,
+      "text": "And this minimum frequency acts as an effective potential in our system, which means why don't we have frequencies below this minimum frequency? Because if you have a mode with a frequency which is smaller of the minimum frequency, the mode is evanescent. So it's not a propagating mode. And you can see it if you plot..."
+    },
+    {
+      "start": 750.47,
+      "end": 770.81,
+      "text": "frequency against radius you can see we have bound states. Bound states are these stripes that live between the outer edge of our system, which is just the glass, and the velocity potential, after which the mode becomes evanescent."
+    },
+    {
+      "start": 770.98,
+      "end": 800.03,
+      "text": "And if you zoom in and take a slice of some frequency, you can see the absolute value, and you can see that this looks really like a bound state. Not only this, you can do it for all of them, and you can plot them here and match them with the theory. The theory... I'm not going into the detail, but basically you just take the potential flow..."
+    },
+    {
+      "start": 800.07,
+      "end": 819.99,
+      "text": "the potential barrier, you take the outer edge and you fit the bounce that can fit in this region. And if you do it for different frequencies, you find the perfect match with the theory. And this is for co-rotating modes for a specific M-mode."
+    },
+    {
+      "start": 820.87,
+      "end": 837.53,
+      "text": "Also, another thing, for example, if you zoom in here and you look at this mode, you can literally see where the bounce state is hitting the potential barrier and is becoming exponentially decaying because it's not..."
+    },
+    {
+      "start": 837.77,
+      "end": 858.84,
+      "text": "a propagating mode anymore after this red point in the radial direction. And so it's decaying. This is why below the minimum frequency you don't have any population, while above you do. So bound state for co-rotating modes. And these two plots..."
+    },
+    {
+      "start": 859.08,
+      "end": 876.67,
+      "text": "refer to solid core and hollow core. In the core rotating there is not much difference. But if you go to counter-rotating modes, so modes that are rotating in the opposite direction with respect to the flow, you see that solid core and hollow core have"
+    },
+    {
+      "start": 877.19,
+      "end": 901.05,
+      "text": "have drastically different features. In the solid core you still have a big potential barrier, but it has a peak now. The peak is very high and it's outside the field of view that we can probe. You still have bound states, while in the hollow core we can see the peak in a region where we still have a high resolution."
+    },
+    {
+      "start": 901.09,
+      "end": 930.62,
+      "text": "And what you notice is that you don't have bounce states anymore above this potential, as expected. And you have a big signal, which is zoomed in in panel C, which is right on top of our experimental potential. And this is a signature of what we call ring-down modes, which are the first aim of the project. And so, yeah, of course this is only a signature. We don't have..."
+    },
+    {
+      "start": 931.49,
+      "end": 962.81,
+      "text": "anything more than this, but it's already remarkable. Outlook, and then I finish. So what can we do to improve our experiment? Now that we have a working experiment, what can we do more than what we already did? Of course, getting rid of the mechanical noise will be nice. It's always nice to get rid of noise. Of course, someone will say..."
+    },
+    {
+      "start": 963.65,
+      "end": 977.91,
+      "text": "Why do you have zero drain? It would be nice to have a non-zero velocity field in the radial direction, because this is connected to black hole horizon and Hawking radiation, which is also a very interesting effect."
+    },
+    {
+      "start": 978.21,
+      "end": 1001.63,
+      "text": "Detection of light ring modes. Of course we have a signature of the ring down modes, but we need more than this to be sure that we are detecting them. Understanding the source of the bound states. So you have bound states. What is creating these bound states? Is it the shaking of the cryostat or something else?"
+    },
+    {
+      "start": 1001.7,
+      "end": 1029.21,
+      "text": "Also, non-linear theory for the amplitude and growth and decay. You can measure the onset of these modes and the decay of these modes. For example, start the propeller and start recording before starting the propeller, so you see the growth of the modes, or switch off the propeller and look how they decay. The last thing is, of course, push it to the quantum regime, where..."
+    },
+    {
+      "start": 1029.29,
+      "end": 1059.29,
+      "text": "you go down from big values of circulation to small values of circulation. So you can actually see the quantization effect, which we don't see right now. Detect individual quantized vortices, which is below our resolution right now. But Vitor will talk about a new detection scheme that we want to apply to be 100, 1000 times more precise, hopefully."
+    },
+    {
+      "start": 1059.49,
+      "end": 1070.91,
+      "text": "Noise-free environment is the dream. Ultra precise surface reconstruction. Vitru will talk about it. Thank you very much."
+    }
+  ]
+}

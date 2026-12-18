@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:30,040
+Hey everyone, we have a brand new product in the merch store. More info at the end of the episode. The holy grail of theoretical physics is to find the long-sought theory of quantum gravity. But what if this theory is as mythical as that grail of legend? What if gravity isn't weirdly quantum at all, but rather just a bit messy? Or random? So says the post-quantum gravity hypothesis of Jonathan Oppenheim.
+
+2
+00:00:34,410 --> 00:00:57,890
+We have two great theories in physics that together appear to explain almost everything. There's general relativity, the theory of space and time and gravity and the larger scales of the universe. And there's quantum mechanics, the theory of atoms, matter, and the smaller scales. These theories are each verified to astonishing precision, and yet seem to contradict each other at the most fundamental level.
+
+3
+00:00:57,890 --> 00:01:09,560
+We've talked about these conflicts in the past and the efforts to resolve them by unifying quantum mechanics and general relativity into a single theory. We usually think of this master theory as
+
+4
+00:01:09,730 --> 00:01:31,000
+Quantum gravity. But that name hides an assumption. The assumption that the solution is to quantize gravity in order to work correctly alongside quantum mechanics. But after nearly 100 years of very smart people thinking about this, we still don't know how to make gravity quantum.
+
+5
+00:01:31,400 --> 00:01:59,900
+Well, what if we've been going about it wrong all along? What if gravity simply isn't quantum? Today, we will ask whether it's possible to come up with a classical theory of gravity which is compatible with all the weirdness of quantum mechanics. And according to physicist Jonathan Oppenheim, the answer is basically yes, but some additional weirdness must be added to gravity and its interactions. It must be random.
+
+6
+00:02:00,970 --> 00:02:13,910
+Before we get into the type of randomness that gravity needs to make such a theory work, let's discuss what happens when one naively tries to couple classical gravity as we know it to quantum theory.
+
+7
+00:02:14,050 --> 00:02:35,480
+Our starting point is Einstein's famous equations of general relativity. Here we have the Einstein field equations. We have the Einstein tensor which describes the geometry of spacetime equaling a bunch of constants times the stress-energy tensor which describes the matter and energy inside that spacetime.
+
+8
+00:02:35,880 --> 00:03:02,390
+By the way, the Einstein field equations are pluralized because these tensors are multipart objects. It's really a set of 10 partial differential equations. But despite the name, it's okay to think of this as a single equation. It equates the geometry of spacetime with its contents. As John Archibald Wheeler put it, space tells matter how to move, matter tells space how to curve. So let's just call it the Einstein equation.
+
+9
+00:03:03,010 --> 00:03:27,290
+The Einstein equation is a classical equation. Despite being complicated, its parts are regular numbers and vectors. For example, the stress-energy tensor has things like momentum, energy, and mass for the objects inside the universe. The Einstein tensor describes a smoothly varying field with a well-defined and singular value everywhere.
+
+10
+00:03:28,010 --> 00:03:37,750
+The Einstein equation of general relativity describes spacetime and gravity, while the rest of physics is described by quantum mechanics represented by the Schrodinger equation.
+
+11
+00:03:38,150 --> 00:04:01,330
+The Schrodinger equation is distinctly not classical. It does not describe precise properties of objects, but rather tracks the evolution of the wavefunction, the fuzzy distribution of probabilities, representing what might be observed when a measurement is made. The subjects of the Schrodinger equation, like systems of quantum particles or quantum fields, are quantized.
+
+12
+00:04:01,330 --> 00:04:09,310
+In that they tend to jump between discrete states rather than move or vary smoothly like a classical object or field would.
+
+13
+00:04:10,180 --> 00:04:37,400
+We tend to think that our classical macroscopic world arises as the combination of countless quantum interactions. We say that the classical behavior is a statistical limit of large numbers of quantum interactions. In that spirit, many physicists believe that general relativity and the Einstein equation are not fundamental, but rather emerge from quantum foundations.
+
+14
+00:04:38,020 --> 00:04:52,920
+And that's understandable, because we know that matter and energy are fundamentally quantum. There must therefore be quantum fields and quantum particles that somehow work together to produce the classical stress-energy tensor.
+
+15
+00:04:53,570 --> 00:05:09,720
+Those quantum entities do all the weird quantum stuff, like existing in superpositions or being in multiple states at once and having discrete energy levels. So the classical stress-energy tensor on the right of the Einstein equation should emerge from some quantum analog.
+
+16
+00:05:10,090 --> 00:05:25,790
+Standard approaches to unifying quantum mechanics and general relativity have tried to make the left side of the equation quantum also, effectively to find a quantum version of the Einstein tensor representing a quantum spacetime geometry.
+
+17
+00:05:26,180 --> 00:05:51,900
+But our long difficulty in making that work is what led Jonathan Oppenheim to ask, what if only the right side of the Einstein equation is quantum, but not the left? What if matter and energy can be quantum, but the spacetime they live in is really fundamentally classical? The challenge here is that both sides of the Einstein equation have to be the same type of mathematical object.
+
+18
+00:05:52,010 --> 00:06:21,500
+So if the spacetime represented by the Einstein tensor is classical, then we should probably understand how a classical distribution of mass and energy defined by a classical stress-energy tensor can arise from quantum parts. Take the Earth for example. Each of our planet's countless atoms has a bit of quantum uncertainty in its position. Each atom is in a superposition of being in multiple places at once until measured.
+
+19
+00:06:21,770 --> 00:06:42,970
+If you were to measure one atom, its location would resolve, randomly, within a small range defined by the uncertainty principle. But each different possible location for that one atom gives a different stress energy tensor for that atom, and so a different spacetime geometry due to the gravitational field of the atom.
+
+20
+00:06:44,070 --> 00:06:55,070
+So what if you try to measure the position of the entire Earth by finding, let's say, its center of mass? Think of that as measuring the position of every single atom in unison.
+
+21
+00:06:55,620 --> 00:07:25,790
+If those positions all get defined randomly, then any significant variations cancel out. It's like flipping a coin a kajillion times, you tend to roughly end up with equal numbers of heads vs tails. In the same way, each time you measure the center of mass of the Earth you'll get the same position, accounting for its own movement of course. You find also the same stress energy tensor, and so the same gravitational field each time you look.
+
+22
+00:07:26,050 --> 00:07:52,950
+This is why the stress energy tensor for macroscopic objects can't be treated as classical. But what about describing the classical gravitational field for a truly quantum object? Let's look at two options. We can either write down all the possible stress energy tensors for all possible locations of that object. The Einstein equation could then be used to find a whole family of possible gravitational fields for each of those.
+
+23
+00:07:53,220 --> 00:08:13,430
+A superposition of many mass energy distributions leading to a superposition of possible spacetimes. While the superposition part of this is a quantum phenomenon, each spacetime in the superposition is otherwise classical. For example, it is smoothly varying without discrete quantized states.
+
+24
+00:08:13,770 --> 00:08:36,060
+Alternatively, we could say that there's just one spacetime which is somehow uniquely defined by the superposition of all of those mass-energy distributions, as though the effect of matter on the fabric of spacetime is determined by every possible configuration that quantum matter might be in. Both of these approaches are problematic.
+
+25
+00:08:36,390 --> 00:09:00,350
+Let's start with the second one that I described, a singular spacetime shaped by the quantum superposition of mass and energy that it contains. In fact, this is historically the most successful approach to introducing quantum mechanics into general relativity. It's called semi-classical gravity, and it's how Stephen Hawking figured out that radiation leaks out of black holes.
+
+26
+00:09:01,000 --> 00:09:25,310
+The idea is that spacetime curvature is defined by something called the expectation value of the stress energy tensor. Now, the expectation value is just the average measurement value that you would get if you were to measure a quantum system multiple times. It better reflects the global wave function than does a single random measurement or realization of it.
+
+27
+00:09:26,440 --> 00:09:46,780
+In our example of the Earth, we saw that the location of the center of mass doesn't depend on the quantum uncertainty of its component atoms. That's basically the same as saying that its classical stress-energy tensor is equal to the expectation value of the total quantum stress-energy tensor of all its atoms.
+
+28
+00:09:47,460 --> 00:10:14,390
+But consider a truly quantum object, say a quantum version of the Earth, that really could exist in a superposition in which there are two locations for its center of mass. If you were to measure the location of the quantum Earth, it would resolve as, say, left or right. The expectation value of its location prior to that measurement would be halfway in between.
+
+29
+00:10:14,920 --> 00:10:45,180
+In semi-classical gravity, that in-between location defines the singular spacetime geometry and defines the gravitational field. In regular classical gravity, objects like apples fall towards the center of mass. In semi-classical gravity, apples fall towards the expectation value of the center of mass. In the case of a quantum Earth in superposition, it falls halfway between our two possible locations.
+
+30
+00:10:45,380 --> 00:11:04,570
+In fact, each version of the Earth itself should also fall towards that in-between point. For those living in one of those superpositions, unable to see the other superposition, the Earth would appear to be attracted towards nothing. Needless to say, this seems odd.
+
+31
+00:11:05,410 --> 00:11:29,540
+Semi-classical gravity was always meant to be an approximation, valid only in specific circumstances, but this thought experiment rules it out as a consistent unification of quantum mechanics and classical general relativity. Okay, moving right along. The other option I mentioned for gravity being classical-ish is for there to be a different
+
+32
+00:11:29,540 --> 00:11:53,630
+classical spacetime corresponding to each possible mass-energy distribution in our quantum stress-energy tensor. If our quantum Earth is in a superposition of two locations, then instead of having a single classical spacetime geometry representing the average of the two, we might have a superposition of two spacetime geometries, one for each of the two mass-energy distributions.
+
+33
+00:11:53,800 --> 00:12:23,160
+In this case, our falling apple wouldn't fall towards the average center of mass. Instead, it would fall to one or the other possible locations randomly. This sounds more promising because now we have apparent random motion under gravity that tracks the quantum randomness in the position of the source of that gravity. But there's actually a big problem here also. This time we violate a sacred tenet of quantum mechanics, Heisenberg's uncertainty principle.
+
+34
+00:12:23,720 --> 00:12:47,610
+The argument is due to Feynman, Aronoff, and Rolick, and in somewhat simplified form goes like this. We run a good old-fashioned double slit experiment. A beam of quantum particles is shot at a pair of slits. The quantum properties of the matter allow each particle to be in a superposition of paths, passing through both slits at the same time.
+
+35
+00:12:47,650 --> 00:13:12,700
+The wave functions of the particles interfere with themselves and produce an interference pattern on the screen placed after the slits. The shape of the interference pattern tells us the wavelength of the particle's wave function, which is equivalent to knowing its momentum. But according to Heisenberg's uncertainty principle, this means we should not be able to determine the particle position. So...
+
+36
+00:13:12,770 --> 00:13:31,930
+If we measure the interference pattern, we can't know which slit the particle went through. But what if we try to cheat by placing a test mass between the slits? When our quantum particle passes through one or the other of the slits, then it'll exert a gravitational pull on the test particle towards that slit.
+
+37
+00:13:32,170 --> 00:13:43,900
+So the response of the test mass should identify which slit was traversed without disturbing the interference pattern, allowing us to simultaneously measure both position and momentum.
+
+38
+00:13:45,250 --> 00:14:10,040
+This method of cheating Heisenberg only works if the gravitational field of the particle is localized and classical, i.e. the field really does have to pass through one slit or the other. And this has been taken as a solid argument for why gravity can't be truly classical, even if it's allowed to be in superposition. So far, so bad.
+
+39
+00:14:10,180 --> 00:14:34,360
+We found that a singular classical spacetime geometry that depends on the collective quantum state of its contents doesn't behave sensibly for quantum superpositions of matter. But an otherwise classical spacetime geometry that is in superposition along with the superposition of its contents will betray information about its contents in a way that violates the uncertainty principle.
+
+40
+00:14:35,430 --> 00:15:03,960
+But there is a way to have a singular classical spacetime that allows its quantum contents to still behave like quantum objects. The trick is to add noise. To add a type of randomness to gravity itself. In Jonathan Oppenheim's theory, which he calls post-quantum gravity, we still have a singular spacetime, one gravitational field, but now it fluctuates randomly at every point.
+
+41
+00:15:04,200 --> 00:15:29,110
+And the distribution of values of those fluctuations reflects the quantum superposition of the matter generating that field. Another way to think of it is like this. In regular general relativity, when two objects interact gravitationally, they sort of learn each other's location based on the direction of the gravitational field. It's that perfect learning of position that can violate the uncertainty principle.
+
+42
+00:15:29,540 --> 00:15:46,170
+But in post-quantum gravity, gravitationally interacting objects don't learn precise positions, but rather a probabilistic distribution of the possible positions that depend on the position wavefunction of the sources of that gravity.
+
+43
+00:15:46,570 --> 00:16:13,870
+Let's see how this works with the example of the quantum earth in superposition. The apple starts falling generally towards the earth. But due to the fluctuations in the gravitational field, you can't at first tell whether it's falling more left or more right. In fact, those fluctuations cause the apple to take a sort of random walk, sometimes drawn more to the left superposition, sometimes more to the right. Let's see what the earth is doing as the apple falls.
+
+44
+00:16:13,870 --> 00:16:39,790
+Well, in Oppenheim's theory, there's feedback between the noisiness of the gravitational field and the quantum matter that generates that field. So the quantum matter of the Earth gets its own random fluctuations. These fluctuations slowly destroy the superposition. They cause decoherence. Basically, they collapse the wavefunction of the quantum Earth. This causes the Earth to end up at a single location.
+
+45
+00:16:39,790 --> 00:17:09,470
+In a sense, with every interaction between the apple and the earth's gravitational field, the apple conducts a very gentle measurement of the earth's position. The strength of these measurements increases as the apple gets closer to the earth. Over the fall, earth and apple become correlated, and the earth's position becomes defined. If the apple fell more to the left, that's where the earth's center of mass will end up. If to the right, then the right.
+
+46
+00:17:09,670 --> 00:17:37,560
+This fundamental randomness also resolves the issue with the uncertainty principle when we try to use gravity to measure the path in the double slit experiment. If the gravitational field of a particle traveling through the slits is itself noisy, then that noisiness destroys the information about which path the particle traveled, and we can no longer use the field to identify that path. Perhaps the most radical aspect of Oppenheim's idea is that
+
+47
+00:17:37,700 --> 00:18:03,710
+It throws away determinism. It requires that this noise in the gravitational field is truly random. And perhaps the most radical consequence of that is that it allows for the destruction of quantum information. Conservation of quantum information is thought by many to be among the most fundamental underpinnings of quantum mechanics. That without it, quantum mechanics is inconsistent.
+
+48
+00:18:03,710 --> 00:18:19,100
+At the same time, insisting on the preservation of information led to various challenges like the black hole information paradox. If you allow quantum information to be destroyed by quantum fluctuations, then no such paradox exists.
+
+49
+00:18:20,070 --> 00:18:35,710
+So it seems Oppenheim's theory can describe in a consistent way how classical spacetime evolves with superpositions of quantum matter, and also how quantum matter itself evolves under the interaction with a classical spacetime.
+
+50
+00:18:36,200 --> 00:19:04,190
+Post-quantum gravity isn't likely to be our final theory, and it may or may not be on the right track. But it's very interesting to see that there are still new directions to solving this century-old problem. It gives us hope that we'll eventually unify our two great theories. Will it be quantum or post-quantum gravity? As long as we figure it out, I'm cool living in either a quantized or a random space-time.
+
+51
+00:19:04,710 --> 00:19:29,100
+Hey everyone, just a couple of things before we go. We wanted to let you know that we have our first ever limited edition desktop and gaming mat, because gaming or simply working with your computer can feel like getting sucked into a wormhole. This 90x45cm mat features a wormhole design. It has an anti-slip design so that when you're
+
+52
+00:19:29,100 --> 00:19:36,600
+Playing spreadsheets in space, I mean EVE Online, you'll never miss a keystroke. There's a link in the description.

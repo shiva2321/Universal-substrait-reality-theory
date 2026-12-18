@@ -1,0 +1,18 @@
+lab   Omega_h=0.5 (horizon units): max gain    5.1%  at w=0.35, m=1
+lab   Omega_h=1.0 (horizon units): max gain   21.2%  at w=0.70, m=1
+lab   Omega_h=2.0 (horizon units): max gain   46.1%  at w=1.20, m=1
+lab   Omega_h=4.0 (horizon units): max gain   51.7%  at w=1.20, m=1
+flow  Omega_h=0.5 (horizon units): max gain    6.1%  at w=0.40, m=1
+flow  Omega_h=1.0 (horizon units): max gain   30.9%  at w=0.80, m=1
+flow  Omega_h=2.0 (horizon units): max gain   53.1%  at w=1.20, m=1
+flow  Omega_h=4.0 (horizon units): max gain   58.0%  at w=1.20, m=1
+
+extra checks (chk):
+no rotation: [np.float64(-14.3), np.float64(-88.6), np.float64(-20.2), np.float64(-99.2)]
+lab 2.0 50.2 1.5
+lab 4.0 74.7 3.3
+flow 2.0 60.6 1.7
+flow 4.0 79.8 3.5
+0.7 amp R lab 1.053 flow 1.071
+1.0 amp R lab 1.101 flow 1.144
+1.5 amp R lab 1.173 flow 1.223

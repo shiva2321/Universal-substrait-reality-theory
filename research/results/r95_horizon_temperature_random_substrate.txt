@@ -1,0 +1,129 @@
+
+==============================================================================
+T0. Precision: is double precision enough for the modular Hamiltonian?  1D chain, m^2 = 0.25, interval of 24 sites
+==============================================================================
+        d  B_ii double  B_ii 60 digits   2 pi d
+      0.5       3.0942          3.0942    3.142
+      1.5       9.2820          9.2825    9.425
+      2.5      15.3972         15.4688   15.708
+      3.5      20.2922         21.6171   21.991
+      4.5      22.8721         27.5683   28.274
+      5.5      24.9763         33.1540   34.558
+    => double precision is wrong by >1 % beyond d = 2.5 sites (the r47 problem).  T1 therefore uses 256-bit ball arithmetic (Arb via python-flint);
+       a check at 320 bits changed no reported digit (L = 12 random sample and a 16^2 square lattice, run while building the script).
+    precision check, random sample 1, cut (0,1), sites with d <= 1.0: max |B_ii(256 bit) / B_ii(384 bit) - 1| = 0.0e+00
+    precision check, random sample 1, cut (0,1), sites with d <= 2.0: max |B_ii(256 bit) / B_ii(384 bit) - 1| = 0.0e+00
+    precision check, random sample 1, cut (0,1), sites with d <= 3.0: max |B_ii(256 bit) / B_ii(384 bit) - 1| = 0.0e+00
+    In the first run 19 of 50 cuts met symplectic eigenvalues closer to 1/2 than 256 bits resolve (NaN); they were recomputed at 384 bits with a clamp of the deepest
+    modes at 2^-360.  The square-lattice cuts with p + q even first passed through sites; they were recomputed with the cut moved half a layer.
+
+==============================================================================
+T1. The horizon temperature by direction: beta(d) = 1/T(d) for heat deposited at distance d from the cut
+==============================================================================
+  Half of a 20 x 20 torus between two parallel cuts with normal n; heat sheets: energy per area uniform along the cut, binned in d (bin width 0.5).
+  Kinetic heat (delta P'_ii): beta = B_ii; potential heat (delta X'_ii): beta = A_ii / K'_ii.  Bisognano-Wichmann (continuum): beta = 2 pi d in every direction.
+  smallest symplectic eigenvalue nu - 1/2 met: -3.2e-114 (far below double precision; Arb keeps ~77 digits).  Wall time per job 158-605 s.
+
+  m^2 = 0.25 (correlation length 2.0).  Entries: beta / (2 pi d), kinetic | potential, mean over samples (+- standard error for the random substrate)
+      substrate        n            d=0.25            d=0.75            d=1.25            d=1.75            d=2.25            d=2.75
+         random   (0, 1)       1.942|1.895       0.985|0.978       0.961|0.940       0.994|0.978       0.977|0.939       1.058|1.056
+         random  (1, -1)       2.000|1.929       0.970|0.949       0.973|0.950       0.935|0.902       0.925|0.889       0.957|0.939
+         random   (1, 0)       2.102|2.028       1.092|1.057       1.000|0.976       0.955|0.924       0.962|0.922       0.996|0.956
+         random   (1, 1)       2.065|2.007       1.031|1.013       0.988|0.973       0.997|0.976       1.008|1.001       1.057|1.078
+         random   (1, 2)       1.969|1.937       1.113|1.128       1.137|1.176       1.188|1.204       1.000|1.010                 -
+         random   (2, 1)       1.978|1.960       1.106|1.134       1.143|1.202       1.309|1.407       1.294|1.399                 -
+         square   (1, 0)                 -       0.899|0.881                 -       0.899|0.880                 -       0.896|0.878
+         square   (1, 1)       2.674|2.674                 -       1.651|1.650       1.444|1.439       1.336|1.324                 -
+         square   (2, 1)       1.833|1.788       0.733|0.725       1.069|1.059       0.945|0.906       0.928|0.886                 -
+
+  m^2 = 1.0 (correlation length 1.0).  Entries: beta / (2 pi d), kinetic | potential, mean over samples (+- standard error for the random substrate)
+      substrate        n            d=0.25            d=0.75            d=1.25            d=1.75            d=2.25            d=2.75
+         random   (1, 0)       2.006|1.994       1.075|1.058       0.958|0.944       0.923|0.907       0.929|0.912       0.968|0.947
+         random   (1, 1)       1.959|1.929       1.021|1.010       0.955|0.957       0.985|0.981       0.984|0.979       1.121|1.178
+         square   (1, 0)                 -       0.871|0.857                 -       0.871|0.857                 -       0.870|0.857
+         square   (1, 1)       2.568|2.568                 -       1.593|1.593       1.401|1.400       1.308|1.300                 -
+
+  Direction dependence of the temperature (kinetic + potential average, bins 0.5 <= d < 2):
+    random, m^2 = 0.25: (1, 0): 0.9767 +- 0.0468, (0, 1): 0.9748 +- 0.0262, (1, 1): 0.9893 +- 0.0299, (1, -1): 0.9411 +- 0.0442, (2, 1): 1.2477 +- 0.1404, (1, 2): 1.1696 +- 0.2338   (max-min)/mean = 29.20 %
+    square, m^2 = 0.25: (1, 0): 0.8895, (1, 1): 1.5199, (2, 1): 0.9324   (max-min)/mean = 56.59 %
+    random, m^2 = 1.00: (1, 0): 0.9515 +- 0.0601, (1, 1): 0.9765 +- 0.0461   (max-min)/mean = 2.60 %
+    square, m^2 = 1.00: (1, 0): 0.8640, (1, 1): 1.4727   (max-min)/mean = 52.10 %
+    random substrate, one-way ANOVA across the 6 directions (6 samples each): F = 1.00, p = 0.44 (the same samples are used for every direction, so this is conservative)
+    overall random-substrate ratio beta / 2 pi d = 1.0499 +- 0.0509 (sample scatter 0.3057)
+
+  T1b. Long-wavelength heat: a sheet uniform ALONG the cut (transverse wavenumber 0).  On the square lattice each direction is one exact 1D chain (60 digits):
+    m^2 = 0.25: (1,0) beta/2pi d at d = 0.50: 0.985, 1.50: 0.985, 2.50: 0.985, 3.50: 0.983, 4.50: 0.975, 5.50: 0.959
+              (1,1) beta/2pi d at d = 0.35: 0.992, 1.06: 0.992, 1.77: 0.991, 2.47: 0.982, 3.18: 0.965, 3.89: 0.942, 4.60: 0.914, 5.30: 0.882
+    m^2 = 1.0: (1,0) beta/2pi d at d = 0.50: 0.945, 1.50: 0.945, 2.50: 0.945, 3.50: 0.945, 4.50: 0.945, 5.50: 0.945
+              (1,1) beta/2pi d at d = 0.35: 0.971, 1.06: 0.971, 1.77: 0.971, 2.47: 0.971, 3.18: 0.969, 3.89: 0.964, 4.60: 0.951, 5.30: 0.931
+  => for heat that varies slowly along the horizon, even the CRYSTAL gives the Unruh temperature in both directions (to 1-4 % out to d ~ 3).  The site-level
+     numbers above (heat deposited on single sites, all transverse wavelengths) carry a lattice-scale factor ~0.9 and, on the crystal, a direction dependence.
+     Jacobson's dQ is a macroscopic energy flux, so the relevant temperature is the long-wavelength one: isotropic on both substrates.  The direction dependence
+     that matters for G is in the ENTROPY (eta, E52/E57), which is dominated by the lattice scale; it is not in the temperature.
+     (The random-substrate version of the sheet test needs the off-diagonal modular Hamiltonian, not stored in this run: open, but E57 showed its long-wavelength
+     wave operator is exactly isotropic sample by sample, so the same outcome is expected. [guess])
+
+==============================================================================
+T2. Verlinde's step: entropy change per unit energy per unit displacement toward the horizon, d beta / d d  (2 pi in the continuum)
+==============================================================================
+  Fit beta = s d + c to every site with 0.5 <= d <= 2 (weights = cell area), per sample and direction.
+    random m^2 = 0.25 n =   (0, 1):  kinetic s / 2 pi = 1.003 +- 0.071;  potential s / 2 pi = 0.980 +- 0.080
+    random m^2 = 0.25 n =  (1, -1):  kinetic s / 2 pi = 0.906 +- 0.051;  potential s / 2 pi = 0.864 +- 0.061
+    random m^2 = 0.25 n =   (1, 0):  kinetic s / 2 pi = 0.847 +- 0.059;  potential s / 2 pi = 0.815 +- 0.064
+    random m^2 = 0.25 n =   (1, 1):  kinetic s / 2 pi = 0.960 +- 0.067;  potential s / 2 pi = 0.931 +- 0.086
+    random m^2 = 0.25 n =   (1, 2):  kinetic s / 2 pi = 1.268 +- 0.397;  potential s / 2 pi = 1.303 +- 0.520
+    random m^2 = 0.25 n =   (2, 1):  kinetic s / 2 pi = 1.427 +- 0.255;  potential s / 2 pi = 1.564 +- 0.339
+    random m^2 = 1.00 n =   (1, 0):  kinetic s / 2 pi = 0.811 +- 0.055;  potential s / 2 pi = 0.797 +- 0.055
+    random m^2 = 1.00 n =   (1, 1):  kinetic s / 2 pi = 0.949 +- 0.115;  potential s / 2 pi = 0.942 +- 0.145
+    square m^2 = 0.25 n =   (1, 0):  kinetic s / 2 pi = 0.899;  potential s / 2 pi = 0.880
+    square m^2 = 0.25 n =   (1, 1):  kinetic s / 2 pi = 1.134;  potential s / 2 pi = 1.124
+    square m^2 = 0.25 n =   (2, 1):  kinetic s / 2 pi = 1.105;  potential s / 2 pi = 1.042
+    square m^2 = 1.00 n =   (1, 0):  kinetic s / 2 pi = 0.871;  potential s / 2 pi = 0.857
+    square m^2 = 1.00 n =   (1, 1):  kinetic s / 2 pi = 1.113;  potential s / 2 pi = 1.109
+
+  Isotropy of the step, using only bands at least 7 spacings wide (the (2,1) and (1,2) bands are 4.5 wide, so a fit up to d = 2
+  reaches the middle of the band where beta must turn over; their samples scatter by 0.25-0.5 and are reported above but not used):
+    random m^2 = 0.25: (1, 0): 0.831 +- 0.061, (0, 1): 0.992 +- 0.075, (1, 1): 0.946 +- 0.076, (1, -1): 0.885 +- 0.056;  weighted mean 0.901, chi^2 = 3.17 for 3 dof, p = 0.37
+    random m^2 = 1.0: (1, 0): 0.804 +- 0.055, (1, 1): 0.946 +- 0.130;  weighted mean 0.825, chi^2 = 1.01 for 1 dof, p = 0.32
+    square m^2 = 0.25: (1,0): 0.889, (1,1): 1.129  -> ratio 1.270: the crystal's horizon temperature gradient depends on direction
+    square m^2 = 1.0: (1,0): 0.864, (1,1): 1.111  -> ratio 1.286: the crystal's horizon temperature gradient depends on direction
+    (On the square lattice the diagonal cut also shows an offset: beta/2pi ~ 1.13 (d + 0.5): the horizon sits half a spacing away from the geometric cut.)
+  What the step means for the von Neumann entropy (first law: S(rho) - S(vac) = Delta<K> - S_rel):
+    * heat (an incoherent, mixed perturbation): Delta S = Delta<K> = beta(d) Delta E at first order, so moving it by dx changes S by (d beta/d d) E dx -- the numbers above.
+    * a coherent lump (a displaced vacuum, the classical limit of a field configuration): the covariances are unchanged, so Delta S = 0 EXACTLY for every position;
+      the modular energy 2 pi d E is all relative entropy.  Verlinde's Delta S = 2 pi m dx is then not a change of the screen's entanglement entropy.
+    * a single quantum: the entropy excess is universal and almost independent of its mass and momentum (Castro-Alvaredo, De Fazio, Doyon & Szecsenyi,
+      PRL 121, 170602 (2018)), bounded by ln 2, so it cannot grow as m dx either.
+
+==============================================================================
+T3. Does G depend on the matter?  Area coefficient eta(m) on both substrates
+==============================================================================
+  Derivation of the infrared part (square lattice, transverse Fourier as in r57): eta(m) = int dk/2pi S_half(m^2 + 2 - 2cos k), with S_half(mu^2) ~ -(1/12) ln mu^2 + c
+  for small mu (r57 J0: slope -0.0833).  The m-dependent part comes from k ~ m: int dk/2pi (-1/12) ln(k^2 + m^2) = const - m/12.  So d eta / d m -> -1/12 at small m,
+  a property of the low-energy field, not of the lattice. [derived here; it should match the continuum result of Hertzberg & Wilczek, PRL 106, 050404 (2011), not checked line by line]
+         m           random (1,0)           random (1,1)           square (1,0)           square (1,1)
+      0.20        0.06431 +- 0.00321      0.06031 +- 0.00036                0.06229                0.06919
+      0.30        0.05790 +- 0.00310      0.05394 +- 0.00035                0.05576                0.06246
+      0.40        0.05218 +- 0.00296      0.04826 +- 0.00036                0.04988                0.05631
+      0.50        0.04707 +- 0.00281      0.04321 +- 0.00037                0.04459                0.05072
+      0.60        0.04252 +- 0.00265      0.03874 +- 0.00038                0.03984                0.04565
+      0.70        0.03846 +- 0.00249      0.03477 +- 0.00041                0.03560                0.04107
+      0.80        0.03485 +- 0.00233      0.03125 +- 0.00043                0.03181                0.03693
+      1.00        0.02875 +- 0.00203      0.02538 +- 0.00046                0.02542                0.02986
+    fit eta = a + b m + c m^2 (m = 0.2-0.6),  random (1,0): a = 0.07889, b = -0.0792 (-1/12 = -0.0833), c = +0.0309
+    fit eta = a + b m + c m^2 (m = 0.2-0.6),  random (1,1): a = 0.07486, b = -0.0791 (-1/12 = -0.0833), c = +0.0316
+    fit eta = a + b m + c m^2 (m = 0.2-0.6),  square (1,0): a = 0.07706, b = -0.0799 (-1/12 = -0.0833), c = +0.0298
+    fit eta = a + b m + c m^2 (m = 0.2-0.6),  square (1,1): a = 0.08427, b = -0.0810 (-1/12 = -0.0833), c = +0.0277
+  => the UV part a (what sets G) is substrate- and direction-dependent on the crystal, direction-independent on the random substrate (E57);
+     the matter dependence b is the same on every substrate and in every direction: it is a property of the field, not of the medium.
+
+==============================================================================
+Verdict
+==============================================================================
+   Horizon temperature gradient (Verlinde step) isotropic, random     -> CONSISTENT: 4 wide-band directions, chi^2 = 3.2/3 dof; precision only ~7 % per direction
+   Horizon temperature gradient isotropic, square lattice, site-level heat -> NO: (1,1)/(1,0) = 1.27 (m^2 = 0.25), 1.29 (m^2 = 1)
+   Long-wavelength horizon temperature isotropic (what Jacobson uses) -> YES even on the crystal: beta/2pi d = 0.985 (1,0) vs 0.992 (1,1), exact chains
+   Unruh normalisation dbeta/dd = 2 pi                                -> random: 0.90 x 2 pi (m^2 = 0.25), 0.83 x 2 pi (m^2 = 1); square (1,0): 0.89 x 2 pi
+   Verlinde's step dS = 2 pi m dx                                     -> HOLDS for the modular energy (and so for heat); FAILS for the entanglement entropy of a coherent lump (0) or a single quantum (<= ln 2)
+   G independent of matter                                            -> NO on any substrate: d eta/d m -> -1/12 per scalar (universal); G is fixed once the field content is fixed
+   runtime of this report 7 s

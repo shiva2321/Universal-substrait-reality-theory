@@ -1,0 +1,204 @@
+{
+  "metadata": {
+    "video_id": "pNsShjx3qZ8",
+    "url": "https://www.youtube.com/watch?v=pNsShjx3qZ8",
+    "title": "Himanshu Chaudhary – Strong Evidence for Dynamical Dark Energy and Hints of Non-Accelerating Univ...",
+    "channel": "Cosmology from Home",
+    "channel_id": "UCmHKpCpJu_euPtnQPS3IQFA",
+    "channel_url": "https://www.youtube.com/channel/UCmHKpCpJu_euPtnQPS3IQFA",
+    "duration_seconds": 900,
+    "upload_date": "20261002",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 16.425,
+  "created_at": "2026-12-15T15:29:55.317620+00:00",
+  "text": "Hello everyone, I am Himanshu, a second year PhD student from Babes Boily University in Cluj, Nacopa, Romania. Before starting my talk, I would like to thank the Organizing Committee of Cosmology from Home 2026 for giving me the opportunity to present our work on this platform. Today I'm going to speak about the cosmological implication of H-Pi's corrected supernova and their consequences such as strong evidence for dynamically dark energy and hints of a non-accelerating universe. So let's begin. As we know, the most direct and perhaps the strongest evidence for the accelerating universe with the dark energy still came from the supernova cosmology. Let me remind you what was found. Supernova at high red shifar fainter by about 0.2 magnitude you can see here, which corresponds to roughly 20% in terms of brightness compared to a model without dark energy after standardization. This word is very important here. Because they are fainter at high redshift this was interpreted as evidence that they are farther away in cosmological distance which was the most natural explanation of an accelerating universe with dark energy. But there is also an alternative interpretation as you know. Stellar population in host galaxies become younger with redshift therefore it is possible that supernovae at high redshift are fainter not only because of the dark energy but also because their progenitor are younger. and more massive compared to their counterpart in the local universe. So to understand this possibility, let me first briefly explain what we meant by the standardization and why it is necessary in supernova cosmology. As you know type Ia supernova cosmology rely on standardizing supernova luminosity but recent studies have shown that the standard standardization method may not be fully accurate. So although it may be a little technical we need to talk about the standardization process as it is the heart of our Basically, standardization is a process that reduces the dispersion in distance modulo. To do this, we identify the systematic bias and correct for that. For example, here is the plot of Hubble residual versus X1. You could see here. X1 represents the width of the supernova light curves and the Hubble residual is the difference between the observed distance modulo and the true distance modulo. If we had a perfect offset distance model law, we would see no correlation. Therefore, this correlation between Hubble regitual and x1 indicate a systematic bias associated with the light curve with parameter x1. Indeed, one has to remove this systematic bias to obtain the more precise distance model. One can do this by introducing a correction term such as alpha times x1, where alpha is the coefficient of the correction term, which you can see here. Adding this correction term has the effect of rotating the slope to zero you could see here. As a result one can obtain a standardized distant modulo with reduced dispersion. Indeed there are more than one systematic bias in supernova cosmology. I have just introduced the bias related to the light curve width. There is another systematic bias related to the color. After applying the width and the color correction, the distance modulo no longer simply given by the difference between smaller m and the larger m. Now it is also include the two correction term as well. As a result, the dispersion is reduced from 0.4 magnitude to 0.15 magnitude. But there are observational evidence that twin supernova with very similar spectra show a dispersion below 0.08 magnitude. This raises a question, could there be additional undiscovered systematic effect hidden in the distance modulo? Indeed, recent cosmological analysis already correct for systematic bias associated with supernova host properties such as stellar mass and star formation rate. But supernova cosmology relies on a key assumption that supernova age or host galaxy's age does not systematically affect the inferred distance of type I supernova. In simple words, there is no age bias. This assumption is important because even a small systematic age bias can have a substantial impact on cosmological analysis. Since the typical supernova age use for age bias correction term which evolves significantly with redshift. Early studies such as Smith et al already investigated possible bias related to the stellar population age. They used the host galaxy morphology as a proxy for the host age and found no significant evidence for the age bias. To rigorously validate the key assumption, the analysis should be based on directly measured stellar population age must be done. So about 16 years ago, a group from South Korea started a project named Youngsep to measure the reliable stellar population age of supernova host galaxies by obtaining a very high quality spectra of early type host galaxies. Anyway, later this work was extended to host galaxies of four morphological types using the photometric observations. Indeed, they found a three sigma correlation between the host age and the supernova magnitude using the spectroscopy age measurement of early type host galaxies. Then using the Rosatode sample, the photometric age measurement, they found a 4.3 sigma correlation between the host age and supernova magnitude for host galaxies covering all morphological type. This correlation has also has been confirmed by other authors as well. Recently, the Youngsep group remeasured the age of a larger sample of host galaxies over a broader redshift range, including the Rosadoed sample relatively low redshift and the Guptaed sample relatively high redshift and further confirm this age bias with up to 4.3 to 5.5 sigma. This motivates us to introduce an additional correction term into the observed distance modulo in order to correct for the age, bias and complete the standardization process. To apply the correction for the systematic age bias, one first need to know how the supernova age evolved with redshift. Later, one can estimate this evolution by combining the delayed time distribution and cosmic star formation history. The result is shown in the left plane. The y-axis represent the delta H relative to the local value at z equals to 0. A larger delta H means a younger supernova progenitor. Therefore, in this plot, supernova at high redshift typically have a younger progenitor. Then one can multiply the H pi slope by the redshift evolution of the supernova H. This gives us the age bias correction scale as a function of redshift. Since the age difference becomes larger at higher redshift, the correlation scale also increases toward the higher redshift. Finally, we can complete the standardization process by adding the age bias correction term you can see here. the consequences of age bias correction are clearly visible here as the dark energy divokey sample dip below dip below from the lambda cdm production lambda cdm productions and favor the omega naught omega cdm model preferred by the dcdr2 plus cmb combination which you can see here all the points they dip below and favor the this blue line which represent by the omega naught omega cdm model with dcdr2 plus cmb combination They show that the corrected dark energy survey sample also favoured the dynamically dark energy over lambda CDM as DCDR2 does. During our analysis we used the cosmological inference code and most of us familiar about it. COBIA allow us to connect the cosmological theory code such as CAMB and CLASS with the different observational likelihood and perform the MCMC sampling. Also, we use the several data set in our analysis like Perionic Authentic Oscillation from the DESI DR2. We also use the Pantheon Plus compilation. We also use Dark Energy Survey DVOKE, Union 3 and CMB information from Camp Space and ACT DR6 plus Planck lensing like LUDET as well. We choose the CPL parameterization mainly following the Deci collaboration, but one can also consider the other dark energy model or parameterization. The CPL parameterization has a useful feature. One can easily recover the lambda CDM model by setting omega 0 equals to negative 1 and omega equals to 0. Now we come to our main finding. As one can see, without the h-wise correction, the dynamically dark energy model is favored over lambda CDM up to 2.5 to 3.5 sigma. After the age bias correction this significance increases and the dynamically dark energy model are favored over lambda CDM up to 7.8 to 11.1 segment depending on the data set combination which anyway you can see here. Interestingly one can see that with and without age bias correction the combination with DCDR2 and CMB observations show a preference for a dark energy uh dark energy model characterized by the quantum b scenario you can see in the both the cases this means the dark energy behave like a phantom uh phantom at high red shift and crosses phantom divide and become quintessence like at very low red shift the reconstruction of dark energy equation of a state parameter also support the quantum b scenario showing the phantom like behavior at higher edge shift and the quantified like behavior at lower edge shift by crossing phantom divide omega equals to negative one interestingly with age with the age bias correction the phantom crossing occur after 0.5 while the without age bias correction it occurred before 0.5 Now we're going to move an interesting finding, the neutrino mass tension. As we know the Deci collaboration has highlighted a possible new tension related to the neutrino mass. Now I will go into a small glimpse about the neutrino physics. As we know neutrino mass can be described in terms of the sum of the three neutrino masses as a function of the lightest neutrino masses. Also it is known from the neutrino oscillation that at least two of the three neutrino masses have a non-zero masses. Therefore, the sum of the three neutrino masses must follow one of these regions depending on how the masses are ordered, the normal mass ordering or the inverted mass ordering. After the CDR2, we can clearly see the tension between the neutrino mass inferred from the cosmological observation and that expected from the normal mass ordering and inverted mass ordering, which anyway you can see here. Indeed, the cosmological observations show that all posterior P could lie at negative neutrino mass if negative mass were allowed by the prior, you can see here. which can be seen here the significance of the tension reaches up to four sigma when the neutrino mass is allowed to take the negative values. In this case the posterior peak lies in the negative mass region making the neutrino tension more serious. But in the case of the age bias correction, one could see the posterior distribution of neutrino mass shift towards the more positive value, which anyway you can see here with the dotted line. Age bias correction with the dotted line, they are into the more positive region. But in the case of the omega naught omega CDM model, but we know that we have already discussed that age bias correction basically favored the dynamically dark energy model. I would like to point out one important thing like as extension we are planning we are planning to working on a project where basically we are going to allow the neutrino mass to explore the negative region as well just to see whether the age bias correction preferred the positive neutrino masses and reduce the neutrino mass tension. Most importantly, the H-bytes correction has the impact on present-day cosmic acceleration. This is a very important finding we found. As one can see, after the H-bytes correction, the reconstructed Qz shift upward, showing a positive value of the deacceleration parameter, which provides the hints for a non-accelerating universe at present epoch after the H-bytes correction. As a conclusion, if we believe that DCDR2 result... are pointing us in the right direction we may entering an era in which the lambda ctm being seriously questioned by the observation. If the age bias correction is also correct then the tension with the lambda ctm become even stronger and also raises the question about the present day accelerating universe. But importantly both with and without age bias correction one can already see the possible crack in the lambda ctm model. Finally, I would like to thank the entire Project YoungSafe team, especially Professor Young Wookley, Professor Chong, Mr. Sun, and everyone involved in this work for their collaboration and support. Thank you very much for your attention. The Bibliography.",
+  "segments": [
+    {
+      "start": 2.18,
+      "end": 20.57,
+      "text": "Hello everyone, I am Himanshu, a second year PhD student from Babes Boily University in Cluj, Nacopa, Romania. Before starting my talk, I would like to thank the Organizing Committee of Cosmology from Home 2026 for giving me the opportunity to present our work on this platform."
+    },
+    {
+      "start": 21.25,
+      "end": 34.04,
+      "text": "Today I'm going to speak about the cosmological implication of H-Pi's corrected supernova and their consequences such as strong evidence for dynamically dark energy and hints of a non-accelerating universe. So let's begin."
+    },
+    {
+      "start": 34.5,
+      "end": 60.19,
+      "text": "As we know, the most direct and perhaps the strongest evidence for the accelerating universe with the dark energy still came from the supernova cosmology. Let me remind you what was found. Supernova at high red shifar fainter by about 0.2 magnitude you can see here, which corresponds to roughly 20% in terms of brightness compared to a model without dark energy after standardization. This word is very important here."
+    },
+    {
+      "start": 61.86,
+      "end": 90.9,
+      "text": "Because they are fainter at high redshift this was interpreted as evidence that they are farther away in cosmological distance which was the most natural explanation of an accelerating universe with dark energy. But there is also an alternative interpretation as you know. Stellar population in host galaxies become younger with redshift therefore it is possible that supernovae at high redshift are fainter not only because of the dark energy but also because their progenitor are younger."
+    },
+    {
+      "start": 90.9,
+      "end": 106.65,
+      "text": "and more massive compared to their counterpart in the local universe. So to understand this possibility, let me first briefly explain what we meant by the standardization and why it is necessary in supernova cosmology."
+    },
+    {
+      "start": 108.39,
+      "end": 130.04,
+      "text": "As you know type Ia supernova cosmology rely on standardizing supernova luminosity but recent studies have shown that the standard standardization method may not be fully accurate. So although it may be a little technical we need to talk about the standardization process as it is the heart of our"
+    },
+    {
+      "start": 130.73,
+      "end": 157.37,
+      "text": "Basically, standardization is a process that reduces the dispersion in distance modulo. To do this, we identify the systematic bias and correct for that. For example, here is the plot of Hubble residual versus X1. You could see here. X1 represents the width of the supernova light curves and the Hubble residual is the difference between the observed distance modulo and the true distance modulo."
+    },
+    {
+      "start": 157.48,
+      "end": 188.7,
+      "text": "If we had a perfect offset distance model law, we would see no correlation. Therefore, this correlation between Hubble regitual and x1 indicate a systematic bias associated with the light curve with parameter x1. Indeed, one has to remove this systematic bias to obtain the more precise distance model. One can do this by introducing a correction term such as alpha times x1, where alpha is the coefficient of the correction term, which you can see here."
+    },
+    {
+      "start": 190.34,
+      "end": 215.77,
+      "text": "Adding this correction term has the effect of rotating the slope to zero you could see here. As a result one can obtain a standardized distant modulo with reduced dispersion. Indeed there are more than one systematic bias in supernova cosmology. I have just introduced the bias related to the light curve width. There is another systematic bias related to the color."
+    },
+    {
+      "start": 216.9,
+      "end": 248.09,
+      "text": "After applying the width and the color correction, the distance modulo no longer simply given by the difference between smaller m and the larger m. Now it is also include the two correction term as well. As a result, the dispersion is reduced from 0.4 magnitude to 0.15 magnitude. But there are observational evidence that twin supernova with very similar spectra show a dispersion below 0.08 magnitude."
+    },
+    {
+      "start": 248.26,
+      "end": 278.62,
+      "text": "This raises a question, could there be additional undiscovered systematic effect hidden in the distance modulo? Indeed, recent cosmological analysis already correct for systematic bias associated with supernova host properties such as stellar mass and star formation rate. But supernova cosmology relies on a key assumption that supernova age or host galaxy's age does not systematically affect the inferred distance of type I supernova."
+    },
+    {
+      "start": 278.95,
+      "end": 300.83,
+      "text": "In simple words, there is no age bias. This assumption is important because even a small systematic age bias can have a substantial impact on cosmological analysis. Since the typical supernova age use for age bias correction term which evolves significantly with redshift."
+    },
+    {
+      "start": 302.05,
+      "end": 332.79,
+      "text": "Early studies such as Smith et al already investigated possible bias related to the stellar population age. They used the host galaxy morphology as a proxy for the host age and found no significant evidence for the age bias. To rigorously validate the key assumption, the analysis should be based on directly measured stellar population age must be done. So about 16 years ago, a group from South Korea"
+    },
+    {
+      "start": 332.93,
+      "end": 357.34,
+      "text": "started a project named Youngsep to measure the reliable stellar population age of supernova host galaxies by obtaining a very high quality spectra of early type host galaxies. Anyway, later this work was extended to host galaxies of four morphological types using the photometric observations."
+    },
+    {
+      "start": 358.53,
+      "end": 388.19,
+      "text": "Indeed, they found a three sigma correlation between the host age and the supernova magnitude using the spectroscopy age measurement of early type host galaxies. Then using the Rosatode sample, the photometric age measurement, they found a 4.3 sigma correlation between the host age and supernova magnitude for host galaxies covering all morphological type. This correlation has also has been confirmed by other authors as well."
+    },
+    {
+      "start": 388.84,
+      "end": 410.52,
+      "text": "Recently, the Youngsep group remeasured the age of a larger sample of host galaxies over a broader redshift range, including the Rosadoed sample relatively low redshift and the Guptaed sample relatively high redshift and further confirm this age bias with up to"
+    },
+    {
+      "start": 410.63,
+      "end": 426.01,
+      "text": "4.3 to 5.5 sigma. This motivates us to introduce an additional correction term into the observed distance modulo in order to correct for the age, bias and complete the standardization process."
+    },
+    {
+      "start": 427.37,
+      "end": 443.61,
+      "text": "To apply the correction for the systematic age bias, one first need to know how the supernova age evolved with redshift. Later, one can estimate this evolution by combining the delayed time distribution and cosmic star formation history."
+    },
+    {
+      "start": 443.72,
+      "end": 472.44,
+      "text": "The result is shown in the left plane. The y-axis represent the delta H relative to the local value at z equals to 0. A larger delta H means a younger supernova progenitor. Therefore, in this plot, supernova at high redshift typically have a younger progenitor. Then one can multiply the H pi slope by the redshift evolution of the supernova H."
+    },
+    {
+      "start": 473.35,
+      "end": 495.93,
+      "text": "This gives us the age bias correction scale as a function of redshift. Since the age difference becomes larger at higher redshift, the correlation scale also increases toward the higher redshift. Finally, we can complete the standardization process by adding the age bias correction term you can see here."
+    },
+    {
+      "start": 497.54,
+      "end": 522.81,
+      "text": "the consequences of age bias correction are clearly visible here as the dark energy divokey sample dip below dip below from the lambda cdm production lambda cdm productions and favor the omega naught omega cdm model preferred by the dcdr2 plus cmb combination which you can see here all the points they dip below and favor the this blue line which represent by the omega naught omega cdm model with dcdr2 plus cmb combination"
+    },
+    {
+      "start": 523.91,
+      "end": 547.07,
+      "text": "They show that the corrected dark energy survey sample also favoured the dynamically dark energy over lambda CDM as DCDR2 does. During our analysis we used the cosmological inference code and most of us familiar about it. COBIA allow us to connect the cosmological theory code such as CAMB and CLASS with the different observational likelihood and perform the MCMC sampling."
+    },
+    {
+      "start": 548.39,
+      "end": 570.59,
+      "text": "Also, we use the several data set in our analysis like Perionic Authentic Oscillation from the DESI DR2. We also use the Pantheon Plus compilation. We also use Dark Energy Survey DVOKE, Union 3 and CMB information from Camp Space and ACT DR6 plus Planck lensing like LUDET as well."
+    },
+    {
+      "start": 572.07,
+      "end": 604.15,
+      "text": "We choose the CPL parameterization mainly following the Deci collaboration, but one can also consider the other dark energy model or parameterization. The CPL parameterization has a useful feature. One can easily recover the lambda CDM model by setting omega 0 equals to negative 1 and omega equals to 0. Now we come to our main finding. As one can see, without the h-wise correction, the dynamically dark energy model is favored over lambda CDM up to 2.5 to 3.5 sigma."
+    },
+    {
+      "start": 605.16,
+      "end": 626.87,
+      "text": "After the age bias correction this significance increases and the dynamically dark energy model are favored over lambda CDM up to 7.8 to 11.1 segment depending on the data set combination which anyway you can see here. Interestingly one can see that with and without age bias correction the combination with DCDR2 and CMB observations show"
+    },
+    {
+      "start": 627.69,
+      "end": 644.6,
+      "text": "a preference for a dark energy uh dark energy model characterized by the quantum b scenario you can see in the both the cases this means the dark energy behave like a phantom uh phantom at high red shift and crosses phantom divide and become quintessence like at very low red shift"
+    },
+    {
+      "start": 645.51,
+      "end": 672.28,
+      "text": "the reconstruction of dark energy equation of a state parameter also support the quantum b scenario showing the phantom like behavior at higher edge shift and the quantified like behavior at lower edge shift by crossing phantom divide omega equals to negative one interestingly with age with the age bias correction the phantom crossing occur after 0.5 while the without age bias correction it occurred before 0.5"
+    },
+    {
+      "start": 673.8,
+      "end": 704.47,
+      "text": "Now we're going to move an interesting finding, the neutrino mass tension. As we know the Deci collaboration has highlighted a possible new tension related to the neutrino mass. Now I will go into a small glimpse about the neutrino physics. As we know neutrino mass can be described in terms of the sum of the three neutrino masses as a function of the lightest neutrino masses. Also it is known from the neutrino oscillation that at least"
+    },
+    {
+      "start": 704.93,
+      "end": 720.83,
+      "text": "two of the three neutrino masses have a non-zero masses. Therefore, the sum of the three neutrino masses must follow one of these regions depending on how the masses are ordered, the normal mass ordering or the inverted mass ordering."
+    },
+    {
+      "start": 721.03,
+      "end": 747.58,
+      "text": "After the CDR2, we can clearly see the tension between the neutrino mass inferred from the cosmological observation and that expected from the normal mass ordering and inverted mass ordering, which anyway you can see here. Indeed, the cosmological observations show that all posterior P could lie at negative neutrino mass if negative mass were allowed by the prior, you can see here."
+    },
+    {
+      "start": 749.22,
+      "end": 765.43,
+      "text": "which can be seen here the significance of the tension reaches up to four sigma when the neutrino mass is allowed to take the negative values. In this case the posterior peak lies in the negative mass region making the neutrino tension more serious."
+    },
+    {
+      "start": 767.3,
+      "end": 794.94,
+      "text": "But in the case of the age bias correction, one could see the posterior distribution of neutrino mass shift towards the more positive value, which anyway you can see here with the dotted line. Age bias correction with the dotted line, they are into the more positive region. But in the case of the omega naught omega CDM model, but we know that we have already discussed that age bias correction basically favored the dynamically dark energy model."
+    },
+    {
+      "start": 796.07,
+      "end": 816.44,
+      "text": "I would like to point out one important thing like as extension we are planning we are planning to working on a project where basically we are going to allow the neutrino mass to explore the negative region as well just to see whether the age bias correction preferred the positive neutrino masses and reduce the neutrino mass tension."
+    },
+    {
+      "start": 818.73,
+      "end": 844.41,
+      "text": "Most importantly, the H-bytes correction has the impact on present-day cosmic acceleration. This is a very important finding we found. As one can see, after the H-bytes correction, the reconstructed Qz shift upward, showing a positive value of the deacceleration parameter, which provides the hints for a non-accelerating universe at present epoch after the H-bytes correction. As a conclusion, if we believe that DCDR2 result..."
+    },
+    {
+      "start": 845.29,
+      "end": 874.91,
+      "text": "are pointing us in the right direction we may entering an era in which the lambda ctm being seriously questioned by the observation. If the age bias correction is also correct then the tension with the lambda ctm become even stronger and also raises the question about the present day accelerating universe. But importantly both with and without age bias correction one can already see the possible crack in the lambda ctm model."
+    },
+    {
+      "start": 876.55,
+      "end": 896.51,
+      "text": "Finally, I would like to thank the entire Project YoungSafe team, especially Professor Young Wookley, Professor Chong, Mr. Sun, and everyone involved in this work for their collaboration and support. Thank you very much for your attention. The Bibliography."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+
+==============================================================================
+P1. Exact uniform-density star rewritten as a flow v(r) plus a local wave speed c_s(r) (flat space slices)
+==============================================================================
+Static interior (Schwarzschild 1916): ds^2 = -e^{2 Phi} dT^2 + dr^2/(1 - 2m/r) + r^2 dOmega^2.  New time t = T + f(r) with
+f' = sqrt((B-1)/A) makes space flat; the result is ds^2 = -c_s^2 dt^2 + (dr + v dt)^2 + r^2 dOmega^2 with
+    c_s = e^Phi / sqrt(1 - 2m/r),   v = c_s sqrt(2m/r),   so the Mach number u = v/c_s obeys  r u^2 = 2 G m(r)  EXACTLY.
+Outside: e^Phi = sqrt(1 - 2M/r), so c_s = 1 = c exactly (no change of wave speed outside matter; all of the exterior gravity,
+light bending and precession included, sits in the flow).  Inside: c_s < c.
+     2GM/Rc^2   c_s(0)/c   c_s(R)/c    u(R)   p_c/rho   ham. resid  mom. resid  lapse eq. (+adv)    (-adv)
+         0.01    0.99248    1.00000  0.1000    0.0025      5.5e-10     3.4e-07           4.0e-07   4.8e-01
+         0.30    0.75499    0.99998  0.5477    0.1082      1.8e-09     5.5e-08           9.0e-09   3.0e-01
+         0.60    0.44868    0.99993  0.7746    0.4096      1.7e-08     4.1e-08           2.7e-08   5.0e-01
+         0.85    0.08095    0.99972  0.9219    3.7846      1.9e-07     2.2e-07           2.4e-07   7.5e-01
+    Both constraints hold to finite-difference accuracy.  The momentum constraint, identically violated in r58 with c_s = c, is
+    now satisfied: its left side is -(2 v / r) c_s' / c_s^2 (it vanished identically when c_s' = 0), so the GRADIENT OF THE WAVE SPEED is exactly what balances the momentum
+    of matter streaming past the river observers.  In words: matter that refuses to fall with the flow lowers the local wave speed.
+    The stationarity (lapse) equation holds with the '+ v.grad K' sign and fails with the other: its form below is confirmed.
+
+==============================================================================
+P2. The law the wave speed obeys (GR's lapse equation, read as a medium law) - which terms do the work?
+==============================================================================
+    lap c_s = c_s [ K_ij K^ij  +  4 pi G (E + S)/c^4 ] + v . grad K
+      K_ij = flow shear (strain rate of the flow / c_s);  E + S -> rho + 3p/c^2 for slow matter;  v.grad K = advection of the flow's
+      expansion rate.  So the wave speed is a potential-like field sourced by (mass + 3 x pressure) AND by the flow's own shear.
+    Term sizes at r = R/2, in units of 4 pi G rho c_s (i.e. the mass term = 1):
+     2GM/Rc^2    mass  pressure  flow shear  advection     sum  lap c_s
+         0.01   1.000     0.011       2.005      0.005   3.021    3.021
+         0.30   1.000     0.418       2.187      0.185   3.790    3.790
+         0.60   1.000     1.348       2.536      0.500   5.385    5.385
+         0.85   1.000     6.989       4.393      1.270  13.652   13.652
+    Weak field (2GM/Rc^2 = 0.01): lap c_s = 3 x 4 pi G rho: one part from the mass, TWO parts from the flow's shear.  Outside the
+    star the shear and advection terms cancel exactly, so c_s = c there.  Newtonian limit of the solution:
+    c_s/c - 1 = Phi_N/c^2 + v^2/(2c^2) = -(3/2)(GM/Rc^2)(1 - r^2/R^2) for a uniform star: the dip is the Newtonian potential
+    minus the potential the flow already accounts for (v^2/2 = Gm/r).
+    Check of r58's failure: a particle carried by the flow now feels  a = grad(u^2 c^2/2) - c^2 grad(c_s/c)  =  2 G M r/R^3 - 3 G M r/R^3
+    = -G M r/R^3 = Newton's interior pull (inward).  The outward push of r58 is cancelled by the wave-speed gradient.
+
+==============================================================================
+P3. Does pressure feed the wave-speed field?  The most compact star with and without it
+==============================================================================
+Same uniform star, same hydrostatic balance dp/dr = -(rho + p) dPhi/dr.  Two versions of the clock-rate law:
+  GR:          Phi' = (m + 4 pi r^3 p) / (r (r - 2m))   (pressure gravitates: source rho + 3p)
+  rho only:    Phi' = m / (r (r - 2m))                   (the medium's clock rate ignores pressure)
+    GR (with pressure):   central pressure -> infinity and central wave speed -> 0 at 2GM/Rc^2 = 0.88889  (Buchdahl: 8/9 = 0.88889)
+    rho-only clock rate:  no divergence below the horizon; at 2GM/Rc^2 = 0.99999 still p_c/rho = 16.8, c_s(0)/c = 0.0002
+    2GM/Rc^2 = 0.30:  p_c/rho = 0.1082 (GR) vs 0.0933 (rho only);  c_s(0)/c = 0.7550 vs 0.7653
+    2GM/Rc^2 = 0.60:  p_c/rho = 0.4096 (GR) vs 0.2574 (rho only);  c_s(0)/c = 0.4487 vs 0.5030
+    2GM/Rc^2 = 0.85:  p_c/rho = 3.7846 (GR) vs 0.6069 (rho only);  c_s(0)/c = 0.0809 vs 0.2410
+    Medium reading: as a star is squeezed, its pressure lowers the central wave speed, which deepens the well, which needs more
+    pressure; at 2GM/Rc^2 = 8/9 the central wave speed reaches ZERO, no signal (no pressure wave) can cross the centre, and nothing
+    can hold the star up.  If the medium ignored pressure there would be no such runaway before the horizon.
+    Data that see the pressure term (established, cited): neutron-star maxima near 2.0-2.3 M_sun (PSR J0740+6620: 2.08 +/- 0.07 M_sun,
+    Fonseca 2021) and the existence of black holes from collapse depend on GR's pressure term; ρ-only theories are not standard.
+    This toy (uniform density) does not compute a maximum MASS, only the compactness limit.
+
+==============================================================================
+P4. How deep is the wave-speed dip in real bodies? (weak field: c_s/c - 1 = [Phi_N + G m(r)/r] / c^2)
+==============================================================================
+    Sun (n = 3 polytrope): c_s/c - 1 at the centre = -9.378e-06;  at r = R/2: -3.763e-07;  outside: 0 exactly
+         (compare the surface escape-speed^2/c^2 = 2GM/Rc^2 = 4.246e-06)
+    Earth (uniform approx.): 2GM/Rc^2 = 1.39e-09,  c_s(0)/c - 1 = -1.044e-09
+    white dwarf Sirius B (uniform approx.): 2GM/Rc^2 = 5.15e-04,  c_s(0)/c - 1 = -3.859e-04
+    neutron star 1.4 M_sun, 12 km (uniform, exact GR): 2GM/Rc^2 = 0.345,  c_s(0)/c = 0.7143  (wave speed at the centre 29% below c)
+    Is the dip observable as something new?  No: it IS the gravitational time dilation of GR inside matter (e.g. the redshift of
+    light from the solar core, Shapiro delay of neutrinos through the Earth).  It is a new READING, not a new prediction.  A test
+    would come only if the substrate's law differed from GR's lapse equation (e.g. P3's rho-only variant, or lattice anisotropy).
+
+==============================================================================
+Summary
+==============================================================================
+  With a second field, the local wave speed c_s, the river picture is exact INSIDE matter too: c_s = c outside, c_s < c inside,
+  the Mach number obeys r u^2 = 2Gm, both GR constraints hold, and r58's outward push is cancelled (Newton's interior pull restored).
+  The wave speed obeys a Poisson-type law sourced by (rho + 3p) and by the flow's shear; the pressure part is what makes the central
+  wave speed hit zero at 2GM/Rc^2 = 8/9 (Buchdahl).  All of this is GR rewritten; the substrate reason for this law is still open.
+
+(run time 7 s)

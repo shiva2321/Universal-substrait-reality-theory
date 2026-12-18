@@ -1,0 +1,58 @@
+
+==============================================================================
+A. Solver check: exact point-nucleus formula and the finite-size shift of U91+
+==============================================================================
+  Point-like nucleus (rms 1e-3 fm) against E = c^2 (sqrt(1-(Z alpha)^2) - 1):
+    Z =  20: solver      -5.471571 keV, exact      -5.471571 keV, diff +1.438e-09 eV (point-size shift is tiny but positive)
+    Z =  50: solver     -35.228572 keV, exact     -35.228572 keV, diff +2.922e-07 eV (point-size shift is tiny but positive)
+    Z =  82: solver    -101.581345 keV, exact    -101.581345 keV, diff +6.954e-05 eV (point-size shift is tiny but positive)
+    Z =  92: solver    -132.279933 keV, exact    -132.279934 keV, diff +5.307e-04 eV (point-size shift is tiny but positive)
+
+  Finite nuclear size, uniform sphere, nuclear rms radii [typed]: shift of the 1s level (eV) and the contact estimate
+    40Ca   Z = 20, rms 3.48 fm: Dirac shift     0.015 eV; leading contact term    0.013 eV (ratio  1.16, relativistic enhancement)
+    120Sn  Z = 50, rms 4.65 fm: Dirac shift     1.956 eV; leading contact term    0.875 eV (ratio  2.23, relativistic enhancement)
+    208Pb  Z = 82, rms 5.50 fm: Dirac shift    67.285 eV; leading contact term    8.860 eV (ratio  7.59, relativistic enhancement)
+    238U   Z = 92, rms 5.86 fm: Dirac shift   199.177 eV; leading contact term   15.937 eV (ratio 12.50, relativistic enhancement)
+  Literature value for U91+ 1s finite nuclear size (uniform sphere, rms 5.86 fm): about 198 eV [typed, e.g. Shabaev; Gumberidze 2005 table]:
+    solver gives 199.2 eV  -> agreement good (+0.7 eV)
+
+==============================================================================
+B. Sensitivity of the 1s level to a small extra mean-square radius (the electron's own size adds to the nuclear one)
+==============================================================================
+  dE/d<r^2> in eV per fm^2, for a hydrogen-like ion with a nucleus of the listed rms radius, from the solver (second difference in <r^2>):
+    Z =  10 (rms 3.00 fm): dE/d<r^2> = 6.7321e-05 eV/fm^2   (contact formula 6.4782e-05; ratio  1.04)
+    Z =  20 (rms 3.48 fm): dE/d<r^2> = 1.1906e-03 eV/fm^2   (contact formula 1.0365e-03; ratio  1.15)
+    Z =  36 (rms 4.20 fm): dE/d<r^2> = 1.6265e-02 eV/fm^2   (contact formula 1.0881e-02; ratio  1.49)
+    Z =  50 (rms 4.65 fm): dE/d<r^2> = 8.3883e-02 eV/fm^2   (contact formula 4.0489e-02; ratio  2.07)
+    Z =  66 (rms 5.20 fm): dE/d<r^2> = 4.0811e-01 eV/fm^2   (contact formula 1.2292e-01; ratio  3.32)
+    Z =  82 (rms 5.50 fm): dE/d<r^2> = 1.7613e+00 eV/fm^2   (contact formula 2.9290e-01; ratio  6.01)
+    Z =  92 (rms 5.86 fm): dE/d<r^2> = 4.2277e+00 eV/fm^2   (contact formula 4.6410e-01; ratio  9.11)
+    (The ratio grows as Z alpha -> 0.67: the strong-field enhancement of the contact term, and it is the same for the nucleus and for the electron.)
+    Z =   1 (hydrogen 1S): dE/d<r^2> = 6.478e-09 eV/fm^2 = 1.566 MHz/fm^2 (contact formula; relativistic enhancement 1.0000)
+      -> the proton's 0.84 fm gives 1.11 MHz in the 1S level, the known size.
+
+==============================================================================
+C. What the data allow: bound on the electron's rms radius
+==============================================================================
+  Hydrogen: the proton radius from electron data and from muonic hydrogen differ by about 0.01-0.02 fm (other thread's puzzle);
+  I use only the spread as an uncertainty: delta<r^2> <~ 2 * 0.84 * 0.015 = 0.025 fm^2 [typed estimate].
+    => electron rms radius < sqrt(0.025) = 0.16 fm = 1.6e-16 m   (1 sigma-ish; no firm number is possible while the proton radius is argued)
+  H-like uranium (Gumberidze 2005): measured 1s Lamb shift 460.2 +- 4.6 eV [typed], nuclear size part 198 eV known to about 0.5%:
+    4.6 eV / (4.23 eV/fm^2) = 1.09 fm^2  =>  electron rms radius < 1.04 fm = 1.0e-15 m
+  g-2 (rough, the textbook scaling for an unprotected composite): a_e measured and predicted agree to about 3e-13;
+    delta a ~ (m/Lambda)^2  ->  Lambda > 0.93 TeV, size < hbar c/Lambda = 2.1e-04 fm = 2.1e-19 m   (a chirally protected structure escapes: not a bound on every model)
+  LEP contact interactions (as used in E191): 2.8e-19 m.   So atoms are about 1000 times weaker than the collider bound.
+
+  Candidate electron sizes against hydrogen's 1S level (contact formula, linear in <r^2>):
+    pressure bag (E191)               : R =  7.7e-13 m -> 1S shift   9.287e+05 MHz =  9.29e+10 x the 10 Hz measurement error; radius is  4.87e+03 x the hydrogen bound
+    closed string loop e (E245)       : R =  3.3e-13 m -> 1S shift   1.706e+05 MHz =  1.71e+10 x the 10 Hz measurement error; radius is  2.09e+03 x the hydrogen bound
+    electron Compton length           : R =  3.9e-13 m -> 1S shift   2.336e+05 MHz =  2.34e+10 x the 10 Hz measurement error; radius is  2.44e+03 x the hydrogen bound
+    point-defect cloud scale (E267)   : R =  2.8e-19 m -> 1S shift   1.228e-07 MHz =  1.23e-02 x the 10 Hz measurement error; radius is  1.77e-03 x the hydrogen bound
+  The bag and the string loop are excluded by atoms alone by a factor of ~1e3-1e5 in radius, as they are by scattering.
+
+==============================================================================
+D. What this means for version B's smearing length
+==============================================================================
+  B (E181) smears the interaction over a length L with window 1e-28 m < L < 2e-19 m (collider).  A Gaussian smearing of variance L^2 per axis
+  is an extra <r^2> = 3 L^2.  So atoms give L < 9.1e-17 m (hydrogen), 6.0e-16 m (U91+): about a thousand times looser than the collider.
+  Atoms and chemistry therefore add NOTHING to B's window; they only confirm it is not violated.

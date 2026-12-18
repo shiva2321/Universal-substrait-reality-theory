@@ -1,0 +1,52 @@
+
+==============================================================================
+0. The prize: what a principle would have to explain
+==============================================================================
+  u^2 = 2 to the measured precision: chance 1.1e-05 = 16.5 bits (E260).
+  Koide and a 'nice' phase together: 6e-08 = 24.0 bits, so the phase alone costs about 7.5 bits more.
+  A route is worth something only if it removes bits without adding as many elsewhere AND predicts something that was not put in.
+
+==============================================================================
+1. The routes, one by one
+==============================================================================
+  entry  route                                        cost (bits) gain (bits)   predicts
+  E280   ten faces of u^2=2                                   0.0         0.0   nothing
+  E281   equal springs (zero-point / thermal)                18.7         0.0   none (democratic; phase free)
+  E282   point defect on a 3-ring                            16.0         0.0   none (flux and delta are one-to-one)
+  E283   census of 10 principle families                      0.5         0.0   none
+  E284-5 Sumino family bosons (one loop)                     21.3         0.0   heavy bosons 3-200 TeV; lightest near contact bounds
+  E286   Sumino's vacuum on the protection surface           16.0         6.4   delta (conditional)
+  E287   Koide's own potential (V = F(N) + kappa q^2)        16.0         0.0   none (phase flat)
+
+  E280: nothing new: ten statements of one equation.
+         cost: none.   Verdict: restatement; shows every face is 'two quantities weigh equally' (singlet = doublet).
+  E281: u^2 = 4/sqrt(1+3 rho) = 2 at rho = 1 (equal springs, tetrahedron).
+         cost: ensemble average only; single samples hit the window with chance 2.3e-6.   Verdict: gives Koide on average, not per sample: does not explain one triple.
+  E282: u^2 = 2 at V/t = -1 exactly.
+         cost: needs |V/t + 1| < 1.1e-5 unless a principle sets V = -t.   Verdict: moves the tuning into V/t; 'depth = hopping' is natural but unexplained.
+  E283: 8 of 10 hit u^2=2 at a natural parameter.
+         cost: null: 12% per family, 73% for >= 1 of 10.   Verdict: likelihood ratio 1.37 (0.5 bit): hits are suggestions, not evidence.
+  E284-5: keeps Koide at the pole if alpha_F = 4 alpha at each M_ii.
+         cost: tree-level u^2=2 still input; alpha_F window 0.44% (2-6 bits, E273) + running 1.3 bits.   Verdict: protects a given u^2=2 from QED; does not produce it; repo coupling was wrong (1.5 alpha, correct 4 alpha).
+  E286: delta to 1.3%, m_mu to 1.5%, m_e to 16%.
+         cost: surface is assumed by hand; V does not select it (V lower by x2290 elsewhere).   Verdict: an approximate by-product of u^2=2, not a derivation of it.
+  E287: exact minimum on the cone (40/40 starts).
+         cost: needs eps/kappa < 1.5e-5; scalar loops need kappa < 1e-6; gauge loops 1e-3 per e-fold.   Verdict: moves the tuning into a coupling relation that loops destroy.
+
+==============================================================================
+2. Net bit accounting
+==============================================================================
+  Bare input u^2 = 2: 16.5 bits.
+  A principle of the E283 type (choose a family 3.3-4.9 bits, a natural value 2.3 bits, one unproved step ~1 bit) would cost about 6.6-8.2 bits,
+  i.e. it would remove 8.3-9.9 bits of tuning -- IF the family is real.  The null test says finding such a family is 73% likely by chance (E283), so the evidence for any one family is 0.5 bit.
+  The two routes that go all the way to a dynamical statement (Sumino, Koide's potential) do not remove the tuning: the first needs u^2 = 2 at tree level, the second needs a relation among
+  couplings (eps/kappa < 1.5e-5) that loops do not preserve.  The routes that are natural (equal springs, defect depth = hopping) give u^2 = 2 only as a mean or at a chosen coupling.
+  The phase delta ~ 2/9 is untouched by every route except Sumino's vacuum (1.3% conditional on the surface); in every other route it is a separate input of ~7.5 bits.
+
+==============================================================================
+3. Ranked next steps
+==============================================================================
+  1. Precise m_tau: the u^2 = 2 prediction is 1776.969 MeV (PDG 1776.93 +- 0.09); +-0.01 would test exactness to 6e-6 (E260).  A deviation would kill every exact route at once.
+  2. A supersymmetric or otherwise protected family sector: the only way to keep a potential relation like eps = 0 under loops (E287 C2); Sumino's review points at it, untested here.
+  3. A derivation of 'depth = hopping' (V = -t) or of equal springs from the grain rules, with the phase from a flux: the only natural-looking route that could also give delta.
+  4. Do not spend more time on: new 'faces' of u^2 = 2 (E280), ensemble/thermal arguments (E281), scalar-only potentials (E263, E287).

@@ -1,0 +1,70 @@
+
+==============================================================================
+B. Inertia of trapped oscillation energy: push a wobbling phi^4 kink
+==============================================================================
+  A = 0.00: fitted inertial mass 0.6667 +- 0.0000;  trapped rest energy sqrt(E^2-P^2) = 0.6666 (spread 0.0000);  ratio 1.0001
+  A = 0.20: fitted inertial mass 0.6878 +- 0.0000;  trapped rest energy sqrt(E^2-P^2) = 0.6877 (spread 0.0004);  ratio 1.0002
+  A = 0.35: fitted inertial mass 0.7321 +- 0.0001;  trapped rest energy sqrt(E^2-P^2) = 0.7316 (spread 0.0038);  ratio 1.0008
+  A = 0.50: fitted inertial mass 0.7977 +- 0.0002;  trapped rest energy sqrt(E^2-P^2) = 0.7961 (spread 0.0153);  ratio 1.0021
+  Extra inertia / extra trapped energy (slope through bare kink): 1.011  (E = mc^2 predicts 1)
+  Bare kink: fitted 0.6667 vs exact M = 2/3 = 0.6667
+
+==============================================================================
+B'. Galilean contrast: self-trapped lump (bright NLS soliton) under a uniform force
+==============================================================================
+  coupling 0.5: norm 2.0000, internal (binding) energy -0.0833, inertial mass F_tot/a = 2.00000
+  coupling 1.0: norm 2.0000, internal (binding) energy -0.3333, inertial mass F_tot/a = 2.00000
+  coupling 2.0: norm 2.0000, internal (binding) energy -1.3333, inertial mass F_tot/a = 2.00000
+  coupling 3.0: norm 2.0000, internal (binding) energy -3.0000, inertial mass F_tot/a = 2.00000
+  Galilean: d(inertial mass)/d(trapped energy) = -1.48e-08  (relativistic: 1).
+  The lump's inertia is its particle count, not its energy: binding energy has no inertia.
+
+==============================================================================
+A. Trapping = zero integrated pressure (von Laue); free waves carry pressure
+==============================================================================
+  phi^4 kink at rest: int T_xx = -5.55e-05  (energy 0.6666)
+  SG breather w = 0.3: <int T_xx> over a period = -2.16e-03; instantaneous range [-2.750, +15.263];  E = 15.2609 (exact 15.2630)
+  SG breather w = 0.6: <int T_xx> over a period = -9.70e-04; instantaneous range [-6.329, +12.800];  E = 12.7990 (exact 12.8000)
+  SG breather w = 0.9: <int T_xx> over a period = -4.85e-05; instantaneous range [-6.054, +6.974];  E = 6.9742 (exact 6.9742)
+  wobbling phi^4 kink (A = 0.5): <int T_xx> over 6 wobble periods = -5.16e-03; instantaneous range [-0.460, +0.366], E = 0.7999
+  free massless pulse: int T_xx / E = 1.0000 (radiation pressure equals its energy in 1D)
+  => naive inertia of 'light in a box' without its walls: (E + int p)/c^2 = 2E/c^2 in 1D
+     (4E/3c^2 in 3D); the trap's tension supplies -int p, and only then does m = E/c^2.
+
+==============================================================================
+C. Weight: fall in a curved static lapse N = sqrt(1 + 2 g x), compared with a geodesic
+==============================================================================
+  phi4 kink                             : fall / geodesic fall = 0.9999;  X(150) = -16.591  (geodesic -16.592)
+  phi4 kink + trapped wobble (A=0.5)    : fall / geodesic fall = 0.9998;  X(150) = -16.589  (geodesic -16.592)
+  sine-Gordon kink                      : fall / geodesic fall = 0.9999;  X(150) = -16.590  (geodesic -16.592)
+  sine-Gordon breather w=0.8            : fall / geodesic fall = 1.0000;  X(150) = -16.602  (geodesic -16.592)
+  sine-Gordon breather w=0.4            : fall / geodesic fall = 0.9998;  X(150) = -16.599  (geodesic -16.592)
+
+==============================================================================
+D. Leakage: the trapped oscillation radiates ('light from the resonance')
+==============================================================================
+  wobbling kink: trapped frequency 0.8587 (shape mode sqrt(3)/2 = 0.8660; gap = 1)
+  radiation at x = 40 peaks at 1.7174 (2 x trapped = 1.7174; above the gap)
+  wobble amplitude: 1/A^2 is linear in t (R^2 = 1.0000, slope k = 0.0097) for t > 100, i.e. A^2 = A0^2/(1 + k A0^2 t), the Manton & Merabet (1997) law (A ~ t^-1/2 asymptotically);
+    local log-slope at t > 1000 = -0.423 (still approaching -1/2); A = 0.623 -> 0.214 over t = 2000
+
+==============================================================================
+D'. 3D: Derrick forbids a static lump; an oscillating one (oscillon) self-traps and leaks
+==============================================================================
+  R0 = 1.50: initial energy   24.75; core energy at t=300   0.00; core holds > 15 until t =    15.0
+  R0 = 2.00: initial energy   40.31; core energy at t=300   0.05; core holds > 15 until t =    37.6
+  R0 = 2.40: initial energy   57.18; core energy at t=300  48.31; core holds > 15 until t =  2499.6
+  R0 = 2.86: initial energy   82.58; core energy at t=300  50.02; core holds > 15 until t =  6000.0 (still alive at 6000)
+    oscillon core frequency 1.3290 < gap sqrt(2) = 1.4142; radiation at r = 40 peaks at 2.6518 = 2.00 x core (above the gap)
+    time-averaged int T_ii (r<10) = +0.040 vs core energy 45.47 (ratio +0.0009; von Laue predicts 0 for a trapped object)
+  R0 = 3.50: initial energy  130.78; core energy at t=300  50.23; core holds > 15 until t =  2889.4
+  R0 = 4.50: initial energy  243.03; core energy at t=300  17.91; core holds > 15 until t =   319.2
+  R0 = 5.50: initial energy  405.41; core energy at t=300   5.53; core holds > 15 until t =   194.8
+
+==============================================================================
+E. Discreteness: Bohr-Sommerfeld quantisation of the trapped oscillation (sine-Gordon breather)
+==============================================================================
+  beta^2 = 1.0: 24 bound levels below 2M (DHN: n < 8 pi / beta^2 = 25.13); max |E_n / [2M sin(n beta^2/16)] - 1| = 1.3e-04
+    E_n / m = 0.999, 1.995, 2.983, 3.959, 4.920, 5.860 ...
+  beta^2 = 4.0: 6 bound levels below 2M (DHN: n < 8 pi / beta^2 = 6.28); max |E_n / [2M sin(n beta^2/16)] - 1| = 1.2e-04
+    E_n / m = 0.990, 1.918, 2.727, 3.366, 3.796, 3.990

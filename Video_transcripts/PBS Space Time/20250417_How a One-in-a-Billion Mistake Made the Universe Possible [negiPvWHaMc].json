@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "video_id": "negiPvWHaMc",
+    "url": "https://www.youtube.com/watch?v=negiPvWHaMc",
+    "title": "How a One-in-a-Billion Mistake Made the Universe Possible",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 1086,
+    "upload_date": "20250417",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 32.732,
+  "created_at": "2026-12-14T19:42:53.862888+00:00",
+  "text": "Thank you to KiwiCo for supporting PBS. At one one-thousandth of a second after the big bang, the great annihilation event should have wiped out all matter, leaving a universe of only radiation. We still don't know why any matter survived. Well, a new finding from the LHC brings us one step closer to understanding why there is something rather than nothing. Hey everyone, two quick announcements before we jump in. First, our With Great Power Comes Great Need for Storage and Distribution t-shirts and sweatshirts will be available until the end of the month on the merch store. Links in the description, web shooters not included. Second, as we mentioned last episode, we're starting a scientist livestream interview over on our Patreon. Each month we'll bring on someone who's doing work that I consider amazing and important. Our first guest will be Dr. Matthew Kaplan, computational nuclear astrophysicist and longtime spacetime writer. Matt and I will discuss how real black holes feast on their surrounds and grow to such enormous sizes. One of Dr. Kaplan's papers on work we'll definitely discuss is in the link in the comments if you want to study up. The video will be made available to the whole spacetime audience, but if you want to join us on the livestream, join us on Patreon at any level. There are more details coming soon over on the community tab, so hit the bell icon to get those notifications. The job of physics is to understand the behavior of matter and energy and space and time to understand the how and why of stuff. But some would argue that the deeper philosophical question is why stuff even exists in the first place. Why is there something rather than nothing? It's been said that this is a question for philosophy, not for physics. But physicists who have a habit of thinking that no question is beyond their powers tend to disagree. Look, it's simple math, right? Nothing is zero anything. Something is any non-zero amount of any type of stuff. So if you start with nothing, you should be able to turn it into something by adding equal parts positive stuff and negative stuff that's still technically zero stuff. Nothing and something can be mathematically equivalent. At least, that's a somewhat facetious interpretation of the argument that some physicists have given for why antimatter solves the something from nothing conundrum. Quantum fluctuations in an empty vacuum can produce matter and antimatter. This doesn't tell us where we got the vacuum or the laws of physics in the first place, but that's for another time. But antimatter does at least explain something about how a universe containing only bland, featureless potential can become one that's full of stuff. But there is another challenge to this nothing to something story. Matter and antimatter should destroy each other as soon as they form. Think of matter as the evil twin or bizarro world reflection of matter. Every particle of matter has an antimatter counterpart with precisely the same mass and precisely opposite in quantum properties like spin and electric charge. These quantum properties are strictly conserved. For example, positive electric charge can only appear from nothing if an equal negative electric charge also appears to balance the ledger. Like in Physics Girl's famous vortex-anti-vortex experiment, where twin whirlpools are created with a sweep of a dinner plate in a pool. It's like angular momentum, the spin of each vortex, comes from nothing, but the vortices have opposite spin, so the total angular momentum remains zero. And if these vortices find each other again, they will cancel each other's rotation and vanish. Antimatter is like the anti-vortex. It carries away the opposite twist in the otherwise twist-free quantum fields, allowing matter to exist. And we see the appearance of matter-antimatter pairs all the time. Raw radiation, like a photon, can spontaneously form matter-antimatter pairs like an electron and a positron in a process called pair production. It's like the photon is the plate dragging through the pool of the electron field. We think that the very early universe was one of pure and very intense radiation, and that all matter appeared in the form of matter-antimatter pairs. We also expect that these pairs would immediately annihilate each other. That means that after the universe cooled below the pair production temperature, all the stuff in the universe would quickly vanish away, leaving a light-filled universe that was empty of matter. That's clearly not the case. What actually seems to have happened is that all of the antimatter was annihilated, presumably taking with it an equal amount of matter. But for some unknown reason there was just a little bit more matter than antimatter. One particle per billion, to be precise-ish. And those lucky, particular winners of the musical chairs of annihilation would go on to become the stars, the galaxies, and you. The minuscule asymmetry between the amounts of matter versus antimatter at that early time is why there's something rather than nothing, or at least nothing interesting. It's a major outstanding problem in physics. According to the raw standard model of particle physics, matter and antimatter should behave exactly the same. That means if you replace every particle in the universe with its antimatter counterpart, then nothing would change. Positrons would orbit antinucleons, the anti-earth would revolve around the anti-sun, and antiphysicists wouldn't notice anything awry. The idea that the laws of physics are the same for matter and antimatter is called charge parity or CP symmetry. We can describe antimatter as regular matter that has had its quantum properties flipped. In particular, the precise antimatter counterpart of a matter particle has opposite charge, whether electric charge, color charge or whatever, and opposite parity, which is equivalent to a mirror reflection, which notably flips its quantum spin. If the laws of physics are unchanged under this charge parity, Or CP inversion, then we say the universe is CP symmetric. But a CP symmetric universe would have no way to generate more matter than antimatter at the beginning of time. For that reason, CP symmetry must be violated in subtle ways. And we've actually observed that violation, first in the oscillations and decay products of the K-on, that's a particular type of two-quark particle or meson. We've also seen it in a number of other mesons which contain the bottom or beauty quark. When these unstable particles fall apart, they can leave behind a range of decay products, and the decay outcomes will have different probabilities that Depend on whether it was the matter or antimatter version of the meson. But one thing that we've never seen until this new study is CP violation in baryons. These are three quark particles like the familiar protons and neutrons, but also more exotic types. And if we want to understand the matter-antimatter asymmetry, we probably should understand it in the context of the type of matter that makes up all the visible stuff in the universe. So, without further ado, let's look at the new result from the Large Hadron Collider. The LHC at CERN in Switzerland is most famous for finding the Higgs boson back in 2011. As the largest particle collider in the world, the hope is that it can do a lot more. Many thought that the next great achievement would be to discover supersymmetry, and its so far failure to do so has confused and disappointed many physicists, but LHC is no one trick pony, it supports many big experiments exploring big questions. And one of those is the LHC-B experiment. The B isn't for backup or plan B. The sole purpose of this experiment is to explore the subtle asymmetries between matter and antimatter through one little particle, the bottom quark. Or the beauty quark as LHC-B prefers to call it. All of the familiar matter in the universe is rooted in the up and down quarks that make up protons and neutrons, along with their electron companions. But there are six quark types in total, including the top-bottom, strange and charm quarks. Bottom-slash-beauty are especially interesting because they are unusually susceptible to CP violation. Let me try to give you a quick overview of how this symmetry violation comes about. Quarks transform or decay via the strong and weak interactions. Quark color charge can change, and quark flavor or quark type can also change. These decays are often depicted with Feynman diagrams. Each diagram depicts a possible sequence of intermediate interactions that could lead from a given input to output state. We call each diagram a channel for that decay. But because quantum mechanics is mind-bendingly weird, the situation between our known states is fundamentally uncertain. To calculate the probability of going from a given input to output, you have to add together the probabilities of all possible intermediate states, because in a sense all channels happen in a quantum superposition. A more familiar example of quantum superposition is the double slit experiment. A particle travels through a pair of slits to a detector screen. It does so as a probability wave, and the final landing point of the particle is determined by how these waves interfere with each other after passing through the slits. It's more probable that the particle will land where the waves stack up via constructive interference, and less likely where they cancel in destructive interference. Well, something like this also applies to the alternate intermediate states in particle interactions. There's interference between the possible spatial paths within each channel, each Feynman diagram, but there's also interference between the different channels, a sort of crosstalk between the alternate realities of the different ways a quark can decay. Only makes a difference if there's an actual phase difference between the channels, just like the phase difference in the double slit waves that can lead to cancellation. So the raw probabilities for each decay channel are identical for matter versus antimatter. But one thing that gets inverted in antimatter is the wavefunction phase that feeds into the decay probabilities. That leads to different interference profiles and so to different decay products. There are particular conditions required for this difference to be observable, but colour and flavour transformations mediated by the weak interactions do the trick, and this is particularly strong in the decay of the bottom quark. For this reason, CP violation experiments have focused on particles containing these B quarks, and that means the LHCB experiment that we're discussing today, but also Bell 2 at the Super KKB accelerator in Japan, and the Barbar experiment at the Stanford linear accelerator. All have seen CP-violating decays in B mesons. But just recently, LHCB managed to distinguish a significant difference in the decay of bottom quark-containing baryons for the first time. LHCB studies these decays by taking the near-light speed protons from the LHC ring and smashing them together in front of a series of detectors tuned to the expected energies of these decay products. They can pick out the bottom decays by sorting the many many detections from each collision by the expected arrival time at the plates and making use of the fact that these bottom containing particles will have traveled a little from the original collision site before decaying. LHCB collected these decay products between 2011 and 2018 and spent the following years performing a careful analysis of the data that included sifting through the Enormous number of particle detections to identify the products of a very particular event. They wanted to isolate the result of a B-baryon or its antimatter counterpart, breaking up into a proton or antiproton respectively, along with a kaon and a pair of pions. This would be their best chance to detect CP violation in baryons. And after all that particle sorting and number crunching, there was indeed a very real difference between the rates of this decay between the matter and antimatter B baryons. The asymmetry is only around 2.5%, but with a confidence of 5.2 sigma. That means CP violation is formally detected in baryons with only a 1 in several hundred thousand chance of this occurring by random chance. And if B baryons do violate CP symmetry, it's not a stretch to think that this is probably true for baryons in general, including the protons and neutrons that make up the familiar matter of the universe. So the stuff of the Antiverse is subtly different to the stuff of our universe. So have we explained why there's something rather than nothing? Not yet. Even with this observation, the degree of CP violation isn't enough to fully explain the amount of matter left over from the great annihilation event of the early universe. New sources of CP violation beyond the quarks are needed for that. There are high hopes that we'll find the necessary asymmetry in the leptons. So the electron and its sibling muon and tau, and the neutrinos. Fermilabs nova and the upcoming dune, as well as the Japanese T2K and the upcoming Hyperkamiokande, hope to find lepton CP violation by observing how neutrinos oscillate between types. But if we don't find the needed degree of asymmetry in experiments like these, it may mean that we have to look beyond the standard model for new ways to explain the matter-antimatter imbalance. But one step at a time. For now, finding that matter and antimatter baryons are indeed gently different is a step towards understanding a much bigger question. Why does the universe have matter at all, rather than being a featureless radiation film? Space Time. Discoveries like the one from the Large Hadron Collider are a reminder of how exciting science can be and how important it is to spark curiosity early on. That's why we're grateful to KiwiCo for supporting PBS. KiwiCo makes learning active with hands-on science and engineering projects delivered right to your door. With five different lines tailored to different ages and interests, there's something for every curious mind. For young space explorers age 5 plus, the build and learn astronaut kit shows Earth's place in our local spacetime. Kids can build and paint a model of the solar system, launch their own air pressure space shuttle, and they even include a purse or a magazine. If you're looking for a more advanced challenge then check out the Laser Speaker from KiwiCo Labs. This kit lets you engineer a laser light show using a wireless speaker and sound visualizer, blending science, sound and lasers into one project. It's a hands-on way to explore the physics of sound while building something you'll have for a long time. If you're ready to bring STEM learning to life, head to kiwico.com slash spacetime and use code spacetime for 50% off your first monthly club crate. Hey everyone. Before we go, I wanted to let you know that it is Earth Month on PBS. Every April, PBS releases a lot of new episodes celebrating our amazing planet. The latest episode of Reactions is all about saltwater energy extraction. They were considering calling it We Made Free Energy, but we'll let you decide if it's really free. If you head over there, let them know, politely, that spacetime sent you. Links to their latest episode and the full Earth Month playlist are in the description.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.85,
+      "text": "Thank you to KiwiCo for supporting PBS. At one one-thousandth of a second after the big bang, the great annihilation event should have wiped out all matter, leaving a universe of only radiation. We still don't know why any matter survived. Well, a new finding from the LHC brings us one step closer to understanding why there is something rather than nothing."
+    },
+    {
+      "start": 30.66,
+      "end": 47.45,
+      "text": "Hey everyone, two quick announcements before we jump in. First, our With Great Power Comes Great Need for Storage and Distribution t-shirts and sweatshirts will be available until the end of the month on the merch store. Links in the description, web shooters not included."
+    },
+    {
+      "start": 47.59,
+      "end": 75.15,
+      "text": "Second, as we mentioned last episode, we're starting a scientist livestream interview over on our Patreon. Each month we'll bring on someone who's doing work that I consider amazing and important. Our first guest will be Dr. Matthew Kaplan, computational nuclear astrophysicist and longtime spacetime writer. Matt and I will discuss how real black holes feast on their surrounds and grow to such enormous sizes."
+    },
+    {
+      "start": 75.15,
+      "end": 93.05,
+      "text": "One of Dr. Kaplan's papers on work we'll definitely discuss is in the link in the comments if you want to study up. The video will be made available to the whole spacetime audience, but if you want to join us on the livestream, join us on Patreon at any level."
+    },
+    {
+      "start": 93.32,
+      "end": 108.63,
+      "text": "There are more details coming soon over on the community tab, so hit the bell icon to get those notifications. The job of physics is to understand the behavior of matter and energy and space and time to understand the how and why of stuff."
+    },
+    {
+      "start": 108.87,
+      "end": 127.93,
+      "text": "But some would argue that the deeper philosophical question is why stuff even exists in the first place. Why is there something rather than nothing? It's been said that this is a question for philosophy, not for physics. But physicists who have a habit of thinking that no question is beyond their powers tend to disagree."
+    },
+    {
+      "start": 128.1,
+      "end": 151.45,
+      "text": "Look, it's simple math, right? Nothing is zero anything. Something is any non-zero amount of any type of stuff. So if you start with nothing, you should be able to turn it into something by adding equal parts positive stuff and negative stuff that's still technically zero stuff. Nothing and something can be mathematically equivalent."
+    },
+    {
+      "start": 152.1,
+      "end": 176.15,
+      "text": "At least, that's a somewhat facetious interpretation of the argument that some physicists have given for why antimatter solves the something from nothing conundrum. Quantum fluctuations in an empty vacuum can produce matter and antimatter. This doesn't tell us where we got the vacuum or the laws of physics in the first place, but that's for another time."
+    },
+    {
+      "start": 176.81,
+      "end": 196.76,
+      "text": "But antimatter does at least explain something about how a universe containing only bland, featureless potential can become one that's full of stuff. But there is another challenge to this nothing to something story. Matter and antimatter should destroy each other as soon as they form."
+    },
+    {
+      "start": 196.87,
+      "end": 222.46,
+      "text": "Think of matter as the evil twin or bizarro world reflection of matter. Every particle of matter has an antimatter counterpart with precisely the same mass and precisely opposite in quantum properties like spin and electric charge. These quantum properties are strictly conserved. For example, positive electric charge can only appear from nothing if an equal negative electric charge also appears to balance the ledger."
+    },
+    {
+      "start": 222.46,
+      "end": 249.59,
+      "text": "Like in Physics Girl's famous vortex-anti-vortex experiment, where twin whirlpools are created with a sweep of a dinner plate in a pool. It's like angular momentum, the spin of each vortex, comes from nothing, but the vortices have opposite spin, so the total angular momentum remains zero. And if these vortices find each other again, they will cancel each other's rotation and vanish."
+    },
+    {
+      "start": 249.67,
+      "end": 276.03,
+      "text": "Antimatter is like the anti-vortex. It carries away the opposite twist in the otherwise twist-free quantum fields, allowing matter to exist. And we see the appearance of matter-antimatter pairs all the time. Raw radiation, like a photon, can spontaneously form matter-antimatter pairs like an electron and a positron in a process called pair production."
+    },
+    {
+      "start": 276.13,
+      "end": 306.39,
+      "text": "It's like the photon is the plate dragging through the pool of the electron field. We think that the very early universe was one of pure and very intense radiation, and that all matter appeared in the form of matter-antimatter pairs. We also expect that these pairs would immediately annihilate each other. That means that after the universe cooled below the pair production temperature, all the stuff in the universe would quickly vanish away, leaving a light-filled universe that was empty of matter."
+    },
+    {
+      "start": 306.6,
+      "end": 309.75,
+      "text": "That's clearly not the case."
+    },
+    {
+      "start": 309.86,
+      "end": 337.42,
+      "text": "What actually seems to have happened is that all of the antimatter was annihilated, presumably taking with it an equal amount of matter. But for some unknown reason there was just a little bit more matter than antimatter. One particle per billion, to be precise-ish. And those lucky, particular winners of the musical chairs of annihilation would go on to become the stars, the galaxies, and you."
+    },
+    {
+      "start": 337.42,
+      "end": 350.39,
+      "text": "The minuscule asymmetry between the amounts of matter versus antimatter at that early time is why there's something rather than nothing, or at least nothing interesting. It's a major outstanding problem in physics."
+    },
+    {
+      "start": 350.53,
+      "end": 380.02,
+      "text": "According to the raw standard model of particle physics, matter and antimatter should behave exactly the same. That means if you replace every particle in the universe with its antimatter counterpart, then nothing would change. Positrons would orbit antinucleons, the anti-earth would revolve around the anti-sun, and antiphysicists wouldn't notice anything awry. The idea that the laws of physics are the same for matter and antimatter is called charge parity or CP symmetry."
+    },
+    {
+      "start": 380.02,
+      "end": 405.76,
+      "text": "We can describe antimatter as regular matter that has had its quantum properties flipped. In particular, the precise antimatter counterpart of a matter particle has opposite charge, whether electric charge, color charge or whatever, and opposite parity, which is equivalent to a mirror reflection, which notably flips its quantum spin. If the laws of physics are unchanged under this charge parity,"
+    },
+    {
+      "start": 405.76,
+      "end": 418.39,
+      "text": "Or CP inversion, then we say the universe is CP symmetric. But a CP symmetric universe would have no way to generate more matter than antimatter at the beginning of time."
+    },
+    {
+      "start": 418.57,
+      "end": 448.13,
+      "text": "For that reason, CP symmetry must be violated in subtle ways. And we've actually observed that violation, first in the oscillations and decay products of the K-on, that's a particular type of two-quark particle or meson. We've also seen it in a number of other mesons which contain the bottom or beauty quark. When these unstable particles fall apart, they can leave behind a range of decay products, and the decay outcomes will have different probabilities that"
+    },
+    {
+      "start": 448.13,
+      "end": 476.89,
+      "text": "Depend on whether it was the matter or antimatter version of the meson. But one thing that we've never seen until this new study is CP violation in baryons. These are three quark particles like the familiar protons and neutrons, but also more exotic types. And if we want to understand the matter-antimatter asymmetry, we probably should understand it in the context of the type of matter that makes up all the visible stuff in the universe."
+    },
+    {
+      "start": 477.09,
+      "end": 502.96,
+      "text": "So, without further ado, let's look at the new result from the Large Hadron Collider. The LHC at CERN in Switzerland is most famous for finding the Higgs boson back in 2011. As the largest particle collider in the world, the hope is that it can do a lot more. Many thought that the next great achievement would be to discover supersymmetry, and its so far failure to do so has confused and disappointed many physicists, but"
+    },
+    {
+      "start": 502.96,
+      "end": 530.84,
+      "text": "LHC is no one trick pony, it supports many big experiments exploring big questions. And one of those is the LHC-B experiment. The B isn't for backup or plan B. The sole purpose of this experiment is to explore the subtle asymmetries between matter and antimatter through one little particle, the bottom quark. Or the beauty quark as LHC-B prefers to call it."
+    },
+    {
+      "start": 530.92,
+      "end": 558.59,
+      "text": "All of the familiar matter in the universe is rooted in the up and down quarks that make up protons and neutrons, along with their electron companions. But there are six quark types in total, including the top-bottom, strange and charm quarks. Bottom-slash-beauty are especially interesting because they are unusually susceptible to CP violation. Let me try to give you a quick overview of how this symmetry violation comes about."
+    },
+    {
+      "start": 558.69,
+      "end": 585.85,
+      "text": "Quarks transform or decay via the strong and weak interactions. Quark color charge can change, and quark flavor or quark type can also change. These decays are often depicted with Feynman diagrams. Each diagram depicts a possible sequence of intermediate interactions that could lead from a given input to output state. We call each diagram a channel for that decay."
+    },
+    {
+      "start": 586.53,
+      "end": 598.46,
+      "text": "But because quantum mechanics is mind-bendingly weird, the situation between our known states is fundamentally uncertain."
+    },
+    {
+      "start": 598.95,
+      "end": 618.68,
+      "text": "To calculate the probability of going from a given input to output, you have to add together the probabilities of all possible intermediate states, because in a sense all channels happen in a quantum superposition. A more familiar example of quantum superposition is the double slit experiment."
+    },
+    {
+      "start": 618.76,
+      "end": 642.59,
+      "text": "A particle travels through a pair of slits to a detector screen. It does so as a probability wave, and the final landing point of the particle is determined by how these waves interfere with each other after passing through the slits. It's more probable that the particle will land where the waves stack up via constructive interference, and less likely where they cancel in destructive interference."
+    },
+    {
+      "start": 642.79,
+      "end": 667.77,
+      "text": "Well, something like this also applies to the alternate intermediate states in particle interactions. There's interference between the possible spatial paths within each channel, each Feynman diagram, but there's also interference between the different channels, a sort of crosstalk between the alternate realities of the different ways a quark can decay."
+    },
+    {
+      "start": 667.81,
+      "end": 696.03,
+      "text": "Only makes a difference if there's an actual phase difference between the channels, just like the phase difference in the double slit waves that can lead to cancellation. So the raw probabilities for each decay channel are identical for matter versus antimatter. But one thing that gets inverted in antimatter is the wavefunction phase that feeds into the decay probabilities. That leads to different interference profiles and so to different decay products."
+    },
+    {
+      "start": 696.23,
+      "end": 709.5,
+      "text": "There are particular conditions required for this difference to be observable, but colour and flavour transformations mediated by the weak interactions do the trick, and this is particularly strong in the decay of the bottom quark."
+    },
+    {
+      "start": 709.7,
+      "end": 728.99,
+      "text": "For this reason, CP violation experiments have focused on particles containing these B quarks, and that means the LHCB experiment that we're discussing today, but also Bell 2 at the Super KKB accelerator in Japan, and the Barbar experiment at the Stanford linear accelerator."
+    },
+    {
+      "start": 729.35,
+      "end": 758.03,
+      "text": "All have seen CP-violating decays in B mesons. But just recently, LHCB managed to distinguish a significant difference in the decay of bottom quark-containing baryons for the first time. LHCB studies these decays by taking the near-light speed protons from the LHC ring and smashing them together in front of a series of detectors tuned to the expected energies of these decay products."
+    },
+    {
+      "start": 758.03,
+      "end": 785.33,
+      "text": "They can pick out the bottom decays by sorting the many many detections from each collision by the expected arrival time at the plates and making use of the fact that these bottom containing particles will have traveled a little from the original collision site before decaying. LHCB collected these decay products between 2011 and 2018 and spent the following years performing a careful analysis of the data that included sifting through the"
+    },
+    {
+      "start": 785.33,
+      "end": 809.31,
+      "text": "Enormous number of particle detections to identify the products of a very particular event. They wanted to isolate the result of a B-baryon or its antimatter counterpart, breaking up into a proton or antiproton respectively, along with a kaon and a pair of pions. This would be their best chance to detect CP violation in baryons."
+    },
+    {
+      "start": 809.51,
+      "end": 821.85,
+      "text": "And after all that particle sorting and number crunching, there was indeed a very real difference between the rates of this decay between the matter and antimatter B baryons."
+    },
+    {
+      "start": 822.28,
+      "end": 851.47,
+      "text": "The asymmetry is only around 2.5%, but with a confidence of 5.2 sigma. That means CP violation is formally detected in baryons with only a 1 in several hundred thousand chance of this occurring by random chance. And if B baryons do violate CP symmetry, it's not a stretch to think that this is probably true for baryons in general, including the protons and neutrons that make up the familiar matter of the universe."
+    },
+    {
+      "start": 851.47,
+      "end": 876.35,
+      "text": "So the stuff of the Antiverse is subtly different to the stuff of our universe. So have we explained why there's something rather than nothing? Not yet. Even with this observation, the degree of CP violation isn't enough to fully explain the amount of matter left over from the great annihilation event of the early universe."
+    },
+    {
+      "start": 876.52,
+      "end": 904.51,
+      "text": "New sources of CP violation beyond the quarks are needed for that. There are high hopes that we'll find the necessary asymmetry in the leptons. So the electron and its sibling muon and tau, and the neutrinos. Fermilabs nova and the upcoming dune, as well as the Japanese T2K and the upcoming Hyperkamiokande, hope to find lepton CP violation by observing how neutrinos oscillate between types."
+    },
+    {
+      "start": 904.58,
+      "end": 934.39,
+      "text": "But if we don't find the needed degree of asymmetry in experiments like these, it may mean that we have to look beyond the standard model for new ways to explain the matter-antimatter imbalance. But one step at a time. For now, finding that matter and antimatter baryons are indeed gently different is a step towards understanding a much bigger question. Why does the universe have matter at all, rather than being a featureless radiation film?"
+    },
+    {
+      "start": 934.41,
+      "end": 961.02,
+      "text": "Space Time. Discoveries like the one from the Large Hadron Collider are a reminder of how exciting science can be and how important it is to spark curiosity early on. That's why we're grateful to KiwiCo for supporting PBS. KiwiCo makes learning active with hands-on science and engineering projects delivered right to your door. With five different lines tailored to different ages and interests, there's something for every curious mind."
+    },
+    {
+      "start": 961.19,
+      "end": 977.95,
+      "text": "For young space explorers age 5 plus, the build and learn astronaut kit shows Earth's place in our local spacetime. Kids can build and paint a model of the solar system, launch their own air pressure space shuttle, and they even include a purse or a magazine."
+    },
+    {
+      "start": 978.69,
+      "end": 1002.39,
+      "text": "If you're looking for a more advanced challenge then check out the Laser Speaker from KiwiCo Labs. This kit lets you engineer a laser light show using a wireless speaker and sound visualizer, blending science, sound and lasers into one project. It's a hands-on way to explore the physics of sound while building something you'll have for a long time."
+    },
+    {
+      "start": 1002.53,
+      "end": 1013.88,
+      "text": "If you're ready to bring STEM learning to life, head to kiwico.com slash spacetime and use code spacetime for 50% off your first monthly club crate."
+    },
+    {
+      "start": 1014.34,
+      "end": 1041.78,
+      "text": "Hey everyone. Before we go, I wanted to let you know that it is Earth Month on PBS. Every April, PBS releases a lot of new episodes celebrating our amazing planet. The latest episode of Reactions is all about saltwater energy extraction. They were considering calling it We Made Free Energy, but we'll let you decide if it's really free. If you head over there, let them know, politely, that spacetime sent you."
+    },
+    {
+      "start": 1041.78,
+      "end": 1047.19,
+      "text": "Links to their latest episode and the full Earth Month playlist are in the description."
+    }
+  ]
+}

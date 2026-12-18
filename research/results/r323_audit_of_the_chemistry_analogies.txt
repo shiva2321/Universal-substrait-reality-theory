@@ -1,0 +1,86 @@
+
+==============================================================================
+A. 'London dispersion forces are the analogue of gravity' (doc section 2.5): strength, range and universality
+==============================================================================
+  C6 coefficients (hartree bohr^6) and atomic masses (u) [typed]:
+    H : V_disp(1 nm) =  3.88e-06 eV, V_grav(1 nm) =  1.17e-36 eV, ratio  3.33e+30;  C6/m^2 =    6.396 (hartree bohr^6 per u^2)
+    He: V_disp(1 nm) =  8.73e-07 eV, V_grav(1 nm) =  1.84e-35 eV, ratio  4.74e+28;  C6/m^2 =    0.091 (hartree bohr^6 per u^2)
+    Ne: V_disp(1 nm) =  3.81e-06 eV, V_grav(1 nm) =  4.68e-34 eV, ratio  8.15e+27;  C6/m^2 =    0.016 (hartree bohr^6 per u^2)
+    Ar: V_disp(1 nm) =  3.84e-05 eV, V_grav(1 nm) =  1.83e-33 eV, ratio  2.10e+28;  C6/m^2 =    0.040 (hartree bohr^6 per u^2)
+    Kr: V_disp(1 nm) =  7.74e-05 eV, V_grav(1 nm) =  8.07e-33 eV, ratio  9.60e+27;  C6/m^2 =    0.018 (hartree bohr^6 per u^2)
+    Xe: V_disp(1 nm) =  1.71e-04 eV, V_grav(1 nm) =  1.98e-32 eV, ratio  8.63e+27;  C6/m^2 =    0.017 (hartree bohr^6 per u^2)
+    Cs: V_disp(1 nm) =  4.09e-03 eV, V_grav(1 nm) =  2.03e-32 eV, ratio  2.02e+29;  C6/m^2 =    0.388 (hartree bohr^6 per u^2)
+  1. STRENGTH: dispersion exceeds gravity at 1 nm by 8e+27 to 3e+30 (1e27 to 1e30): an atom's 'gravity' would be dominated by it, so it cannot BE gravity (the same atoms fall as 1/r^2).
+  2. UNIVERSALITY: the coupling per mass^2 (C6/m^2) varies by a factor 408 between species (Ne 0.016 .. Cs 0.39 .. H 6.4); gravity is universal to 1.5e-15 (MICROSCOPE, [typed]).
+     So dispersion violates the equivalence principle by O(1) where the limit is 1e-15: killed by ~17 orders (spread 408 vs limit 1.5e-15).
+  3. RANGE: for H-H dispersion r^-6 would equal gravity's r^-1 only at r = 1.3e-03 m (non-retarded; retardation r^-7 beyond ~ 50 nm pushes it further out).
+  3. RANGE: for Cs-Cs dispersion r^-6 would equal gravity's r^-1 only at r = 7.3e-04 m (non-retarded; retardation r^-7 beyond ~ 50 nm pushes it further out).
+  Verdict: wrong exponent, wrong strength, wrong universality.  Dispersion is a good analogue of VACUUM-FLUCTUATION forces between neutral bodies (Casimir), not of gravity.
+
+==============================================================================
+B. 'Ligand-field splitting is the origin of generations' (doc section 2.3): what a symmetry splitting can and cannot give
+==============================================================================
+  A symmetry splitting gives levels E0 + c_i Delta with rational coefficients c_i fixed by the group (octahedral d: +0.6, -0.4; tetragonal adds more).
+  Masses 1 : 206.77 : 3477.2 need three numbers.  With two free parameters (E0, Delta) and fixed c_i the first two masses fix both and the third is a prediction.
+    ratio of level differences needed: (m2 - m1)/(m3 - m1) = 0.0592.  Octahedral/tetragonal coefficient sets give 0.1..1, simple rationals such as 1/17 would be needed.
+  The electron is 4.8e-03 of the muon: the lightest level m = E0 + c_1 Delta can only be that small if E0 cancels c_1 Delta to 5e-03 relative: a tuning, the same wall as E271.
+  Real ligand splittings are 10-50% of the level energy and never produce a 1:200 hierarchy without such a cancellation.  Verdict: a symmetry gives labels and ratios of order one;
+  the exponential hierarchy has to come from elsewhere (E70/E71 overlap, E171 transmutation).  The splitting idea does not survive.
+
+==============================================================================
+C. 'Superexchange is the analogue of entanglement through a medium' (doc section 2.4)
+==============================================================================
+  J = 4 t^2/U with t falling as exp(-kappa d) with the bridge: J is exponentially small with distance (range ~ 0.1-0.4 nm) and is a LOCAL interaction mediated by orbital overlap.
+  A local mediated coupling gives classical-plus-quantum correlations with S <= 2 (CHSH) unless the spin state is entangled by construction; in E110 the measured Bell value S = 2.0747 +- 0.0033
+  is 22.6 sigma above the local bound 2.  Superexchange does not reach it.  Verdict: a nice illustration that action through an unexcited intermediary is routine, no help for non-locality.
+
+==============================================================================
+D. Born-Oppenheimer as a template: adiabatic separation of fast medium and slow matter
+==============================================================================
+  In molecules the expansion parameter is kappa = (m_e/M)^(1/4) = 0.153 (BO correction ~ kappa^2 = 0.023 of the electronic energy scale in the worst case; typically 1e-4 of E).
+    medium-versus-matter ratio v/c for Earth around the Sun            : 9.94e-05  -> post-Newtonian corrections ~ (v/c)^2 = 9.9e-09
+    medium-versus-matter ratio v/c for Mercury                         : 1.60e-04  -> post-Newtonian corrections ~ (v/c)^2 = 2.6e-08
+    medium-versus-matter ratio v/c for double pulsar                   : 6.50e-04  -> post-Newtonian corrections ~ (v/c)^2 = 4.2e-07
+    medium-versus-matter ratio v/c for neutron-star merger at contact  : 3.00e-01  -> post-Newtonian corrections ~ (v/c)^2 = 9.0e-02
+  In the medium picture gravity's texture waves are the FAST degree of freedom (speed c) and matter the slow one (v << c): the static potentials and post-Newtonian terms are the
+  'Born-Oppenheimer' part, the radiation of gravitational waves is the 'non-adiabatic' part (the coupling between surfaces).  This is a structural analogy that matches
+  the established expansion, not a new prediction: both expansions are in the small ratio of timescales, and non-adiabatic transitions correspond to radiation.
+
+==============================================================================
+E. The other analogies, judged against what the project already knows
+==============================================================================
+  * Polaron -> mass from self-trapping
+      chemistry: Real physics; the weak-coupling mass shift m*/m = 1/(1-alpha/6) is the LLP estimate and fails beyond alpha ~ 3; strong coupling (Pekar) gives m* ~ 0.023 alpha^4.
+      test: A self-trapped wave obeys the wall M c R >= ~2 hbar c unless a symmetry protects its lightness (E271); the QED self-energy is a polaron-like dressing and stays at 0.1% of m (E261).
+      verdict: survives as the bag/soliton family (E190-E193): right for protons, not for leptons
+  * Aromatic ring (4n+2) -> protected loops
+      chemistry: Huckel levels E_k = 2t cos(2 pi k/N); closed shell for 4n+2, flux shifts the rule (Mobius 4n).
+      test: A ring has O(1) level ratios; an even ring with any hopping or flux cannot give 1:207:3477 (E173); a ring for neutrinos is allowed (E272).
+      verdict: ring survives only for neutrinos
+  * Conical intersection -> spin-1/2 phase
+      chemistry: Berry phase pi for a real two-level Hamiltonian around a degeneracy; the NUCLEAR wavefunction changes sign (Longuet-Higgins).
+      test: Gives a sign flip in a parameter space, not an independent spin-1/2 particle; the project already has fermions from a qubit ring (E170) and a spinor medium fits the neutron 4 pi test (E110).
+      verdict: consistent, adds nothing
+  * Jahn-Teller -> a medium deforms around energy
+      chemistry: Exact theorem for non-linear molecules, except Kramers pairs: time reversal protects the electron's two spin states in zero field.
+      test: The Kramers protection is exactly the exactness chemistry needs for g = 2 (r320); it also needs the medium to be time-reversal invariant for the electron (eEDM < 4.1e-30 e cm, r321).
+      verdict: useful: turns into a constraint (T-invariance)
+  * Debye screening -> Yukawa forces from a compressible medium
+      chemistry: phi = q e^(-r/lambda_D)/(4 pi eps r); lambda_D = sqrt(eps kT/(2 N_A e^2 I)).
+      test: A real compressible medium does screen massless modes unless a gauge symmetry protects them (E55: conserved fluid cannot make long-range gravity); light needs to be an exact gauge wave (E71).
+      verdict: already accounted for
+  * Belousov-Zhabotinsky / Turing -> emergent clocks, patterns
+      chemistry: Dissipative reaction-diffusion; needs far-from-equilibrium driving.
+      test: The medium's clock is the lapse; E230-E235 show time recovers from change alone without a dissipative driver.
+      verdict: illustration only
+  * Electroweak parity violation in chiral molecules
+      chemistry: Predicted 1e-17..1e-20 hartree (1e-12 J/mol), not yet measured in a molecule [typed].
+      test: Tests the electron-nucleus weak neutral current: standard model, no medium content; the medium has no parity-odd structure either way.
+      verdict: irrelevant to the medium
+  * Radical-pair magnetoreception -> coherence survives in warm matter
+      chemistry: Real: spin coherence of order microseconds in biology.
+      test: Says nothing about a medium; relevant only to decoherence arguments about quantum biology.
+      verdict: irrelevant to the medium
+
+  Summary: of nine mappings, one is a clean physical constraint (Kramers/Jahn-Teller: exact g = 2 needs T-invariance), two are structural matches to the established expansion or to earlier results
+  (Born-Oppenheimer, the bag), four fail a number (dispersion, ligand-field, superexchange for non-locality, polaron for leptons), two are irrelevant (parity violation, radical pairs).

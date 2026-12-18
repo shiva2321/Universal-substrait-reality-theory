@@ -1,0 +1,33 @@
+
+==============================================================================
+Closed FRW + massless scalar: Wheeler-DeWitt Psi(alpha, phi), clock = phi
+==============================================================================
+units: hbar = 1; p = momentum conjugate to phi (the size of the universe: a_max = sqrt(p) in these units)
+    p  a_max,cl  norm drift  eigen-residual  <alpha>@turn-cl  time above -3  classical     delay  grid err  corrected     exact
+    4     0.693     2.0e-15         2.8e-16           -0.528         8.0942     8.0794   +0.0148    0.0004    +0.0144   +0.0214
+   10     1.151     1.3e-14         2.8e-16           -0.529         9.0002     8.9956   +0.0046    0.0028    +0.0018   +0.0033
+   25     1.609     6.0e-15         2.8e-16           -0.529         9.9291     9.9120   +0.0171    0.0194    -0.0022   +0.0005
+   60     2.047     7.3e-15         2.8e-16           -0.534        10.8949    10.7874   +0.1075    0.1214    -0.0139   +0.0001
+(a_max,cl = ln sqrt(p).  'norm drift' = change of total probability over the whole motion: unitary in the clock phi.
+ '<alpha>@turn-cl' is about -0.5 for every p: a finite-width packet (width 1 in alpha) is partly still in the free region
+ when its centre reaches the wall; it is a packet-width effect, not a property of the clock.
+ 'time above -3' = how long (on the clock phi) the packet centre stays above alpha = -3; 'delay' = quantum minus classical.
+ 'grid err' = (p h)^2/8 x duration: the finite-difference grid slows fast waves; 'corrected' = delay - grid err.
+ 'exact' = Re psi(i p/2) - ln(p/2), the exact reflection time delay of the e^(4 alpha) wall from the Gamma-function
+ phase of K_{ip/2}; large p: 1/(3 p^2).  At p = 25 and 60 the grid error is larger than the effect, so only p = 4 and 10 test it.)
+
+==============================================================================
+Clock choice: phi works through the turn, alpha does not
+==============================================================================
+alpha = -4.00 (a_max,cl = 1.61):  integral over phi of the current: net =    +0.040, gross =    48.844
+alpha = -1.00 (a_max,cl = 1.61):  integral over phi of the current: net =    +0.000, gross =    49.821
+alpha =  0.50 (a_max,cl = 1.61):  integral over phi of the current: net =    -0.000, gross =    42.880
+alpha =  1.20 (a_max,cl = 1.61):  integral over phi of the current: net =    -0.000, gross =    26.571
+net ~ 0 and gross ~ 2x something: the slice alpha = const is crossed upward and downward with equal weight,
+so 'probability that the clock reads alpha' (the flux) cancels; alpha is not a clock after the turn.
+mean momentum along alpha: +24.93 at the start, +0.27 at the turn, -24.93 at the end (classical sign flip: p -> -p)
+
+What the Wheeler-DeWitt clock phi gives: an exactly unitary evolution; the turn happens at the classical clock reading up to a
+quantum time delay Re psi(i p/2) - ln(p/2) = 1/(3 p^2) at large p (exact: p = 4: 0.0214, p = 25: 0.00053).  For a universe whose
+size is ~1e60 Planck lengths (p ~ a^2 ~ 1e120; units hbar = 1, Planck-size units assumed) the delay is ~1e-242 on the clock.  Relational time with a matter clock is
+exact in the quantum theory and has no observable quantum correction at cosmological size.

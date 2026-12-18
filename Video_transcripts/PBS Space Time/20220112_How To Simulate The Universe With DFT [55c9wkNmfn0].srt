@@ -1,0 +1,203 @@
+1
+00:00:00,010 --> 00:00:30,430
+If you used every particle in the observable universe to solve the Schrodinger equation and do a full quantum simulation of some chunk of the universe, how big would that chunk be? Would it be a solar system? A planet? A cat? It would be at best a large molecule. That's how insanely information dense the quantum wave function really is. And yet we routinely simulate systems with thousands or even millions of particles. How? By cheating.
+
+2
+00:00:30,500 --> 00:00:54,840
+Let's learn how to cheat the universe. Quantum mechanics allows us to predict the behavior of the subatomic world with truly incredible precision. For example, let's say you want to know the intricate behavior of an electron, whether it's bouncing around inside a box or part of a hydrogen atom, or moving through a double-slit experiment.
+
+3
+00:00:54,890 --> 00:01:21,080
+You just scratch the good old Schrodinger equation on the blackboard and solve it to learn the probability distribution of the electron locations, or the energy levels of the system, or whatever. That's neat if you're really, really interested in only that single electron. But for almost every practical use you'd need to do that math for multiple quantum particles interacting, and then the blackboard doesn't cut it.
+
+4
+00:01:21,160 --> 00:01:47,990
+You need exponentially more computing power and storage the more particles you have. It gets pretty bad. In fact, you need more particles than exist in the solar system to store the wave function of the electrons in a single ion atom. And yet we can do this for thousands of atoms. To understand how, first up let's take a look at the Schrodinger equation. This is the time independent version.
+
+5
+00:01:48,040 --> 00:02:07,550
+It describes how the wave function of a quantum particle, that's this psi thing, changes over space, assuming the particle is in some environment described by a sum of potential energies, that's the V. V could result from the electromagnetic field inside the hydrogen atom, or the EM fields defining the walls of a box, etc.
+
+6
+00:02:07,690 --> 00:02:19,420
+And this E is just the total energy of the system. For an electron in a box or in a hydrogen atom, the different possible values of E that form solutions to this equation define the energy levels of the system.
+
+7
+00:02:19,560 --> 00:02:39,870
+You can also solve the Schrodinger equation to find the wave function, and the square of that wave function gives you the probability distribution of where you'll find the electron if you try to measure it. The time-independent Schrodinger equation isn't the be-all and end-all of quantum mechanics, it's an approximation that works for slower moving particles that don't change over time.
+
+8
+00:02:39,970 --> 00:03:08,300
+But it's where we start learning quantum mechanics, and it works for a lot of simple cases. There's one other complexity we avoided. Our Schrodinger equation just dealt with one dimension of space, x. That's nice because then the wave function is just a 1D array of values. That array stores the wave function, the distribution of possible locations. It doesn't store the actual location, which isn't even defined until you look. Of course, the real universe has three spatial dimensions.
+
+9
+00:03:08,300 --> 00:03:37,950
+So for most real applications we'd want psi xyz. That's a big increase in the information, literally, the cube of the 1D case. Let's say we have a fairly crude grid of 10 data points in 1D. The 3D equivalent would need 10 to the power of 3, 1000 data points. OK, now let's say we want to do this for the 26 electrons in an iron atom instead of the 1 electron in hydrogen. That's 26 times the data, right? No.
+
+10
+00:03:38,120 --> 00:04:02,430
+Those electrons are all interacting with each other, and that increases the information content just a tad. Each new electron doesn't just add a new set of values to the same 3D array. Every new electron adds three entire dimensions. So 26 electrons means 78 dimensions, which for our 10-point grid is 10 to the power of 78 numbers.
+
+11
+00:04:02,530 --> 00:04:19,870
+This little estimation came from the physicist Douglas Hartree. He's the one who pointed out that to describe the iron atom on a coarse grid you'd need to store more numbers than there are particles in the solar system. Let's dig into why we really need this much information. We'll do it with an analogy.
+
+12
+00:04:19,970 --> 00:04:42,620
+Roll a single six-sided die. We know that we can get outcomes 1 through 6. That's a one-dimensional space of possibilities. Now roll a second die, again giving you 1 to 6. Our total outcome space includes six possible outcomes of the second die for each of the six possible outcomes of the first, so 36 outcomes.
+
+13
+00:04:42,660 --> 00:05:07,230
+We can represent this by first drawing a line to represent the 1D outcome space of the first die, and the second die expands this space to 2D. Adding particles to the Schrodinger equation is like adding dice to the system. Every time we add a particle we increase the dimensionality of the wave function. The x, y, and z in the psi of the first electron isn't the same x, y, and z of the psi in the second.
+
+14
+00:05:07,330 --> 00:05:35,640
+For every coordinate point for electron 1, we need to consider separately every coordinate point for electron 2. And for a given pair of coordinate points of electron 1 and 2, we need to consider every possible point for electron 3 and so on to electron 26. So it seems like even for a single atom of iron, a fairly run-of-the-mill element, we can't even store the wave function, let alone calculate it. So do we pack up and go home?
+
+15
+00:05:35,720 --> 00:06:06,140
+Well, what if we can cheat? Cheating in quantum mechanics often means finding a solution to a problem that's much simpler than the one we're actually interested in, and then finding ways to tweak that solution to get what we really want. To solve the impossible case of many interacting quantum particles, we should start by thinking about the completely solvable case of many non-quantum or classical particles. In other words, Newtonian mechanics.
+
+16
+00:06:06,180 --> 00:06:29,080
+When we use Newton to solve, say, the three-body problem, we can solve the equations for each of the three particles separately. We don't need a three-cubed or nine-dimensional equation. In fact, astrophysicists do huge galaxy simulations of millions of particles without doing millions of dimension calculations. So why is that possible?
+
+17
+00:06:29,510 --> 00:06:59,420
+Well, these systems do sort of exist in a many-dimensional space called configuration space. But for the classical case we can throw away most of configuration space and consider just the few points in that space where the particles actually exist at a given point in time. In quantum mechanics we're dealing with the wave function, and the wave function fills all of configuration space. For perfect precision we can't throw any of it away.
+
+18
+00:06:59,590 --> 00:07:25,110
+Not only that, but quantum mechanics contains non-local correlations which arise because the position of one quantum particle can restrict the set of possible positions of the other particles. For example, through the Pauli exclusion principle and through quantum entanglement. In the Newtonian case, particles only interact locally, and that means the Newtonian equations of motions are what we call separable.
+
+19
+00:07:25,290 --> 00:07:45,880
+An equation is separable if the solution along one axis in one dimension doesn't depend on the solutions on any other axis. If this is true, then we can take an equation for n particles in 3D and reduce it from a 3 to the power of n dimensional equation to simply n coupled equations each in 3D.
+
+20
+00:07:46,180 --> 00:08:15,230
+In fact, in Newtonian mechanics we can not only write down the equations of motion for each particle separately, we can write the x, y, and z equations of motion separately also. That gives us a sufficiently sane number of coupled equations that we can actually solve. But if we want to keep the quantum behavior of quantum mechanics we can't throw away most of configuration space like we do in Newtonian mechanics. We need to know the wave function for every particle everywhere.
+
+21
+00:08:15,430 --> 00:08:45,660
+And we can't reduce the dimensionality by treating the particles separately, because the Schrodinger equation can't be made separable. Doing so destroys quantum correlations. And yet, despite the apparent impossibility of solving the Schrodinger equation for more than a few particles, researchers still manage to do quantum simulations of some extremely complex systems. And that's because they have the cheat code. That code is DFT.
+
+22
+00:08:45,730 --> 00:09:13,340
+Make sure you get the order right, or it won't work. It stands for density functional theory, and is perhaps the most successful approach to tackling the extreme dimensionality problem when solving realistic quantum systems. As an example, here's a quantum simulation of the millions of atoms comprising the capsid of a virus done using density functional theory. And here's resonant excitation in the many electrons of a molecule.
+
+23
+00:09:13,960 --> 00:09:32,860
+So how does DFT do a calculation that should need to manipulate vastly more bits of info than there are particles in the entire universe? Well, remember what we talked about before. Try to solve a problem that you can solve, and then tweak it to a more challenging case.
+
+24
+00:09:32,970 --> 00:09:58,970
+In the case of DFT, what you do is just pretend that the electrons aren't interacting with each other and solve for that case. And through a very mysterious quality of the quantum world, it's possible to map that fake solution to real answers. Let me try to give you a sense of how this is done. The mysterious quality is expressed in a set of theorems devised by the physicists Walter Kohn and Pierre Hohenberg.
+
+25
+00:09:59,170 --> 00:10:28,410
+The first theorem basically states that if you have a system of electrons in their ground state, no matter how complicated, the properties of that system are uniquely determined by the position density of those electrons. The position density, or more commonly the charge density, is just a tiny fragment of the information held in the total wavefunction of all those electrons. It's a 3D entity, just a map of how much electronness exists through space.
+
+26
+00:10:28,770 --> 00:10:49,430
+The Kohn-Hohenberg theorems say that you can map from this charge density to the interesting observables like the energy of the system without having to go through the impossibly complex many-electron wave function. So we start with a bad guess at the ground state charge distribution, and then iterate closer to the truth.
+
+27
+00:10:49,640 --> 00:11:01,980
+And we do this for the totally unrealistic case of non-interacting electrons. Because they aren't interacting, the equations of motion for these electrons are separable, just like in Newtonian mechanics.
+
+28
+00:11:02,440 --> 00:11:22,300
+Instead of using the Schrodinger equation, you use an analog called the Kon-Sham equations. There's that Kon guy again. He got the Nobel Prize in chemistry for all of this stuff. These equations basically let you translate between a realistic interacting system and this fictitious non-interacting case.
+
+29
+00:11:22,890 --> 00:11:49,980
+Solving those equations becomes possible, and it gets you the ground state energy for your guess of the charge density. Then iterate until everything is consistent when the ground state energy, the potential, and the charge density converge. And according to the theorem that we started with, that ground state charge distribution is unique. It corresponds both to the fake non-interacting and to the true interacting case.
+
+30
+00:11:50,050 --> 00:12:19,710
+From there, you can go ahead and calculate whatever observable you're interested in. The secret source that makes this work is something called the energy functional. It's the functional in density functional theory. When given a ground state density, it lets us construct this fictitious non-interacting or con-sham system and figure out its total energy. DFT is all about finding the energy functional. We never know the exact functional, just that it exists, and so we have to approximate it.
+
+31
+00:12:20,260 --> 00:12:50,200
+So yeah, that's a very crude summary. The main takeaway is that physicists realize that a tiny sliver of the full wave function, the density distribution, could be mapped to all sorts of useful observables, without taking like the entire age of the universe and a solar system-sized computer. The key is understanding that the final solution must be self-consistent. Basically it has to obey the Schrodinger equation, and the chi is finding a way to inch your way to that solution.
+
+32
+00:12:50,570 --> 00:13:12,090
+Density functional theory has now been used to model the intricate quantum level behavior of chemical reactions, of complex molecules, even as far as DNA or that viral capsid from earlier, and many advanced materials like semiconductors and nanostructures. Being able to calculate this stuff is nice. I mean, it's essential for our technological advancement.
+
+33
+00:13:12,200 --> 00:13:34,460
+But what does DFT actually tell us about the universe? What does it mean that there exists a map between the low information slice of the wave function and really all of the information that we want to get from it? It's like the ultimate compression algorithm. For one thing, it's good news if we ever want to simulate another universe, we won't need a computer bigger than the universe.
+
+34
+00:13:34,920 --> 00:14:04,950
+But there are no doubt deeper truths to be found by understanding how the universal wave function with its insane hyperdimensionality is connected to the narrow sliver of that wave function that represents our observed reality, our computationally tractable reality, due to its very few dimensions of spacetime.
+
+35
+00:14:05,000 --> 00:14:32,190
+Watching soon after release helps the YouTube algorithm know that it should share the vid. Another thing that is enormously helpful is the support that we receive on Patreon. So if you donate there, thank you so much. And today I'd like to give a special shout out to Peter Barrett, who's supporting us on Patreon at the Big Bang level. Peter, the infinite dimensional universal wave function barely contains enough information to describe your generosity.
+
+36
+00:14:32,330 --> 00:15:00,280
+Thanks for keeping us functional and for helping us realize our true potential. Okay, we have a couple of episodes worth of comments to catch up on, both of them pretty speculative. First we have the one about black holes puncturing the earth, and then the one about how we might search for Dyson spheres or other alien megastructures. Black holes first. We told you that an asteroid mass atom sized black hole would pass straight through the earth if it impacted.
+
+37
+00:15:00,680 --> 00:15:30,870
+Pizza Crusher asks whether that's only true if it were moving fast enough. Absolutely right. The assumption in this calculation is that the black hole came from interstellar space and fell through into the solar system. The minimum velocity it could have on reaching the Earth is the solar system's escape velocity at Earth's orbit, or around 42 kilometers per second. The fast-moving black hole slows down inside the Earth because it exchanges momentum with or eats stationary material on its way through.
+
+38
+00:15:31,080 --> 00:15:49,560
+But the narrow column carved by the black hole has a mass much lower than the black hole itself, so it doesn't slow down much. Most likely the black hole was moving faster than 42 kilometers per second. That would only be the case if it had exactly the same galactic orbit as the sun. It could be moving at up to a couple of hundred kilometers per second.
+
+39
+00:15:49,730 --> 00:16:16,150
+Either way, it'll still have solar system escape velocity after the passage through the Earth, and we would never see it again. It's possible to imagine a scenario where the black hole had multiple interactions on its way to the Earth. Perhaps it punctured the sun, swung around Jupiter, etc, and lost speed that way. But it would need to reach Earth's surface, moving at 10 or so kilometers per second to get stuck in the planet, perhaps after a couple of passes.
+
+40
+00:16:16,230 --> 00:16:31,990
+Now I'm told that this scenario is incredibly unlikely, so sorry to disappoint. And speaking of black holes hitting the sun, Christian asks whether that would be detectable. And for that matter, what about Jupiter? Don't read this to asks about impacts on the moon.
+
+41
+00:16:32,360 --> 00:16:50,550
+Well, for the Sun and Jupiter it's marginally possible that if you were looking at the right spot you'd see a flash of x-rays as this thing entered. But at least for the Sun, the Sun is quite x-ray bright all on its own, so you'd really have to be trained on the spot, and I don't think our current x-ray satellites could do it.
+
+42
+00:16:50,660 --> 00:17:13,560
+I did see a paper that claimed that we might be able to see the high-frequency seismic fluctuations set up inside a star after a black hole passage, but as far as I know this has not been spotted yet. As for looking for impact evidence on the moon, yes, in principle these impacts leave weird shaped craters that we might be able to distinguish if we were to look.
+
+43
+00:17:13,700 --> 00:17:33,430
+Oromandius asks whether the scenario of Neil Stephenson's book Seven Eves is plausible, in which a primordial black hole destroyed the moon. We actually interviewed Stephenson on this show about the book back in the day, and at that time I was too polite to say absolutely not possible.
+
+44
+00:17:33,640 --> 00:18:02,850
+The black hole could never deposit enough energy on its passage through the moon to break it apart. It would need to grant the entire moon enough energy to overcome its own self-gravity. Not remotely conceivable. To be fair though, the book wasn't really about this event. Okay, moving on to searching for Dyson spheres. KRK Runner speculates that if a civilization is advanced enough to create a Dyson sphere, they might also be able to mask it from detection. That might be the case, but it's likely that the second law of thermodynamics
+
+45
+00:18:02,850 --> 00:18:21,210
+Rules out perfect masking. Energy becomes useful when it's moved between a low entropy to a high entropy configuration. A Dyson sphere reprocesses a sun's visible light into infrared, ultimately releasing exactly as much energy as it absorbed, but in a much higher entropy state.
+
+46
+00:18:21,380 --> 00:18:43,350
+If it weren't releasing as much energy as it absorbed, then the interior of the sphere would have to heat up until the input-output equilibrium is reached. So our aliens do have to shed their heat somehow. It's conceivable that they could channel it into a less visible form, perhaps microwave beams sent to hopefully empty patches of the sky.
+
+47
+00:18:43,620 --> 00:19:08,990
+Such a beam has a lower entropy than isotropic thermal radiation, and so less energy is made available for the aliens. But sure, if they really want to avoid the reapers, then they might be doing just that. Defeche points out that it's scary to imagine an alien civilization that would need the amount of energy generated by a Dyson sphere. Well, I completely agree, especially if they're still scared of bigger aliens.
+
+48
+00:19:09,160 --> 00:19:36,670
+Now the discussion that followed had several people speculating on what aliens might need all of that energy for. Fudlow may have hit on the biggest potential energy sink, FTL travel. If faster than light travel is possible it will certainly take a ridiculous amount of energy, as in the rest masses of entire planets. One Dyson sphere wouldn't actually cut it. But actually even nearly light speed travel can be a real gas guzzler. So perhaps Dyson spheres...
+
+49
+00:19:36,670 --> 00:19:44,120
+are made to power light sail lasers that accelerate Kraft to 99.999 blah blah percent the speed of light.
+
+50
+00:19:44,200 --> 00:20:13,240
+And actually, that's another good way to shed your excess energy and you have an escape route when the reapers arrive. Another potential giant energy need is a matryoshka brain. Basically this is a planet-sized computer that could run a virtual world supporting our uploaded minds as virtual intelligences, and that would presumably take quite a bit of energy to run, depending on the frame rate. And Angel Bar points out another thing that we might end up doing with a matryoshka brain powered by a Dyson sphere.
+
+51
+00:20:13,410 --> 00:20:36,190
+Which somehow seems horrifyingly more likely. That is, to mine Bitcoin. In fact, will we even have a choice in the matter after the Bitcoin mining AIs take over and cannibalize the world to build Dyson spheres to power a hash-cashing Matryoshka brain? Our awesome spacefaring megastructure-building future suddenly sounds a lot more stupid.

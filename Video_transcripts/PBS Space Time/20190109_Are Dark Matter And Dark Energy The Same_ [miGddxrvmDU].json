@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "video_id": "miGddxrvmDU",
+    "url": "https://www.youtube.com/watch?v=miGddxrvmDU",
+    "title": "Are Dark Matter And Dark Energy The Same?",
+    "channel": "PBS Space Time",
+    "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+    "channel_url": "https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g",
+    "duration_seconds": 834,
+    "upload_date": "20190109",
+    "playlist_title": ""
+  },
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "task": "transcribe",
+  "model_name": "large-v3-turbo",
+  "device_used": "cuda",
+  "compute_type_used": "float16",
+  "processing_seconds": 18.579,
+  "created_at": "2026-12-15T03:02:00.277545+00:00",
+  "text": "Astronomers are the worst at naming things. I mean, seriously. Dark energy and dark matter? Who can remember which is which? But perhaps one astronomer has just fixed it with a theory that says perhaps, actually, they're the same stuff. Dr. Jamie Farnes, astrophysicist at Oxford, just published a paper suggesting that both dark energy and dark matter may result from the same phenomenon. And it's pretty wild – negative mass particles continuously popping into existence between the galaxies. This rather extravagant claim resulted in a hysterical response from the media. Our viewers' perfect blend of bright-eyed curiosity and cynical skepticism led to many, many requests. For us to do an episode on this new result. You got it. Today on Space Time Journal Club, let's pick apart J.S. Farns 2018, a unifying theory of dark energy and dark matter, negative masses and matter creation within a modified lambda CDM framework. As with any new theory combining dark matter and dark energy, probably it helps to know what they are first. This will be a true too-long-didn't-watch because we've been over both a bunch. So dark matter. The galaxies are spinning too fast. Based on the gravity from visible matter alone, they shouldn't be able to hold themselves together. They should scatter their stars into the void. So we conclude that galaxies, and for that matter the universe, has five to ten times as much matter as we can actually see. We call it dark matter, and try as we might we can't find the presumably exotic particle that constitutes it. Dark energy is completely different, or so the standard story goes. Observations of distant supernovae tell us that the expansion of the universe is accelerating. That acceleration matches the effect you would get if empty space itself had a tiny bit of energy. As more space comes into existence because of that expansion thing, the more dark energy you get, which causes more acceleration. Actually, we got to think a bit harder about why dark energy causes accelerated expansion. It's important for the new paper. The standard picture of dark energy is that it's an actual greater than zero energy of the vacuum of space. According to Einstein's general theory of relativity, any such positive energy produces an inward pulling gravity. And that's true of dark energy. So why does it result in outward pushing, accelerating expansion? That is a super subtle point that took us like five episodes to explain. The big reveal was this episode, where we pick apart the second Friedman equation. That's the solution to the Einstein equations that tells you the rate of acceleration of the expansion of the universe. But here's the punchline. If empty space has a constant positive energy density, then it also has a negative pressure. For obscure reasons that we delve into in those episodes, negative pressure produces an anti-gravitational effect. So dark energy has competing effects. Its positive energy density gives it a positive gravitational effect, but its negative pressure is anti-gravitational. In the case of dark energy, the latter wins. So the expansion of the universe accelerates. An important part of this is that the energy density of dark energy is constant, so it doesn't dilute as the universe expands. In Einstein's equations and the Friedman equations, that constant energy density is represented by the cosmological constant, or lambda, and a positive lambda means accelerating expansion. Okay, enough with the review. Let's look at the paper. Jamie Farnes was looking at a way to get an anti-gravitational effect that explained both dark energy and dark matter. He tried to do this in a very different way, with negative mass. In physics, we usually assume that mass is always positive. Forgetting that pressure stuff for a moment, positive masses and energies always have a positive gravitational effect. They attract other things. So what about negative masses? The answer is complicated. It's not always obvious how weird stuff like negative masses translates from general relativity to Newton's laws. But for now, let's follow the paper's argument which is based on Newtonian physics. In Newtonian gravity, you multiply the two masses together along with some other stuff to get the strength of their mutual gravitational attraction. Two positive masses always gives you an attractive force by definition. Two negative masses should cancel out each other's signs and so also give you an attractive force. But with one negative and one positive mass, the final force of gravity has the opposite sign that makes it repulsive. Dr. Farnes takes the Newtonian argument a step further. Now, mass determines the strength and direction of the gravitational field, but that's gravitational mass. It also determines the way objects respond to forces via Newton's second law. In this equation, mass is inertial mass. It should be the same as gravitational mass for the equivalence principle to hold. For a positive inertial mass, direction of acceleration is the same direction as the applied force. For a negative mass, this equation suggests that acceleration is in the opposite direction to the applied force. Push a negative mass away from you, and it'll move towards you. Pull it, and it'll move away. At least according to this Newtonian interpretation. So Farnes argues that the attractive gravitational force between two negative masses should actually drive them apart. This is supposed to give the outward push to replace dark energy. At the same time, the repulsive force between a negative and positive mass should repel the positive mass and attract the negative mass. That's a bizarre situation, but as I'll explain in a moment, it'll give us our dark matter replacement. In fact, let's start with dark matter because that's a bit more straightforward. The author uses these ideas about the interactions of negative and positive mass particles to create an n-body simulation. Basically, he programs a virtual universe into his computer with both positive and negative mass particles, along with his interpretations of Newton's laws. Those simulations showed that galaxies do indeed spin more quickly when surrounded by negative mass particles. This is because the positive mass in the galaxy attracts a halo of negative mass, but at the same time that positive mass is repelled inwards by the surrounding halo. This confines the galaxy from the outside so it can spin faster than if it were held together by its gravity alone. And this is a pretty cool result. To make the same negative mass stuff also emulate dark energy requires an extra gigantic assumption. The problem is that our negative masses will dilute away as the universe expands. To fix this, Farnes proposes that these negative masses are constantly created as the universe expands. That keeps the density of negative masses constant even as the density of positive masses falls. The result is a very diffuse negative mass fluid that fills the universe and constantly replenishes itself. Now there's no real justification for this besides a shout out to Fred Hoyle and Herman Bondy who propose similar things in their severely debunked steady state universe idea. But that's cool, the physical justification behind dark energy is pretty tenuous too. So, you remember I said that a constant positive energy density can be expressed as a positive cosmological constant, and that a positive lambda results in an antigravitational negative pressure. Well, a constant negative energy density, like the one proposed by Farns, gives a negative cosmological constant. That gives a positive pressure and in general relativity, positive pressure adds an attractive gravitational force, no matter what causes it. If we look at the second Friedman equation, which is really the analog of Newton's law of gravity for the whole cosmos, this negative mass fluid as a negative cosmological constant has the same competing effects as regular dark energy, but in the opposite direction. The direct effect is repulsive, anti-gravitational, which I guess was the original motivation for using negative matter, but that effect is overwhelmed by the effect of the pressure, which in this case is attractive. It works to re-collapse the universe. Now, Farnes acknowledges that his proposal gives a negative cosmological constant that ultimately decelerates the universe. But there's some contradiction because he also suggests that it's a good dark energy replacement because it acts like a cosmological constant. And yet a negative cosmological constant gives you an extremely different universe. Dr. Farns does a couple of calculations that are consistent with a negative lambda. He uses the first Friedman equation, that's this thing, to correctly conclude that a universe with a negative cosmological constant should have a sinusoidal scale factor. He interprets that to mean that the universe should oscillate endlessly in size. But that's a bit mixed up. In fact, the sinusoidal solution is only valid for the bit of the sine wave where the universe is expanding from zero time, the Big Bang, slowing down towards the first peak and then collapsing again. The negative cosmological constant is the source of that slowdown and for the subsequent accelerating collapse. But there's no real oscillation. The end of the universe is here. where it gets back to zero size. Plugging negative masses into general relativity allows you to break causality. You can build traversable wormholes, Alcubierre warp drives, time machines, anti-unicorns. This is a strong indication that negative mass can't exist. OK, these are my complaints on theoretical grounds. But what about the data? Does a universe with a constant negative energy density fit the observations? Well, there are two main things to check. First, does it predict an expansion history that fits the supernova observations that originally discovered dark energy? Those supernova results suggest a universe that started expanding rapidly and then slowed down due to the gravity of matter, mostly dark matter, but then that deceleration turned around as dark energy kicked in, resulting in the current accelerating expansion. With a negative cosmological constant and this sinusoidal expansion, any slowdown happens near the turnaround point, presumably tens of billions of years in the future, and that's hard to fit to the supernova data. Farns calculates an age for this universe of 13.8 billion years, assuming a very low negative energy density. But that really just corresponds to the very first straight part in the rise of the sine curve, which is almost a constant expansion rate. We already know that a constant expansion rate happens to give a similar age to the standard dark energy age. But a constant or near constant expansion rate definitely does not fit the supernova data. The second thing to check is the cosmic microwave background. I'm not going to go into that in detail. Again, we've done it before. Just quickly, the density fluctuations seen in the afterglow of the Big Bang reveal a universe that is spatially flat. Dark energy with its positive energy density when added to the energy of both regular and dark matter are needed to explain This spatially flat universe. If you replace both dark energy and dark matter with negative energy stuff, then the universe becomes negatively curved, what we call anti-de-sitter space, which is good for string theorists, as Farns notes, but not for observers because that's not consistent with what we see. So I guess I'm saying this paper has some really interesting ideas, but ultimately doesn't hold together. I think what really bugged me wasn't the paper, but rather the media response. It felt like there was no effort at all to check with other sources about whether this was newsworthy. Super lazy journalism. Except for Wired, they really nailed it. And what about Dr. Jamie Farnes? Well, he's a talented astrophysicist. Those galaxy rotation simulations are fascinating. I think it's courageous to look at fringe ideas like this. But maybe don't do press releases without getting triple checked by cosmologists. I'm also happy to be corrected on anything I said, and I'll address that in the comment responses next time. After all, it's easy to get confused by the compounding negatives in what is probably not a negative-mass-antigravitational-positive-pressure-antidesida space-time.",
+  "segments": [
+    {
+      "start": 2.89,
+      "end": 17.47,
+      "text": "Astronomers are the worst at naming things. I mean, seriously. Dark energy and dark matter? Who can remember which is which? But perhaps one astronomer has just fixed it with a theory that says perhaps, actually, they're the same stuff."
+    },
+    {
+      "start": 22.63,
+      "end": 51.15,
+      "text": "Dr. Jamie Farnes, astrophysicist at Oxford, just published a paper suggesting that both dark energy and dark matter may result from the same phenomenon. And it's pretty wild – negative mass particles continuously popping into existence between the galaxies. This rather extravagant claim resulted in a hysterical response from the media. Our viewers' perfect blend of bright-eyed curiosity and cynical skepticism led to many, many requests."
+    },
+    {
+      "start": 51.15,
+      "end": 80.51,
+      "text": "For us to do an episode on this new result. You got it. Today on Space Time Journal Club, let's pick apart J.S. Farns 2018, a unifying theory of dark energy and dark matter, negative masses and matter creation within a modified lambda CDM framework. As with any new theory combining dark matter and dark energy, probably it helps to know what they are first. This will be a true too-long-didn't-watch because we've been over both a bunch. So dark matter."
+    },
+    {
+      "start": 80.65,
+      "end": 106.84,
+      "text": "The galaxies are spinning too fast. Based on the gravity from visible matter alone, they shouldn't be able to hold themselves together. They should scatter their stars into the void. So we conclude that galaxies, and for that matter the universe, has five to ten times as much matter as we can actually see. We call it dark matter, and try as we might we can't find the presumably exotic particle that constitutes it."
+    },
+    {
+      "start": 106.92,
+      "end": 130.9,
+      "text": "Dark energy is completely different, or so the standard story goes. Observations of distant supernovae tell us that the expansion of the universe is accelerating. That acceleration matches the effect you would get if empty space itself had a tiny bit of energy. As more space comes into existence because of that expansion thing, the more dark energy you get, which causes more acceleration."
+    },
+    {
+      "start": 130.9,
+      "end": 158.33,
+      "text": "Actually, we got to think a bit harder about why dark energy causes accelerated expansion. It's important for the new paper. The standard picture of dark energy is that it's an actual greater than zero energy of the vacuum of space. According to Einstein's general theory of relativity, any such positive energy produces an inward pulling gravity. And that's true of dark energy. So why does it result in outward pushing, accelerating expansion?"
+    },
+    {
+      "start": 158.37,
+      "end": 182.27,
+      "text": "That is a super subtle point that took us like five episodes to explain. The big reveal was this episode, where we pick apart the second Friedman equation. That's the solution to the Einstein equations that tells you the rate of acceleration of the expansion of the universe. But here's the punchline. If empty space has a constant positive energy density, then it also has a negative pressure."
+    },
+    {
+      "start": 182.6,
+      "end": 206.55,
+      "text": "For obscure reasons that we delve into in those episodes, negative pressure produces an anti-gravitational effect. So dark energy has competing effects. Its positive energy density gives it a positive gravitational effect, but its negative pressure is anti-gravitational. In the case of dark energy, the latter wins. So the expansion of the universe accelerates."
+    },
+    {
+      "start": 207.01,
+      "end": 230.11,
+      "text": "An important part of this is that the energy density of dark energy is constant, so it doesn't dilute as the universe expands. In Einstein's equations and the Friedman equations, that constant energy density is represented by the cosmological constant, or lambda, and a positive lambda means accelerating expansion. Okay, enough with the review. Let's look at the paper."
+    },
+    {
+      "start": 230.28,
+      "end": 257.4,
+      "text": "Jamie Farnes was looking at a way to get an anti-gravitational effect that explained both dark energy and dark matter. He tried to do this in a very different way, with negative mass. In physics, we usually assume that mass is always positive. Forgetting that pressure stuff for a moment, positive masses and energies always have a positive gravitational effect. They attract other things. So what about negative masses?"
+    },
+    {
+      "start": 257.83,
+      "end": 285.02,
+      "text": "The answer is complicated. It's not always obvious how weird stuff like negative masses translates from general relativity to Newton's laws. But for now, let's follow the paper's argument which is based on Newtonian physics. In Newtonian gravity, you multiply the two masses together along with some other stuff to get the strength of their mutual gravitational attraction. Two positive masses always gives you an attractive force by definition."
+    },
+    {
+      "start": 285.02,
+      "end": 314.33,
+      "text": "Two negative masses should cancel out each other's signs and so also give you an attractive force. But with one negative and one positive mass, the final force of gravity has the opposite sign that makes it repulsive. Dr. Farnes takes the Newtonian argument a step further. Now, mass determines the strength and direction of the gravitational field, but that's gravitational mass. It also determines the way objects respond to forces via Newton's second law."
+    },
+    {
+      "start": 314.44,
+      "end": 342.2,
+      "text": "In this equation, mass is inertial mass. It should be the same as gravitational mass for the equivalence principle to hold. For a positive inertial mass, direction of acceleration is the same direction as the applied force. For a negative mass, this equation suggests that acceleration is in the opposite direction to the applied force. Push a negative mass away from you, and it'll move towards you. Pull it, and it'll move away."
+    },
+    {
+      "start": 342.25,
+      "end": 371.33,
+      "text": "At least according to this Newtonian interpretation. So Farnes argues that the attractive gravitational force between two negative masses should actually drive them apart. This is supposed to give the outward push to replace dark energy. At the same time, the repulsive force between a negative and positive mass should repel the positive mass and attract the negative mass. That's a bizarre situation, but as I'll explain in a moment, it'll give us our dark matter replacement."
+    },
+    {
+      "start": 371.33,
+      "end": 391.9,
+      "text": "In fact, let's start with dark matter because that's a bit more straightforward. The author uses these ideas about the interactions of negative and positive mass particles to create an n-body simulation. Basically, he programs a virtual universe into his computer with both positive and negative mass particles, along with his interpretations of Newton's laws."
+    },
+    {
+      "start": 392.07,
+      "end": 419.65,
+      "text": "Those simulations showed that galaxies do indeed spin more quickly when surrounded by negative mass particles. This is because the positive mass in the galaxy attracts a halo of negative mass, but at the same time that positive mass is repelled inwards by the surrounding halo. This confines the galaxy from the outside so it can spin faster than if it were held together by its gravity alone. And this is a pretty cool result."
+    },
+    {
+      "start": 419.65,
+      "end": 445.69,
+      "text": "To make the same negative mass stuff also emulate dark energy requires an extra gigantic assumption. The problem is that our negative masses will dilute away as the universe expands. To fix this, Farnes proposes that these negative masses are constantly created as the universe expands. That keeps the density of negative masses constant even as the density of positive masses falls."
+    },
+    {
+      "start": 445.83,
+      "end": 463.55,
+      "text": "The result is a very diffuse negative mass fluid that fills the universe and constantly replenishes itself. Now there's no real justification for this besides a shout out to Fred Hoyle and Herman Bondy who propose similar things in their severely debunked steady state universe idea."
+    },
+    {
+      "start": 463.65,
+      "end": 482.17,
+      "text": "But that's cool, the physical justification behind dark energy is pretty tenuous too. So, you remember I said that a constant positive energy density can be expressed as a positive cosmological constant, and that a positive lambda results in an antigravitational negative pressure."
+    },
+    {
+      "start": 482.28,
+      "end": 497.79,
+      "text": "Well, a constant negative energy density, like the one proposed by Farns, gives a negative cosmological constant. That gives a positive pressure and in general relativity, positive pressure adds an attractive gravitational force, no matter what causes it."
+    },
+    {
+      "start": 498.09,
+      "end": 515.07,
+      "text": "If we look at the second Friedman equation, which is really the analog of Newton's law of gravity for the whole cosmos, this negative mass fluid as a negative cosmological constant has the same competing effects as regular dark energy, but in the opposite direction."
+    },
+    {
+      "start": 515.27,
+      "end": 538.67,
+      "text": "The direct effect is repulsive, anti-gravitational, which I guess was the original motivation for using negative matter, but that effect is overwhelmed by the effect of the pressure, which in this case is attractive. It works to re-collapse the universe. Now, Farnes acknowledges that his proposal gives a negative cosmological constant that ultimately decelerates the universe."
+    },
+    {
+      "start": 538.67,
+      "end": 565.43,
+      "text": "But there's some contradiction because he also suggests that it's a good dark energy replacement because it acts like a cosmological constant. And yet a negative cosmological constant gives you an extremely different universe. Dr. Farns does a couple of calculations that are consistent with a negative lambda. He uses the first Friedman equation, that's this thing, to correctly conclude that a universe with a negative cosmological constant should have a sinusoidal scale factor."
+    },
+    {
+      "start": 565.7,
+      "end": 594.05,
+      "text": "He interprets that to mean that the universe should oscillate endlessly in size. But that's a bit mixed up. In fact, the sinusoidal solution is only valid for the bit of the sine wave where the universe is expanding from zero time, the Big Bang, slowing down towards the first peak and then collapsing again. The negative cosmological constant is the source of that slowdown and for the subsequent accelerating collapse. But there's no real oscillation. The end of the universe is here."
+    },
+    {
+      "start": 594.05,
+      "end": 623.51,
+      "text": "where it gets back to zero size. Plugging negative masses into general relativity allows you to break causality. You can build traversable wormholes, Alcubierre warp drives, time machines, anti-unicorns. This is a strong indication that negative mass can't exist. OK, these are my complaints on theoretical grounds. But what about the data? Does a universe with a constant negative energy density fit the observations? Well, there are two main things to check."
+    },
+    {
+      "start": 623.85,
+      "end": 648.11,
+      "text": "First, does it predict an expansion history that fits the supernova observations that originally discovered dark energy? Those supernova results suggest a universe that started expanding rapidly and then slowed down due to the gravity of matter, mostly dark matter, but then that deceleration turned around as dark energy kicked in, resulting in the current accelerating expansion."
+    },
+    {
+      "start": 648.11,
+      "end": 669.31,
+      "text": "With a negative cosmological constant and this sinusoidal expansion, any slowdown happens near the turnaround point, presumably tens of billions of years in the future, and that's hard to fit to the supernova data. Farns calculates an age for this universe of 13.8 billion years, assuming a very low negative energy density."
+    },
+    {
+      "start": 669.61,
+      "end": 686.11,
+      "text": "But that really just corresponds to the very first straight part in the rise of the sine curve, which is almost a constant expansion rate. We already know that a constant expansion rate happens to give a similar age to the standard dark energy age."
+    },
+    {
+      "start": 686.15,
+      "end": 714.66,
+      "text": "But a constant or near constant expansion rate definitely does not fit the supernova data. The second thing to check is the cosmic microwave background. I'm not going to go into that in detail. Again, we've done it before. Just quickly, the density fluctuations seen in the afterglow of the Big Bang reveal a universe that is spatially flat. Dark energy with its positive energy density when added to the energy of both regular and dark matter are needed to explain"
+    },
+    {
+      "start": 714.66,
+      "end": 741.27,
+      "text": "This spatially flat universe. If you replace both dark energy and dark matter with negative energy stuff, then the universe becomes negatively curved, what we call anti-de-sitter space, which is good for string theorists, as Farns notes, but not for observers because that's not consistent with what we see. So I guess I'm saying this paper has some really interesting ideas, but ultimately doesn't hold together."
+    },
+    {
+      "start": 741.51,
+      "end": 767.92,
+      "text": "I think what really bugged me wasn't the paper, but rather the media response. It felt like there was no effort at all to check with other sources about whether this was newsworthy. Super lazy journalism. Except for Wired, they really nailed it. And what about Dr. Jamie Farnes? Well, he's a talented astrophysicist. Those galaxy rotation simulations are fascinating. I think it's courageous to look at fringe ideas like this."
+    },
+    {
+      "start": 767.92,
+      "end": 790.01,
+      "text": "But maybe don't do press releases without getting triple checked by cosmologists. I'm also happy to be corrected on anything I said, and I'll address that in the comment responses next time. After all, it's easy to get confused by the compounding negatives in what is probably not a negative-mass-antigravitational-positive-pressure-antidesida space-time."
+    }
+  ]
+}

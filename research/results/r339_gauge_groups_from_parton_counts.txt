@@ -1,0 +1,50 @@
+
+==============================================================================
+r339 / E334  Where could a gauge group come from?  Parton counts of a medium's local degrees of freedom
+==============================================================================
+A. gauge algebra = centraliser of the flavour su(n_f) inside so(2 n_f n_c)  (all fermion bilinears, pairing terms included)
+   n_f = number of local states of the medium (2: qubit, 3: qutrit...), n_c = number of parton copies
+   n_f  n_c   dim(gauge)   centre   derived   rank    reading
+   2    1         3          0         3        1    sp(2) (dim 3)  = su(2)
+   2    2        10          0        10        2    sp(4) (dim 10)
+   2    3        21          0        21        3    sp(6) (dim 21)
+   2    4        36          0        36        4    sp(8) (dim 36)
+   3    1         1          1         0        1    u(1) = su(1) + u(1) (dim 1)
+   3    2         4          1         3        2    u(2) = su(2) + u(1) (dim 4)
+   3    3         9          1         8        3    u(3) = su(3) + u(1) (dim 9)
+   3    4        16          1        15        4    u(4) = su(4) + u(1) (dim 16)
+   4    1         1          1         0        1    u(1) = su(1) + u(1) (dim 1)
+   4    2         4          1         3        2    u(2) = su(2) + u(1) (dim 4)
+   4    3         9          1         8        3    u(3) = su(3) + u(1) (dim 9)
+   -> n_f = 2 (a qubit, or any pseudo-real doublet): the particle-hole/pairing singlet adds to the number operator and the gauge group
+      is symplectic, SU(2) for one parton copy.  n_f >= 3: no pairing singlet exists and the gauge group is U(n_c), i.e. SU(n_c) x U(1).
+      So the TYPE of group follows from the medium's local states (n_f), and the RANK from an integer, the number of copies n_c.
+
+B. Fock-space check: the physical states are the gauge singlets
+   qubit (n_f = 2, n_c = 1), 4 Fock states: states annihilated by the gauge SU(2) = {n = 1}: 2 states -> the spin-1/2 doublet
+   n_f = 3, n_c = 3, three particles (84 states): su(3)_colour singlets = 10  -> the flavour decuplet (10) of three coloured fermions
+   n_f = 3, n_c = 3, one particle (9 states): su(3)_colour singlets = 0 (a single coloured fermion cannot be a singlet)
+   n_f = 2, n_c = 3, three particles (20 states): su(3)_colour singlets = 4  -> flavour-spin 4 (a spin-3/2 'baryon')
+   -> the colour-singlet rule makes the three-fermion states carry a definite flavour pattern, as hadrons do.
+
+C. the Z6 rule of Standard Model matter (exact, enumerated)
+   Q_L (3,2)_{1/6}        triality t = 1, duality d = 1, 6Y =   1 : 4t + 3d = 1 mod 6, 6Y mod 6 = 1  ok
+   u^c (3bar,1)_{-2/3}    triality t = 2, duality d = 0, 6Y =  -4 : 4t + 3d = 2 mod 6, 6Y mod 6 = 2  ok
+   d^c (3bar,1)_{1/3}     triality t = 2, duality d = 0, 6Y =   2 : 4t + 3d = 2 mod 6, 6Y mod 6 = 2  ok
+   L (1,2)_{-1/2}         triality t = 0, duality d = 1, 6Y =  -3 : 4t + 3d = 3 mod 6, 6Y mod 6 = 3  ok
+   e^c (1,1)_{1}          triality t = 0, duality d = 0, 6Y =   6 : 4t + 3d = 0 mod 6, 6Y mod 6 = 0  ok
+   H (1,2)_{1/2}          triality t = 0, duality d = 1, 6Y =   3 : 4t + 3d = 3 mod 6, 6Y mod 6 = 3  ok
+   rule: 6Y = 4t + 3d (mod 6) holds for every multiplet (including the Higgs) -> the group acting faithfully is (SU(3) x SU(2) x U(1))/Z6.
+   consequence (exact): the electric charge Q = T3 + Y is Q = 2t/3 (mod 1) for every field, so the thirds ARE the
+   colour triality.  Check over the 5 matter multiplets and their members:
+   members with Q != 2t/3 mod 1: 0
+   -> a Z3 lock on the medium's fold ring (E201) that is the colour triality would give thirds AND colour confinement together; the number 3 is
+      still typed in (n_c = 3).  The 'Z6' (Z3 x Z2) also matches the ring of 6 folds of E172, a count coincidence of small integers (about 1-2 bits).
+
+SUMMARY (computed here)
+   * A medium of qubits gives SU(2) (or its symplectic cousins), a medium of three-state sites gives U(n_c): the type of group is fixed by the local
+     states, the rank by the number of parton copies (an integer input: 3 for colour).
+   * In 3+1 D the group is only a redundancy; whether it becomes a dynamical, deconfined force depends on the medium's phase (not computed here):
+     U(1) can deconfine (Coulomb phase, E202, r340); SU(2) and SU(3) with weak couplings confine below their own scale (r336 C) unless a condensate
+     breaks them (the weak group is that case).
+   * Chirality (the weak force acts only on left-handed fermions) is not produced by any of this; lattice media have fermion doubling (Nielsen-Ninomiya).

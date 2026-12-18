@@ -1,0 +1,127 @@
+1
+00:00:02,890 --> 00:00:28,350
+Thank you to Brilliant.org for supporting PBS Digital Studios. Entropy and the second law of thermodynamics have been credited with defining the arrow of time, predicting the ultimate heat death of the universe, and providing the driving force for the development of structure as well as decay, and also excusing the messiness of your room. But what is entropy really, and how fundamental is it to our universe?
+
+2
+00:00:33,640 --> 00:00:55,890
+Entropy is surely one of the most intriguing and misunderstood concepts in all of physics. The entropy of the universe must always increase. So says the second law of thermodynamics. It's a law that seems emergent from deeper laws. It's statistical in nature and yet may ultimately be more fundamental and unavoidable than any other law in physics. Einstein said that
+
+3
+00:00:55,890 --> 00:01:23,770
+The thermodynamics that encapsulates the second law is the only physical theory of universal content which I am convinced will never be overthrown. And the great astrophysicist Sir Arthur Eddington warned, if your theory is found to be against the second law of thermodynamics, I can give you no hope there is nothing for it but to collapse in deepest humiliation. We've looked at entropy in the past, but it's time to go much deeper, to unravel the great unraveler.
+
+4
+00:01:24,010 --> 00:01:43,260
+Over some upcoming episodes, we'll explore different aspects and consequences of entropy, including its role in black hole thermodynamics and how it will lead to the end of our universe. But today, we'll see what entropy really is and why the second law of thermodynamics is considered to be so fundamental and so unavoidable.
+
+5
+00:01:43,460 --> 00:02:06,390
+Let's start from the beginning. In 1824, Sadi Carnot published his Reflections on the Motive Power of Fire, in which he revealed the theory for perfect engine efficiency. Heat engines, which in Carnot's day were the newfangled steam engines, work by turning the flow of heat energy into mechanical energy. For heat to flow, you need two reservoirs of different temperature.
+
+6
+00:02:06,500 --> 00:02:35,770
+A perfectly efficient engine, one undergoing the Carnot cycle, converts all transferred heat energy into useful work. In principle, that work can then be converted back into heat and so the temperature differential can be re-established. However, an inefficient engine will slowly deplete the difference in temperature, reducing the heat flow and the engine winds down. Around a half century after Carnot, Rudolf Clausius was inspired to quantify this tendency of heat energies to decay over time.
+
+7
+00:02:35,880 --> 00:03:01,370
+Enter entropy. Clausius defined entropy as the internal property that changes as heat energy moves around within a system. Specifically, the change in entropy of each reservoir is the heat energy going into or out of that reservoir divided by its temperature. For a Carnot cycle, the overall change in entropy is zero. But for any less efficient cycle, entropy increases.
+
+8
+00:03:01,410 --> 00:03:09,980
+In fact, an increase in entropy means that the heat reservoirs are approaching the same temperature, reducing their capacity to do useful work.
+
+9
+00:03:10,020 --> 00:03:35,600
+Carnot and Clausius' work revealed entropy as a measure of how evenly spread out a system's energy is. The more evenly spread, the less useful the energy is. And for an isolated system, the best you can hope for is that the separation of energy and the entropy remain constant. In reality, it will almost always increase unless energy comes in from the outside to re-establish the temperature differential.
+
+10
+00:03:35,600 --> 00:03:45,850
+This understanding of entropy is in terms of flowing heat, and it came from the days when many, including Kano himself, believed that heat was a physical fluid called caloric.
+
+11
+00:03:45,960 --> 00:04:14,930
+It took a revolution to understand the reality of entropy. That revolution was statistical mechanics, founded by the great Ludwig Boltzmann with his kinetic theory of gases. This theory explained thermodynamic behavior as the summed result of the individual motion of tiny particles under Newton's laws of motion. StatMech is really astounding. It's founded on an absurdly simple idea. For a given set of large-scale observable properties,
+
+12
+00:04:14,930 --> 00:04:44,570
+Every possible configuration of particles that could give those properties is equally likely. Let's add some physics speak. By configuration, I mean the exact arrangement of positions, velocities, etc. of all microscopic particles. We call this the microstate. And we call the specific combination of large-scale macroscopic properties the macrostate. Macrostates are entirely defined by thermodynamic properties. Temperature, pressure, volume, and number of particles.
+
+13
+00:04:44,930 --> 00:04:51,900
+For a given macrostate, all microstates consistent with its thermodynamic properties are equally likely.
+
+14
+00:04:52,170 --> 00:05:18,540
+For some macrostates, there are lots of different microstates or arrangements of particles that lead to roughly the same thermodynamic properties, while other macrostates can be produced by only very few microstates. Okay, one more fact. If you leave a system to do its own thing, it'll eventually try out all possible microstates that are possible given the laws of physics. All particle arrangements will eventually happen.
+
+15
+00:05:18,540 --> 00:05:27,290
+So if you look at the system at some random point in time, it'll be in a completely random microstate chosen from all possible microstates.
+
+16
+00:05:27,430 --> 00:05:56,580
+And what macro state will it be in? Well, probably the one that's consistent with the most microstates. We can think of these micro and macro states with an analogy. This is a go board. Let's say you place 180 black stones at random. Every possible specific arrangement is considered a microstate, while the overall shape of the distribution would be the macrostate. There are nearly 2 times 10 to the power of 107 ways to arrange the pieces, and almost all of them are pretty evenly mixed.
+
+17
+00:05:56,580 --> 00:06:21,910
+So roughly all the same macrostate. Some microstates are weird though, and they give different macrostates because they're different average distributions. For example, there's one where all of the stones are on one side. That microstate is a factor of 2 times 10 to the power of 107 less likely than one of the many smoothly mixed microstates. And the larger the board, the less likely it is to end up in such a weird arrangement.
+
+18
+00:06:22,090 --> 00:06:49,940
+For a room full of 10 to the power of 26 molecules of air, the chance of getting all of the air molecules on one side of the room by chance is so small that it never happens. We've been talking a lot about particle position, but really that go board is an analogy for all possible combinations of all properties. Position, momentum, spin, vibration, really any degree of freedom that the system can have. We call this space of properties a phase space.
+
+19
+00:06:49,940 --> 00:07:12,760
+And instead of particles being distributed through position space, a microstate is really defined by how energy is distributed through phase space. The average distribution of individual particles in phase space defines the thermodynamic properties of the system. That's why the similarly shaped distributions on the go board correspond to the same macrostate, while the clustered spread does not.
+
+20
+00:07:12,900 --> 00:07:38,340
+Okay, so if you leave a system alone long enough, its particles and its energy will find its way into all the different forms that are possible. The vast majority of possible distributions of energy leave the system very close to a single macrostate, that's the state of thermal equilibrium, in which energy is maximally spread out. And temperature, pressure, density, volume, etc. have the values we expect from classical thermodynamics.
+
+21
+00:07:38,340 --> 00:07:55,070
+Statistical mechanics tells us why large-scale systems have the properties they do. But what does this have to do with entropy? Well, Ludwig Boltzmann figured that out too. The Boltzmann equation tells us that entropy is the logarithm of the number of microstates consistent with the current macrostate.
+
+22
+00:07:55,210 --> 00:08:18,200
+Times the Boltzmann constant. So our smoothly spread our equilibrium go board has a high entropy and our clustered board has low entropy. By the way, there are certain special microstates, special arrangements of particles that look highly ordered but are still consistent with our high entropy macrostate. For example, if we try to draw pictures or write words in phase space.
+
+23
+00:08:18,310 --> 00:08:39,960
+This is where we get to a point of common confusion. Order is not the same thing as low entropy, and the second law isn't always the tendency towards disorder. In thermodynamic entropy, the only special arrangements of particles that change entropy are the ones that change the thermodynamic properties, not the ones that spell out cuss words or mess up your room.
+
+24
+00:08:40,200 --> 00:09:09,310
+To get deeper into that, we'll need to talk about information entropy, which we'll also need for black hole thermodynamics, and we'll take another episode. Okay, so the macrostate that defines thermodynamic equilibrium is by definition the one with the most microstates, which also means the maximum entropy. Any system not in equilibrium must increase in entropy simply because at any future time its current microstate will most likely be one of the more common types of microstate.
+
+25
+00:09:09,570 --> 00:09:30,360
+This is assuming you don't force the system from the outside. It's possible to take each ghost stone and place it on a particular spot to construct a special microstate, or to use a vacuum pump and a glass wall to move all of the air to one side of the room. In both cases, you're reducing the number of accessible microstates, which by definition must reduce entropy.
+
+26
+00:09:30,410 --> 00:09:41,310
+But to do so, you must introduce an external source of energy. Heat must flow between your system and the outside universe in a way that increases the entropy of the universe as a whole.
+
+27
+00:09:41,450 --> 00:10:04,280
+Statistical mechanics inevitably leads to entropy and the second law. And it does so by something so fundamental and basic that it's impossible to deny. It comes from counting the ways that energy can be distributed. The inevitability of the rise of entropy is as fundamental as counting. That's why Einstein and Eddington were so sure of it.
+
+28
+00:10:04,610 --> 00:10:32,790
+But entropy is also statistical and emerges from the behavior of particles under the laws of motion. This is where the second law appears to add something new to the universe, not seen in the more fundamental laws. It seems to add the arrow of time. See, the laws of motion, whether Newtonian or quantum mechanical, don't care about the direction of time. And yet the second law of thermodynamics clearly distinguishes between the past and the future.
+
+29
+00:10:32,870 --> 00:11:02,590
+We talked a little about this in our episode on the physics of life, where we saw how entropy drives both the increase and decay of complexity. It's almost like the concept of time is emergent and statistical, just like entropy. Again, we'll delve deeper into this in the future. But for now, please be careful to keep your number of accessible microstates low, avoid thermal equilibrium, and keep being that brilliant macrostate that is you until I see you next week on Space Time.
+
+30
+00:11:02,890 --> 00:11:15,960
+The field of statistical mechanics has given us some of the most profound insights into the working of both the large scale and quantum realms. Stunningly, its foundations are in probability theory.
+
+31
+00:11:16,170 --> 00:11:35,070
+To really get statmech, you have to get probability. Brilliant.org has a great course on probability that's solidly founded on exercise-based learning. Honestly, that's the only way to get math to do it. Check it out, because we'll be doing more statmech and delving deeper into entropy in the future.
+
+32
+00:11:35,530 --> 00:11:52,700
+Learning about physics is much more than facts and memorizing. When done right, it gives you a whole new way to look at the universe itself. Brilliant Math and Science Done Right is proud to support spacetime. To learn more about Brilliant, go to brilliant.org slash spacetime.

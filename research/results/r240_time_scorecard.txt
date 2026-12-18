@@ -1,0 +1,47 @@
+
+==============================================================================
+1. How well do data say the 'now' is relabelable?  (bounds on any absolute-time structure)
+==============================================================================
+  light speed differs by species (UHE cosmic rays)        < 1.0e-23
+  cavity / clock anisotropy (frequency)                   < 1.0e-18
+  gravitational-wave speed vs light (GW170817)            < 3.0e-15
+  time dilation, Ives-Stilwell (Li+ at 0.34 c)            < 2.0e-08
+  gravitational redshift, Galileo 5/6                     < 2.5e-05
+  temperature redshift T0(1+z)^(1-beta): |beta| (2 sigma) < 4.0e-02
+
+These are bounds on departures from 'time is only a relabelable measure of change':
+an absolute 'now' that couples to any of these must hide below these numbers.
+
+==============================================================================
+2. The relational pictures, as computed in this thread
+==============================================================================
+* Page-Wootters (E23, r235)
+    computed: frozen total state; clock + system recovers Schroedinger evolution (infidelity 4e-16)
+    against data: extra clock dephasing: bound sigma_t < 5.2e-16 s; Planck-scale models sit 6-13 orders below
+* Barbour / Jacobi (r236)
+    computed: time read from shape alone: toy to 1e-10 of the span
+    against data: real planets: rate error 2.3e-09 (outer) / 8.0e-09 (all eight); Earth rotation vs atomic 1.8e-08
+* Wheeler-DeWitt (r237)
+    computed: no time in Psi; matter clock gives unitary evolution through a turn; size does not
+    against data: quantum delay 1/(3 p^2): ~1e-241 for our universe's size
+* Thermal time (r238)
+    computed: heat reads the clock rate: T_loc proportional to N^-s, s = 1.0 (covariant), -0.004 (r08)
+    against data: same covariance clocks need; data: T(z) law beta = 0.016 +- 0.012
+* Causal-set counting (E25, r239)
+    computed: time = longest chain; twin paradox from counting (E25)
+    against data: 1 s count noise ~ 6e-47 (extrapolated 170 orders, exponent 0.266); clock bound 4.8e-17
+
+==============================================================================
+3. What it means for A and B (reasoned from the computed pieces)
+==============================================================================
+A (spatial substrate with a rest frame): its substrate time is an extra, unmeasured label.  The data above force any
+coupling to it below 1e-15 (GW speed) and 1e-23 (UHE species speeds).  In relational terms an unobservable label is not
+a physical time; a consistent A has to be a 'preferred foliation' built from matter (CMB or volume time), which is a
+relational time too.  Relational time therefore does not rule A out, but it removes the argument FOR an absolute time and
+sharpens the existing cost: the foliation must decouple from the laws to 1e-23.
+B (causal set): time is counting; no label exists to hide.  If the 4D noise exponent measured here (0.266) held for 170 more
+orders, a counted second would be stable to ~6e-47 (a guess); the clock bound is reached only if the exponent were below 0.095.
+So counting is not blurred by discreteness at any measurable level; the order (before/after) is primitive, the number of ticks derived.
+Neither relational formalism predicts a number that ordinary time does not.  They differ from ordinary time only through a
+noisy clock (r235), which is 6-13 orders below the best bound; so relational time cannot be told from ordinary time by
+any current measurement, and cannot decide between A and B; the deciding tests stay those of E141, E182, E181.

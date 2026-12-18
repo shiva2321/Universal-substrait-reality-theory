@@ -1,0 +1,49 @@
+
+==============================================================================
+1. Where the puzzle stands (units of 1e-11)
+==============================================================================
+  experiment (final, 2026):        116592071.5 +- 14.5
+  Standard Model, White Paper 2025: 116592033 +- 62   (lattice HVP 7132 +- 61)
+  difference:                       38 +- 64  = 0.60 sigma
+  old (2020-21) data-driven puzzle: 251 +- 59  = 4.2 sigma   [numbers from memory]
+  95 % window for new physics today (lattice HVP): -86 to +163
+  The e+e- data themselves now disagree: CMD-3 vs KLOE above 5 sigma (WP25 Sec 4.4), so the old puzzle moved from the
+  measurement to the hadronic input. WP25 leaves e+e- out of its LO HVP.
+  HVP LO needs to be right to 0.89 % to matter; 1 sigma of HVP = 0.86 %
+
+==============================================================================
+2. Shift in a_mu from the medium's candidate sources (units of 1e-11; theory error 63, experiment 14.5)
+==============================================================================
+  (a) Generic dipole  delta a = C (m_mu/Lambda)^2
+      scale                                          Lambda (GeV)            C=1     C=alpha/pi   C=1/(16pi^2)
+      A: grain 3.15 l_P (Lambda = hbar c / grain)        3.88e+18       7.43e-29       1.73e-31       4.71e-31
+      B: E82 toy length 4e-15 m                            0.0493       4.59e+11       1.07e+09        2.9e+09
+      B: collider edge 2e-19 m                                987       1.15e+03           2.66           7.26
+      B: window floor 1e-28 m                            1.97e+12       2.87e-16       6.66e-19       1.82e-18
+      (a value above ~160 would already be excluded; above 63 it is more than 1 sigma of today's theory)
+      Lambda needed for a 2-sigma shift of the theory error (C = 1 / alpha/pi / 1/16pi^2): 2991 GeV, 144 GeV, 238 GeV  = lengths 6.6e-20 m, 1.4e-18 m, 8.3e-19 m
+      So g-2 would cut B's collider-edge window (2e-19 m) only if the smearing reaches the muon dipole at order one.
+      How the smearing enters the dipole is NOT computed: C is unknown. Version A's grain gives about 1e-39 in absolute terms, 1e-30 of today's theory error.
+  (b) Texture (graviton) exchange: G m_mu^2/(hbar c) = 7.5e-30 x 1e-11 (the GR value is of this order; unobservable)
+  (c) Family bosons: code check, diagonal vector coupling / textbook g^2 m^2/(12 pi^2 M^2) = 1.0000 (expect 1)
+      Sumino coupling alpha_F = 0.02987 -> g_F^2 = 0.375   (E273; the repository script's value is 2.7x smaller)
+        M (TeV)    internal e  internal mu  internal tau   (shift in units of 1e-11)
+            1.7         -2.43         1.22          59.3
+           10.0       -0.0702       0.0354          1.71
+           55.0      -0.00232      0.00117        0.0567
+          210.0     -0.000159     8.02e-05       0.00389
+          900.0     -8.67e-06     4.37e-06      0.000212
+      The tau-loop term falls below the 63e-11 theory error at M = 1.67 TeV; the family bosons the lepton thread needs
+      (>= 55 TeV now, 550-900 TeV for Mu3e) change a_mu by <= 1e-12. Invisible. (These are estimates; signs and the full
+      flavour structure of Sumino's sector are not computed.)
+  (d) The bag / flux-tube picture of hadrons as a replacement for the HVP:
+      the HVP is 7132 +- 61; the whole comparison hangs on 0.86 %. The bag of E191 gets a proton radius to 5-49 %
+      and the Regge tube gets meson masses to 5-16 %. A model good to 1 % over a dozen resonances is needed. No contribution.
+
+==============================================================================
+3. Verdict
+==============================================================================
+  The experimental number is settled (127 ppb). The theory number is settled only if lattice HVP is right: against it the gap is
+  38 +- 64 (0.6 sigma); against the old e+e- data it was 251 (4.2 sigma). The dispute is among hadronic inputs.
+  The medium predicts: universal coupling, no lepton-specific term, texture 1e-40, grain 1e-39, family bosons <= 1e-12 (units of 1e-11).
+  It neither helps nor hurts. It can bound B's smearing (below ~1e-19 to 1e-18 m) only once the dipole coefficient is computed.

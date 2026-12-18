@@ -1,0 +1,48 @@
+
+==============================================================================
+A. The cubic from the quartic invariant on the protection surface
+==============================================================================
+  tr(Phi Phi^T Phi^* Phi^dag) on the surface = x**4/3 + x**2/3 - sqrt(2)*x/6 + 1/24;   d/dx = (8*x**3 + 4*x - sqrt(2))/6
+  -> stationary at 8 x^3 + 4 x - sqrt2 = 0, exactly the paper's cubic (Eq. 40).
+  real root x_0 = 0.299709896
+
+==============================================================================
+B. Masses and phase it implies
+==============================================================================
+  eigenvalues of Phi (sqrt-mass roots) = [0.017752 0.235211 0.971782];  Q = 0.6666666667  (exact 2/3 by the protection)
+  m_e/m_tau = 3.3370e-04 (observed 2.8757e-04, +16.0 %),  m_mu/m_tau = 0.05858 (observed 0.05946, -1.5 %)
+  Brannen/Lode phase: predicted delta = 0.21921 rad (12.560 deg), observed 0.22222 rad: miss -1.36 %
+  chance a phase drawn uniformly on 0..30 deg lands this close: 1.2 % = 6.4 bits (a genuine second quantity, IF the cubic and surface were forced)
+  The electron is a near-zero crossing, so a 1.3 % phase miss becomes a 16 % mass miss: the muon (not amplified) is off by 1.5 %.
+  Corrections of about 1 % are what O(alpha_F/4pi ~ 2e-3 x logs) effects could supply, so this is an order-of-magnitude, not 1e-5, prediction.
+
+==============================================================================
+C. Does V select the protection surface?  V on the (Phi^0, Phi^2, Phi^8) sphere (|Phi| fixed)
+==============================================================================
+  global minimum of V on that sphere: V = 3.99e-07 at theta = 0.942 (protection surface is theta = pi/4 = 0.785)
+  eigenvalues there: [-6.04842e-04  1.35145e-02  7.06977e-01] -> sqrt-mass roots [8.5553e-04 1.9116e-02 1.0000e+00]  (one heavy lepton: Q = 0.962)
+  V on the protection surface at x_0: 9.140e-04;  dV/dtheta there = -2.091e-02 (should be 0 if the surface were stationary);  V_min above is 4.0e-07
+  so the potential pushes theta away from pi/4 (toward larger |Phi^0| share) and V can be lowered by a factor 2290:  the protection is NOT a minimum.
+
+==============================================================================
+D. Random-start minimisation of V over a general complex 3x3 Phi with tr Phi^dag Phi = 1
+==============================================================================
+  40 random starts; sorted by V: V, Koide Q of the lepton roots sqrt(sigma_i) (sigma = singular values of Phi Phi^T), mass ratios
+      V = 3.43e-15   Q = 0.347   masses (rel. heaviest) [1.     0.6228 0.3698]
+      V = 6.05e-15   Q = 0.362   masses (rel. heaviest) [1.     0.7545 0.2147]
+      V = 6.49e-15   Q = 0.347   masses (rel. heaviest) [1.     0.5023 0.3935]
+      V = 8.49e-15   Q = 0.349   masses (rel. heaviest) [1.     0.4725 0.3742]
+      V = 9.67e-15   Q = 0.409   masses (rel. heaviest) [1.     0.1858 0.1317]
+      V = 1.03e-14   Q = 0.353   masses (rel. heaviest) [1.     0.9141 0.3026]
+      V = 1.11e-14   Q = 0.416   masses (rel. heaviest) [1.     0.6479 0.0446]
+      V = 1.78e-14   Q = 0.379   masses (rel. heaviest) [1.     0.9033 0.1382]
+  40 of 40 starts end at V ~ 0 (Phi Phi^T = 0 up to rounding: massless leptons); 0 end at a nonzero local minimum (none).
+
+==============================================================================
+E. Verdict
+==============================================================================
+  1. Sumino's cubic IS reproduced, and it gives a phase to 1.3 % (6-7 bits of 'second quantity') plus mu to 1.5 % and e to 16 %: a real, approximate
+     by-product, but only on the protection surface (Phi^0)^2 = (Phi^a)^2, which is Koide's u^2 = 2 itself, imposed by hand (the paper says so).
+  2. The potential does not select that surface: the minimum of V has Phi Phi^T -> 0 (massless leptons) or a one-heavy-lepton vacuum (Q ~ 0.96), and the
+     protection surface sits at V ~ 1e-3 with a nonzero radial force.  So the model does not derive u^2 = 2 and its phase result is conditional on it.
+  3. This agrees with E263 (no symmetric potential puts the roots on the cone) and extends it to Sumino's own potential.

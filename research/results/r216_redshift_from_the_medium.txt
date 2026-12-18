@@ -1,0 +1,107 @@
+r216 - could the redshift of light come from the medium's motion?  Inputs typed by hand are marked [typed].
+
+==============================================================================
+R1. COHERENT STRETCHING: the medium's own flow v = H r, and what it does to light
+==============================================================================
+(a) Identity: in 'river' (Painleve-Gullstrand) form the flat expanding universe is  ds^2 = -c^2 dt^2 + (dr - H r dt)^2 + r^2 dOmega^2.
+    The medium flows outward at v = H r.  A light pulse is shifted by the Doppler shift between each neighbouring pair of cells it passes, and the shifts add:
+    ln(1+z) = integral of H dt along the ray.  Checked numerically against the scale factor a_emit / a_obs for flat LCDM (Omega_m = 0.3153):
+      z       chain of Doppler steps     1/a - 1      difference
+        0.1                0.100000     0.100000    1.2e-07
+        0.5                0.500000     0.500000    6.2e-07
+        1.0                0.999999     1.000000    1.2e-06
+        2.0                1.999995     2.000000    2.3e-06
+        5.0                4.999976     5.000000    4.8e-06
+     1089.0             1088.933356   1089.000000    6.1e-05
+    So 'redshift from the medium's motion' is exactly right in this sense: cosmological redshift IS the sum of Doppler shifts of the medium's own coherent flow.  [identity]
+
+(b) Time dilation comes from the same flow.  Two pulses are sent a time dt_e apart from a source at z_e; the medium stretches while the second pulse is on its way,
+    so the second pulse has further to go.  Comoving distance chi = c int dt / a is the same for both pulses -> dt_obs = dt_e (1+z).  Solved numerically:
+    z = 0.5: pulses 1 Myr apart in the source frame arrive 1.5000 x apart  (1+z = 1.5)
+    z = 1.0: pulses 1 Myr apart in the source frame arrive 2.0000 x apart  (1+z = 2.0)
+    z = 2.0: pulses 1 Myr apart in the source frame arrive 3.0000 x apart  (1+z = 3.0)
+    In a medium that does NOT stretch (static + energy loss) the pulses arrive exactly as far apart as they left: dilation 1.  [computed here, standard result]
+    A random, zero-mean motion changes the path length by +-sigma_v/c x dt, i.e. by ~1e-3 of dt, in both directions: no net dilation.
+
+==============================================================================
+R2. RANDOM RESTLESS MOTION: Doppler shifts of zero mean
+==============================================================================
+Each cell moves at a random velocity (1D rms 214 km/s, i.e. 370 km/s in 3D, the CMB-dipole speed).  A photon crosses N cells; in the most
+favourable case (cells change completely while it crosses) each crossing shifts it by -(v_out - v_in)/c.  For a steady flow only the two ends count (N-independent).
+      N cells    mean shift +- std. error      rms shift     fraction of photons BLUE-shifted
+          10    -1.7e-05 +- 5e-05         3.19e-03         50%
+        1000    -2.2e-05 +- 5e-04         3.23e-02         49%
+      100000    +1.6e-03 +- 5e-03         3.14e-01         50%
+To reach an rms shift of 0.1 the photon must cross 9848 fully independent cells; the MEAN stays zero and half of all sources are blue-shifted.
+Observed: all distant sources are red-shifted (apart from the Local Group's neighbours, a few % at <20 Mpc), and the shift grows steadily with distance.
+==> Random motion cannot make redshift.  It can only make scatter, and the scatter we see is ~1e-3 (peculiar velocities).  [computed]
+
+==============================================================================
+R3. TIRED LIGHT: energy lost to the medium by scattering must blur images (momentum conservation)
+==============================================================================
+A photon of energy E hits a target of mass M at rest and loses a small fraction d = dE/E.  Small-angle kinematics (Compton):
+    d = (E / 2 M c^2) theta^2   ->   theta^2 = 2 d (M c^2 / E).
+Adding up the losses to reach 1+z (sum of d = ln(1+z)) while the deflections add in quadrature (random directions):
+    theta_total^2 = 2 (M c^2 / E) ln(1+z)      independent of how many scatterings it takes.   [derived here]
+
+Largest scatterer mass that keeps a source sharper than the best images we have:
+  HST/JWST point source 0.03 arcsec, z = 1, E = 1 eV:  theta = 1.45e-07 rad  ->  M c^2 < 1.5e-14 eV
+  VLBI 3C 279 at 230 GHz, EHT 20 microarcsec, z = 0.536:  theta = 9.70e-11 rad  ->  M c^2 < 1.0e-23 eV
+Compare: electron 5.1e5 eV, proton 9.4e8 eV, lightest neutrino > 0.05 eV, a 0.1 micron-radius dust grain ~ 5e9 GeV, the Planck mass 1.2e28 eV.
+Blur of z = 1 light scattered by real particles:
+    electron               theta_total = sqrt(7.1e+05) = 8.4e+02 rad   (> 1 means the picture is scrambled, no image at all)
+    proton                 theta_total = sqrt(1.3e+09) = 3.6e+04 rad   (> 1 means the picture is scrambled, no image at all)
+    0.1 micron-radius dust grain theta_total = sqrt(6.5e+18) = 2.6e+09 rad   (> 1 means the picture is scrambled, no image at all)
+    Planck-mass cell       theta_total = sqrt(1.7e+28) = 1.3e+14 rad   (> 1 means the picture is scrambled, no image at all)
+==> Tired light by scattering off anything with mass is excluded by orders of magnitude; the medium's 'quanta' would have to be lighter than ~1e-14 eV (optical) or ~1e-23 eV (EHT).
+    The only energy loss with no blur is a uniform, direction-free change of the medium in time: it conserves the photon's wave-number and changes its frequency.  That is R1.
+    [Not covered: a hypothetical massless, collinear energy sink.  In a Lorentz-invariant setting it cannot take energy without also splitting the photon's spectrum.]
+
+==============================================================================
+R4. DATA
+==============================================================================
+Pantheon+ read: 1701 rows, 1543 distinct supernovae (some SNe appear in more than one survey; rows are treated as independent here).
+
+(a) TIME DILATION of supernova and quasar light curves.  Observed width ~ (1+z)^b: expansion b = 1, tired light / no stretching b = 0.
+    SN Ia spectra (13 SNe, 0.28<z<0.62), Blondin+ 2008:  b = 0.97 +- 0.10 [typed]   b=0 excluded at 9.7 sigma;  b=1 at 0.3 sigma
+    quasar light curves (190 quasars), Lewis & Brewer 2023:  b = 1.28 +- 0.29 [typed]   b=0 excluded at 4.4 sigma;  b=1 at 1.0 sigma
+    weighted mean b = 1.00 +- 0.09  ->  b = 0 excluded at 10.6 sigma, b = 1 consistent (0.0 sigma)
+
+    Light-curve shapes in Pantheon+ (SALT2 fits assume b = 1).  If b were really 0 the fit would find every curve too NARROW by 1/(1+z).
+      z-bin           N     mean x1 +- err    mean stretch   stretch expected if b=0 (allowed range 0.75-1.26)
+      0.023-0.050     315   -0.19 +- 0.06      0.967         stretch 0.95: inside the allowed range
+      0.050-0.100      96   -0.05 +- 0.10      0.979         stretch 0.92: inside the allowed range
+      0.100-0.200     207   +0.04 +- 0.06      0.987         stretch 0.85: inside the allowed range
+      0.200-0.400     445   +0.07 +- 0.04      0.989         stretch 0.76: inside the allowed range
+      0.400-0.700     233   +0.24 +- 0.05      1.004         stretch 0.64: OUTSIDE the allowed range (x1 in -3..3)
+      0.700-1.000      50   +0.17 +- 0.12      0.997         stretch 0.56: OUTSIDE the allowed range (x1 in -3..3)
+      1.000-2.400      25   +0.16 +- 0.21      0.997         stretch 0.41: OUTSIDE the allowed range (x1 in -3..3)
+    d <ln stretch> / d ln(1+z) = +0.064 +- 0.014.  If SALT2's assumed dilation were wrong this slope would be b - 1 (b=0 would give -1.0).
+    => in this sample b = 1.064 +- 0.014 (statistical only), IF supernovae do not themselves change shape with redshift; known evolution of the stretch
+       distribution (Nicolas+ 2021: younger progenitors at higher z) is of the same size as this slope, so read it as |b-1| <~ 0.1-0.2.  [computed here, indirect]
+
+(b) SUPERNOVA HUBBLE DIAGRAM (Pantheon+, 1371 SNe with z>0.023, diagonal errors only, one free brightness offset per model).
+    flat LCDM, best Omega_m = 0.34:      chi2 = 602.1  (chi2/dof = 0.44: the catalogue's errors are generous, so the Delta chi2 below are if anything too small)
+    Milne (empty, coasting) D_L = (1+z) ln(1+z):        chi2 = 687.6   Delta chi2 = +85.5
+    static tired light, flux ~ (1+z)^-1 (energy loss only; D_L = ln(1+z) (1+z)^(1/2)):  chi2 = 2222.1   Delta chi2 = +1619.9
+    static, flux ~ (1+z)^-k with k free: best k = 2.29, chi2 = 607.9  (Delta chi2 = +5.8).  Tired light supplies k = 1; expansion supplies k = 2 (energy + rate).
+    So the Hubble diagram by itself is matched only if the dimming has the extra factors expansion supplies; one fitted number (k) can mimic LCDM's shape, which is why the
+    tests that matter are the ones above and below (time dilation, T(z), blur), not the Hubble diagram alone.  [computed here; Pantheon+ caveat applies]
+
+(c) CMB TEMPERATURE AT HIGH REDSHIFT, T(z) = T0 (1+z)^(1-beta).  Expansion: beta = 0.  A static medium that keeps the radiation at a fixed temperature: beta = 1.
+    Avgoustidis, Genova-Santos, Luzzi & Martins 2016 [typed, arXiv:1511.04335]: all data beta = 0.0076 +- 0.0080;  direct data only (SZ clusters to z~1, quasar-absorber
+    molecules to z = 3.0) beta = 0.005 +- 0.022.
+    beta = 1 is excluded at 124 sigma (all data), 45 sigma (direct only).  At z = 2.34 the CMB is measured as hotter by a factor 3.3, not 1.
+
+(d) DISTANCE DUALITY D_L = (1+z)^2 D_A and TOLMAN surface brightness ~ (1+z)^-n.
+    Expansion: duality exact, n = 4.  Static tired light (flux (1+z)^-1): D_L/(D_A (1+z)^2) = (1+z)^-1.5 = 0.35 at z=1; n = 1.
+    Duality: BAO (SDSS, DESI) + Pantheon+/DES-SN5YR show no violation (arXiv:2507.13811; with one SN-brightness prior a 2 sigma deviation) [literature, not redone].
+    Tolman: Lerner+ 2014 (UV surface brightness, arXiv:1405.0275) find surface brightness constant with z and call it consistent with a static universe; the expanding picture
+    explains it with galaxies that were smaller and brighter early on.  Galaxy evolution makes this the one test that is NOT decisive either way.  [literature, contested]
+
+==============================================================================
+SUMMARY
+==============================================================================
+Coherent stretching of the medium: reproduces redshift, time dilation (1+z), T(z) = T0 (1+z), duality, no blur.  It IS cosmic expansion.
+Random jiggling: zero-mean Doppler, half the sources blue-shifted, scatter ~1e-3.  Cannot make redshift.
+Tired light (energy lost to the medium): blur excluded by 1e-14 eV (optical) / 1e-23 eV (EHT) on the scatterer's mass; also b=0 (excluded ~10 sigma) and T(z) flat (excluded >40 sigma).
